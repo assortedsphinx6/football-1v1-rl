@@ -2,7 +2,7 @@
 
 **Updated December 1, 2026 | Presentation December 7, 2026**
 
-Single shared task tracker for humans and coding agents. [PROJECT_SCOPE.md](PROJECT_SCOPE.md) remains the binding contract; [research notes](docs/RESEARCH_NOTES.md) explain decisions. This tracker does not authorize scope expansion. Update checkboxes only when there is evidence (commit, test output, executed notebook, result table or documented decision); mark deferred work explicitly, never as completed. Assign owners with the group; do not invent assignments. Keep detailed technical findings in existing notebooks and source documentation, not new scratch documents.
+Single shared task tracker for humans and coding agents. [PROJECT_SCOPE.md](PROJECT_SCOPE.md) remains the binding contract; [research notes](docs/RESEARCH_NOTES.md) explain decisions. This tracker does not authorize scope expansion. Owner (@assortedsphinx6) alone maintains this file; teammates/agents report proposed updates with evidence. Update checkboxes only when there is evidence (commit, test output, executed notebook, result table or documented decision); mark deferred work explicitly, never as completed. Assign owners with the group; do not invent assignments. Keep detailed technical findings in existing notebooks and source documentation, not new scratch documents.
 
 ## Completed setup
 - [x] Create private GitHub repository, shared scope and coding-agent instructions.
@@ -11,19 +11,48 @@ Single shared task tracker for humans and coding agents. [PROJECT_SCOPE.md](PROJ
 - [x] Complete web-assisted design review and consolidate research notes.
 - [x] Approve staged enhanced 2D ground-shot direction; freeze scope breadth.
 
-## M0/M1 — First complete, demonstrable prototype (current gate)
-- [ ] Synchronize local audit branch with latest main without losing uncommitted work or creating duplicate audit files.
+## M0/M1 — First complete, demonstrable prototype (implemented; integration pending)
+- [x] Synchronize local audit branch with latest main without losing uncommitted work or creating duplicate audit files.
 - [ ] Agree workstream owners; use shared package and notebook sequence.
-- [ ] Create local isolated Python environment, install and record tested dependency pins and reproducible commands.
-- [ ] Independently implement minimal reference dynamics; reproduce step 88 stationary save, step 90 goal and simultaneous goal/contact fixture, acceleration/reversal tests.
-- [ ] Execute 00_reference.ipynb with explanations, actual fixtures and trajectory plots.
-- [ ] Implement enhanced ground-shot encounter: randomized reset, direct dribble, one shot, two-dimensional keeper, finite goal, swept collision and chronological terminal events.
-- [ ] Validate action/observation contract, seed replay, symmetry, bounds, speed/acceleration, shot release, contact, goal/miss, horizon, and rendering parity; run Gymnasium/SB3 checkers.
-- [ ] Implement stationary/random/greedy baselines and empty-goal sanity check; inspect actual outcomes for trivial strategies or broken geometry.
-- [ ] Provide a clear football pitch visualization and replay of a complete encounter showing ball, keeper, attacker and terminal outcome. A static trajectory and a lightweight animation/replay in the notebook are sufficient; no separate app or GUI.
-- [ ] Run short PPO smoke training, save/reload policy and evaluate on independent scenarios; report actual steps, runtime and outcomes, not convergence claims.
-- [ ] Execute 01_football_end_to_end.ipynb from a fresh kernel with detailed Markdown, real outputs and understandable examples. Demonstrate heuristic and learned policies.
-- [ ] Review complete prototype with coordinator/group; record tests, limitations and acceptance before M2.
+- [x] Create local isolated Python environment, install and record tested dependency pins and reproducible commands.
+- [x] Independently implement minimal reference dynamics; reproduce step 88 stationary save, step 90 goal and simultaneous goal/contact fixture, acceleration/reversal tests.
+- [x] Execute 00_reference.ipynb with explanations, actual fixtures and trajectory plots.
+- [x] Implement enhanced ground-shot encounter: randomized reset, direct dribble, one shot, two-dimensional keeper, finite goal, swept collision and chronological terminal events.
+- [x] Validate action/observation contract, seed replay, symmetry, bounds, speed/acceleration, shot release, contact, goal/miss, horizon, and rendering parity; run Gymnasium/SB3 checkers.
+- [x] Implement stationary/random/greedy baselines and empty-goal sanity check; inspect actual outcomes for trivial strategies or broken geometry.
+- [x] Provide a clear football pitch visualization and replay of a complete encounter showing ball, keeper, attacker and terminal outcome. A static trajectory and a lightweight animation/replay in the notebook are sufficient; no separate app or GUI.
+- [x] Run short PPO smoke training, save/reload policy and evaluate on independent scenarios; report actual steps, runtime and outcomes, not convergence claims.
+- [x] Execute 01_football_end_to_end.ipynb from a fresh kernel with detailed Markdown, real outputs and understandable examples. Demonstrate heuristic and learned policies.
+- [x] Coordinator remote code/results review: no critical M1 blockers found; recommend integration.
+- [ ] Obtain owner/group acceptance and merge reviewed implementation into main; verify main contains the reviewed code and retain milestone provenance. Do not begin M2 implementation until approval.
+
+
+### M1 review findings — December 1, 2026
+
+Evidence: [reviewed commit 210347f](https://github.com/assortedsphinx6/football-1v1-rl/commit/210347fc6393a9a9e3b2c975d54969dddf7f8a45), [episode records](https://github.com/assortedsphinx6/football-1v1-rl/blob/210347fc6393a9a9e3b2c975d54969dddf7f8a45/results/m1_episodes.csv), [run manifest](https://github.com/assortedsphinx6/football-1v1-rl/blob/210347fc6393a9a9e3b2c975d54969dddf7f8a45/results/m1_smoke.json). Implementation branch is pushed; completed implementation checkboxes refer to that branch, not main. Coordinator inspected source, test definitions, notebook outputs and independently recalculated all 768 policy–scenario records; all aggregates matched. Codex reported 66 passing tests and fresh-kernel execution of both notebooks; coordinator has not independently rerun them. No critical blocker identified. Owner acceptance/integration still pending.
+
+| Keeper | Goals conceded | Shot saves | Pre-shot interceptions | Prevention (128 common scenarios) |
+| --- | ---: | ---: | ---: | ---: |
+| Stationary | 96 | 32 | 0 | 25.0% |
+| Random | 94 | 34 | 0 | 26.6% |
+| Greedy | 32 | 75 | 21 | 75.0% |
+| PPO smoke | 94 | 34 | 0 | 26.6% |
+
+All 512 evaluation encounters resolved; zero misses/truncations. Empty-goal development control: 64/64 goals. Greedy conditional shot save rate 75/107 = 70.1%. PPO seed 17, 4096 actual transitions, reported 1.442 s CPU training (excludes evaluation), 97 completed training episodes; 45 actions matched after reload. The smoke run validates the pipeline, not convergence or multi-seed performance. Random and PPO had identical totals but different paired outcomes: 24 only PPO, 24 only random, 10 both, 70 neither. No recorded training scenario IDs overlapped development/evaluation IDs.
+
+| Finding | Follow-up / decision |
+| --- | --- |
+| Direct attacker always aims inside goal; zero misses are structural, not proof of realistic accuracy | Calibration: review target/miss distribution and keep empty-goal sanity fixture valid for the defined opponent |
+| Greedy 75% prevention leaves room for improvement but is not an optimality bound | M2: add rush and angle-aware keeper and test for dominant strategies |
+| Only direct attacker implemented | M2: add dribbler and predeclared held-out adaptive attacker |
+| Physical parameters provisional | Calibration decision before experiment freeze |
+| Hidden shot aim/release parameters imply partial observability | Explicitly disclose; no recurrence or extra observation features by default |
+| M1 notebook instantiates current PitchConfig defaults and writes fixed m1_* output paths | M2: pin M1 configuration and safeguard historical outputs before changing defaults |
+| SAC runtime unmeasured | M2: timed PPO/SAC pilots with evaluation, then choose actual matched budgets |
+| Enhanced exact legal-goal/contact tie goes to goal; contact/non-goal-exit tie goes to contact | Coordinator accepts documented tested convention; retain regression tests |
+| Replay selected first evaluation scenario in advance and conceded | Preserve honest replay selection; add clearly labeled illustrative successful examples if useful, not as performance evidence |
+| Original reference fixtures matched step 88/90; no verified historical SAC score | Do not claim full historical learning replication |
+
 
 **M1 exit:** A working, explainable, end-to-end demo suitable for showing someone the simulator and initial learning pipeline, not yet the finished research presentation or evidence of converged learning.
 
@@ -38,7 +67,7 @@ Single shared task tracker for humans and coding agents. [PROJECT_SCOPE.md](PROJ
 - [ ] Investigate ground-shot speed using time-resolved ball tracking with verified units/timestamps and enough usable shots. If inadequate, retain a labeled literature-informed or provisional range.
 - [ ] Review effective keeper reach/interception radius and movement bounds against available evidence and geometry. A circular effective reach is a model assumption, not measured anatomical radius.
 - [ ] Validate pitch segment dimensions, official goal width, simulation step, dribble deadline and safety horizon; numerical sensitivity/geometry checks rather than pretending these are fitted athlete parameters.
-- [ ] Review shot timing/release distance, aim distribution and miss assumptions; use data where support exists, otherwise label policy design choices.
+- [ ] Review shot timing/release distance, aim distribution and miss assumptions; use data where support exists, otherwise label policy design choices. M1 direct attacker always aims on target: zero misses are expected. If adding off-target shots, distinguish attacker error from actual goalkeeper saves and adapt empty-goal checks to known on-target fixtures.
 - [ ] Compare every proposed parameter against scope defaults; record source, method, sample count, evidence strength, chosen value/range and justification. Document any unsupported parameters explicitly. Do not claim empirical calibration merely because data were downloaded.
 - [ ] Run development-only baseline sanity and sensitivity checks with proposed final parameters; inspect rushing, angle coverage, interception vs goal/miss, and timestep sensitivity. Do not choose parameters to force RL to win.
 - [ ] Coordinator approves final values/config before full training; freeze once for both PPO/SAC and offline comparisons. If calibration cannot finish in time, record why, retain validated assumptions and defer the remainder. Any later change requires a new version and separate runs.
@@ -64,11 +93,16 @@ Single shared task tracker for humans and coding agents. [PROJECT_SCOPE.md](PROJ
 Reaction delay, dive reach/commitment/recovery and vertical ball parameters are **deferred**, not current calibration tasks. If any are later approved, define and validate them before training that environment variant.
 
 ## M2 — Main experiment readiness
+- [ ] Preserve M1 reproducibility: explicitly load its frozen pitch configuration (from the recorded manifest or a versioned config), retain smoke settings and pinned historical commit, and prevent M2 runs from overwriting m1_* records/notebooks or checkpoint paths. Use explicit run IDs/config IDs for new experiments. Verify the old notebook still works or document replaying the pinned commit if interfaces change.
+- [ ] Treat the already inspected M1 development/evaluation banks (IDs 1000–1063 and 10000–10127) as development evidence, not untouched final test data. Allocate fresh disjoint training, validation, final in-distribution and held-out scenario banks; predeclare opponent mixture/IDs and confirm no overlap in manifests. Keep evaluation policy RNG separate from scenario RNG.
+- [ ] Document partial observability (hidden release distance, shot speed/target and later attacker parameters) and confirm every learned/heuristic policy sees only permitted observation information, not scenario IDs or future actions. Preserve the 14-field interface unless owner approves a change.
+- [ ] Rerun regression suite and both environment checkers after opponent/config changes. Check calibrated parameter bounds, valid observations, no unintended dribble/shot exits or unresolved horizons, and the accepted simultaneous-event tie rules; inspect baseline rollouts before pilots.
+- [ ] Have at least one teammate reproduce the setup and tests from a clean checkout if feasible; record platform/dependency differences rather than assuming portability.
 - [ ] Implement agreed bounded dribbling training attacker and independently specified held-out adaptive attacker (no future-action knowledge).
 - [ ] Implement rush and angle-aware baselines using same observation/action limits; inspect for dominant strategies.
 - [ ] Complete calibration decision above (empirical or documented fallback); freeze shared dynamics, observation/action/reward, training mixture, scenario banks and config IDs.
 - [ ] Run comparable timed PPO and SAC pilots including evaluation; check reward learning, optimization stability, actual transition throughput and projected wall time across available machines.
-- [ ] Choose a meaningful common training budget (target 200k transitions per algorithm per seed if affordable; 3 seeds), rollout-compatible checkpoints and evaluation episode counts. Log why if lower/higher; smoke test is not full training.
+- [ ] Choose a meaningful common training budget (target 200k transitions per algorithm per seed if affordable; 3 seeds), rollout-compatible checkpoints and evaluation episode counts. Record PPO actual rollout multiples and SAC actual environment steps, gradient update counts/settings and wall time; count evaluation separately. Log why if lower/higher; smoke test is not full training.
 - [ ] Review pilot, verify no held-out tuning and authorize official runs.
 
 ## M3 — Substantive training and evaluation
@@ -80,7 +114,7 @@ Reaction delay, dive reach/commitment/recovery and vertical ball parameters are 
 
 ## M4 — Conditional extensions
 - [ ] By Dec 4, decide whether BC/IQL can be completed without sacrificing M3.
-- [ ] If approved, freeze and hash same mixed-quality simulated demonstrations; episode-based split and recorded provenance.
+- [ ] If approved, freeze and hash same mixed-quality simulated demonstrations; episode-based split and recorded provenance. Record the actual Box action submitted to the environment consistently for BC/IQL (not a mixture of raw unclipped network output and effective norm-capped velocity); document the deterministic action transform and terminal/truncation fields.
 - [ ] Train continuous BC and true IQL offline (no simulator interactions during optimization); evaluate afterward on common scenarios and compare with dataset behavior.
 - [ ] Execute 04_offline_learning.ipynb or document why E3 was deferred.
 - [ ] Diving, defenders, vertical shots: explicitly deferred unless core results are complete, time permits and new scope is approved. Do not change the trained environment in place.
