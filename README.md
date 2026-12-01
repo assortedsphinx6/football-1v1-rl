@@ -1,36 +1,22 @@
 # The Art of the Finish
 
-**Online and offline deep reinforcement learning in stylized 1v1 football finishing.**
+**Deep reinforcement learning in 1v1 football.** University of Chicago graduate group project, FINM 33165 (Autumn 2026).
 
-A research project examining sample efficiency, opponent generalization and learning from fixed demonstrations in a controlled continuous-action environment. Developed as a graduate group project at the University of Chicago (FINM 33165, Autumn 2026).
+Can RL develop effective goalkeeping strategies? We independently reproduce the mathematical dynamics of IIT Kanpur's interception task as a reference, then build a lightweight top-down football encounter with dribbling, a separate ground shot, a finite goal and bounded two-dimensional goalkeeper movement. The learned goalkeeper is compared against meaningful heuristics using PPO and SAC, including unfamiliar opponents. BC and IQL on frozen simulation demonstrations are conditional on time.
 
-## Research questions
+## Start here
 
-| Experiment | Question | Methods |
-| --- | --- | --- |
-| E1 | How efficiently do goalkeepers learn to intercept an attacker? | Heuristic baselines, PPO, SAC |
-| E2 | Do learned policies generalize to unfamiliar attacking strategies? | Frozen-policy cross-opponent evaluation |
-| E3 (planned) | Can reward-aware offline learning improve on imitation from imperfect demonstrations? | Behavioral cloning, implicit Q-learning |
+- [Project scope](PROJECT_SCOPE.md) — authoritative v3 contract, milestones and tests.
+- [Development instructions](AGENTS.md) — required for teammates and coding agents.
+- [Research notes](docs/RESEARCH_NOTES.md) — detailed shared rationale, literature, alternatives, data sources and decisions.
+- [Reference audit](docs/REPLICATION_AUDIT.md) — historical source analysis and exact terminal probes.
 
-## Environment
+**Status:** Reference audit completed; enhanced simulator and learning runs not yet implemented or validated. First deliverable is a complete ground-shot encounter with reference fixtures, baseline visualization and a short PPO smoke run, documented in executed notebooks. No results reported yet. Additional features deferred until core works. Installation/run instructions will be added after testing.
 
-The attacker carries the ball forward at a constant speed and steers laterally. The goalkeeper moves laterally with an acceleration constraint and attempts to intercept the attacker before the goal line. A save yields +1 to the goalkeeper and a goal yields -1 under the base reward. This is a stylized mathematical abstraction, not a realistic football simulator or a penalty shootout. No external dataset is required.
+## Repository workflow
 
-## Project status
-
-**Initialization only.** Simulator implementation, experiment settings, training runs and results have not yet been validated. E1 and E2 are the core deliverables; E3 remains planned and may be removed if feasibility requires it.
-
-- [Project scope and shared technical specification](PROJECT_SCOPE.md) — authoritative research plan.
-- [Development instructions](AGENTS.md) — read before making any changes.
-
-The first implementation milestone is the reference audit and validation of the shared simulator and heuristic policies. Installation commands and experiment entry points will be documented once they have actually been tested. No results are reported until independently reproduced and verified.
-
-## Reproducibility
-
-Comparisons will use the same environment dynamics, reward configuration, evaluation protocol and matched online interaction budgets. Training seeds, configs, actual step counts and evaluation outcomes will be logged. Offline learners will use the same frozen dataset without new training interactions. Held-out opponents will not be used to tune models or select checkpoints.
+Notebook-led, module-backed: sequential notebooks explain and demonstrate the research; reusable code lives in src/football_rl/, automated tests in tests/, actual configs in configs/, verified compact tables/plots in results/. Create directories and notebooks only as required. Local data, models, dependencies, course materials and scratch work stay ignored. Use branches and shared interfaces, keep private materials off GitHub. See scope for the notebook sequence and experiment freeze.
 
 ## Attribution
 
-This project replicates and extends the [CS698R Penalty Shot Keeper project](https://github.com/Exploration-Lab/CS698R-Project-Penalty-Shot-Keeper-6) by Akshat Sharma, Devanshu Singla, Naman Gupta and Sarthak Rout (IIT Kanpur, supervised by Prof. Ashutosh Modi). The original [report](https://drive.google.com/file/d/1_xkMm-6JUh_VIgNew1a4vPjCpU2wdI5D/view?usp=sharing) and [presentation](https://docs.google.com/presentation/d/1IQWI3DyXmwVcbSVk2TW5AGpj2htmcwmImcwmi7AX3QY/edit?usp=sharing) are reference materials. Our own implementation and results will be distinguished from the original work. Reuse permissions must be established before redistributing reference code.
-
-This is collaborative research; contributor credits will be finalized with the group. Private course materials, credentials, and large local artifacts must not be committed.
+Inspired by [IIT Kanpur CS698R Penalty Shot Keeper](https://github.com/Exploration-Lab/CS698R-Project-Penalty-Shot-Keeper-6) by Akshat Sharma, Devanshu Singla, Naman Gupta and Sarthak Rout, supervised by Prof. Ashutosh Modi ([report](https://drive.google.com/file/d/1_xkMm-6JUh_VIgNew1a4vPjCpU2wdI5D/view), [presentation](https://docs.google.com/presentation/d/1IQWI3DyXmwVcbSVk2tw5AGpj2htmcwmImcwmi7AX3QY/edit)). The enhanced model is independently implemented and intentionally stylized, not a validated real-world football physics engine. Cite all external sources and distinguish historical results from our own. Contributor credits will be finalized with the group.

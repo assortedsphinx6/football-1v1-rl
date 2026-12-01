@@ -1,31 +1,19 @@
 # AGENTS.md — Shared development instructions
 
-## Authority and scope
+Read PROJECT_SCOPE.md completely before editing; it is the only binding implementation and experiment contract. Read docs/RESEARCH_NOTES.md for rationale and docs/REPLICATION_AUDIT.md for reference evidence. The audit predates scope v3; do not apply its old proposed experimental contract to the enhanced environment. Read existing code and notebooks before creating files. No independent reinterpretation or broad research/design rabbit holes.
 
-Read [PROJECT_SCOPE.md](PROJECT_SCOPE.md) in full before editing. It is the governing group research specification. Also read the current README, any replication audit, shared interface and experiment configs before starting. If a conflict or material ambiguity exists, report it to the group rather than silently changing the scope. These instructions apply to every coding agent and teammate.
+## Current gate
+M0/M1: independently reproduce reference fixtures, then build a minimal complete 2D ground-shot encounter with direct randomized attacker and continuous 2D keeper. Validate exact physics, baseline outcomes, notebook walkthrough and short PPO save/reload/eval. Do not begin full runs or optional mechanics before group review. Research notes contain ideas, not permission. No diving, extra defenders, vertical shots, self-play, full match, extra algorithms or scope expansion by default. Later M2 adds the agreed opponent families and SAC pilot. Prioritize working end-to-end over breadth.
 
-The project is a stylized 1v1 football finishing replication and focused extension of the IIT Kanpur CS698R Penalty Shot Keeper project. Preserve the original mathematical dynamics; use football terminology in new documentation and plots. Do not introduce realistic physics, shooting mechanics, extra algorithms, external datasets, self-play or other scope expansion without group approval.
+## Organization and explanation
+Use src/football_rl/ for shared importable code, tests/ for automated tests, notebooks/ for sequential, reproducible, richly explained research walkthroughs, configs/ only for actual configs, results/ for compact verified outputs. Do not create random top-level files, ad hoc scripts, duplicate notebooks, scattered notes, duplicate implementations or empty placeholders. Add modules only when needed. Keep scratch work in ignored artifacts/. Notebooks import shared functions; no independent simulator/algorithm copies, no hidden execution order, use fresh-kernel top-to-bottom runs and short default smoke mode. Markdown must explain mathematical assumptions, inputs/outputs, shapes, choices, tests and meaning of observed results. Include actual plots/results where small, no huge outputs or private content. Keep detailed context for teammates and agents now; human-facing cleanup after results freeze.
 
-## First milestone: environment audit and validation
-
-Until the group accepts Workstream A, do not start full training or parallel algorithm implementation. Audit the reference repository, available report/presentation and relevant course materials. Establish one minimally compatible, headless, shared simulator and goalkeeper wrapper; implement and test shared heuristic attackers and keeper baselines. Document reference-vs-implementation discrepancies and actual commands/results in REPLICATION_AUDIT.md and README.md. Follow section 9.4 of PROJECT_SCOPE.md. Run only bounded smoke tests/pilots at this stage.
-
-Check source reuse permissions; if no permission is established, independently implement the documented dynamics and credit the reference. Do not copy or commit the original repository, private course materials, saved reference policies or private lecture notes. If a source is unavailable, state that clearly.
-
-## Development boundaries
-
-- GitHub is the source of truth. Use a dedicated task branch, keep changes scoped, avoid simultaneous modifications of shared interfaces, and coordinate integration with the group. Never force-push main or overwrite unrelated work.
-- After Workstream A approval, use the shared environment and evaluator for online RL (B), offline RL (C) and evaluation (D). No duplicate environment implementations or incompatible reward definitions.
-- Use a minimal supported Python setup with pinned dependencies and CPU support. Do not require external logging services or special hardware. Use the existing interface and library conventions; document necessary compatibility changes.
-- Keep environment dynamics, termination ordering, observation encoding, action bounds and reward semantics faithful to the reference unless the group explicitly approves a documented correction. Test before and after any accepted change.
-- Read the scope for exact experiment defaults; do not treat proposed budgets as finalized until pilot and group review. Run short smoke tests before expensive jobs. Do not initiate large runs or broad tuning without coordination.
-- Train PPO and SAC against the same fixed attacker with matched environment interaction budgets and common reward settings. Preserve held-out opponent separation; no test-driven checkpoint selection or evaluation leakage.
-- BC and IQL use identical frozen demonstrations and no fresh simulator interactions during training. Use reward-aware IQL as specified, not ordinary SAC on a static buffer. Offline RL remains removable at the agreed scope gate.
-- Log actual seeds, configurations, dependency versions, transitions, outcomes, timings and checkpoint provenance. Never fabricate, cherry-pick or silently discard results; report failed runs and truncations. Generate figures from recorded outcomes.
-- Keep reproducible source, configs, tests and compact results/ figures in Git. Keep bulky checkpoints, datasets, raw logs, local environments, credentials and private reference material outside Git. Avoid committing generated binary artifacts without approval.
-
-## Acceptance and handoff
-
-For each task, report changed files, exact commands, tests executed and observed outcomes, artifacts produced, deviations, remaining blockers and next dependency. Distinguish proposed, implemented, tested and validated work. Do not claim successful execution without evidence.
-
-Before merging, run relevant tests and check that your changes respect the shared contract. Use pull requests for teammate integration once development begins. Keep this workflow lightweight; the scope document defines the required scientific outputs and stopping rules.
+## Scientific and implementation boundaries
+- GitHub single source of truth; task branches, scoped changes and review. Do not force-push main, overwrite teammates or alter shared contract without approval.
+- Preserve reference mechanics in reference module; enhanced module intentionally differs as specified. Independent implementation and attribution; no copying unlicensed code or private course materials. Verify data terms before use.
+- Use local Python environment and exact tested dependency pins, CPU, no global install or mandatory external service. Record exact commands and versions; no long runs until timed pilot/approval.
+- Test physics and invariants, seeded replay, terminal event ordering and horizon, empty-goal/baseline sanity, Gymnasium/SB3 interface. A checker passing is not sufficient physics evidence.
+- PPO/SAC use matched actual interactions, shared config, independent eval, fixed checkpoint rule. No held-out tuning, cherry-picking, invented results or silently discarded failures. No claim that a synthetic dataset is human data.
+- BC/IQL share frozen data; no env steps during training; distinct terminal/truncation semantics. Cut optional work if deadline threatened.
+- Log exact seeds, configs, steps, outcomes, runtime, checkpoint provenance and deviations. Preserve compact results/figures and actual experiment config. Keep large artifacts, logs, datasets, dependencies and private resources ignored.
+- Handoff: list changed files, exact commands, actual tests/results, artifacts, assumptions/deviations, blockers and next gate. Distinguish planned, implemented, tested and validated. Stop at checkpoint for review. No unnecessary admin files.
