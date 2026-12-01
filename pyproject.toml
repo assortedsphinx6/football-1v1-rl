@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "football-1v1-rl"
+version = "0.1.0"
+description = "The Art of the Finish: reference dynamics and a 1v1 ground-shot environment"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "numpy==2.2.6",
+    "gymnasium==1.2.2",
+    "torch==2.9.1",
+    "stable-baselines3==2.7.1",
+    "matplotlib==3.10.7",
+]
+
+[project.optional-dependencies]
+demo = [
+    "pytest==8.4.2",
+    "ipykernel==7.1.0",
+    "nbconvert==7.16.6",
+    "pandas==2.3.3",
+    "pillow==12.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

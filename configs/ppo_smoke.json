@@ -1,0 +1,25 @@
+{
+  "device": "cpu",
+  "torch_threads": 1,
+  "train_seed": 17,
+  "total_timesteps": 4096,
+  "policy": "MlpPolicy",
+  "ppo": {
+    "n_steps": 128,
+    "batch_size": 64,
+    "n_epochs": 4,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "learning_rate": 0.0003,
+    "clip_range": 0.2,
+    "ent_coef": 0.0,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "policy_kwargs": {"net_arch": [32, 32]}
+  },
+  "random_policy_seed": 3901,
+  "development_first_id": 1000,
+  "development_episodes": 64,
+  "evaluation_first_id": 10000,
+  "evaluation_episodes": 128
+}

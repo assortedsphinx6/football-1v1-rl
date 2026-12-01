@@ -12,7 +12,28 @@ Can RL develop effective goalkeeping strategies? We independently reproduce the 
 - [Research notes](docs/RESEARCH_NOTES.md) — detailed shared rationale, literature, alternatives, data sources and decisions.
 - [Reference audit](docs/REPLICATION_AUDIT.md) — historical source analysis and exact terminal probes.
 
-**Status:** Reference audit completed; enhanced simulator and learning runs not yet implemented or validated. First deliverable is a complete ground-shot encounter with reference fixtures, baseline visualization and a short PPO smoke run, documented in executed notebooks. No results reported yet. Additional features deferred until core works. Installation/run instructions will be added after testing.
+## Run the M0/M1 prototype
+
+The executed [reference walkthrough](notebooks/00_reference.ipynb) verifies the step-88/90 fixtures. The [end-to-end notebook](notebooks/01_football_end_to_end.ipynb) walks through one transition, runs the physics tests, compares goalkeepers on common scenarios and replays the final CPU PPO smoke checkpoint. Open either notebook to see the saved outputs.
+
+From the repository root on macOS or Linux, create the project environment and register its local Jupyter kernel. The tested system used Python 3.11.4 on an Apple M1 with macOS 26.3.
+
+```sh
+python3.11 -m venv .venv
+source .venv/bin/activate
+python -m pip install -e '.[demo]'
+python -m pip check
+python -m ipykernel install --sys-prefix --name football-m1 --display-name "Football M1 (Python 3.11)"
+```
+
+Run the test suite and regenerate both notebooks, including a new 4,096-transition training run. Each notebook starts a fresh kernel. Re-execution writes new local checkpoint, timing and replay files.
+
+```sh
+python -m pytest -q
+jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=180 notebooks/00_reference.ipynb notebooks/01_football_end_to_end.ipynb
+```
+
+The [dependency pins](pyproject.toml), [experiment settings](configs/ppo_smoke.json) and [pitch defaults](src/football_rl/config.py) define the run. The [run manifest](results/m1_smoke.json) records tested versions, seeds, actual steps, timings, checkpoint hash and counts. The [episode CSV](results/m1_episodes.csv) supports paired comparisons. The checkpoint is local at `artifacts/m1_ppo.zip`. The [animated replay](results/m1_ppo_replay.gif) and [terminal trajectory](results/m1_ppo_encounter.png) show the first independent evaluation encounter.
 
 ## Repository workflow
 
