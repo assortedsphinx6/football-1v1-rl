@@ -153,7 +153,7 @@ activemq-data/
 .env
 .envrc
 .venv
-env/
+/env/
 venv/
 ENV/
 env.bak/
@@ -221,3 +221,35 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-local reference materials (never redistribute course content)
+/course_materials/
+/course-materials/
+/references/
+/reference/
+*.zip
+FINM33165_Captions_*.md
+Original IIT Kanpur*
+deep rl course contents*
+
+# Local training artifacts and generated datasets
+/artifacts/
+/checkpoints/
+/data/
+/runs/
+/wandb/
+/tensorboard/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npz
+*.npy
+*.pkl
+*.pickle
+
+# Keep reproducible summary tables and figures in results/ tracked.
+# Local credentials, machine settings, OS files
+.env.*
+!.env.example
+.DS_Store
