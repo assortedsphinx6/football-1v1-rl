@@ -12,6 +12,8 @@ Can RL develop effective goalkeeping strategies? We independently reproduce the 
 - [Research notes](docs/RESEARCH_NOTES.md) — detailed shared rationale, literature, alternatives, data sources and decisions.
 - [Reference audit](docs/REPLICATION_AUDIT.md) — historical source analysis and exact terminal probes.
 
+**Status:** M0/M1 accepted and integrated on December 1 ([PR #1](https://github.com/assortedsphinx6/football-1v1-rl/pull/1)). The next gate is M2 readiness, including calibration, opponent/baseline additions and timed training pilots. The initial PPO smoke run is not a convergence result.
+
 ## Run the M0/M1 prototype
 
 The executed [reference walkthrough](notebooks/00_reference.ipynb) verifies the step-88/90 fixtures. The [end-to-end notebook](notebooks/01_football_end_to_end.ipynb) walks through one transition, runs the physics tests, compares goalkeepers on common scenarios and replays the final CPU PPO smoke checkpoint. Open either notebook to see the saved outputs.

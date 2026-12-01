@@ -11,7 +11,7 @@ Single shared task tracker for humans and coding agents. [PROJECT_SCOPE.md](PROJ
 - [x] Complete web-assisted design review and consolidate research notes.
 - [x] Approve staged enhanced 2D ground-shot direction; freeze scope breadth.
 
-## M0/M1 — First complete, demonstrable prototype (implemented; integration pending)
+## M0/M1 — First complete, demonstrable prototype (accepted and integrated)
 - [x] Synchronize local audit branch with latest main without losing uncommitted work or creating duplicate audit files.
 - [ ] Agree workstream owners; use shared package and notebook sequence.
 - [x] Create local isolated Python environment, install and record tested dependency pins and reproducible commands.
@@ -24,12 +24,12 @@ Single shared task tracker for humans and coding agents. [PROJECT_SCOPE.md](PROJ
 - [x] Run short PPO smoke training, save/reload policy and evaluate on independent scenarios; report actual steps, runtime and outcomes, not convergence claims.
 - [x] Execute 01_football_end_to_end.ipynb from a fresh kernel with detailed Markdown, real outputs and understandable examples. Demonstrate heuristic and learned policies.
 - [x] Coordinator remote code/results review: no critical M1 blockers found; recommend integration.
-- [ ] Obtain owner/group acceptance and merge reviewed implementation into main; verify main contains the reviewed code and retain milestone provenance. Do not begin M2 implementation until approval.
+- [x] Owner accepted M0/M1 on December 1; integrated via [PR #1](https://github.com/assortedsphinx6/football-1v1-rl/pull/1), merge commit `3e30d261a9ac764133319a05e58d63b5bad7c6b4`. Verified all 26 tracked file blobs against expected branch versions, including protected governance and latest TODO. M2 may proceed in coordinated workstreams; full training still gated by calibration/config freeze and timed pilots.
 
 
 ### M1 review findings — December 1, 2026
 
-Evidence: [reviewed commit 210347f](https://github.com/assortedsphinx6/football-1v1-rl/commit/210347fc6393a9a9e3b2c975d54969dddf7f8a45), [episode records](https://github.com/assortedsphinx6/football-1v1-rl/blob/210347fc6393a9a9e3b2c975d54969dddf7f8a45/results/m1_episodes.csv), [run manifest](https://github.com/assortedsphinx6/football-1v1-rl/blob/210347fc6393a9a9e3b2c975d54969dddf7f8a45/results/m1_smoke.json). Implementation branch is pushed; completed implementation checkboxes refer to that branch, not main. Coordinator inspected source, test definitions, notebook outputs and independently recalculated all 768 policy–scenario records; all aggregates matched. Codex reported 66 passing tests and fresh-kernel execution of both notebooks; coordinator has not independently rerun them. No critical blocker identified. Owner acceptance/integration still pending.
+Evidence: [reviewed commit 210347f](https://github.com/assortedsphinx6/football-1v1-rl/commit/210347fc6393a9a9e3b2c975d54969dddf7f8a45), [episode records](https://github.com/assortedsphinx6/football-1v1-rl/blob/210347fc6393a9a9e3b2c975d54969dddf7f8a45/results/m1_episodes.csv), [run manifest](https://github.com/assortedsphinx6/football-1v1-rl/blob/210347fc6393a9a9e3b2c975d54969dddf7f8a45/results/m1_smoke.json). Reviewed implementation is now integrated in main via PR #1. Coordinator inspected source, test definitions, notebook outputs and independently recalculated all 768 policy–scenario records; all aggregates matched. Codex reported 66 passing tests and fresh-kernel execution of both notebooks; coordinator has not independently rerun them. No critical blocker identified. Owner acceptance and integration completed; no independent rerun of Python tests during merge.
 
 | Keeper | Goals conceded | Shot saves | Pre-shot interceptions | Prevention (128 common scenarios) |
 | --- | ---: | ---: | ---: | ---: |
