@@ -7,6 +7,7 @@ Can RL develop effective goalkeeping strategies? We independently reproduce the 
 ## Start here
 
 - [Project scope](PROJECT_SCOPE.md) — authoritative v3 contract, milestones and tests.
+- [Project TODO](TODO.md) — shared milestone and parameter-calibration checklist.
 - [Development instructions](AGENTS.md) — required for teammates and coding agents.
 - [Research notes](docs/RESEARCH_NOTES.md) — detailed shared rationale, literature, alternatives, data sources and decisions.
 - [Reference audit](docs/REPLICATION_AUDIT.md) — historical source analysis and exact terminal probes.
