@@ -1,0 +1,6 @@
+# Owner-controlled project governance files.
+# Enforcement requires a protected main branch with required code-owner review.
+/PROJECT_SCOPE.md @assortedsphinx6
+/TODO.md @assortedsphinx6
+/AGENTS.md @assortedsphinx6
+/.github/CODEOWNERS @assortedsphinx6
