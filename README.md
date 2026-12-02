@@ -12,7 +12,7 @@ Can RL develop effective goalkeeping strategies? We independently reproduce the 
 - [Research notes](docs/RESEARCH_NOTES.md) — detailed shared rationale, literature, alternatives, data sources and decisions.
 - [Reference audit](docs/REPLICATION_AUDIT.md) — historical source analysis and exact terminal probes.
 
-**Status:** M0/M1 accepted and integrated on December 1 ([PR #1](https://github.com/assortedsphinx6/football-1v1-rl/pull/1)). The next gate is M2 readiness, including calibration, opponent/baseline additions and timed training pilots. The initial PPO smoke run is not a convergence result.
+**Status:** M0/M1 accepted and integrated on December 1 ([PR #1](https://github.com/assortedsphinx6/football-1v1-rl/pull/1)). M2 preliminary readiness evidence is available below. Official training awaits calibration and coordinator review.
 
 ## Run the M0/M1 prototype
 
@@ -28,14 +28,29 @@ python -m pip check
 python -m ipykernel install --sys-prefix --name football-m1 --display-name "Football M1 (Python 3.11)"
 ```
 
-Run the test suite and regenerate both notebooks, including a new 4,096-transition training run. Each notebook starts a fresh kernel. Re-execution writes new local checkpoint, timing and replay files.
+Run the suite and reproduce both M1-era notebooks in fresh kernels. Executed copies stay under `artifacts/`. The M1 notebook reads its historical pitch from the run manifest and writes its new checkpoint, timing and replay files into a unique `artifacts/m1-reproduction-*/` directory.
 
 ```sh
 python -m pytest -q
-jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=180 notebooks/00_reference.ipynb notebooks/01_football_end_to_end.ipynb
+mkdir -p artifacts
+jupyter nbconvert --to notebook --execute --output-dir=artifacts --ExecutePreprocessor.timeout=180 notebooks/00_reference.ipynb notebooks/01_football_end_to_end.ipynb
 ```
 
-The [dependency pins](pyproject.toml), [experiment settings](configs/ppo_smoke.json) and [pitch defaults](src/football_rl/config.py) define the run. The [run manifest](results/m1_smoke.json) records tested versions, seeds, actual steps, timings, checkpoint hash and counts. The [episode CSV](results/m1_episodes.csv) supports paired comparisons. The checkpoint is local at `artifacts/m1_ppo.zip`. The [animated replay](results/m1_ppo_replay.gif) and [terminal trajectory](results/m1_ppo_encounter.png) show the first independent evaluation encounter.
+The [dependency pins](pyproject.toml), [experiment settings](configs/ppo_smoke.json) and [frozen pitch in the M1 manifest](results/m1_smoke.json) define the run. The [run manifest](results/m1_smoke.json) records tested versions, seeds, actual steps, timings, checkpoint hash and counts. The [episode CSV](results/m1_episodes.csv) supports paired comparisons. The checkpoint is local at `artifacts/m1_ppo.zip`. The [animated replay](results/m1_ppo_replay.gif) and [terminal trajectory](results/m1_ppo_encounter.png) show the first independent evaluation encounter.
+
+## Reproduce M2 training readiness
+
+The [executed M2 notebook](notebooks/02_online_learning.ipynb) explains the opponents, keeper geometry, paired development results, learning curves and proposed budget. Both learners trained on an equal-probability direct/dribbling mixture. The two 20,480-transition pilots used the same 100 development encounters. The final in-distribution and adaptive banks are reserved for the coordinator-approved frozen experiment.
+
+From the project environment, run the default notebook to repeat both 4,096-transition smoke runs. The training command includes `--pilots` to opt into a new pair of timed pilots as well as the smoke runs.
+
+```sh
+mkdir -p artifacts
+jupyter nbconvert --to notebook --execute --output-dir=artifacts --ExecutePreprocessor.timeout=180 notebooks/02_online_learning.ipynb
+python -m football_rl.training --pilots
+```
+
+Each invocation writes to a fresh directory under `artifacts/m2-provisional-v1/`. The [readiness manifest](results/m2_readiness.json) records settings, software and source hashes, local checkpoint filenames and SHA-256 digests, optimizer counters, separate clocks and paired development summaries. The [episode records](results/m2_episodes.csv) identify every scenario, opponent and run, including the final partial training episode. The [experiment configuration](configs/m2_readiness.json) pins the provisional pitch and both learners. Checkpoints are local and can be regenerated with the commands above.
 
 ## Repository workflow
 

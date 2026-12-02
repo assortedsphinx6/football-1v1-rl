@@ -1,0 +1,87 @@
+{
+  "config_id": "m2-provisional-v1",
+  "pitch": {
+    "length": 25.0,
+    "half_width": 12.0,
+    "goal_half_width": 3.66,
+    "dt": 0.05,
+    "start_distance": [
+      14.0,
+      20.0
+    ],
+    "start_y_limit": 5.0,
+    "keeper_start": [
+      23.5,
+      0.0
+    ],
+    "keeper_x_bounds": [
+      13.0,
+      24.5
+    ],
+    "dribble_speed": [
+      3.0,
+      6.0
+    ],
+    "keeper_speed": 4.5,
+    "keeper_accel": 8.0,
+    "reach": 0.7,
+    "shot_speed": [
+      15.0,
+      25.0
+    ],
+    "release_distance": [
+      8.0,
+      12.0
+    ],
+    "target_y_limit": 3.4,
+    "dribble_deadline": 5.0,
+    "horizon": 8.0
+  },
+  "policy_seed": 17,
+  "scenario_stream_seed": 27183,
+  "random_keeper_seed": 3901,
+  "device": "cpu",
+  "torch_threads": 1,
+  "policy": "MlpPolicy",
+  "smoke_steps": 4096,
+  "pilot_steps": 20480,
+  "evaluation_interval": 4096,
+  "ppo": {
+    "n_steps": 128,
+    "batch_size": 64,
+    "n_epochs": 4,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "learning_rate": 0.0003,
+    "clip_range": 0.2,
+    "ent_coef": 0.0,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "policy_kwargs": {
+      "net_arch": [
+        32,
+        32
+      ]
+    }
+  },
+  "sac": {
+    "learning_rate": 0.0003,
+    "buffer_size": 100000,
+    "learning_starts": 512,
+    "batch_size": 64,
+    "tau": 0.005,
+    "gamma": 0.99,
+    "train_freq": 1,
+    "gradient_steps": 1,
+    "ent_coef": "auto",
+    "target_entropy": "auto",
+    "target_update_interval": 1,
+    "policy_kwargs": {
+      "net_arch": [
+        32,
+        32
+      ],
+      "n_critics": 2
+    }
+  }
+}

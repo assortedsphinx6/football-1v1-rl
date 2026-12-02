@@ -1,4 +1,4 @@
-"""Keeper-only Gymnasium interface to the direct-attacker encounter."""
+"""Keeper-only Gymnasium interface to the shared ground-shot encounter."""
 
 from dataclasses import dataclass, replace
 
@@ -7,6 +7,7 @@ from gymnasium import spaces
 import numpy as np
 
 from .config import PitchConfig
+from .opponents import BANKS, TRAIN_OPPONENTS, Steering, adaptive_target, bank_opponent
 from .geometry import DISTANCE_SQ_ATOL, contact_fraction, field_crossing, first_event
 
 
@@ -67,13 +68,21 @@ def bounded_action(action):
 
 def keeper_motion(state, action, cfg, dt):
     """Cap free acceleration first. Wall reaction may remove outward velocity instantly."""
-    change = cfg.keeper_speed * action - state.keeper_v
-    velocity = state.keeper_v + change / max(
-        1.0, np.linalg.norm(change) / (cfg.keeper_accel * dt)
+    return project_motion(state.keeper, state.keeper_v, action, cfg, dt)
+
+
+def project_motion(position, velocity, action, cfg, dt):
+    """Advance one keeper, or a batch of candidate keeper paths for forecasting."""
+    change = cfg.keeper_speed * action - velocity
+    norm = (
+        np.linalg.norm(change)
+        if change.ndim == 1
+        else np.linalg.norm(change, axis=-1, keepdims=True)
     )
+    velocity = velocity + change / np.maximum(1.0, norm / (cfg.keeper_accel * dt))
     lower = np.array([cfg.keeper_x_bounds[0], -cfg.half_width])
     upper = np.array([cfg.keeper_x_bounds[1], cfg.half_width])
-    end = np.clip(state.keeper + dt * velocity, lower, upper)
+    end = np.clip(position + dt * velocity, lower, upper)
     blocked = ((end <= lower) & (velocity < 0)) | ((end >= upper) & (velocity > 0))
     return end, np.where(blocked, 0.0, velocity)
 
@@ -81,13 +90,28 @@ def keeper_motion(state, action, cfg, dt):
 class FootballEnv(gym.Env):
     metadata = {"render_modes": ["rgb_array"], "render_fps": 20}
 
-    def __init__(self, config=None, render_mode=None, contact_enabled=True):
+    def __init__(
+        self,
+        config=None,
+        render_mode=None,
+        contact_enabled=True,
+        *,
+        opponent=None,
+        bank=None,
+    ):
+        """Use a named M2 bank or a fixed opponent (historical default: direct)."""
         super().__init__()
         self.config = c = config if config is not None else PitchConfig()
         if render_mode not in (None, "rgb_array"):
             raise ValueError("Supported render mode is rgb_array")
         self.render_mode = render_mode
         self.metadata = dict(self.metadata, render_fps=max(1, round(1 / c.dt)))
+        if bank is not None and (bank not in BANKS or opponent is not None):
+            raise ValueError("A named bank determines its own opponents")
+        if opponent is not None and opponent not in (*TRAIN_OPPONENTS, "adaptive"):
+            raise ValueError(f"Unknown opponent: {opponent}")
+        self.bank = bank
+        self.fixed_opponent = opponent or "direct"
         self.contact_enabled = contact_enabled
         self.action_space = spaces.Box(-1, 1, shape=(2,), dtype=np.float32)
         self.scales = np.array(
@@ -127,13 +151,15 @@ class FootballEnv(gym.Env):
         s = self.state
         info = dict(
             scenario_id=self.scenario_id,
-            opponent_id="direct",
+            opponent_id=self.opponent_id,
             steps=s.steps,
             outcome=s.outcome,
             base_reward=REWARDS[s.outcome],
             shot=s.shot,
             time=s.time,
         )
+        if self.bank is not None:
+            info["bank"] = self.bank
         if s.outcome != "ongoing":
             info.update(
                 event_fraction=fraction,
@@ -147,13 +173,26 @@ class FootballEnv(gym.Env):
         super().reset(seed=seed)
         scenario_id = (options or {}).get("scenario_id")
         if scenario_id is None:
-            scenario_id = self.np_random.integers(0, 2**63 - 1)
+            population = BANKS[self.bank] if self.bank else range(0, 2**63 - 1)
+            scenario_id = self.np_random.integers(population.start, population.stop)
         if not isinstance(scenario_id, (int, np.integer)) or scenario_id < 0:
             raise ValueError("scenario_id must be a nonnegative integer")
+        self.opponent_id = (
+            bank_opponent(self.bank, scenario_id) if self.bank else self.fixed_opponent
+        )
         self.scenario_id = int(scenario_id)
+        self.steering = (
+            Steering.sample(self.scenario_id)
+            if self.opponent_id == "dribbling"
+            else None
+        )
         self.scenario = p = Scenario.from_id(self.scenario_id, self.config)
         attacker = np.array([p.start_x, p.start_y])
         velocity = np.array([p.dribble_speed, 0.0])
+        if self.steering:
+            velocity = self.steering.velocity(
+                0, p.start_y, p.dribble_speed, self.config.half_width, self.config.dt
+            )
         self.state = State(
             attacker,
             velocity,
@@ -188,8 +227,15 @@ class FootballEnv(gym.Env):
             target_y = s.target_y
             attacker_v = np.zeros(2) if shot else s.attacker_v
             ball_v = s.ball_v
+            if not shot and self.steering:
+                attacker_v = self.steering.velocity(
+                    s.time, s.ball[1], self.scenario.dribble_speed, c.half_width, dt
+                )
+                ball_v = attacker_v
             if shot and not s.shot:
                 target_y = self.scenario.target_y
+                if self.opponent_id == "adaptive":
+                    target_y = adaptive_target(s.ball, s.keeper, c, target_y)
                 direction = np.array([c.length, target_y]) - s.ball
                 ball_v = (
                     self.scenario.shot_speed * direction / np.linalg.norm(direction)
