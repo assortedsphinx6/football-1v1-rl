@@ -1,6 +1,6 @@
 # Project TODO — The Art of the Finish
 
-**Updated December 1, 2026 | Presentation December 7, 2026**
+**Updated December 2, 2026 | Presentation December 7, 2026**
 
 Single shared task tracker for humans and coding agents. [PROJECT_SCOPE.md](PROJECT_SCOPE.md) remains the binding contract; [research notes](docs/RESEARCH_NOTES.md) explain decisions. This tracker does not authorize scope expansion. Owner (@assortedsphinx6) alone maintains this file; teammates/agents report proposed updates with evidence. Update checkboxes only when there is evidence (commit, test output, executed notebook, result table or documented decision); mark deferred work explicitly, never as completed. Assign owners with the group; do not invent assignments. Keep detailed technical findings in existing notebooks and source documentation, not new scratch documents.
 
@@ -92,18 +92,48 @@ All 512 evaluation encounters resolved; zero misses/truncations. Empty-goal deve
 
 Reaction delay, dive reach/commitment/recovery and vertical ball parameters are **deferred**, not current calibration tasks. If any are later approved, define and validate them before training that environment variant.
 
-## M2 — Main experiment readiness
-- [ ] Preserve M1 reproducibility: explicitly load its frozen pitch configuration (from the recorded manifest or a versioned config), retain smoke settings and pinned historical commit, and prevent M2 runs from overwriting m1_* records/notebooks or checkpoint paths. Use explicit run IDs/config IDs for new experiments. Verify the old notebook still works or document replaying the pinned commit if interfaces change.
-- [ ] Treat the already inspected M1 development/evaluation banks (IDs 1000–1063 and 10000–10127) as development evidence, not untouched final test data. Allocate fresh disjoint training, validation, final in-distribution and held-out scenario banks; predeclare opponent mixture/IDs and confirm no overlap in manifests. Keep evaluation policy RNG separate from scenario RNG.
-- [ ] Document partial observability (hidden release distance, shot speed/target and later attacker parameters) and confirm every learned/heuristic policy sees only permitted observation information, not scenario IDs or future actions. Preserve the 14-field interface unless owner approves a change.
-- [ ] Rerun regression suite and both environment checkers after opponent/config changes. Check calibrated parameter bounds, valid observations, no unintended dribble/shot exits or unresolved horizons, and the accepted simultaneous-event tie rules; inspect baseline rollouts before pilots.
+
+### December 2 independent research reconciliation (provisional)
+
+Owner supplied an independent literature/data-access report. It recommends largely retaining provisional parameters, with highest-priority empirical work on one-on-one shot release geometry, outcome and keeper release positions. Raw dataset downloads and execution were blocked in that research environment; no project-specific sample counts or fitted distributions exist yet. The supplied report references an unexecuted extraction notebook; obtain the actual file from its author before reuse. Do not mark empirical tasks complete from literature alone. Verify primary sources, license/attribution and version before presentation.
+
+- [ ] Execute bounded StatsBomb analysis on a predeclared competition/season sample, version the input snapshot, audit matches/shots/one-on-one annotation and freeze-frame missingness. Separate open-play footed/ground-relevant subsets and document uncertain height/technique rather than treating all shots as ground shots. Compute longitudinal goal-line depth (the simulator release threshold), radial distance and lateral position separately. Stratify endpoints by outcome; do not equate saved/blocked endpoints with intended aim or observed miss rates with a latent unforced-miss probability. Shot-only data exclude pre-shot interceptions and are conditional on release; do not fit all reset scenarios or prevention rates to them.
+- [ ] If practical, run a small Metrica movement sanity check; report eligible sequences, smoothing sensitivity and failure to identify onset if applicable. Do not expand into large tracking pipelines. If data unavailable/insufficient, document fallback rather than delay official training.
+- [ ] Reconcile literature-informed speed scales with actual evidence; 4.5 m/s keeper cap, 8 m/s² acceleration, 0.7 m effective reach and initial conditions remain model choices, not measured constants. Preserve 7.32 m goal width; no broader mechanics. Compare recommended values independently of learner scores.
+
+## M2 — Main experiment readiness (implementation reviewed; integration/configuration freeze pending)
+
+Completed implementation items below are supported by the review branch, not yet merged into main. Repeat regression checks after any calibration/reward change.
+- [x] Preserve M1 reproducibility: explicitly load its frozen pitch configuration (from the recorded manifest or a versioned config), retain smoke settings and pinned historical commit, and prevent M2 runs from overwriting m1_* records/notebooks or checkpoint paths. Use explicit run IDs/config IDs for new experiments. Verify the old notebook still works or document replaying the pinned commit if interfaces change.
+- [x] Treat the already inspected M1 development/evaluation banks (IDs 1000–1063 and 10000–10127) as development evidence, not untouched final test data. Allocate fresh disjoint training, validation, final in-distribution and held-out scenario banks; predeclare opponent mixture/IDs and confirm no overlap in manifests. Keep evaluation policy RNG separate from scenario RNG.
+- [x] Document partial observability (hidden release distance, shot speed/target and later attacker parameters) and confirm every learned/heuristic policy sees only permitted observation information, not scenario IDs or future actions. Preserve the 14-field interface unless owner approves a change.
+- [x] Rerun regression suite and both environment checkers after opponent/config changes. Check calibrated parameter bounds, valid observations, no unintended dribble/shot exits or unresolved horizons, and the accepted simultaneous-event tie rules; inspect baseline rollouts before pilots.
 - [ ] Have at least one teammate reproduce the setup and tests from a clean checkout if feasible; record platform/dependency differences rather than assuming portability.
-- [ ] Implement agreed bounded dribbling training attacker and independently specified held-out adaptive attacker (no future-action knowledge).
-- [ ] Implement rush and angle-aware baselines using same observation/action limits; inspect for dominant strategies.
+- [x] Implement agreed bounded dribbling training attacker and independently specified held-out adaptive attacker (no future-action knowledge).
+- [x] Implement rush and angle-aware baselines using same observation/action limits; inspect for dominant strategies.
 - [ ] Complete calibration decision above (empirical or documented fallback); freeze shared dynamics, observation/action/reward, training mixture, scenario banks and config IDs.
-- [ ] Run comparable timed PPO and SAC pilots including evaluation; check reward learning, optimization stability, actual transition throughput and projected wall time across available machines.
+- [x] Run comparable timed PPO and SAC pilots including evaluation; check reward learning, optimization stability, actual transition throughput and projected wall time across available machines.
 - [ ] Choose a meaningful common training budget (target 200k transitions per algorithm per seed if affordable; 3 seeds), rollout-compatible checkpoints and evaluation episode counts. Record PPO actual rollout multiples and SAC actual environment steps, gradient update counts/settings and wall time; count evaluation separately. Log why if lower/higher; smoke test is not full training.
 - [ ] Review pilot, verify no held-out tuning and authorize official runs.
+
+### M2 review and learning diagnostics — December 2, 2026
+
+Evidence: [readiness commit 60281b8](https://github.com/assortedsphinx6/football-1v1-rl/commit/60281b8347f10ee74b2778de6ee9de7efcbe850d), [diagnostic commit 6dfec52](https://github.com/assortedsphinx6/football-1v1-rl/commit/6dfec52abb89f34f4f615ae59a498b58431b3a21), [executed notebook](https://github.com/assortedsphinx6/football-1v1-rl/blob/6dfec52abb89f34f4f615ae59a498b58431b3a21/notebooks/02_online_learning.ipynb), [diagnostic manifest](https://github.com/assortedsphinx6/football-1v1-rl/blob/6dfec52abb89f34f4f615ae59a498b58431b3a21/results/m2_diagnostic_runs.json), [behavior report](https://github.com/assortedsphinx6/football-1v1-rl/blob/6dfec52abb89f34f4f615ae59a498b58431b3a21/results/m2_diagnostic_behavior.json). Coordinator independently reconciled 3,182 readiness records and 14,108 diagnostic records, including budgets, outcomes, bank membership and both extended seed-17 prefixes. Codex reported 87 passing tests and fresh-kernel execution; coordinator reviewed code and evidence but did not rerun Python or load local checkpoints. Three attackers implemented: direct and dribbling train; adaptive uses direct movement with current-keeper-dependent target and is held out. Five baselines; greedy 81%, rush 75%, angle 56%, stationary 35%, random 29% on common 100 development scenarios. M1 archived outputs preserved. No recorded final/held-out usage.
+
+| Budget | Seed | PPO prevention | SAC prevention |
+| --- | ---: | ---: | ---: |
+| 20,480 | 17 | 22% | 1% |
+| 20,480 | 23 | 27% | 31% |
+| 20,480 | 41 | 40% | 18% |
+| 102,400 | 17 | 1% | 70% |
+
+No pre-shot interceptions across 2,715 completed short-pilot training episodes. Extended seed-17 SAC first training interception at transition 34,835; 135 total training interceptions, final 52 saves + 18 interceptions per 100 development encounters, approach speed +3.29 m/s versus −0.44 in short pilot. PPO retreats to goal-side wall, final training window raw Gaussian Box clipping 99.6% and advantage SD 0.024 versus 0.344 at short pilot endpoint; critic explained variance high despite poor policy. These are observed associations, not isolated causal effects. Stochastic evaluation did not rescue failing checkpoints; SAC recovered at lower temperature; observed discounted ranking agreed with unshaped prevention, changing gamma remains untested. No interface/buffer defect found in audit. Preserve all failures; no algorithm ranking from one long seed.
+
+### Owner-approved bounded follow-up (development-only, December 2)
+- [ ] Replicate matched sparse PPO/SAC at 102,400 actual transitions, policy seed 23, scenario stream 27184; retain provisional pitch, original hyperparameters and development bank. Reproduce existing short prefixes. Do not change physics, reward or optimizer in this control.
+- [ ] Sandbox matched PPO/SAC potential shaping at the same 102,400 steps and paired seeds/configuration, using only the training reward wrapper: Phi = -min(ball–keeper distance in metres / 25, 1), r' = r + 0.99 Phi(next) - Phi(current). True terminal potential zero; preserve correct timeout bootstrapping with actual final observation and nonzero potential on technical truncation (report any). Test telescoping, reset, dynamics/observation/base-outcome parity and wrapped buffer rewards. Log base and shaped reward separately; evaluate all policies on original unshaped outcomes. Cite Ng, Harada & Russell (1999), https://wordpress.andrewng.org/index.php/publication/policy-invariance-under-reward-transformations-theory-and-application-to-reward-shaping/ . Shaping preserves discounted return ordering under stated conditions, not learning dynamics or necessarily the undiscounted prevention objective. This is a sandbox, not official adoption. One seed per condition limits inference.
+- [ ] Record proposed reward asymmetry (+1 save, larger negative goal) as untested alternative, not part of this sandbox. Do not combine with shaping or tune multiple variants. At gamma=1 with resolved binary outcomes it is an affine objective change, while discounting/entropy/optimization can matter.
+- [ ] Review new diagnostics, integrate M2 after owner approval, record final verified main SHA, then transfer to Master Coordinator 02 with current decisions, pending calibration and official freeze gates. Do not run official experiments until explicitly approved. Candidate budget 204,800 actual steps/method/seed (0/1/2); provisional, not frozen.
 
 ## M3 — Substantive training and evaluation
 - [ ] Train PPO and SAC on enhanced environment using matched actual interaction budgets, ideally seeds 0/1/2. Use available teammate compute if helpful; same config and compatible dependency versions.
