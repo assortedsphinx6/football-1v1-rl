@@ -1,0 +1,30 @@
+{
+  "config_id": "m2-learning-diagnostic-v1",
+  "base_config": "configs/m2_readiness.json",
+  "reviewed_commit": "60281b8347f10ee74b2778de6ee9de7efcbe850d",
+  "repeat_seeds": [
+    [
+      23,
+      27184
+    ],
+    [
+      41,
+      27185
+    ]
+  ],
+  "extended_seed": [
+    17,
+    27183
+  ],
+  "extended_steps": 102400,
+  "trigger_median_below": 0.58,
+  "stochastic_eval_seeds": [
+    74621,
+    74622,
+    74623
+  ],
+  "trajectory_ids": [
+    910000000,
+    910000001
+  ]
+}

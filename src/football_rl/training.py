@@ -119,7 +119,7 @@ def optimizer_counts(model):
     }
 
 
-def train_run(settings, pitch, algo, stage, directory):
+def train_run(settings, pitch, algo, stage, directory, *, trace=None):
     budget = settings[f"{stage}_steps"]
     interval = settings["evaluation_interval"]
     if budget % interval or interval % settings["ppo"]["n_steps"]:
@@ -136,7 +136,8 @@ def train_run(settings, pitch, algo, stage, directory):
     )
     # SB3 seeds its policy and action space at construction. Override ONLY the queued env seed.
     model.get_env().seed(settings["scenario_stream_seed"])
-    trace = TrainingTrace()
+    if trace is None:
+        trace = TrainingTrace()
     curve, rows = [], []
     train_seconds = eval_seconds = 0.0
     for steps in range(0, budget + 1, interval):
