@@ -1,0 +1,13 @@
+{
+  "config_id": "m2-reward-sandbox-v1",
+  "reviewed_commit": "6dfec52abb89f34f4f615ae59a498b58431b3a21",
+  "base_config": "configs/m2_readiness.json",
+  "diagnostic_plan": "configs/m2_diagnostics.json",
+  "policy_seed": 23,
+  "scenario_stream_seed": 27184,
+  "extended_steps": 102400,
+  "conditions": {
+    "sparse": "m2-sparse-replication-v1",
+    "shaped": "m2-distance-shaping-v1"
+  }
+}

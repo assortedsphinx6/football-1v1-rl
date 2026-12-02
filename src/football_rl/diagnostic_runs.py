@@ -12,6 +12,7 @@ import torch
 from stable_baselines3 import PPO
 
 from .config import PitchConfig
+from .env import REWARDS
 from .evaluation import summarize
 from .training import ALGORITHMS, TrainingTrace, train_run
 
@@ -19,8 +20,9 @@ from .training import ALGORITHMS, TrainingTrace, train_run
 class BufferAudit(TrainingTrace):
     """Compare SB3's real buffers with transitions seen at the vector env boundary."""
 
-    def __init__(self):
+    def __init__(self, *, shaped=False):
         super().__init__()
+        self.shaped = shaped
         self.block = []
         self.advantages = []
         self.values = []
@@ -36,7 +38,22 @@ class BufferAudit(TrainingTrace):
         assert done == (info["outcome"] != "ongoing") and timeout == (
             info["outcome"] == "truncated"
         )
-        assert info["bank"] == "train" and step["rewards"][0] == info["base_reward"]
+        assert (
+            info["bank"] == "train" and info["base_reward"] == REWARDS[info["outcome"]]
+        )
+        if self.shaped:
+            expected = (
+                info["base_reward"]
+                + self.model.gamma * info["phi_next"]
+                - info["phi_current"]
+            )
+            assert info["shaped_reward"] == expected
+            assert step["rewards"][0] == np.float32(expected)
+        else:
+            assert (
+                "shaped_reward" not in info
+                and step["rewards"][0] == info["base_reward"]
+            )
         obs = info["terminal_observation"] if done else step["new_obs"][0]
         sent = (
             step["clipped_actions"][0]
@@ -61,14 +78,20 @@ class BufferAudit(TrainingTrace):
         if not isinstance(self.model, PPO):
             return
         buf = self.model.rollout_buffer
-        raw, sent, rewards, dones, timeouts, starts, _ = map(
+        raw, sent, rewards, dones, timeouts, starts, next_obs = map(
             np.asarray, zip(*self.block[-buf.buffer_size :])
         )
         np.testing.assert_array_equal(buf.actions[:, 0], raw)
         np.testing.assert_array_equal(np.clip(raw, -1, 1), sent)
         np.testing.assert_array_equal(buf.episode_starts[:, 0], starts)
-        # The provisional encounters are expected to resolve; PPO bootstraps timeouts only.
-        assert not timeouts.any()
+        # SB3 adds gamma * V(final observation) to the PPO buffer reward only on timeout.
+        # The rollout-end hook runs before any update to the policy that collected it.
+        for i in np.flatnonzero(timeouts):
+            tensor, _ = self.model.policy.obs_to_tensor(next_obs[i])
+            with torch.no_grad():
+                final_value = self.model.policy.predict_values(tensor)[0]
+                bootstrap = (self.model.gamma * final_value).item()
+            rewards[i] += np.float32(bootstrap)
         np.testing.assert_array_equal(buf.rewards[:, 0], rewards)
         np.testing.assert_allclose(buf.returns[dones, 0], rewards[dones], atol=1e-6)
         self.advantages.extend(buf.advantages[:, 0])
@@ -94,7 +117,9 @@ class BufferAudit(TrainingTrace):
                 advantage_positive=float((adv > 0).mean()),
                 value_mean=float(value.mean()),
                 value_sd=float(value.std()),
-                terminal_advantage_mean=float(adv[dones].mean()),
+                terminal_advantage_mean=(
+                    float(adv[dones].mean()) if dones.any() else None
+                ),
             )
             self.advantages.clear()
             self.values.clear()
@@ -210,6 +235,7 @@ def run_diagnostics(root):
                     result, rows = train_run(
                         settings, pitch, algo, stage, directory, trace=trace
                     )
+                    assert all(window["timeouts"] == 0 for window in trace.intervals)
                     writer.writerows(rows)
                     f.flush()
                     result.update(

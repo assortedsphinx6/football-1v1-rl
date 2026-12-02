@@ -119,7 +119,17 @@ def optimizer_counts(model):
     }
 
 
-def train_run(settings, pitch, algo, stage, directory, *, trace=None):
+def train_run(
+    settings,
+    pitch,
+    algo,
+    stage,
+    directory,
+    *,
+    trace=None,
+    training_wrapper=None,
+    development_probe=None,
+):
     budget = settings[f"{stage}_steps"]
     interval = settings["evaluation_interval"]
     if budget % interval or interval % settings["ppo"]["n_steps"]:
@@ -131,6 +141,8 @@ def train_run(settings, pitch, algo, stage, directory, *, trace=None):
     run_id = f"{settings['config_id']}-{algo}-{stage}-s{seed}"
     checkpoint = directory / f"{run_id}.zip"
     env = FootballEnv(pitch, bank="train")
+    if training_wrapper is not None:
+        env = training_wrapper(env)
     model = alg(
         settings["policy"], env, device=settings["device"], seed=seed, **settings[algo]
     )
@@ -182,6 +194,11 @@ def train_run(settings, pitch, algo, stage, directory, *, trace=None):
                 optimizer_steps=optimizer_counts(model) if steps else {},
             )
         )
+        if development_probe is not None:
+            start = perf_counter()
+            curve[-1]["behavior"] = development_probe(evaluated, steps)
+            curve[-1]["behavior_seconds"] = perf_counter() - start
+            assert curve[-1]["behavior"]["outcomes"] == curve[-1]["development"]["all"]
         rows.extend(dict(run_id=run_id, transitions=steps, **r) for r in dev)
     counts = optimizer_counts(model)
     assert all(n > 0 for n in counts.values())
