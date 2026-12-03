@@ -12,7 +12,7 @@ Can RL develop effective goalkeeping strategies? We independently reproduce the 
 - [Research notes](docs/RESEARCH_NOTES.md) — detailed shared rationale, literature, alternatives, data sources and decisions.
 - [Reference audit](docs/REPLICATION_AUDIT.md) — historical source analysis and exact terminal probes.
 
-**Status (December 3):** M0/M1 accepted and integrated on December 1 ([PR #1](https://github.com/assortedsphinx6/football-1v1-rl/pull/1)). M2 development evidence reviewed through [Sandbox B `61d81bd`](https://github.com/assortedsphinx6/football-1v1-rl/commit/61d81bd2d1df50a67ec59097177f9e754e3cbd29) on `phase-m2-training-readiness`, not yet merged into main. Isolated PPO runtime diagnostics delivered and reviewed; owner approved B3 with unchanged lambda .95, existing sparse SAC, shared sparse reward/gamma .99, unchanged environment and heuristics, and closure of exploratory tuning. Physical parameter approval and official freeze remain separate. See TODO.md for archive verification and limitations. Mohzak's calibration and clean-rerun follow-up are reviewed, physical parameter approval and integration pending. Official experiments and held-out evaluation are not authorized. See TODO.md on main for current status and owner-approved gates.
+**Status (December 3):** M0/M1/M2 accepted and integrated into main; [training merge](https://github.com/assortedsphinx6/football-1v1-rl/commit/da328778791388cd6f1ad95737ec6216472bc525), [calibration merge](https://github.com/assortedsphinx6/football-1v1-rl/commit/3b813953ae37b1a74d0754a6c243dd03eb230903). All 105 integrated file blobs/modes verified. Owner approved unchanged physical parameters, B3 PPO, GAE .95, existing sparse SAC, shared sparse reward/gamma .99 and closure of exploratory tuning. Official executable configuration, budget and authorization remain pending; no final/held-out evaluation. See [TODO.md](TODO.md) for Coordinator 02 handover and limitations.
 
 ## Run the M0/M1 prototype
 
@@ -28,7 +28,7 @@ python -m pip check
 python -m ipykernel install --sys-prefix --name football-m1 --display-name "Football M1 (Python 3.11)"
 ```
 
-Run the suite and reproduce both M1-era notebooks in fresh kernels. Executed copies stay under `artifacts/`. On the reviewed M2 branch the M1 notebook reads its historical pitch from the manifest and writes new checkpoint, timing and replay files into a unique `artifacts/m1-reproduction-*/` directory. On the older integrated M1 main, use a disposable checkout to avoid replacing historical local artifacts; execute notebook copies into artifacts, not in place.
+Run the suite and reproduce both M1-era notebooks in fresh kernels. Executed copies stay under `artifacts/`. The integrated M1 notebook reads its historical pitch from the manifest and writes new checkpoint, timing and replay files into a unique `artifacts/m1-reproduction-*/` directory. Execute notebook copies into artifacts, not in place.
 
 ```sh
 python -m pytest -q
@@ -40,9 +40,9 @@ The [dependency pins](pyproject.toml), [experiment settings](configs/ppo_smoke.j
 
 ## Reproduce M2 training readiness
 
-The [executed M2 notebook at the reviewed branch commit](https://github.com/assortedsphinx6/football-1v1-rl/blob/18b870855580e843baacbf3b0bcae3225a37ed9e/notebooks/02_online_learning.ipynb) explains the opponents, keeper geometry, paired development results, learning curves and proposed budget. Both learners trained on an equal-probability direct/dribbling mixture. The two 20,480-transition pilots used the same 100 development encounters. The final in-distribution and adaptive banks are reserved for the coordinator-approved frozen experiment.
+The [executed M2 notebook](notebooks/02_online_learning.ipynb) explains the opponents, keeper geometry, paired development results, learning curves and proposed budget. Both learners trained on an equal-probability direct/dribbling mixture. The two 20,480-transition pilots used the same 100 development encounters. The final in-distribution and adaptive banks are reserved for the coordinator-approved frozen experiment.
 
-Run the following commands only in a separate checkout of the reviewed M2 branch (or after integration), not the current M1-only main or an active training checkout. From the project environment, run the default notebook to repeat both 4,096-transition smoke runs. The training command includes `--pilots` to opt into a new pair of timed pilots as well as the smoke runs.
+Run the following commands in a clean separate checkout of integrated main, not an active training checkout. These reproduce development smoke/pilots only, not official training. From the project environment, run the default notebook to repeat both 4,096-transition smoke runs. The training command includes `--pilots` to opt into a new pair of timed pilots as well as the smoke runs.
 
 ```sh
 mkdir -p artifacts
@@ -54,7 +54,7 @@ Each invocation writes to a fresh directory under `artifacts/m2-provisional-v1/`
 
 ## Calibration and independent diagnostics
 
-Mohzak completed [empirical calibration](https://github.com/assortedsphinx6/football-1v1-rl/commit/89367a9bedb4168ff569aceae57e87646e943779): [executed notebook](https://github.com/assortedsphinx6/football-1v1-rl/blob/89367a9bedb4168ff569aceae57e87646e943779/notebooks/05_data_calibration.ipynb) and [aggregate manifest](https://github.com/assortedsphinx6/football-1v1-rl/blob/89367a9bedb4168ff569aceae57e87646e943779/results/m2_data_calibration.json), on `phase-m2-data-calibration` (not integrated). It examines 128 World Cup matches, 90 open-play footed one-on-one shots, two Metrica tracking matches and 2,600 development-only simulator encounters. Recommends retaining existing physics. The original research report's unavailable draft notebook is superseded. See TODO.md for limitations, verification, owner approval and integration gates. Do not interpret shot-time data as reset distributions or claim fitted capability bounds.
+Mohzak completed [empirical calibration](https://github.com/assortedsphinx6/football-1v1-rl/commit/89367a9bedb4168ff569aceae57e87646e943779): [executed notebook](https://github.com/assortedsphinx6/football-1v1-rl/blob/89367a9bedb4168ff569aceae57e87646e943779/notebooks/05_data_calibration.ipynb) and [aggregate manifest](https://github.com/assortedsphinx6/football-1v1-rl/blob/89367a9bedb4168ff569aceae57e87646e943779/results/m2_data_calibration.json), originally on `phase-m2-data-calibration`, now integrated. It examines 128 World Cup matches, 90 open-play footed one-on-one shots, two Metrica tracking matches and 2,600 development-only simulator encounters. Owner approved retaining existing physics. The original research report's unavailable draft notebook is superseded. See TODO.md for limitations, verification and official freeze gate. Do not interpret shot-time data as reset distributions or claim fitted capability bounds.
 
 The [Sandbox A results](https://github.com/assortedsphinx6/football-1v1-rl/tree/18b870855580e843baacbf3b0bcae3225a37ed9e/results/m2_action_sandbox) are development evidence only. Additional PPO diagnostics require isolation and explicit approval; neither the terminal-distance reward nor potential shaping is adopted for official training. The final configuration, official training, generalization and conditional BC/IQL remain separate gates.
 
