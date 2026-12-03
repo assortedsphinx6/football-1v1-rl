@@ -1,8 +1,14 @@
 # Project TODO — The Art of the Finish
 
-**Updated December 2, 2026 | Presentation December 7, 2026**
+**Updated December 3, 2026 | Presentation December 7, 2026**
 
 Single shared task tracker for humans and coding agents. [PROJECT_SCOPE.md](PROJECT_SCOPE.md) remains the binding contract; [research notes](docs/RESEARCH_NOTES.md) explain decisions. This tracker does not authorize scope expansion. Owner (@assortedsphinx6) alone maintains this file; teammates/agents report proposed updates with evidence. Update checkboxes only when there is evidence (commit, test output, executed notebook, result table or documented decision); mark deferred work explicitly, never as completed. Assign owners with the group; do not invent assignments. Keep detailed technical findings in existing notebooks and source documentation, not new scratch documents.
+
+## Current coordination checkpoint — December 3
+
+M0/M1 accepted and integrated; M2 implementation and development evidence reviewed through [18b8708](https://github.com/assortedsphinx6/football-1v1-rl/commit/18b870855580e843baacbf3b0bcae3225a37ed9e), not merged. Technical acceptance is distinct from final configuration freeze. Three parallel priorities: (1) bounded Sandbox B on the existing development branch; (2) independent PPO root-cause review, read-only by default; (3) empirical parameter calibration and documented parameter decision. Sandbox A is complete. The owner is sending the Sandbox B and independent research briefs; no new results from either are verified yet.
+
+Protect M3 (official PPO/SAC and generalization) and the Dec 4 M4 feasibility gate. Aim to resolve M2 and calibration today, then freeze and launch official training as soon as approved. Dec 5 results freeze/slides, Dec 6 rehearsal, Dec 7 presentation at 3 PM (10 minutes + 5 minutes Q&A; all teammates participate). Do not extend exploratory tuning at the expense of E1/E2. A defensible negative PPO result is acceptable. Workstream ownership and clean-checkout teammate reproduction remain open. Transfer the complete tracker, evidence, pending work and exact integrated SHA to Master Coordinator 02 at the M2 integration checkpoint.
 
 ## Completed setup
 - [x] Create private GitHub repository, shared scope and coding-agent instructions.
@@ -93,7 +99,10 @@ All 512 evaluation encounters resolved; zero misses/truncations. Empty-goal deve
 Reaction delay, dive reach/commitment/recovery and vertical ball parameters are **deferred**, not current calibration tasks. If any are later approved, define and validate them before training that environment variant.
 
 
-### December 2 independent research reconciliation (provisional)
+### December 2 independent research reconciliation (provisional; still an active parallel priority)
+
+- [x] Receive independent literature/data-access investigation and provisional parameter recommendation table.
+- [ ] Obtain/review and execute the supplied extraction notebook, preferably via a separate calibration branch and notebook 05_data_calibration.ipynb. Teammate execution is proposed, not confirmed. No simulator or training config changes before coordinator approval. Empirical analysis remains outstanding; lack of a remote calibration branch is not proof of no local progress.
 
 Owner supplied an independent literature/data-access report. It recommends largely retaining provisional parameters, with highest-priority empirical work on one-on-one shot release geometry, outcome and keeper release positions. Raw dataset downloads and execution were blocked in that research environment; no project-specific sample counts or fitted distributions exist yet. The supplied report references an unexecuted extraction notebook; obtain the actual file from its author before reuse. Do not mark empirical tasks complete from literature alone. Verify primary sources, license/attribution and version before presentation.
 
@@ -130,28 +139,96 @@ Evidence: [readiness commit 60281b8](https://github.com/assortedsphinx6/football
 No pre-shot interceptions across 2,715 completed short-pilot training episodes. Extended seed-17 SAC first training interception at transition 34,835; 135 total training interceptions, final 52 saves + 18 interceptions per 100 development encounters, approach speed +3.29 m/s versus −0.44 in short pilot. PPO retreats to goal-side wall, final training window raw Gaussian Box clipping 99.6% and advantage SD 0.024 versus 0.344 at short pilot endpoint; critic explained variance high despite poor policy. These are observed associations, not isolated causal effects. Stochastic evaluation did not rescue failing checkpoints; SAC recovered at lower temperature; observed discounted ranking agreed with unshaped prevention, changing gamma remains untested. No interface/buffer defect found in audit. Preserve all failures; no algorithm ranking from one long seed.
 
 ### Owner-approved bounded follow-up (development-only, December 2)
-- [ ] Replicate matched sparse PPO/SAC at 102,400 actual transitions, policy seed 23, scenario stream 27184; retain provisional pitch, original hyperparameters and development bank. Reproduce existing short prefixes. Do not change physics, reward or optimizer in this control.
-- [ ] Sandbox matched PPO/SAC potential shaping at the same 102,400 steps and paired seeds/configuration, using only the training reward wrapper: Phi = -min(ball–keeper distance in metres / 25, 1), r' = r + 0.99 Phi(next) - Phi(current). True terminal potential zero; preserve correct timeout bootstrapping with actual final observation and nonzero potential on technical truncation (report any). Test telescoping, reset, dynamics/observation/base-outcome parity and wrapped buffer rewards. Log base and shaped reward separately; evaluate all policies on original unshaped outcomes. Cite Ng, Harada & Russell (1999), https://wordpress.andrewng.org/index.php/publication/policy-invariance-under-reward-transformations-theory-and-application-to-reward-shaping/ . Shaping preserves discounted return ordering under stated conditions, not learning dynamics or necessarily the undiscounted prevention objective. This is a sandbox, not official adoption. One seed per condition limits inference.
-- [ ] Record proposed reward asymmetry (+1 save, larger negative goal) as untested alternative, not part of this sandbox. Do not combine with shaping or tune multiple variants. At gamma=1 with resolved binary outcomes it is an affine objective change, while discounting/entropy/optimization can matter.
-- [ ] Review new diagnostics, integrate M2 after owner approval, record final verified main SHA, then transfer to Master Coordinator 02 with current decisions, pending calibration and official freeze gates. Do not run official experiments until explicitly approved. Candidate budget 204,800 actual steps/method/seed (0/1/2); provisional, not frozen.
+- [x] Replicate matched sparse PPO/SAC at 102,400 actual transitions, policy seed 23, scenario stream 27184; retain provisional pitch, original hyperparameters and development bank. Reproduce existing short prefixes. Do not change physics, reward or optimizer in this control.
+- [x] Sandbox matched PPO/SAC potential shaping at the same 102,400 steps and paired seeds/configuration, using only the training reward wrapper: Phi = -min(ball–keeper distance in metres / 25, 1), r' = r + 0.99 Phi(next) - Phi(current). True terminal potential zero; preserve correct timeout bootstrapping with actual final observation and nonzero potential on technical truncation (report any). Test telescoping, reset, dynamics/observation/base-outcome parity and wrapped buffer rewards. Log base and shaped reward separately; evaluate all policies on original unshaped outcomes. Cite Ng, Harada & Russell (1999), https://wordpress.andrewng.org/index.php/publication/policy-invariance-under-reward-transformations-theory-and-application-to-reward-shaping/ . Shaping preserves discounted return ordering under stated conditions, not learning dynamics or necessarily the undiscounted prevention objective. This is a sandbox, not official adoption. One seed per condition limits inference.
+- [x] Record proposed reward asymmetry (+1 save, larger negative goal) as untested alternative, not part of this sandbox. Do not combine with shaping or tune multiple variants. At gamma=1 with resolved binary outcomes it is an affine objective change, while discounting/entropy/optimization can matter.
+- [x] Review extended replication and potential-shaping diagnostics; see evidence below.
+- [ ] Review Sandbox B and independent investigation; resolve concrete defects or decision-critical uncertainties only.
+- [ ] Obtain owner acceptance, integrate reviewed M2 into main, preserve owner-controlled documents and historical records, verify exact merge SHA, then transfer to Master Coordinator 02 with full granular tracker and evidence. No merge authorized by this tracker update.
+
+### December 3 — Extended replication and potential-shaping sandbox (completed, reviewed)
+
+Evidence: [commit eb89a6d](https://github.com/assortedsphinx6/football-1v1-rl/commit/eb89a6d2393cf9d2344e38fee67dc97fee81bf87), [reward sandbox manifests and ledgers](https://github.com/assortedsphinx6/football-1v1-rl/tree/eb89a6d2393cf9d2344e38fee67dc97fee81bf87/results/m2_reward_sandbox). Coordinator reconciled 19,742 rows, 409,600 transitions and 104 scheduled evaluations; Codex reported 95 passing tests, checkpoint reloads, 23 executed notebook code cells, M1 replay parity. Coordinator did not independently rerun tests or reload local binaries.
+
+| 102,400 transitions | Seed | PPO prevention | SAC prevention |
+| --- | ---: | ---: | ---: |
+| Sparse | 17 | 1% | 70% |
+| Sparse | 23 | 4% | 74% |
+| Potential shaping | 23 | 21% | 48% |
+
+Seed-23 sparse prefixes reproduced. SAC first training interceptions at 34,835 and 33,658 (seeds 17/23), final saves/interceptions 52/18 and 55/19. Sparse PPO seed 23 failed via constant forward-left rather than goal-side retreat; 13 training interceptions, none at final development. Shaped PPO had 23 training and 6 final development interceptions; shaped SAC had zero training/final interceptions. Curve areas seed 23 PPO sparse/shaped 16.48/21.10%, SAC 46.04/29.92%. Telescoping residual below 4.9e-8. Retain sparse as shared candidate; potential shaping not adopted. Asymmetric concession penalty recorded but untested/deferred, not an unfinished required experiment.
+
+### December 3 — Sandbox A (completed, coordinator reviewed; not integrated)
+
+Evidence: [commit 18b8708](https://github.com/assortedsphinx6/football-1v1-rl/commit/18b870855580e843baacbf3b0bcae3225a37ed9e), [notebook](https://github.com/assortedsphinx6/football-1v1-rl/blob/18b870855580e843baacbf3b0bcae3225a37ed9e/notebooks/02_online_learning.ipynb), [config](https://github.com/assortedsphinx6/football-1v1-rl/blob/18b870855580e843baacbf3b0bcae3225a37ed9e/configs/m2_action_sandbox.json), [result archive](https://github.com/assortedsphinx6/football-1v1-rl/tree/18b870855580e843baacbf3b0bcae3225a37ed9e/results/m2_action_sandbox). Twelve new runs, 1,228,800 transitions, 58,591 ledger rows (27,380 completed training, 11 partial, 31,200 scheduled dev episodes), 312 scheduled checkpoint summaries. Coordinator independently reconciled ledgers and reviewed source, verified uploaded archive files against Git blobs. Codex reported 106 tests passed, 16 checkpoint reloads, 28 notebook code cells executed, all 55 prior cells preserved, M1 artifacts reproduced. No independent Python test rerun or local checkpoint load by coordinator. No recorded use of final/held-out banks.
+
+- [x] Compare PPO A0 (unbounded Gaussian + Box clip), A1 (IITK bounded Gaussian mean + Box clip), A2 (course-inspired tanh-squashed draw, corrected likelihood, stored preimage, transformed entropy). Validate sampled/stored actions, likelihood ratio, Jacobian, gradients, timeout, serialization and shared actuator.
+- [x] Compare sparse and IITK-inspired terminal-distance reward across PPO variants and SAC, two paired seeds, 102,400 actual transitions, same unwrapped development bank and fixed endpoints.
+
+| Policy/reward | Final prevention seed 17 / 23 | Curve area seed 17 / 23 (%) |
+| --- | --- | --- |
+| A0 sparse | 1 / 4% | 4.30 / 16.48 |
+| A0 distance | 28 / 26% | 26.44 / 26.84 |
+| A1 sparse | 18 / 35% | 14.44 / 19.70 |
+| A1 distance | 20 / 30% | 26.20 / 28.00 |
+| A2 sparse | 34 / 14% | 24.24 / 20.40 |
+| A2 distance | 28 / 31% | 25.56 / 27.54 |
+| SAC sparse | 70 / 74% | 41.00 / 46.04 |
+| SAC distance | 42 / 46% | 29.08 / 35.52 |
+
+A2 leads sparse PPO by curve area, A1 by mean and worst-seed final prevention; neither reliably exceeds stationary 35%. A0 raw means outside Box, final sample clipping 99.6/99.97%; A1 53.6/64.1%; A2 zero clipping but near-boundary action saturation 1.4/93.9%. A2 seed 23 first interception at 19,913, 53 training interceptions but 14% final prevention. Discovery does not guarantee retention. Low surrogate clip fractions are distinct from action clipping. The adapted IITK reward (2 exp(-3 d^2)-1, d=2|dx|/25+|dy|/12) rewards close concessions: 548/549 concessions positive across eight distance-trained policies; all eight reached goal-side wall on every final encounter, zero training/final interceptions; SAC loses 28 pp both seeds despite higher distance reward. Original IITK keeper fixed longitudinally. Reject this adapted reward for official training; retain sparse candidate. No universal ranking or isolated causal conclusion from reused dev bank and two seeds. Historical reference learning performance not replicated, only dynamics/fixtures.
+
+### Sandbox B — bounded PPO optimization (owner proceeding; results pending)
+
+- [ ] Run the prescribed eight new sparse PPO runs, from initialization, paired policy/scenario seeds 17/27183 and 23/27184, 102,400 actual transitions, evaluation every 4,096, identical provisional physics and development bank. Reuse archived A1/A2 controls. All other parameters unchanged except as listed.
+ 
+| Setting | A2 control | B1 rollout | B2 entropy | B3 course-inspired | B4 A1 comparator |
+| --- | --- | --- | --- | --- | --- |
+| Distribution | A2 | A2 | A2 | A2 | A1 |
+| n_steps | 128 | 2048 | 128 | 2048 | 2048 |
+| Hidden layers | 32,32 | 32,32 | 32,32 | 128,128 | 32,32 |
+| Epochs | 4 | 4 | 4 | 10 | 4 |
+| Batch | 64 | 64 | 64 | 256 | 64 |
+| Entropy coef | 0 | 0 | 0.01 | 0.01 | 0 |
+| Ratio clip | 0.2 | 0.2 | 0.2 | 0.05 | 0.2 |
+| Target KL | None | None | None | 0.03 | None |
+
+Keep lr=.0003, gamma=.99, GAE lambda=.95. B2/B3 use transformed entropy, not course notebook's latent entropy. Validate entropy gradients/accuracy over encountered ranges, rollout sizes, timeout handling, actual optimizer updates incl KL early stops, checkpoint reload, ledger reconciliation and fresh-kernel append-only notebook. B3 is a combined recipe, not a causal single-factor test. Compare mean fixed-final prevention first, worst seed, curve area, behavior and simplicity as supporting criteria; no best-checkpoint cherry-picking. No additional training variants, official runs, final banks or offline RL authorized. Report all failures, commit development branch only and stop for review.
+
+### Independent PPO root-cause investigation (parallel; owner sending brief)
+
+- [ ] Obtain independent source/course/literature and mathematical audit anchored at 18b8708, including original IITK and exact installed SB3 semantics. Investigate actual rollout storage, GAE/value targets and masks, repeated learn calls, RNG isolation, observation representation and expressivity, exploration/retention, actuator redundancy, reward/discount horizon, symmetry, critic quality, action saturation, optimizer/gradient behavior, comparison fairness and development selection bias. Assess whether reference positive control or supervised greedy-fit capacity probe would be informative, not required.
+- [ ] Reconcile independent findings with Sandbox B; require evidence for and against each proposed cause and a discriminating diagnostic. GAE hypothesis already included: gamma*lambda=.9405 gives a 40-step residual weight ~8.6%; critic bootstrapping can propagate earlier credit, so this is NOT proof of failure. Do not steer the independent audit to confirm it; consider a targeted isolated GAE probe only if evidence justifies it and owner approves.
+- [ ] If local inspection needed, use separate read-only Codex session; no active checkout edits/switches, process interference, artifact overwrites, remote writes, duplicate B runs or final/held-out access. Any executable source changes require isolated temporary clone/detached worktree, separate artifact paths and approval of substantial computation. No open-ended additional tuning.
+
+### Final experimental configuration freeze (separate from implementation integration)
+
+- [ ] Approve physical parameters following calibration or documented fallback; baseline geometry/timestep sensitivity, regression checks and preserved M1 historical config.
+- [ ] Approve final PPO distribution, architecture, optimizer and exploration settings; approve SAC settings and common training reward/discount, shared observation/action and attacker mix.
+- [ ] Freeze exact config IDs, training seeds and scenario-stream seeds, matched interaction budget and evaluation schedule. Candidate 204,800 actual transitions per method per seed, seeds 0/1/2; not approved yet. Target 100 intermediate dev episodes/checkpoint, 500 final per opponent per seed if affordable. Predeclare fixed final checkpoint, bank membership, metrics and no final/held-out tuning.
+- [ ] Verify final configuration and issue explicit owner/coordinator authorization before official runs. If calibration changes physics, rerun bounded development sanity checks; do not mix incompatible environment versions in official comparison.
+
 
 ## M3 — Substantive training and evaluation
 - [ ] Train PPO and SAC on enhanced environment using matched actual interaction budgets, ideally seeds 0/1/2. Use available teammate compute if helpful; same config and compatible dependency versions.
 - [ ] Save checkpoints and compact reproducible logs; report learning curves, wall time and across-seed variation; retain failures.
-- [ ] Evaluate frozen final policies and strong heuristics against common independent in-distribution and held-out scenarios; record goals, saves, interceptions, misses, truncations and goal-prevention rates.
+- [ ] Evaluate frozen final PPO/SAC policies and all five strong heuristic baselines on common independent direct and dribbling in-distribution scenarios and held-out adaptive attacker. Record goals, saves, pre-shot interceptions, misses, truncations and goal-prevention rates; conditional shot save denominator and base return. Report mean/std across independent training seeds, per-opponent results and in-distribution minus held-out gap in percentage points. Generalization is mandatory E2, not optional. Do not use final banks for selection.
+- [ ] Report sample efficiency versus actual transitions, wall time and actual optimizer steps separately; compare conditionally on selected configurations, not universal algorithm superiority. Verify figures and conclusions against records.
 - [ ] Execute 02_online_learning.ipynb and 03_evaluation.ipynb; reproduce figures from actual records.
 - [ ] Optional only if capacity remains: train original IITK environment more extensively for a separate replication comparison, with separate settings/results and explicit differences. Reference fixtures/heuristic validation are required; full duplicate multi-seed training is not. Main enhanced-environment training is a core deliverable, not optional.
 
 ## M4 — Conditional extensions
 - [ ] By Dec 4, decide whether BC/IQL can be completed without sacrificing M3.
 - [ ] If approved, freeze and hash same mixed-quality simulated demonstrations; episode-based split and recorded provenance. Record the actual Box action submitted to the environment consistently for BC/IQL (not a mixture of raw unclipped network output and effective norm-capped velocity); document the deterministic action transform and terminal/truncation fields.
-- [ ] Train continuous BC and true IQL offline (no simulator interactions during optimization); evaluate afterward on common scenarios and compare with dataset behavior.
+- [ ] If approved, generate 300 pilot demonstrations and scale toward 1,500 only if useful. Verify frozen dataset hashes and train-only normalization; same dataset for BC/IQL.
+- [ ] Train continuous BC and true IQL offline (no simulator interactions during optimization); verify true terminal mask and distinct truncations, evaluate afterward on common scenarios and compare with dataset behavior, online policies and heuristics.
 - [ ] Execute 04_offline_learning.ipynb or document why E3 was deferred.
 - [ ] Diving, defenders, vertical shots: explicitly deferred unless core results are complete, time permits and new scope is approved. Do not change the trained environment in place.
 
 ## Presentation and repository finish
 - [ ] Dec 5: freeze verified results/configs; assemble learning curves, opponent comparison, terminal outcome breakdown, short demo and limitations.
 - [ ] Verify all reported numbers against logs, actual commands, provenance and sources; distinguish reference, enhanced model, empirical calibration and synthetic experience.
+- [ ] Prepare concise research narrative, slide deck, attribution, figures, demo and limitations. Distinguish reference reproduction, enhanced model, development sandboxes, empirical vs assumed parameters and official results. Assign presentation roles.
 - [ ] Dec 6: rehearse 10-minute talk and 5-minute Q&A; all teammates participate.
 - [ ] Dec 7: present and send slides per course guidance.
 - [ ] After core work: clean repository for human readers, retain detailed reproducibility and agent instructions, remove scratch files; check teammate credit and licensing before making public.
