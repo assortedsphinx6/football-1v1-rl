@@ -1,0 +1,831 @@
+{
+  "branch": "phase-m3-official-experiments",
+  "base": "a9b3bf94dad40ea7fea345ebc8e663fa54670b0c",
+  "observed_remote_main": "115a60260e3e9a7061dbe4bf836fee25e407da4b",
+  "remote_change": "Two descendant commits. Only TODO.md and three team handoffs changed. The implementation uses the named base.",
+  "stage": "preflight",
+  "config": "configs/m3_official.json",
+  "artifact_directory": "artifacts/m3-official-v1/preflight-907",
+  "checks_directory": "artifacts/m3-preflight-review",
+  "checks": {
+    "pip_check": "No broken requirements found.",
+    "pytest": {
+      "passed": 115,
+      "failed": 0,
+      "skipped": 0,
+      "duration_seconds": 26.59,
+      "warnings": [
+        "Gymnasium warned that the historical PotentialReward fixture wraps FootballEnv in tests/test_shaping.py::test_shaping_checkers."
+      ]
+    },
+    "standalone_checkers": "Gymnasium (development) and SB3 (train) passed.",
+    "recipes": {
+      "recipe_sources_sha256": {
+        "configs/m2_optimization_sandbox.json": "5850d0abe45a09ad2c91c9e9faae69a0f8ed722ce4611c5518ee786bbb340cdc",
+        "configs/m2_readiness.json": "959c0e274839600db7c35627268a9b1db0a12bb566865227bafc692bdc5211c4",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b3-ppo-extended-s17.json": "5837ef68abc9961454a5ad71869adb0577c7baf9965b75ee828f21e6f97f6c35",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b3-ppo-extended-s23.json": "7b442d0594428beeb34b575781780b8ff70db98e0237ff7a20bf613db52bcae9",
+        "results/m2_reward_sandbox/m2-sparse-replication-v1-sac-extended-s23.json": "fc9b4ed8e57a4f4edc9e21e8461838c04d219b663dd2d7bef626db2c89516611"
+      },
+      "assertions": [
+        "B3 merged base plus condition matches both completed B3 manifests",
+        "A2 TransformedPolicy with sparse reward",
+        "Effective sparse SAC recipe matches seed 23 with policy_kwargs.use_sde promoted to the equivalent algorithm argument"
+      ]
+    },
+    "historical_files": {
+      "base": "a9b3bf94dad40ea7fea345ebc8e663fa54670b0c",
+      "verified_paths": [
+        ".github/CODEOWNERS",
+        "AGENTS.md",
+        "PROJECT_SCOPE.md",
+        "TODO.md",
+        "configs/m2_action_sandbox.json",
+        "configs/m2_diagnostics.json",
+        "configs/m2_optimization_sandbox.json",
+        "configs/m2_readiness.json",
+        "configs/m2_reward_sandbox.json",
+        "configs/ppo_smoke.json",
+        "notebooks/00_reference.ipynb",
+        "notebooks/01_football_end_to_end.ipynb",
+        "notebooks/02_online_learning.ipynb",
+        "notebooks/05_data_calibration.ipynb",
+        "results/m1_episodes.csv",
+        "results/m1_ppo_encounter.png",
+        "results/m1_ppo_replay.gif",
+        "results/m1_smoke.json",
+        "results/m2_action_sandbox/m2-action-v1-a0-distance-ppo-extended-s17-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-a0-distance-ppo-extended-s17.json",
+        "results/m2_action_sandbox/m2-action-v1-a0-distance-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-a0-distance-ppo-extended-s23.json",
+        "results/m2_action_sandbox/m2-action-v1-a1-distance-ppo-extended-s17-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-a1-distance-ppo-extended-s17.json",
+        "results/m2_action_sandbox/m2-action-v1-a1-distance-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-a1-distance-ppo-extended-s23.json",
+        "results/m2_action_sandbox/m2-action-v1-a1-sparse-ppo-extended-s17-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-a1-sparse-ppo-extended-s17.json",
+        "results/m2_action_sandbox/m2-action-v1-a1-sparse-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-a1-sparse-ppo-extended-s23.json",
+        "results/m2_action_sandbox/m2-action-v1-a2-distance-ppo-extended-s17-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-a2-distance-ppo-extended-s17.json",
+        "results/m2_action_sandbox/m2-action-v1-a2-distance-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-a2-distance-ppo-extended-s23.json",
+        "results/m2_action_sandbox/m2-action-v1-a2-sparse-ppo-extended-s17-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-a2-sparse-ppo-extended-s17.json",
+        "results/m2_action_sandbox/m2-action-v1-a2-sparse-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-a2-sparse-ppo-extended-s23.json",
+        "results/m2_action_sandbox/m2-action-v1-sac-distance-sac-extended-s17-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-sac-distance-sac-extended-s17.json",
+        "results/m2_action_sandbox/m2-action-v1-sac-distance-sac-extended-s23-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-sac-distance-sac-extended-s23.json",
+        "results/m2_action_sandbox/profiles.json.gz",
+        "results/m2_data_calibration.json",
+        "results/m2_diagnostic_behavior.json",
+        "results/m2_diagnostic_episodes.csv.gz",
+        "results/m2_diagnostic_runs.json",
+        "results/m2_episodes.csv",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b1-ppo-extended-s17-episodes.csv.gz",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b1-ppo-extended-s17.json",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b1-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b1-ppo-extended-s23.json",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b2-ppo-extended-s17-episodes.csv.gz",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b2-ppo-extended-s17.json",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b2-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b2-ppo-extended-s23.json",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b3-ppo-extended-s17-episodes.csv.gz",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b3-ppo-extended-s17.json",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b3-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b3-ppo-extended-s23.json",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b4-ppo-extended-s17-episodes.csv.gz",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b4-ppo-extended-s17.json",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b4-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b4-ppo-extended-s23.json",
+        "results/m2_optimization_sandbox/profiles.json.gz",
+        "results/m2_readiness.json",
+        "results/m2_reward_sandbox/m2-distance-shaping-v1-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_reward_sandbox/m2-distance-shaping-v1-ppo-extended-s23.json",
+        "results/m2_reward_sandbox/m2-distance-shaping-v1-sac-extended-s23-episodes.csv.gz",
+        "results/m2_reward_sandbox/m2-distance-shaping-v1-sac-extended-s23.json",
+        "results/m2_reward_sandbox/m2-sparse-replication-v1-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_reward_sandbox/m2-sparse-replication-v1-ppo-extended-s23.json",
+        "results/m2_reward_sandbox/m2-sparse-replication-v1-sac-extended-s23-episodes.csv.gz",
+        "results/m2_reward_sandbox/m2-sparse-replication-v1-sac-extended-s23.json"
+      ],
+      "m1_checkpoint_sha256": "970803fc6c2837bdf9edf9a6754f281a5536b7a31a38a3a0af8d9b1d61600fb5",
+      "m1_experiment_matches_config": true
+    },
+    "bank_access": {
+      "pytest": {
+        "scenario_constructions": {
+          "train": 1147,
+          "outside_m2_banks": 324,
+          "development": 642
+        },
+        "rejected_reserved_attempts": {}
+      },
+      "checker": {
+        "scenario_constructions": {
+          "development": 11,
+          "train": 3
+        },
+        "rejected_reserved_attempts": {}
+      },
+      "smoke": {
+        "scenario_constructions": {
+          "development": 602,
+          "train": 182
+        },
+        "rejected_reserved_attempts": {}
+      }
+    },
+    "reconciliation": {
+      "checks": {
+        "ppo-s907": {
+          "ledger_rows": 391,
+          "training_episodes_including_partial": 91,
+          "completed_transition_count": 4079,
+          "partial_steps": 17,
+          "training_opponents": {
+            "direct": 38,
+            "dribbling": 53
+          },
+          "distinct_train_ids": 91,
+          "development_reused_ids": 100,
+          "dev_transitions": 12986,
+          "duplicate_training_ids": {}
+        },
+        "sac-s907": {
+          "ledger_rows": 391,
+          "training_episodes_including_partial": 91,
+          "completed_transition_count": 4087,
+          "partial_steps": 9,
+          "training_opponents": {
+            "direct": 38,
+            "dribbling": 53
+          },
+          "distinct_train_ids": 91,
+          "development_reused_ids": 100,
+          "dev_transitions": 13066,
+          "duplicate_training_ids": {}
+        }
+      },
+      "archived_ledger_files": [
+        "results/m2_episodes.csv",
+        "results/m2_action_sandbox/m2-action-v1-a0-distance-ppo-extended-s17-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-a0-distance-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-a1-distance-ppo-extended-s17-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-a1-distance-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-a1-sparse-ppo-extended-s17-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-a1-sparse-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-a2-distance-ppo-extended-s17-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-a2-distance-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-a2-sparse-ppo-extended-s17-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-a2-sparse-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-sac-distance-sac-extended-s17-episodes.csv.gz",
+        "results/m2_action_sandbox/m2-action-v1-sac-distance-sac-extended-s23-episodes.csv.gz",
+        "results/m2_diagnostic_episodes.csv.gz",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b1-ppo-extended-s17-episodes.csv.gz",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b1-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b2-ppo-extended-s17-episodes.csv.gz",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b2-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b3-ppo-extended-s17-episodes.csv.gz",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b3-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b4-ppo-extended-s17-episodes.csv.gz",
+        "results/m2_optimization_sandbox/m2-optimization-v1-b4-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_reward_sandbox/m2-distance-shaping-v1-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_reward_sandbox/m2-distance-shaping-v1-sac-extended-s23-episodes.csv.gz",
+        "results/m2_reward_sandbox/m2-sparse-replication-v1-ppo-extended-s23-episodes.csv.gz",
+        "results/m2_reward_sandbox/m2-sparse-replication-v1-sac-extended-s23-episodes.csv.gz"
+      ],
+      "distinct_historical_ids_by_stream": {
+        "27183": 2431,
+        "27184": 2444,
+        "27185": 461
+      },
+      "cross_stream_training_id_collisions": {
+        "27183/27184": [],
+        "27183/27185": [],
+        "27183/38199": [],
+        "27184/27185": [],
+        "27184/38199": [],
+        "27185/38199": []
+      },
+      "paired_smoke_overlap": [
+        {
+          "runs": [
+            "ppo-s907",
+            "sac-s907"
+          ],
+          "paired": true,
+          "shared_unique_ids": 91,
+          "unexpected_shared_ids": []
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "config_sha256": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644",
+    "versions": {
+      "setuptools": "80.9.0",
+      "numpy": "2.2.6",
+      "gymnasium": "1.2.2",
+      "torch": "2.9.1",
+      "stable-baselines3": "2.7.1",
+      "matplotlib": "3.10.7",
+      "pytest": "8.4.2",
+      "ipykernel": "7.1.0",
+      "nbconvert": "7.16.6",
+      "pandas": "2.3.3",
+      "pillow": "12.0.0"
+    },
+    "python": "3.11.4",
+    "platform": "macOS-26.3-arm64-arm-64bit",
+    "git_commit": "69250f42f985821fedf6433878417c04a140204d",
+    "source_sha256": {
+      "configs/m3_official.json": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644",
+      "pyproject.toml": "0373f640ff62670bb9377fb1bd219a4736a53c710494e21a8aaae52ef857ab10",
+      "src/football_rl/__init__.py": "2489858f72a6aa479b5444c639a85b857721e8335a027cc2937607446028960a",
+      "src/football_rl/action_profiles.py": "43c148485dc180514ceea152ee10c289dc5fc681eaaa555031ef4117fe19b8fc",
+      "src/football_rl/action_sandbox.py": "37a02e93bd5c4b8857e3eacb2d4e61a4d0bc7c3a6d8ca7ca5c45d6c80b27c44c",
+      "src/football_rl/behavior_diagnostics.py": "6af0c5609df84bf2fbe146d9a1f982fbb67070c589d217be5e0a5df862c6d960",
+      "src/football_rl/config.py": "385042f5e9e081c0075dc0cb8a289bdf1c31d305eb0c77ebda7293d4c4d8d44b",
+      "src/football_rl/diagnostic_runs.py": "a1691b9edf0042158334828f76c5a47d3b87fc6de99b4eb603114da4cfea8e4d",
+      "src/football_rl/env.py": "6c67931a90ebb3215b9b36a4797f42f09e9ac25a28f048837fc4ce96e0a18b54",
+      "src/football_rl/evaluation.py": "fdbd2e79eabf117b85d95490f150c79cb8f71cc91606646312f31df5dd17e7fc",
+      "src/football_rl/geometry.py": "f1c02ef752aeeda3623c0490e4379da3c997ba66911f10121caf219a23c38eff",
+      "src/football_rl/official.py": "450dfabd4a01beca744b6eb433a8affa864c97d9819b67ae3a90f43888713fdb",
+      "src/football_rl/opponents.py": "d458af7c8c3b0d1dd7732de69c6204de458defdbb6ae3680e23df10546665945",
+      "src/football_rl/optimization_sandbox.py": "35d6650580df9561fc03f5ba47d3968570bd52f2a78f2a030b0da9ed7a6c1004",
+      "src/football_rl/ppo_actions.py": "268ecb8c286327225267d2c0a24cff3ddd74dd9848826ba4b7945394a8cc022a",
+      "src/football_rl/reference.py": "a618b389b83b1b3297bfaacc359b1a70b87e027f52b109fb570a5ca87d74dc92",
+      "src/football_rl/render.py": "fef67b8b2026ba3a55140c2866a5a219d7a23ed0bef48f0cc288bc3c2a10a136",
+      "src/football_rl/reward_sandbox.py": "44a88f3434eb9e41e7834f3e6f9f4971f9becdf844a8305a55ace4e01e24432e",
+      "src/football_rl/shaping.py": "55ddb188ecec119a0d6a1da2225734a758cc315af05959b0aaffc3e91ad9c3cb",
+      "src/football_rl/terminal_reward.py": "ce2df7e8fb855c360c8308dd0103732326af8b57026a913c15ed3982ca70424f",
+      "src/football_rl/training.py": "9ccedc1bcf8917cffcb59188bbdf06c2df0cf7de400b79d0c33472785de04f18"
+    }
+  },
+  "smoke_set": {
+    "stage": "preflight",
+    "config_id": "m3-official-v1",
+    "config_sha256": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644",
+    "provenance_sha256": "f0e766108536c7b866e15dac47bfc8df987a96f1c756404b66d6617a231ad278",
+    "runs": {
+      "ppo-s907": "bd5915cf489c4d9177a09eb9242772122e7f685f897bf5f825c463afa38ea753",
+      "sac-s907": "b311414ab28651a848f1aca87bc73519cf3b04602ef6e1cb9cac178d848f8258"
+    },
+    "training_overlaps": [
+      {
+        "runs": [
+          "ppo-s907",
+          "sac-s907"
+        ],
+        "paired": true,
+        "shared_unique_ids": 91,
+        "unexpected_shared_ids": []
+      }
+    ]
+  },
+  "runs": {
+    "ppo-s907": {
+      "run": {
+        "run_id": "m3-official-v1-ppo-preflight-s907",
+        "algorithm": "ppo",
+        "stage": "preflight",
+        "actual_transitions": 4096,
+        "completed_episodes": 90,
+        "training_seconds": 2.470639500010293,
+        "evaluation_seconds": 3.551323166000657,
+        "transitions_per_second": 1657.8703610878622,
+        "optimizer_steps": {
+          "actor_value": 160
+        },
+        "sb3_n_updates": 20,
+        "curve": [
+          {
+            "transitions": 0,
+            "training_seconds": 0.0,
+            "evaluation_seconds": 0.8954995829844847,
+            "development": {
+              "all": {
+                "episodes": 100,
+                "goals": 66,
+                "saves": 34,
+                "interceptions": 0,
+                "misses": 0,
+                "truncations": 0,
+                "steps": 4326,
+                "prevention": 0.34,
+                "conditional_save": 0.34,
+                "mean_resolved_return": -0.32
+              },
+              "direct": {
+                "episodes": 50,
+                "goals": 32,
+                "saves": 18,
+                "interceptions": 0,
+                "misses": 0,
+                "truncations": 0,
+                "steps": 2069,
+                "prevention": 0.36,
+                "conditional_save": 0.36,
+                "mean_resolved_return": -0.28
+              },
+              "dribbling": {
+                "episodes": 50,
+                "goals": 34,
+                "saves": 16,
+                "interceptions": 0,
+                "misses": 0,
+                "truncations": 0,
+                "steps": 2257,
+                "prevention": 0.32,
+                "conditional_save": 0.32,
+                "mean_resolved_return": -0.36
+              }
+            },
+            "diagnostics": {},
+            "optimizer_steps": {}
+          },
+          {
+            "transitions": 2048,
+            "training_seconds": 1.3412895000074059,
+            "evaluation_seconds": 1.7189764580107294,
+            "development": {
+              "all": {
+                "episodes": 100,
+                "goals": 65,
+                "saves": 35,
+                "interceptions": 0,
+                "misses": 0,
+                "truncations": 0,
+                "steps": 4324,
+                "prevention": 0.35,
+                "conditional_save": 0.35,
+                "mean_resolved_return": -0.3
+              },
+              "direct": {
+                "episodes": 50,
+                "goals": 31,
+                "saves": 19,
+                "interceptions": 0,
+                "misses": 0,
+                "truncations": 0,
+                "steps": 2066,
+                "prevention": 0.38,
+                "conditional_save": 0.38,
+                "mean_resolved_return": -0.24
+              },
+              "dribbling": {
+                "episodes": 50,
+                "goals": 34,
+                "saves": 16,
+                "interceptions": 0,
+                "misses": 0,
+                "truncations": 0,
+                "steps": 2258,
+                "prevention": 0.32,
+                "conditional_save": 0.32,
+                "mean_resolved_return": -0.36
+              }
+            },
+            "diagnostics": {
+              "learning_rate": 0.0003,
+              "entropy_loss": -1.340966434776783,
+              "policy_gradient_loss": -0.0011698295595124364,
+              "value_loss": 0.15566158881410957,
+              "approx_kl": 0.0003461464948486537,
+              "clip_fraction": 0.066943359375,
+              "loss": 0.0750579982995987,
+              "explained_variance": -0.01275634765625,
+              "std": 0.9936769604682922,
+              "n_updates": 10.0,
+              "clip_range": 0.05
+            },
+            "optimizer_steps": {
+              "actor_value": 80
+            }
+          },
+          {
+            "transitions": 4096,
+            "training_seconds": 2.470639500010293,
+            "evaluation_seconds": 0.9368471250054426,
+            "development": {
+              "all": {
+                "episodes": 100,
+                "goals": 69,
+                "saves": 31,
+                "interceptions": 0,
+                "misses": 0,
+                "truncations": 0,
+                "steps": 4336,
+                "prevention": 0.31,
+                "conditional_save": 0.31,
+                "mean_resolved_return": -0.38
+              },
+              "direct": {
+                "episodes": 50,
+                "goals": 33,
+                "saves": 17,
+                "interceptions": 0,
+                "misses": 0,
+                "truncations": 0,
+                "steps": 2075,
+                "prevention": 0.34,
+                "conditional_save": 0.34,
+                "mean_resolved_return": -0.32
+              },
+              "dribbling": {
+                "episodes": 50,
+                "goals": 36,
+                "saves": 14,
+                "interceptions": 0,
+                "misses": 0,
+                "truncations": 0,
+                "steps": 2261,
+                "prevention": 0.28,
+                "conditional_save": 0.28,
+                "mean_resolved_return": -0.44
+              }
+            },
+            "diagnostics": {
+              "learning_rate": 0.0003,
+              "entropy_loss": -1.3423142611980439,
+              "policy_gradient_loss": -0.0012297605688218027,
+              "value_loss": 0.13787864614278078,
+              "approx_kl": 0.0003159763291478157,
+              "clip_fraction": 0.055224609375,
+              "loss": 0.06699691712856293,
+              "explained_variance": 0.12358337640762329,
+              "std": 0.9881435632705688,
+              "n_updates": 20.0,
+              "clip_range": 0.05
+            },
+            "optimizer_steps": {
+              "actor_value": 160
+            }
+          }
+        ],
+        "checkpoint": "m3-official-v1-ppo-preflight-s907.zip",
+        "checkpoint_sha256": "89dd1fe398ddce59bb40af950abe302f99f48b0d693c5cc40e755ae86417273e",
+        "reload_equal_actions": 56,
+        "reloaded_recipe": {
+          "model": "TransformedPPO",
+          "policy": "TransformedPolicy",
+          "buffer": "LatentRolloutBuffer"
+        },
+        "reloaded_parameters_sha256": "444ba5315b83c665b852cad7f5c464621787bdcac336dce5749fdea02f060010",
+        "reloaded_optimizer_steps": {
+          "actor_value": 160
+        },
+        "policy_seed": 907,
+        "scenario_stream_seed": 38199,
+        "audit": [
+          {
+            "transitions": 0,
+            "recipe": {
+              "model": "TransformedPPO",
+              "policy": "TransformedPolicy",
+              "buffer": "LatentRolloutBuffer"
+            },
+            "unchanged_rng_sha256": {
+              "python": "40f770ce407cf17db6068162bdf857932ae5e2ce6ae111d8a8c0c9a9d2b10c82",
+              "numpy": "08ca99abca20f1357a595b67c936c28acb40260a50d1340b9754946ae51860b0",
+              "torch": "895e26650f812652b94918fbc4bbee32a85c5c7a4e57d9d87bea78296c85b0a4",
+              "scenario": "6c09635decb8153d3c12e3782a69fd2eb097426f912547d351a8647b27d5580a",
+              "action_space": "a635f807891356d038668e426996b77d3fee23ebb4e2d8e9ef773e3a1913afd0",
+              "queued_seeds": "47aeb5f04781a2638d63342b003cdb24ec56c31a9222a1fcbe028d1f5bbd83d9"
+            },
+            "unchanged_parameters_sha256": "75cdc285904f48f8d1c47d4e968af4ef2d5308acf5c46cf92fb583f4f6a939f0"
+          },
+          {
+            "transitions": 2048,
+            "recipe": {
+              "model": "TransformedPPO",
+              "policy": "TransformedPolicy",
+              "buffer": "LatentRolloutBuffer"
+            },
+            "unchanged_rng_sha256": {
+              "python": "40f770ce407cf17db6068162bdf857932ae5e2ce6ae111d8a8c0c9a9d2b10c82",
+              "numpy": "7f75f1d474c0d633a645535d4660c57a5c2f5d26232dba5248e1e3becfe9e21f",
+              "torch": "3595c6163ff4c9a41636ad5bc8283dc73c44bb5a17efe9d5835179645c65e9c7",
+              "scenario": "5ddb939cc4b63355290f35a5c9d6c05f9a40b8023b035f53d9c19ff15533e1f9",
+              "action_space": "a635f807891356d038668e426996b77d3fee23ebb4e2d8e9ef773e3a1913afd0",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "unchanged_parameters_sha256": "ad7261e3335530203f0c590600c2787a26cf9648b9904465006c46a8ea1b88f2"
+          },
+          {
+            "transitions": 4096,
+            "recipe": {
+              "model": "TransformedPPO",
+              "policy": "TransformedPolicy",
+              "buffer": "LatentRolloutBuffer"
+            },
+            "unchanged_rng_sha256": {
+              "python": "40f770ce407cf17db6068162bdf857932ae5e2ce6ae111d8a8c0c9a9d2b10c82",
+              "numpy": "72c7acdc43fd69b552639b15fac7d16343712fffb2956403bd19d607d70b6f03",
+              "torch": "fe1882505a3044ebaaf15e577707b3d7a715b79297d80c8da672eeb50db4ec1d",
+              "scenario": "2aabc8449195c09834b00dcb111fa6ef054e54e6c9683305b94151d9d688697a",
+              "action_space": "a635f807891356d038668e426996b77d3fee23ebb4e2d8e9ef773e3a1913afd0",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "unchanged_parameters_sha256": "444ba5315b83c665b852cad7f5c464621787bdcac336dce5749fdea02f060010"
+          }
+        ],
+        "training_outcomes": {
+          "goal": 64,
+          "save": 26,
+          "ongoing": 1
+        },
+        "repeated_training_ids": {},
+        "ledger": "episodes.csv",
+        "ledger_sha256": "2632499bc51b57572dc7eb419f037236d65e13eab9ceb995779ec91a3fe3f645"
+      },
+      "archived_ledger": "ppo-s907-episodes.csv.gz",
+      "archived_ledger_sha256": "3281a331c605c68a343976cce3956033489697987299f2acb5a283e06b0a2186"
+    },
+    "sac-s907": {
+      "run": {
+        "run_id": "m3-official-v1-sac-preflight-s907",
+        "algorithm": "sac",
+        "stage": "preflight",
+        "actual_transitions": 4096,
+        "completed_episodes": 90,
+        "training_seconds": 14.49781183397863,
+        "evaluation_seconds": 4.330395333003253,
+        "transitions_per_second": 282.52539396325824,
+        "optimizer_steps": {
+          "actor": 3584,
+          "twin_critic": 3584,
+          "temperature": 3584
+        },
+        "sb3_n_updates": 3584,
+        "curve": [
+          {
+            "transitions": 0,
+            "training_seconds": 0.0,
+            "evaluation_seconds": 1.0887923749978654,
+            "development": {
+              "all": {
+                "episodes": 100,
+                "goals": 78,
+                "saves": 22,
+                "interceptions": 0,
+                "misses": 0,
+                "truncations": 0,
+                "steps": 4374,
+                "prevention": 0.22,
+                "conditional_save": 0.22,
+                "mean_resolved_return": -0.56
+              },
+              "direct": {
+                "episodes": 50,
+                "goals": 38,
+                "saves": 12,
+                "interceptions": 0,
+                "misses": 0,
+                "truncations": 0,
+                "steps": 2095,
+                "prevention": 0.24,
+                "conditional_save": 0.24,
+                "mean_resolved_return": -0.52
+              },
+              "dribbling": {
+                "episodes": 50,
+                "goals": 40,
+                "saves": 10,
+                "interceptions": 0,
+                "misses": 0,
+                "truncations": 0,
+                "steps": 2279,
+                "prevention": 0.2,
+                "conditional_save": 0.2,
+                "mean_resolved_return": -0.6
+              }
+            },
+            "diagnostics": {},
+            "optimizer_steps": {}
+          },
+          {
+            "transitions": 2048,
+            "training_seconds": 6.822691499983193,
+            "evaluation_seconds": 1.0339217500004452,
+            "development": {
+              "all": {
+                "episodes": 100,
+                "goals": 63,
+                "saves": 37,
+                "interceptions": 0,
+                "misses": 0,
+                "truncations": 0,
+                "steps": 4328,
+                "prevention": 0.37,
+                "conditional_save": 0.37,
+                "mean_resolved_return": -0.26
+              },
+              "direct": {
+                "episodes": 50,
+                "goals": 31,
+                "saves": 19,
+                "interceptions": 0,
+                "misses": 0,
+                "truncations": 0,
+                "steps": 2069,
+                "prevention": 0.38,
+                "conditional_save": 0.38,
+                "mean_resolved_return": -0.24
+              },
+              "dribbling": {
+                "episodes": 50,
+                "goals": 32,
+                "saves": 18,
+                "interceptions": 0,
+                "misses": 0,
+                "truncations": 0,
+                "steps": 2259,
+                "prevention": 0.36,
+                "conditional_save": 0.36,
+                "mean_resolved_return": -0.28
+              }
+            },
+            "diagnostics": {
+              "learning_rate": 0.0003,
+              "n_updates": 1536.0,
+              "ent_coef": 0.6299806833267212,
+              "actor_loss": -6.498860836029053,
+              "critic_loss": 0.2290996015071869,
+              "ent_coef_loss": -1.5637164115905762
+            },
+            "optimizer_steps": {
+              "actor": 1536,
+              "twin_critic": 1536,
+              "temperature": 1536
+            }
+          },
+          {
+            "transitions": 4096,
+            "training_seconds": 14.49781183397863,
+            "evaluation_seconds": 2.207681208004942,
+            "development": {
+              "all": {
+                "episodes": 100,
+                "goals": 68,
+                "saves": 32,
+                "interceptions": 0,
+                "misses": 0,
+                "truncations": 0,
+                "steps": 4364,
+                "prevention": 0.32,
+                "conditional_save": 0.32,
+                "mean_resolved_return": -0.36
+              },
+              "direct": {
+                "episodes": 50,
+                "goals": 34,
+                "saves": 16,
+                "interceptions": 0,
+                "misses": 0,
+                "truncations": 0,
+                "steps": 2088,
+                "prevention": 0.32,
+                "conditional_save": 0.32,
+                "mean_resolved_return": -0.36
+              },
+              "dribbling": {
+                "episodes": 50,
+                "goals": 34,
+                "saves": 16,
+                "interceptions": 0,
+                "misses": 0,
+                "truncations": 0,
+                "steps": 2276,
+                "prevention": 0.32,
+                "conditional_save": 0.32,
+                "mean_resolved_return": -0.36
+              }
+            },
+            "diagnostics": {
+              "learning_rate": 0.0003,
+              "n_updates": 3584.0,
+              "ent_coef": 0.3411400020122528,
+              "actor_loss": -8.526189804077148,
+              "critic_loss": 0.5114119052886963,
+              "ent_coef_loss": -3.6484079360961914
+            },
+            "optimizer_steps": {
+              "actor": 3584,
+              "twin_critic": 3584,
+              "temperature": 3584
+            }
+          }
+        ],
+        "checkpoint": "m3-official-v1-sac-preflight-s907.zip",
+        "checkpoint_sha256": "f789946ad5b176d0684d9fbac16a52a462bc51369f78901861ee6b34fb98b4ff",
+        "reload_equal_actions": 56,
+        "reloaded_recipe": {
+          "model": "SAC",
+          "policy": "SACPolicy",
+          "buffer": "ReplayBuffer"
+        },
+        "reloaded_parameters_sha256": "a601d638c038f6c1bc7a0c8f346a6859f11e71f315a693222093e8d8bd015666",
+        "reloaded_optimizer_steps": {
+          "actor": 3584,
+          "twin_critic": 3584,
+          "temperature": 3584
+        },
+        "policy_seed": 907,
+        "scenario_stream_seed": 38199,
+        "audit": [
+          {
+            "transitions": 0,
+            "recipe": {
+              "model": "SAC",
+              "policy": "SACPolicy",
+              "buffer": "ReplayBuffer"
+            },
+            "unchanged_rng_sha256": {
+              "python": "40f770ce407cf17db6068162bdf857932ae5e2ce6ae111d8a8c0c9a9d2b10c82",
+              "numpy": "08ca99abca20f1357a595b67c936c28acb40260a50d1340b9754946ae51860b0",
+              "torch": "149b5ad020a800d2f500eebfdf3b4bf9979fea02555a7462b4282be8f8d147ac",
+              "scenario": "6c09635decb8153d3c12e3782a69fd2eb097426f912547d351a8647b27d5580a",
+              "action_space": "a635f807891356d038668e426996b77d3fee23ebb4e2d8e9ef773e3a1913afd0",
+              "queued_seeds": "47aeb5f04781a2638d63342b003cdb24ec56c31a9222a1fcbe028d1f5bbd83d9"
+            },
+            "unchanged_parameters_sha256": "26c785f59edfcaac808dd0cc1d01cab64d7b759ff3ad872c3d22cfedf69f72e7"
+          },
+          {
+            "transitions": 2048,
+            "recipe": {
+              "model": "SAC",
+              "policy": "SACPolicy",
+              "buffer": "ReplayBuffer"
+            },
+            "unchanged_rng_sha256": {
+              "python": "40f770ce407cf17db6068162bdf857932ae5e2ce6ae111d8a8c0c9a9d2b10c82",
+              "numpy": "3a53fdeca8f18610ceb9f51423b2e4e5cf51bc20b6af1cfae305a66ca66179fb",
+              "torch": "533a67c6b4684abe04e6a353df25ff6e03947f4ccf86fb003a1fdb03659b1a32",
+              "scenario": "5ddb939cc4b63355290f35a5c9d6c05f9a40b8023b035f53d9c19ff15533e1f9",
+              "action_space": "52fecd6a9798f080ae26a40f5fe857c6348115b80cd543edf7b947ef8b17ac04",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "unchanged_parameters_sha256": "99590a25fd519aec3fe661a55153ad6980f307f559ea9508b07baace25f146be"
+          },
+          {
+            "transitions": 4096,
+            "recipe": {
+              "model": "SAC",
+              "policy": "SACPolicy",
+              "buffer": "ReplayBuffer"
+            },
+            "unchanged_rng_sha256": {
+              "python": "40f770ce407cf17db6068162bdf857932ae5e2ce6ae111d8a8c0c9a9d2b10c82",
+              "numpy": "7d630629cd8fa404288fa7d6e9fdff82579404e9ad208774bd774323a5ece99f",
+              "torch": "b679782392d32c5d77ae3f210a84cf11ced5eb3db50f9d25c2486b6440bd5792",
+              "scenario": "2aabc8449195c09834b00dcb111fa6ef054e54e6c9683305b94151d9d688697a",
+              "action_space": "52fecd6a9798f080ae26a40f5fe857c6348115b80cd543edf7b947ef8b17ac04",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "unchanged_parameters_sha256": "a601d638c038f6c1bc7a0c8f346a6859f11e71f315a693222093e8d8bd015666"
+          }
+        ],
+        "training_outcomes": {
+          "goal": 60,
+          "save": 30,
+          "ongoing": 1
+        },
+        "repeated_training_ids": {},
+        "ledger": "episodes.csv",
+        "ledger_sha256": "34603150ef44e43f5b49e04bfbc7f29c2046336bd80ac67d4e9c66b98b9c8a68"
+      },
+      "archived_ledger": "sac-s907-episodes.csv.gz",
+      "archived_ledger_sha256": "10694b232bd9c5ee648f6dead629d3e251098325c07a5f431c4d97b71752b354"
+    }
+  },
+  "sha256": {
+    "artifacts/m3-official-v1/preflight-907/configuration.json": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644",
+    "artifacts/m3-official-v1/preflight-907/ppo-s907/episodes.csv": "2632499bc51b57572dc7eb419f037236d65e13eab9ceb995779ec91a3fe3f645",
+    "artifacts/m3-official-v1/preflight-907/ppo-s907/m3-official-v1-ppo-preflight-s907.zip": "89dd1fe398ddce59bb40af950abe302f99f48b0d693c5cc40e755ae86417273e",
+    "artifacts/m3-official-v1/preflight-907/ppo-s907/run.json": "bd5915cf489c4d9177a09eb9242772122e7f685f897bf5f825c463afa38ea753",
+    "artifacts/m3-official-v1/preflight-907/provenance.json": "f0e766108536c7b866e15dac47bfc8df987a96f1c756404b66d6617a231ad278",
+    "artifacts/m3-official-v1/preflight-907/sac-s907/episodes.csv": "34603150ef44e43f5b49e04bfbc7f29c2046336bd80ac67d4e9c66b98b9c8a68",
+    "artifacts/m3-official-v1/preflight-907/sac-s907/m3-official-v1-sac-preflight-s907.zip": "f789946ad5b176d0684d9fbac16a52a462bc51369f78901861ee6b34fb98b4ff",
+    "artifacts/m3-official-v1/preflight-907/sac-s907/run.json": "b311414ab28651a848f1aca87bc73519cf3b04602ef6e1cb9cac178d848f8258",
+    "artifacts/m3-official-v1/preflight-907/set.json": "c6cdab90a272015519ab56aa691778435496d4388ad8c4a55d8d455c9f651371",
+    "artifacts/m3-preflight-review/checker-banks.json": "563459fe9381d791fe50d3d1d07287418838ee2f87d88dc0759629977a2b8e3b",
+    "artifacts/m3-preflight-review/checkers.txt": "40d29b751dcff68450b517fb2604dc681389b579dfa809b42c209fc5b3f86d13",
+    "artifacts/m3-preflight-review/dependencies.txt": "a3069ac8b595872555e2a48304469638e19138ef9d5e0cbe4afaea20fba60345",
+    "artifacts/m3-preflight-review/guard.py": "3f50e0fdc72f0332ac82f64d97b038730388ca42b4f53c0a27d95fb5826ec7ee",
+    "artifacts/m3-preflight-review/history.json": "afd374b35950c61241112503cd0118c0042813496d1a7c6896ce36f0e189cbab",
+    "artifacts/m3-preflight-review/install-pinned.log": "d5b384ea9edfb6b575a90babc15d8e33ad6415186759aed99e31a2c522d5aace",
+    "artifacts/m3-preflight-review/install.log": "cc0b9e8b27c962df97beee83c1d6525e7ba74ea81fbfa5d37e26b21c9f88d6d3",
+    "artifacts/m3-preflight-review/pip-check.txt": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09",
+    "artifacts/m3-preflight-review/pytest-banks.json": "e2c88dce15a9b9a8f189956954bb7a5f867aa2063dafeb179cf3518b84b3c498",
+    "artifacts/m3-preflight-review/pytest.txt": "4728fcaf49a0b80608eb2a809c91b1af2c2f697abfef5b2e0003f3b883315fe7",
+    "artifacts/m3-preflight-review/recipe-lineage.json": "296d125c9a39f50c720cd07856e03b90865471a69fabb21cee91d02d411aafcc",
+    "artifacts/m3-preflight-review/reconcile.py": "91652833a6fece552d4b73dddcfcb65b2020cf45d53b203f651e4dbf2469e0db",
+    "artifacts/m3-preflight-review/reconciliation.json": "c51008dd2ea58b30a984e7bc3244b912269d06b6469ed8621c25cae1b2433b0e",
+    "artifacts/m3-preflight-review/smoke-banks.json": "1e92182c97b1bad83c8f40ff16ab096f22041a4489e8c2452e9c59e648d10428",
+    "artifacts/m3-preflight-review/smoke.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
