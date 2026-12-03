@@ -77,15 +77,24 @@ def run(root, variant, reward, seed):
         scenario_stream_seed=seed_pair[1],
         extended_steps=plan["steps"],
     )
+    return run_cell(
+        root, plan_path, plan, config, variant, reward, ActionAudit(reward == "distance")
+    )
+
+
+def run_cell(root, plan_path, plan, config, variant, reward, audit):
+    """Train and archive one resolved action or optimization sandbox cell."""
+    base_path = root / plan["base_config"]
+    seed = config["policy_seed"]
     alg = "sac" if variant == "sac" else "ppo"
     policy = {"a1": BoundedMeanPolicy, "a2": TransformedPolicy}.get(
         variant, config["policy"]
     )
     distance = reward == "distance"
-    audit = ActionAudit(distance)
     parent = root / "artifacts" / plan["config_id"]
     parent.mkdir(exist_ok=True, parents=True)
-    directory = Path(mkdtemp(dir=parent, prefix=f"{variant}-{reward}-{seed}-"))
+    label = config["config_id"].removeprefix(plan["config_id"] + "-")
+    directory = Path(mkdtemp(dir=parent, prefix=f"{label}-{seed}-"))
     print(directory, flush=True)
     torch.set_num_threads(config["torch_threads"])
     source_hashes = {
@@ -93,7 +102,7 @@ def run(root, variant, reward, seed):
     }
     r, rows = train_run(
         dict(config, policy=policy),
-        PitchConfig(**base["pitch"]),
+        PitchConfig(**config["pitch"]),
         alg,
         "extended",
         directory,
@@ -160,6 +169,7 @@ def run(root, variant, reward, seed):
         json.dumps(record, separators=(",", ":"), allow_nan=False) + "\n"
     )
     print(stem, r["curve"][-1]["development"]["all"], flush=True)
+    return directory
 
 
 if __name__ == "__main__":
