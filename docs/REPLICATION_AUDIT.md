@@ -2,6 +2,8 @@
 
 **November 30, 2026 · For group review.** The IIT Kanpur source is sufficient to specify the joint dynamics and reproduce terminal examples. Its published comparison covers PPO, DDPG and TD3. SAC has source and a checkpoint, but no verified score. E1 can replicate the PPO task and compare SAC under matched conditions. E2 can extend the published evaluation with a frozen, cross-opponent comparison.
 
+**Historical record (December 3 clarification):** This audit predates the approved enhanced v3 direction. Its proposed E1/E2, stack and next steps describe the November 30 reference-only plan, not current instructions. The original reference evidence is preserved unchanged below. Follow [PROJECT_SCOPE.md](../PROJECT_SCOPE.md) and [TODO.md](../TODO.md) for the current enhanced environment, approved diagnostics and status. Full historical PPO learning replication remains optional; no verified historical SAC score.
+
 ## Evidence and repository state
 
 Our checkout began clean on `main` at `e223553b61aec05ed1e3979ee202efe73789c903`, matching local `origin/main`. The only tracked files were README.md, AGENTS.md, PROJECT_SCOPE.md and .gitignore. This audit is on `phase-a1-reference-audit`. The governing specification is [historical scope v2](https://github.com/assortedsphinx6/football-1v1-rl/blob/e223553b61aec05ed1e3979ee202efe73789c903/PROJECT_SCOPE.md).

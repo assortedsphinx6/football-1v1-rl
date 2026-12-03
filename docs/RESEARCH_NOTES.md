@@ -1,8 +1,16 @@
 # Research notes and design decisions
 
-**December 1, 2026 | Shared group knowledge | Detailed working record**
+**December 1, 2026 design record | December 3 status clarification | Shared group knowledge**
 
 This document consolidates the coordinator's reference audit review and web-assisted design investigation. It preserves the reasoning, source links, candidate ideas and limitations for teammates and their agents. It is not a second implementation specification. The current binding scope is [PROJECT_SCOPE.md](../PROJECT_SCOPE.md); the historical reference audit is [REPLICATION_AUDIT.md](REPLICATION_AUDIT.md). Previous scope v2 remains in [Git history](https://github.com/assortedsphinx6/football-1v1-rl/blob/e223553b61aec05ed1e3979ee202efe73789c903/PROJECT_SCOPE.md).
+
+## December 3 reconciliation
+
+This is a historical design/rationale document, not a current execution tracker. For binding scope use [v3.1](../PROJECT_SCOPE.md); for current status and exact authorized experiments use [TODO.md](../TODO.md). M0/M1 are integrated. M2 development evidence through [18b8708](https://github.com/assortedsphinx6/football-1v1-rl/commit/18b870855580e843baacbf3b0bcae3225a37ed9e) is reviewed on the development branch. The historical environment/proposed dependencies/status below refer to the original design review, not present-day implementation. Tested pins now live in pyproject.toml and the actual run manifests. Neither official training nor held-out evaluation has begun.
+
+The independent calibration report supports retaining most provisional values but did not execute raw data extraction. Its referenced notebook is not verified available; reconstruct the bounded analysis from the report and TODO if necessary. Prioritize StatsBomb one-on-one release depth vs radial distance, lateral offset, angle, outcomes, keeper shot-time position and missingness, with Metrica only as a feasible small movement check. Do not treat shot outcomes/endpoints as intended aim or shot-time positions as initial states. No real-data offline RL claim. Literature citations in this historical note remain source leads requiring primary-source verification before presentation.
+
+The completed extended pilots, potential-shaping and Sandbox A matrices are in TODO.md and linked immutable manifests. Sparse SAC 70/74% at seeds 17/23; original PPO 1/4%; A2 sparse 34/14%; A1 sparse 18/35% at 102,400 steps, same dev bank. Terminal-distance training misranked policies and rewarded close concessions; reject it for official use. Potential shaping not adopted. Sandbox B is pending recovery. The independent PPO report finds no critical static implementation defect and identifies GAE/credit assignment, rollout diversity, retention, and capacity as hypotheses; approved isolated capacity/symmetry and frozen-policy GAE diagnostics do not authorize further RL training. Fixed direct/dribbling attacker goal timing conditional on conceding is policy-independent; discounting does not let retreat delay the same scenario's goal. Preserve uncertainty, no final bank access. These findings do not change the enhanced model or research objectives.
 
 ## Decision summary
 
