@@ -1,0 +1,2468 @@
+{
+  "development": {
+    "baseline_by_opponent": [
+      {
+        "conditional_save": 0.0,
+        "coverage_n": 0,
+        "episodes": 50,
+        "forward_bound_episodes": 0,
+        "goals": 50,
+        "interceptions": 0,
+        "keeper": "empty goal",
+        "max_abs_keeper_y_m": 0.0,
+        "max_keeper_x_m": 23.5,
+        "mean_resolved_return": -1.0,
+        "median_keeper_depth_at_release_m": null,
+        "median_static_coverage": null,
+        "min_keeper_x_m": 23.5,
+        "misses": 0,
+        "opponent": "direct",
+        "prevention": 0.0,
+        "saves": 0,
+        "steps": 2110,
+        "truncations": 0
+      },
+      {
+        "conditional_save": 0.36,
+        "coverage_n": 50,
+        "episodes": 50,
+        "forward_bound_episodes": 0,
+        "goals": 32,
+        "interceptions": 0,
+        "keeper": "stationary",
+        "max_abs_keeper_y_m": 0.0,
+        "max_keeper_x_m": 23.5,
+        "mean_resolved_return": -0.28,
+        "median_keeper_depth_at_release_m": 1.5,
+        "median_static_coverage": 0.23690773067331672,
+        "min_keeper_x_m": 23.5,
+        "misses": 0,
+        "opponent": "direct",
+        "prevention": 0.36,
+        "saves": 18,
+        "steps": 2068,
+        "truncations": 0
+      },
+      {
+        "conditional_save": 0.26,
+        "coverage_n": 50,
+        "episodes": 50,
+        "forward_bound_episodes": 0,
+        "goals": 37,
+        "interceptions": 0,
+        "keeper": "random",
+        "max_abs_keeper_y_m": 1.7821323274440777,
+        "max_keeper_x_m": 24.5,
+        "mean_resolved_return": -0.48,
+        "median_keeper_depth_at_release_m": 1.4003412214084179,
+        "median_static_coverage": 0.23316708229426433,
+        "min_keeper_x_m": 20.93828770656709,
+        "misses": 0,
+        "opponent": "direct",
+        "prevention": 0.26,
+        "saves": 13,
+        "steps": 2078,
+        "truncations": 0
+      },
+      {
+        "conditional_save": 0.7368421052631579,
+        "coverage_n": 38,
+        "episodes": 50,
+        "forward_bound_episodes": 0,
+        "goals": 10,
+        "interceptions": 12,
+        "keeper": "greedy",
+        "max_abs_keeper_y_m": 4.2795515789733685,
+        "max_keeper_x_m": 23.5,
+        "mean_resolved_return": 0.6,
+        "median_keeper_depth_at_release_m": 6.374350091203858,
+        "median_static_coverage": 0.4389027431421446,
+        "min_keeper_x_m": 13.961021836036126,
+        "misses": 0,
+        "opponent": "direct",
+        "prevention": 0.8,
+        "saves": 28,
+        "steps": 1702,
+        "truncations": 0
+      },
+      {
+        "conditional_save": 0.6216216216216216,
+        "coverage_n": 37,
+        "episodes": 50,
+        "forward_bound_episodes": 0,
+        "goals": 14,
+        "interceptions": 13,
+        "keeper": "rush",
+        "max_abs_keeper_y_m": 4.579423360168865,
+        "max_keeper_x_m": 23.5,
+        "mean_resolved_return": 0.44,
+        "median_keeper_depth_at_release_m": 5.880310806946085,
+        "median_static_coverage": 0.45885286783042395,
+        "min_keeper_x_m": 14.026237660723831,
+        "misses": 0,
+        "opponent": "direct",
+        "prevention": 0.72,
+        "saves": 23,
+        "steps": 1747,
+        "truncations": 0
+      },
+      {
+        "conditional_save": 0.5,
+        "coverage_n": 50,
+        "episodes": 50,
+        "forward_bound_episodes": 0,
+        "goals": 25,
+        "interceptions": 0,
+        "keeper": "angle",
+        "max_abs_keeper_y_m": 3.248890842501023,
+        "max_keeper_x_m": 23.5,
+        "mean_resolved_return": 0.0,
+        "median_keeper_depth_at_release_m": 3.988040615312423,
+        "median_static_coverage": 0.33042394014962595,
+        "min_keeper_x_m": 19.650338882342385,
+        "misses": 0,
+        "opponent": "direct",
+        "prevention": 0.5,
+        "saves": 25,
+        "steps": 1983,
+        "truncations": 0
+      },
+      {
+        "conditional_save": 0.0,
+        "coverage_n": 0,
+        "episodes": 50,
+        "forward_bound_episodes": 0,
+        "goals": 50,
+        "interceptions": 0,
+        "keeper": "empty goal",
+        "max_abs_keeper_y_m": 0.0,
+        "max_keeper_x_m": 23.5,
+        "mean_resolved_return": -1.0,
+        "median_keeper_depth_at_release_m": null,
+        "median_static_coverage": null,
+        "min_keeper_x_m": 23.5,
+        "misses": 0,
+        "opponent": "dribbling",
+        "prevention": 0.0,
+        "saves": 0,
+        "steps": 2291,
+        "truncations": 0
+      },
+      {
+        "conditional_save": 0.34,
+        "coverage_n": 50,
+        "episodes": 50,
+        "forward_bound_episodes": 0,
+        "goals": 33,
+        "interceptions": 0,
+        "keeper": "stationary",
+        "max_abs_keeper_y_m": 0.0,
+        "max_keeper_x_m": 23.5,
+        "mean_resolved_return": -0.32,
+        "median_keeper_depth_at_release_m": 1.5,
+        "median_static_coverage": 0.23940149625935161,
+        "min_keeper_x_m": 23.5,
+        "misses": 0,
+        "opponent": "dribbling",
+        "prevention": 0.34,
+        "saves": 17,
+        "steps": 2256,
+        "truncations": 0
+      },
+      {
+        "conditional_save": 0.32,
+        "coverage_n": 50,
+        "episodes": 50,
+        "forward_bound_episodes": 0,
+        "goals": 34,
+        "interceptions": 0,
+        "keeper": "random",
+        "max_abs_keeper_y_m": 2.4563036001113927,
+        "max_keeper_x_m": 24.5,
+        "mean_resolved_return": -0.36,
+        "median_keeper_depth_at_release_m": 1.6661468899742893,
+        "median_static_coverage": 0.24438902743142144,
+        "min_keeper_x_m": 21.525036430572577,
+        "misses": 0,
+        "opponent": "dribbling",
+        "prevention": 0.32,
+        "saves": 16,
+        "steps": 2254,
+        "truncations": 0
+      },
+      {
+        "conditional_save": 0.7428571428571429,
+        "coverage_n": 35,
+        "episodes": 50,
+        "forward_bound_episodes": 0,
+        "goals": 9,
+        "interceptions": 15,
+        "keeper": "greedy",
+        "max_abs_keeper_y_m": 5.219312839766916,
+        "max_keeper_x_m": 23.5,
+        "mean_resolved_return": 0.64,
+        "median_keeper_depth_at_release_m": 6.341532559463772,
+        "median_static_coverage": 0.4339152119700748,
+        "min_keeper_x_m": 13.693570144330584,
+        "misses": 0,
+        "opponent": "dribbling",
+        "prevention": 0.82,
+        "saves": 26,
+        "steps": 1849,
+        "truncations": 0
+      },
+      {
+        "conditional_save": 0.6857142857142857,
+        "coverage_n": 35,
+        "episodes": 50,
+        "forward_bound_episodes": 0,
+        "goals": 11,
+        "interceptions": 15,
+        "keeper": "rush",
+        "max_abs_keeper_y_m": 4.62104131707591,
+        "max_keeper_x_m": 23.5,
+        "mean_resolved_return": 0.56,
+        "median_keeper_depth_at_release_m": 5.935633501844151,
+        "median_static_coverage": 0.47381546134663344,
+        "min_keeper_x_m": 13.822427288006981,
+        "misses": 0,
+        "opponent": "dribbling",
+        "prevention": 0.78,
+        "saves": 24,
+        "steps": 1860,
+        "truncations": 0
+      },
+      {
+        "conditional_save": 0.62,
+        "coverage_n": 50,
+        "episodes": 50,
+        "forward_bound_episodes": 0,
+        "goals": 19,
+        "interceptions": 0,
+        "keeper": "angle",
+        "max_abs_keeper_y_m": 3.6135252275961705,
+        "max_keeper_x_m": 23.5,
+        "mean_resolved_return": 0.24,
+        "median_keeper_depth_at_release_m": 3.964323157118221,
+        "median_static_coverage": 0.3428927680798005,
+        "min_keeper_x_m": 19.59534744345413,
+        "misses": 0,
+        "opponent": "dribbling",
+        "prevention": 0.62,
+        "saves": 31,
+        "steps": 2146,
+        "truncations": 0
+      }
+    ],
+    "configurations": {
+      "coarser_dt": {
+        "dribble_deadline": 5.0,
+        "dribble_speed": [
+          3.0,
+          6.0
+        ],
+        "dt": 0.1,
+        "goal_half_width": 3.66,
+        "half_width": 12.0,
+        "horizon": 8.0,
+        "keeper_accel": 8.0,
+        "keeper_speed": 4.5,
+        "keeper_start": [
+          23.5,
+          0.0
+        ],
+        "keeper_x_bounds": [
+          13.0,
+          24.5
+        ],
+        "length": 25.0,
+        "reach": 0.7,
+        "release_distance": [
+          8.0,
+          12.0
+        ],
+        "shot_speed": [
+          15.0,
+          25.0
+        ],
+        "start_distance": [
+          14.0,
+          20.0
+        ],
+        "start_y_limit": 5.0,
+        "target_y_limit": 3.4
+      },
+      "finer_dt": {
+        "dribble_deadline": 5.0,
+        "dribble_speed": [
+          3.0,
+          6.0
+        ],
+        "dt": 0.025,
+        "goal_half_width": 3.66,
+        "half_width": 12.0,
+        "horizon": 8.0,
+        "keeper_accel": 8.0,
+        "keeper_speed": 4.5,
+        "keeper_start": [
+          23.5,
+          0.0
+        ],
+        "keeper_x_bounds": [
+          13.0,
+          24.5
+        ],
+        "length": 25.0,
+        "reach": 0.7,
+        "release_distance": [
+          8.0,
+          12.0
+        ],
+        "shot_speed": [
+          15.0,
+          25.0
+        ],
+        "start_distance": [
+          14.0,
+          20.0
+        ],
+        "start_y_limit": 5.0,
+        "target_y_limit": 3.4
+      },
+      "larger_reach": {
+        "dribble_deadline": 5.0,
+        "dribble_speed": [
+          3.0,
+          6.0
+        ],
+        "dt": 0.05,
+        "goal_half_width": 3.66,
+        "half_width": 12.0,
+        "horizon": 8.0,
+        "keeper_accel": 8.0,
+        "keeper_speed": 4.5,
+        "keeper_start": [
+          23.5,
+          0.0
+        ],
+        "keeper_x_bounds": [
+          13.0,
+          24.5
+        ],
+        "length": 25.0,
+        "reach": 0.8999999999999999,
+        "release_distance": [
+          8.0,
+          12.0
+        ],
+        "shot_speed": [
+          15.0,
+          25.0
+        ],
+        "start_distance": [
+          14.0,
+          20.0
+        ],
+        "start_y_limit": 5.0,
+        "target_y_limit": 3.4
+      },
+      "recommended": {
+        "dribble_deadline": 5.0,
+        "dribble_speed": [
+          3.0,
+          6.0
+        ],
+        "dt": 0.05,
+        "goal_half_width": 3.66,
+        "half_width": 12.0,
+        "horizon": 8.0,
+        "keeper_accel": 8.0,
+        "keeper_speed": 4.5,
+        "keeper_start": [
+          23.5,
+          0.0
+        ],
+        "keeper_x_bounds": [
+          13.0,
+          24.5
+        ],
+        "length": 25.0,
+        "reach": 0.7,
+        "release_distance": [
+          8.0,
+          12.0
+        ],
+        "shot_speed": [
+          15.0,
+          25.0
+        ],
+        "start_distance": [
+          14.0,
+          20.0
+        ],
+        "start_y_limit": 5.0,
+        "target_y_limit": 3.4
+      },
+      "smaller_reach": {
+        "dribble_deadline": 5.0,
+        "dribble_speed": [
+          3.0,
+          6.0
+        ],
+        "dt": 0.05,
+        "goal_half_width": 3.66,
+        "half_width": 12.0,
+        "horizon": 8.0,
+        "keeper_accel": 8.0,
+        "keeper_speed": 4.5,
+        "keeper_start": [
+          23.5,
+          0.0
+        ],
+        "keeper_x_bounds": [
+          13.0,
+          24.5
+        ],
+        "length": 25.0,
+        "reach": 0.49999999999999994,
+        "release_distance": [
+          8.0,
+          12.0
+        ],
+        "shot_speed": [
+          15.0,
+          25.0
+        ],
+        "start_distance": [
+          14.0,
+          20.0
+        ],
+        "start_y_limit": 5.0,
+        "target_y_limit": 3.4
+      }
+    },
+    "empty_goal_flight": [
+      {
+        "case": "recommended",
+        "conservative_resolution_bound_s": 6.682801896309314,
+        "deadline_releases": 0,
+        "latest_release_s": 3.85,
+        "longest_episode_s": 4.23960618241119,
+        "longest_flight_s": 0.8536799403279014
+      },
+      {
+        "case": "finer_dt",
+        "conservative_resolution_bound_s": 6.682801896309314,
+        "deadline_releases": 0,
+        "latest_release_s": 3.825,
+        "longest_episode_s": 4.216689818047383,
+        "longest_flight_s": 0.8591468876309087
+      },
+      {
+        "case": "coarser_dt",
+        "conservative_resolution_bound_s": 6.682801896309314,
+        "deadline_releases": 0,
+        "latest_release_s": 3.9000000000000004,
+        "longest_episode_s": 4.285426087175506,
+        "longest_flight_s": 0.8427919012725795
+      },
+      {
+        "case": "smaller_reach",
+        "conservative_resolution_bound_s": 6.682801896309314,
+        "deadline_releases": 0,
+        "latest_release_s": 3.85,
+        "longest_episode_s": 4.23960618241119,
+        "longest_flight_s": 0.8536799403279014
+      },
+      {
+        "case": "larger_reach",
+        "conservative_resolution_bound_s": 6.682801896309314,
+        "deadline_releases": 0,
+        "latest_release_s": 3.85,
+        "longest_episode_s": 4.23960618241119,
+        "longest_flight_s": 0.8536799403279014
+      }
+    ],
+    "empty_goal_release": [
+      {
+        "episodes": 100,
+        "median_abs_release_y_m": 2.6598359379150747,
+        "opponent": "pooled",
+        "release_depth_m": {
+          "max": 11.880451588776706,
+          "median": 9.819384665604165,
+          "min": 7.983462390370558,
+          "p10": 8.3678022994836,
+          "p90": 11.595353463649431
+        }
+      },
+      {
+        "episodes": 50,
+        "median_abs_release_y_m": 2.149509606993404,
+        "opponent": "direct",
+        "release_depth_m": {
+          "max": 11.880451588776706,
+          "median": 9.987838827683518,
+          "min": 8.00176467710541,
+          "p10": 8.51776376663398,
+          "p90": 11.600496605715813
+        }
+      },
+      {
+        "episodes": 50,
+        "median_abs_release_y_m": 3.021233013170315,
+        "opponent": "dribbling",
+        "release_depth_m": {
+          "max": 11.825802629831095,
+          "median": 9.712905846752282,
+          "min": 7.983462390370558,
+          "p10": 8.292610351114101,
+          "p90": 11.445736089406454
+        }
+      }
+    ],
+    "geometry_fixtures": {
+      "between_endpoints_contact_fraction": 0.21555589796288094,
+      "forced_deadline_release_s": 0.15000000000000002,
+      "forced_deadline_s": 0.11000000000000001,
+      "forced_truncation_s": 0.11000000000000001,
+      "post_fixtures": [
+        {
+          "outcome": "goal",
+          "reward": -1.0,
+          "target_y_m": -3.659999
+        },
+        {
+          "outcome": "miss",
+          "reward": 1.0,
+          "target_y_m": -3.66
+        },
+        {
+          "outcome": "miss",
+          "reward": 1.0,
+          "target_y_m": -3.6600010000000003
+        },
+        {
+          "outcome": "goal",
+          "reward": -1.0,
+          "target_y_m": 3.659999
+        },
+        {
+          "outcome": "miss",
+          "reward": 1.0,
+          "target_y_m": 3.66
+        },
+        {
+          "outcome": "miss",
+          "reward": 1.0,
+          "target_y_m": 3.6600010000000003
+        }
+      ]
+    },
+    "random_keeper_seed": 3901,
+    "scenario_bank": "development",
+    "scenario_ids_half_open": [
+      910000000,
+      910000100
+    ],
+    "scope_v3_pitch": {
+      "dribble_deadline": 5.0,
+      "dribble_speed": [
+        3.0,
+        6.0
+      ],
+      "dt": 0.05,
+      "goal_half_width": 3.66,
+      "half_width": 12.0,
+      "horizon": 8.0,
+      "keeper_accel": 8.0,
+      "keeper_speed": 4.5,
+      "keeper_start": [
+        23.5,
+        0.0
+      ],
+      "keeper_x_bounds": [
+        13.0,
+        24.5
+      ],
+      "length": 25.0,
+      "reach": 0.7,
+      "release_distance": [
+        8.0,
+        12.0
+      ],
+      "shot_speed": [
+        15.0,
+        25.0
+      ],
+      "start_distance": [
+        14.0,
+        20.0
+      ],
+      "start_y_limit": 5.0,
+      "target_y_limit": 3.4
+    },
+    "sensitivity": [
+      {
+        "case": "recommended",
+        "conditional_save": 0.35,
+        "episodes": 100,
+        "goals": 65,
+        "interceptions": 0,
+        "keeper": "stationary",
+        "mean_resolved_return": -0.3,
+        "misses": 0,
+        "outcome_changes": 0,
+        "prevention": 0.35,
+        "saves": 35,
+        "steps": 4324,
+        "truncations": 0
+      },
+      {
+        "case": "recommended",
+        "conditional_save": 0.7397260273972602,
+        "episodes": 100,
+        "goals": 19,
+        "interceptions": 27,
+        "keeper": "greedy",
+        "mean_resolved_return": 0.62,
+        "misses": 0,
+        "outcome_changes": 0,
+        "prevention": 0.81,
+        "saves": 54,
+        "steps": 3551,
+        "truncations": 0
+      },
+      {
+        "case": "recommended",
+        "conditional_save": 0.6527777777777778,
+        "episodes": 100,
+        "goals": 25,
+        "interceptions": 28,
+        "keeper": "rush",
+        "mean_resolved_return": 0.5,
+        "misses": 0,
+        "outcome_changes": 0,
+        "prevention": 0.75,
+        "saves": 47,
+        "steps": 3607,
+        "truncations": 0
+      },
+      {
+        "case": "recommended",
+        "conditional_save": 0.56,
+        "episodes": 100,
+        "goals": 44,
+        "interceptions": 0,
+        "keeper": "angle",
+        "mean_resolved_return": 0.12,
+        "misses": 0,
+        "outcome_changes": 0,
+        "prevention": 0.56,
+        "saves": 56,
+        "steps": 4129,
+        "truncations": 0
+      },
+      {
+        "case": "recommended",
+        "conditional_save": 0.0,
+        "episodes": 100,
+        "goals": 100,
+        "interceptions": 0,
+        "keeper": "empty goal",
+        "mean_resolved_return": -1.0,
+        "misses": 0,
+        "outcome_changes": 0,
+        "prevention": 0.0,
+        "saves": 0,
+        "steps": 4401,
+        "truncations": 0
+      },
+      {
+        "case": "recommended",
+        "conditional_save": 0.29,
+        "episodes": 100,
+        "goals": 71,
+        "interceptions": 0,
+        "keeper": "random",
+        "mean_resolved_return": -0.42,
+        "misses": 0,
+        "outcome_changes": 0,
+        "prevention": 0.29,
+        "saves": 29,
+        "steps": 4332,
+        "truncations": 0
+      },
+      {
+        "case": "finer_dt",
+        "conditional_save": 0.36,
+        "episodes": 100,
+        "goals": 64,
+        "interceptions": 0,
+        "keeper": "stationary",
+        "mean_resolved_return": -0.28,
+        "misses": 0,
+        "outcome_changes": 1,
+        "prevention": 0.36,
+        "saves": 36,
+        "steps": 8557,
+        "truncations": 0
+      },
+      {
+        "case": "finer_dt",
+        "conditional_save": 0.7702702702702703,
+        "episodes": 100,
+        "goals": 17,
+        "interceptions": 26,
+        "keeper": "greedy",
+        "mean_resolved_return": 0.66,
+        "misses": 0,
+        "outcome_changes": 4,
+        "prevention": 0.83,
+        "saves": 57,
+        "steps": 6990,
+        "truncations": 0
+      },
+      {
+        "case": "finer_dt",
+        "conditional_save": 0.6891891891891891,
+        "episodes": 100,
+        "goals": 23,
+        "interceptions": 26,
+        "keeper": "rush",
+        "mean_resolved_return": 0.54,
+        "misses": 0,
+        "outcome_changes": 4,
+        "prevention": 0.77,
+        "saves": 51,
+        "steps": 7123,
+        "truncations": 0
+      },
+      {
+        "case": "finer_dt",
+        "conditional_save": 0.58,
+        "episodes": 100,
+        "goals": 42,
+        "interceptions": 0,
+        "keeper": "angle",
+        "mean_resolved_return": 0.16,
+        "misses": 0,
+        "outcome_changes": 4,
+        "prevention": 0.58,
+        "saves": 58,
+        "steps": 8141,
+        "truncations": 0
+      },
+      {
+        "case": "finer_dt",
+        "conditional_save": 0.0,
+        "episodes": 100,
+        "goals": 100,
+        "interceptions": 0,
+        "keeper": "empty goal",
+        "mean_resolved_return": -1.0,
+        "misses": 0,
+        "outcome_changes": 0,
+        "prevention": 0.0,
+        "saves": 0,
+        "steps": 8714,
+        "truncations": 0
+      },
+      {
+        "case": "coarser_dt",
+        "conditional_save": 0.35,
+        "episodes": 100,
+        "goals": 65,
+        "interceptions": 0,
+        "keeper": "stationary",
+        "mean_resolved_return": -0.3,
+        "misses": 0,
+        "outcome_changes": 0,
+        "prevention": 0.35,
+        "saves": 35,
+        "steps": 2210,
+        "truncations": 0
+      },
+      {
+        "case": "coarser_dt",
+        "conditional_save": 0.7123287671232876,
+        "episodes": 100,
+        "goals": 21,
+        "interceptions": 27,
+        "keeper": "greedy",
+        "mean_resolved_return": 0.58,
+        "misses": 0,
+        "outcome_changes": 5,
+        "prevention": 0.79,
+        "saves": 52,
+        "steps": 1814,
+        "truncations": 0
+      },
+      {
+        "case": "coarser_dt",
+        "conditional_save": 0.6857142857142857,
+        "episodes": 100,
+        "goals": 22,
+        "interceptions": 30,
+        "keeper": "rush",
+        "mean_resolved_return": 0.56,
+        "misses": 0,
+        "outcome_changes": 5,
+        "prevention": 0.78,
+        "saves": 48,
+        "steps": 1821,
+        "truncations": 0
+      },
+      {
+        "case": "coarser_dt",
+        "conditional_save": 0.54,
+        "episodes": 100,
+        "goals": 46,
+        "interceptions": 0,
+        "keeper": "angle",
+        "mean_resolved_return": 0.08,
+        "misses": 0,
+        "outcome_changes": 2,
+        "prevention": 0.54,
+        "saves": 54,
+        "steps": 2122,
+        "truncations": 0
+      },
+      {
+        "case": "coarser_dt",
+        "conditional_save": 0.0,
+        "episodes": 100,
+        "goals": 100,
+        "interceptions": 0,
+        "keeper": "empty goal",
+        "mean_resolved_return": -1.0,
+        "misses": 0,
+        "outcome_changes": 0,
+        "prevention": 0.0,
+        "saves": 0,
+        "steps": 2251,
+        "truncations": 0
+      },
+      {
+        "case": "smaller_reach",
+        "conditional_save": 0.3,
+        "episodes": 100,
+        "goals": 70,
+        "interceptions": 0,
+        "keeper": "stationary",
+        "mean_resolved_return": -0.4,
+        "misses": 0,
+        "outcome_changes": 5,
+        "prevention": 0.3,
+        "saves": 30,
+        "steps": 4345,
+        "truncations": 0
+      },
+      {
+        "case": "smaller_reach",
+        "conditional_save": 0.5769230769230769,
+        "episodes": 100,
+        "goals": 33,
+        "interceptions": 22,
+        "keeper": "greedy",
+        "mean_resolved_return": 0.34,
+        "misses": 0,
+        "outcome_changes": 15,
+        "prevention": 0.67,
+        "saves": 45,
+        "steps": 3703,
+        "truncations": 0
+      },
+      {
+        "case": "smaller_reach",
+        "conditional_save": 0.5866666666666667,
+        "episodes": 100,
+        "goals": 31,
+        "interceptions": 25,
+        "keeper": "rush",
+        "mean_resolved_return": 0.38,
+        "misses": 0,
+        "outcome_changes": 9,
+        "prevention": 0.69,
+        "saves": 44,
+        "steps": 3685,
+        "truncations": 0
+      },
+      {
+        "case": "smaller_reach",
+        "conditional_save": 0.43,
+        "episodes": 100,
+        "goals": 57,
+        "interceptions": 0,
+        "keeper": "angle",
+        "mean_resolved_return": -0.14,
+        "misses": 0,
+        "outcome_changes": 13,
+        "prevention": 0.43,
+        "saves": 43,
+        "steps": 4200,
+        "truncations": 0
+      },
+      {
+        "case": "smaller_reach",
+        "conditional_save": 0.0,
+        "episodes": 100,
+        "goals": 100,
+        "interceptions": 0,
+        "keeper": "empty goal",
+        "mean_resolved_return": -1.0,
+        "misses": 0,
+        "outcome_changes": 0,
+        "prevention": 0.0,
+        "saves": 0,
+        "steps": 4401,
+        "truncations": 0
+      },
+      {
+        "case": "larger_reach",
+        "conditional_save": 0.41,
+        "episodes": 100,
+        "goals": 59,
+        "interceptions": 0,
+        "keeper": "stationary",
+        "mean_resolved_return": -0.18,
+        "misses": 0,
+        "outcome_changes": 6,
+        "prevention": 0.41,
+        "saves": 41,
+        "steps": 4304,
+        "truncations": 0
+      },
+      {
+        "case": "larger_reach",
+        "conditional_save": 0.8309859154929577,
+        "episodes": 100,
+        "goals": 12,
+        "interceptions": 29,
+        "keeper": "greedy",
+        "mean_resolved_return": 0.76,
+        "misses": 0,
+        "outcome_changes": 7,
+        "prevention": 0.88,
+        "saves": 59,
+        "steps": 3460,
+        "truncations": 0
+      },
+      {
+        "case": "larger_reach",
+        "conditional_save": 0.7887323943661971,
+        "episodes": 100,
+        "goals": 15,
+        "interceptions": 29,
+        "keeper": "rush",
+        "mean_resolved_return": 0.7,
+        "misses": 0,
+        "outcome_changes": 11,
+        "prevention": 0.85,
+        "saves": 56,
+        "steps": 3512,
+        "truncations": 0
+      },
+      {
+        "case": "larger_reach",
+        "conditional_save": 0.67,
+        "episodes": 100,
+        "goals": 33,
+        "interceptions": 0,
+        "keeper": "angle",
+        "mean_resolved_return": 0.34,
+        "misses": 0,
+        "outcome_changes": 11,
+        "prevention": 0.67,
+        "saves": 67,
+        "steps": 4067,
+        "truncations": 0
+      },
+      {
+        "case": "larger_reach",
+        "conditional_save": 0.0,
+        "episodes": 100,
+        "goals": 100,
+        "interceptions": 0,
+        "keeper": "empty goal",
+        "mean_resolved_return": -1.0,
+        "misses": 0,
+        "outcome_changes": 0,
+        "prevention": 0.0,
+        "saves": 0,
+        "steps": 4401,
+        "truncations": 0
+      }
+    ],
+    "total_episodes": 2600,
+    "total_steps": 114165
+  },
+  "environment": {
+    "architecture": "arm64",
+    "packages": {
+      "gymnasium": "1.2.2",
+      "ipykernel": "7.1.0",
+      "matplotlib": "3.10.7",
+      "nbconvert": "7.16.6",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "pillow": "12.0.0",
+      "pytest": "8.4.2",
+      "stable-baselines3": "2.7.1",
+      "torch": "2.9.1"
+    },
+    "platform": "Darwin",
+    "python": "3.11.14"
+  },
+  "metrica": {
+    "acceleration_cap_estimated": false,
+    "ball_flight_planar_proxy": {
+      "clips": 14,
+      "median_m_s": 20.481682097229513,
+      "p10_m_s": 5.984801978362615,
+      "p90_m_s": 23.06155801838177
+    },
+    "file_sha256": {
+      "Sample_Game_1_RawEventsData.csv": "097dda6345e17390dca095331458fd00e47960c480c76f4356fd4edf2575ef05",
+      "Sample_Game_1_RawTrackingData_Away_Team.csv": "0a3df68a92af0290ede472e62de3b6489ddee29223da09bdf0cf76c8e0ab0618",
+      "Sample_Game_1_RawTrackingData_Home_Team.csv": "0a3d0eff7785950379c587d3597b86a2d91c2492281b4652e1abb97c99b6b364",
+      "Sample_Game_2_RawEventsData.csv": "edf31a18599265b77a8baf150f2ce6d89456fb0324b62ea7a391229657a619ba",
+      "Sample_Game_2_RawTrackingData_Away_Team.csv": "aa639f40762eade46c389020fe4458266b5ba14027b1e96e22e75db62803718b",
+      "Sample_Game_2_RawTrackingData_Home_Team.csv": "3f9990ac204b07133e4202441d6fcbb386897c7c7f81e1bc3ce4d35bc8644694"
+    },
+    "flow": {
+      "1": {
+        "eligible_movement": 6,
+        "flight_screen_short_or_blocked": 1,
+        "segment_nonhead": 6,
+        "shots": 24
+      },
+      "2": {
+        "eligible_movement": 11,
+        "flight_screen_short_or_blocked": 2,
+        "recent_restart": 2,
+        "segment_nonhead": 13,
+        "shooter_raw_jump": 1,
+        "shots": 24
+      }
+    },
+    "frame_hz": 25,
+    "keeper_at_minus_1_08_s": {
+      "clips": 17,
+      "median_abs_lateral_m": 1.3695200000000014,
+      "median_depth_m": 1.782899999999998
+    },
+    "matches": [
+      1,
+      2
+    ],
+    "movement": [
+      {
+        "clips": 17,
+        "max_smoothed_m_s": 4.403635067759288,
+        "median_clip_median_m_s": 1.019715532500849,
+        "median_clip_p90_accel_m_s2": 2.754124864805462,
+        "median_clip_peak_m_s": 1.4796349963758115,
+        "p10_clip_median_m_s": 0.3001660665238011,
+        "p90_clip_median_m_s": 2.5368279997699736,
+        "role": "keeper",
+        "smoother_frames": 5,
+        "subset": "all eligible"
+      },
+      {
+        "clips": 17,
+        "max_smoothed_m_s": 4.168889821896045,
+        "median_clip_median_m_s": 1.00427421863341,
+        "median_clip_p90_accel_m_s2": 1.8164948600610002,
+        "median_clip_peak_m_s": 1.2775945132104791,
+        "p10_clip_median_m_s": 0.2955017981830533,
+        "p90_clip_median_m_s": 2.335720721083887,
+        "role": "keeper",
+        "smoother_frames": 11,
+        "subset": "all eligible"
+      },
+      {
+        "clips": 16,
+        "max_smoothed_m_s": 8.323734559829635,
+        "median_clip_median_m_s": 2.97474554614175,
+        "median_clip_p90_accel_m_s2": 2.752741699944655,
+        "median_clip_peak_m_s": 3.829278101811513,
+        "p10_clip_median_m_s": 1.441453216667878,
+        "p90_clip_median_m_s": 7.090881816736986,
+        "role": "shooter",
+        "smoother_frames": 5,
+        "subset": "all eligible"
+      },
+      {
+        "clips": 6,
+        "max_smoothed_m_s": 8.090065958321961,
+        "median_clip_median_m_s": 3.4095782821619354,
+        "median_clip_p90_accel_m_s2": 2.752741699944655,
+        "median_clip_peak_m_s": 3.9195617632844897,
+        "p10_clip_median_m_s": 2.2059381734786485,
+        "p90_clip_median_m_s": 7.001086429751792,
+        "role": "shooter",
+        "smoother_frames": 5,
+        "subset": "near-ball proxy"
+      },
+      {
+        "clips": 16,
+        "max_smoothed_m_s": 8.296024245568143,
+        "median_clip_median_m_s": 2.9802287018688025,
+        "median_clip_p90_accel_m_s2": 2.2723635155203503,
+        "median_clip_peak_m_s": 3.519985394649236,
+        "p10_clip_median_m_s": 1.4500638631024874,
+        "p90_clip_median_m_s": 7.086913646680331,
+        "role": "shooter",
+        "smoother_frames": 11,
+        "subset": "all eligible"
+      },
+      {
+        "clips": 6,
+        "max_smoothed_m_s": 8.036369448784452,
+        "median_clip_median_m_s": 3.3863374872359495,
+        "median_clip_p90_accel_m_s2": 2.3966280710168792,
+        "median_clip_peak_m_s": 3.6997856219469685,
+        "p10_clip_median_m_s": 2.1979229642668745,
+        "p90_clip_median_m_s": 6.993418317576901,
+        "role": "shooter",
+        "smoother_frames": 11,
+        "subset": "near-ball proxy"
+      }
+    ],
+    "pitch_m": [
+      105,
+      68
+    ],
+    "repository": "https://github.com/metrica-sports/sample-data",
+    "revision": "e706dd506b360d69d9d123d5b8026e7294b13996",
+    "verified_ground_flight_clips": 0
+  },
+  "recommendation": {
+    "decision": "Retain scope v3.1 physical parameters for matched training, pending owner approval",
+    "parameter_evidence": [
+      {
+        "evidence_strength": "High \u00b7 official dimension",
+        "n_or_coverage": "1 rule, 6 fixtures",
+        "parameter": "Goal width",
+        "rationale": "Use the prescribed 7.32 m opening (half-width 3.66 m).",
+        "recommended": {
+          "goal_half_width": 3.66
+        },
+        "scope_v3_1": {
+          "goal_half_width": 3.66
+        },
+        "source_and_method": "IFAB Law 1.10 and strict post fixtures"
+      },
+      {
+        "evidence_strength": "Engineering choice",
+        "n_or_coverage": "100 paired IDs",
+        "parameter": "Modeled pitch",
+        "rationale": "Use a 25 \u00d7 24 m encounter segment. Its edges are the simulation boundary.",
+        "recommended": {
+          "half_width": 12.0,
+          "length": 25.0
+        },
+        "scope_v3_1": {
+          "half_width": 12.0,
+          "length": 25.0
+        },
+        "source_and_method": "Scope v3.1 and development geometry checks"
+      },
+      {
+        "evidence_strength": "Insufficient reset evidence",
+        "n_or_coverage": "0 aligned encounter starts",
+        "parameter": "Attacker start",
+        "rationale": "Retain the initial depth and lateral spread. Shot-time locations describe release.",
+        "recommended": {
+          "start_distance": [
+            14.0,
+            20.0
+          ],
+          "start_y_limit": 5.0
+        },
+        "scope_v3_1": {
+          "start_distance": [
+            14.0,
+            20.0
+          ],
+          "start_y_limit": 5.0
+        },
+        "source_and_method": "Scope v3.1 and StatsBomb shot sample"
+      },
+      {
+        "evidence_strength": "Insufficient reset evidence",
+        "n_or_coverage": "0 aligned encounter starts",
+        "parameter": "Keeper start",
+        "rationale": "Keep a centered, stationary reset at 1.5 m depth. Pre-shot clips use a shot-relative clock without a standardized encounter onset.",
+        "recommended": {
+          "keeper_start": [
+            23.5,
+            0.0
+          ]
+        },
+        "scope_v3_1": {
+          "keeper_start": [
+            23.5,
+            0.0
+          ]
+        },
+        "source_and_method": "Scope v3.1 and tracking movement check"
+      },
+      {
+        "evidence_strength": "Observed geometry, engineering bounds",
+        "n_or_coverage": "100 paired IDs",
+        "parameter": "Keeper bounds",
+        "rationale": "Use x \u2208 [13, 24.5] m and y \u2208 [\u221212, 12] m. Shot-time positions can check coverage of real geometry without defining physical movement limits.",
+        "recommended": {
+          "half_width": 12.0,
+          "keeper_x_bounds": [
+            13.0,
+            24.5
+          ]
+        },
+        "scope_v3_1": {
+          "half_width": 12.0,
+          "keeper_x_bounds": [
+            13.0,
+            24.5
+          ]
+        },
+        "source_and_method": "StatsBomb shot-time locations and feasible development trajectories"
+      },
+      {
+        "evidence_strength": "Limited tracking support",
+        "n_or_coverage": 6,
+        "parameter": "Dribble speed",
+        "rationale": "Keep the controlled approach speed range. The observed window includes approach, first touch and deceleration around release.",
+        "recommended": {
+          "dribble_speed": [
+            3.0,
+            6.0
+          ]
+        },
+        "scope_v3_1": {
+          "dribble_speed": [
+            3.0,
+            6.0
+          ]
+        },
+        "source_and_method": "Metrica pre-shot near-ball horizontal speed proxy"
+      },
+      {
+        "evidence_strength": "Limited tracking support",
+        "n_or_coverage": 17,
+        "parameter": "Keeper speed cap",
+        "rationale": "Retain the 4.5 m/s cap for the movement model. Short observed movement windows do not estimate peak capability.",
+        "recommended": {
+          "keeper_speed": 4.5
+        },
+        "scope_v3_1": {
+          "keeper_speed": 4.5
+        },
+        "source_and_method": "Metrica pre-shot horizontal speeds"
+      },
+      {
+        "evidence_strength": "Insufficient cap evidence",
+        "n_or_coverage": 17,
+        "parameter": "Keeper acceleration cap",
+        "rationale": "Use the bounded actuator at 8 m/s\u00b2. A second derivative in noisy position data is sensitive to filtering and does not measure a control limit.",
+        "recommended": {
+          "keeper_accel": 8.0
+        },
+        "scope_v3_1": {
+          "keeper_accel": 8.0
+        },
+        "source_and_method": "Scope v3.1 and Metrica derivative sensitivity"
+      },
+      {
+        "evidence_strength": "Engineering choice with outcome sensitivity",
+        "n_or_coverage": "100 paired IDs",
+        "parameter": "Effective contact reach",
+        "rationale": "Use 0.7 m for combined planar interception reach. Shot geometry and center tracks do not resolve body, hand, or contact geometry.",
+        "recommended": {
+          "reach": 0.7
+        },
+        "scope_v3_1": {
+          "reach": 0.7
+        },
+        "source_and_method": "Swept-contact fixture and paired \u00b10.2 m reach perturbations"
+      },
+      {
+        "evidence_strength": "Insufficient ground-only speed evidence",
+        "n_or_coverage": "14 planar, 0 verified ground",
+        "parameter": "Shot speed",
+        "rationale": "Use the provisional 15\u201325 m/s interval. The horizontal trace alone cannot certify a ground trajectory.",
+        "recommended": {
+          "shot_speed": [
+            15.0,
+            25.0
+          ]
+        },
+        "scope_v3_1": {
+          "shot_speed": [
+            15.0,
+            25.0
+          ]
+        },
+        "source_and_method": "Metrica synchronized shot/ball window screen"
+      },
+      {
+        "evidence_strength": "Observed release geometry, model threshold",
+        "n_or_coverage": 90,
+        "parameter": "Longitudinal release threshold",
+        "rationale": "Retain 8\u201312 m for controlled central attacks. The broader flagged population includes many wider and later shots. Shot-only data cannot identify a threshold policy before interception.",
+        "recommended": {
+          "release_distance": [
+            8.0,
+            12.0
+          ]
+        },
+        "scope_v3_1": {
+          "release_distance": [
+            8.0,
+            12.0
+          ]
+        },
+        "source_and_method": "StatsBomb flag + filter, measured from goal plane"
+      },
+      {
+        "evidence_strength": "Observed endpoints, engineering aim law",
+        "n_or_coverage": 90,
+        "parameter": "Aim interval and misses",
+        "rationale": "Use uniform y within \u00b13.4 m for the direct family and preserve bounded in-goal aim for the dribbler. Empirical endpoints include deflections and keeper contact. Zero routine misses follow from the aim rule.",
+        "recommended": {
+          "target_y_limit": 3.4
+        },
+        "scope_v3_1": {
+          "target_y_limit": 3.4
+        },
+        "source_and_method": "StatsBomb outcome-stratified endpoints and simulator post checks"
+      },
+      {
+        "evidence_strength": "Numerical check",
+        "n_or_coverage": "100 paired IDs",
+        "parameter": "Time step",
+        "rationale": "Use 0.05 s. The step allows a ball to traverse the contact disk between endpoints, which the swept solver checks.",
+        "recommended": {
+          "dt": 0.05
+        },
+        "scope_v3_1": {
+          "dt": 0.05
+        },
+        "source_and_method": "Paired 0.025/0.05/0.10 s sensitivity and a swept-contact fixture"
+      },
+      {
+        "evidence_strength": "Numerical check",
+        "n_or_coverage": "100 base empty-goal IDs",
+        "parameter": "Dribble deadline and horizon",
+        "rationale": "Retain 5 s to force release and 8 s to truncate unresolved encounters. These are timing rules for this task.",
+        "recommended": {
+          "dribble_deadline": 5.0,
+          "horizon": 8.0
+        },
+        "scope_v3_1": {
+          "dribble_deadline": 5.0,
+          "horizon": 8.0
+        },
+        "source_and_method": "Flight bounds, empty-goal outcomes and forced horizon fixture"
+      }
+    ],
+    "pitch": {
+      "dribble_deadline": 5.0,
+      "dribble_speed": [
+        3.0,
+        6.0
+      ],
+      "dt": 0.05,
+      "goal_half_width": 3.66,
+      "half_width": 12.0,
+      "horizon": 8.0,
+      "keeper_accel": 8.0,
+      "keeper_speed": 4.5,
+      "keeper_start": [
+        23.5,
+        0.0
+      ],
+      "keeper_x_bounds": [
+        13.0,
+        24.5
+      ],
+      "length": 25.0,
+      "reach": 0.7,
+      "release_distance": [
+        8.0,
+        12.0
+      ],
+      "shot_speed": [
+        15.0,
+        25.0
+      ],
+      "start_distance": [
+        14.0,
+        20.0
+      ],
+      "start_y_limit": 5.0,
+      "target_y_limit": 3.4
+    }
+  },
+  "scope_source_git_sha": "27423f2a1ad84c9ef2e278ddcb5aefaa8c146adb",
+  "simulator_source_git_sha": "18b870855580e843baacbf3b0bcae3225a37ed9e",
+  "statsbomb": {
+    "depth_range_coverage": {
+      "Men's World Cup 2022": {
+        "inside_8_to_12_m": 21,
+        "n": 50,
+        "over_12_m": 4,
+        "under_8_m": 25
+      },
+      "Women's World Cup 2023": {
+        "inside_8_to_12_m": 16,
+        "n": 40,
+        "over_12_m": 5,
+        "under_8_m": 19
+      },
+      "central lane |y| <= 5 m": {
+        "inside_8_to_12_m": 6,
+        "n": 13,
+        "over_12_m": 4,
+        "under_8_m": 3
+      },
+      "normal technique and end height <= 0.30 m": {
+        "inside_8_to_12_m": 13,
+        "n": 24,
+        "over_12_m": 4,
+        "under_8_m": 7
+      },
+      "open-play footed": {
+        "inside_8_to_12_m": 37,
+        "n": 90,
+        "over_12_m": 9,
+        "under_8_m": 44
+      },
+      "recorded end height <= 0.30 m": {
+        "inside_8_to_12_m": 15,
+        "n": 26,
+        "over_12_m": 4,
+        "under_8_m": 7
+      },
+      "within simulated segment": {
+        "inside_8_to_12_m": 30,
+        "n": 62,
+        "over_12_m": 9,
+        "under_8_m": 23
+      }
+    },
+    "endpoints_by_outcome": {
+      "Blocked": {
+        "end_depth_m": {
+          "median": 3.7490399999999946,
+          "n": 1,
+          "p10": 3.7490399999999946,
+          "p90": 3.7490399999999946,
+          "q25": 3.7490399999999946,
+          "q75": 3.7490399999999946
+        },
+        "end_height_m": {
+          "n": 0
+        },
+        "end_lateral_m": {
+          "median": 9.6012,
+          "n": 1,
+          "p10": 9.6012,
+          "p90": 9.6012,
+          "q25": 9.6012,
+          "q75": 9.6012
+        },
+        "goal_plane_inside_aim_interval": 0,
+        "goal_plane_inside_mouth": 0,
+        "goal_plane_lateral_m": {
+          "n": 0
+        },
+        "shots": 1
+      },
+      "Goal": {
+        "end_depth_m": {
+          "median": 0.0,
+          "n": 19,
+          "p10": 0.0,
+          "p90": 0.0,
+          "q25": 0.0,
+          "q75": 0.0
+        },
+        "end_height_m": {
+          "median": 0.36576000000000003,
+          "n": 19,
+          "p10": 0.18288000000000001,
+          "p90": 1.3715999999999993,
+          "q25": 0.18288000000000001,
+          "q75": 0.86868
+        },
+        "end_lateral_m": {
+          "median": -1.6459199999999974,
+          "n": 19,
+          "p10": -2.980944000000002,
+          "p90": 2.4323040000000007,
+          "q25": -2.7432,
+          "q75": 1.2801600000000022
+        },
+        "goal_plane_inside_aim_interval": 19,
+        "goal_plane_inside_mouth": 19,
+        "goal_plane_lateral_m": {
+          "median": -1.6459199999999974,
+          "n": 19,
+          "p10": -2.980944000000002,
+          "p90": 2.4323040000000007,
+          "q25": -2.7432,
+          "q75": 1.2801600000000022
+        },
+        "shots": 19
+      },
+      "Off T": {
+        "end_depth_m": {
+          "median": 0.0,
+          "n": 24,
+          "p10": 0.0,
+          "p90": 0.0,
+          "q25": 0.0,
+          "q75": 0.0
+        },
+        "end_height_m": {
+          "median": 1.9202400000000002,
+          "n": 24,
+          "p10": 0.18288000000000001,
+          "p90": 4.544568,
+          "q25": 0.48006000000000004,
+          "q75": 3.95478
+        },
+        "end_lateral_m": {
+          "median": 2.148840000000001,
+          "n": 24,
+          "p10": -5.788152000000002,
+          "p90": 5.367527999999998,
+          "q25": -4.320540000000001,
+          "q75": 5.212080000000003
+        },
+        "goal_plane_inside_aim_interval": 5,
+        "goal_plane_inside_mouth": 5,
+        "goal_plane_lateral_m": {
+          "median": 2.148840000000001,
+          "n": 24,
+          "p10": -5.788152000000002,
+          "p90": 5.367527999999998,
+          "q25": -4.320540000000001,
+          "q75": 5.212080000000003
+        },
+        "shots": 24
+      },
+      "Post": {
+        "end_depth_m": {
+          "median": 0.0914399999999948,
+          "n": 1,
+          "p10": 0.0914399999999948,
+          "p90": 0.0914399999999948,
+          "q25": 0.0914399999999948,
+          "q75": 0.0914399999999948
+        },
+        "end_height_m": {
+          "median": 1.28016,
+          "n": 1,
+          "p10": 1.28016,
+          "p90": 1.28016,
+          "q25": 1.28016,
+          "q75": 1.28016
+        },
+        "end_lateral_m": {
+          "median": 3.7490400000000013,
+          "n": 1,
+          "p10": 3.7490400000000013,
+          "p90": 3.7490400000000013,
+          "q25": 3.7490400000000013,
+          "q75": 3.7490400000000013
+        },
+        "goal_plane_inside_aim_interval": 0,
+        "goal_plane_inside_mouth": 0,
+        "goal_plane_lateral_m": {
+          "n": 0
+        },
+        "shots": 1
+      },
+      "Saved": {
+        "end_depth_m": {
+          "median": 2.0574000000000003,
+          "n": 38,
+          "p10": 0.5486399999999948,
+          "p90": 6.858000000000007,
+          "q25": 1.0972800000000027,
+          "q75": 4.754880000000003
+        },
+        "end_height_m": {
+          "median": 0.77724,
+          "n": 38,
+          "p10": 0.18288000000000001,
+          "p90": 1.6733520000000004,
+          "q25": 0.20574,
+          "q75": 1.143
+        },
+        "end_lateral_m": {
+          "median": -1.3258800000000028,
+          "n": 38,
+          "p10": -4.919472000000001,
+          "p90": 4.937759999999999,
+          "q25": -3.8404800000000026,
+          "q75": 3.8861999999999983
+        },
+        "goal_plane_inside_aim_interval": 0,
+        "goal_plane_inside_mouth": 0,
+        "goal_plane_lateral_m": {
+          "n": 0
+        },
+        "shots": 38
+      },
+      "Saved Off Target": {
+        "end_depth_m": {
+          "median": 0.6400800000000026,
+          "n": 1,
+          "p10": 0.6400800000000026,
+          "p90": 0.6400800000000026,
+          "q25": 0.6400800000000026,
+          "q75": 0.6400800000000026
+        },
+        "end_height_m": {
+          "median": 0.82296,
+          "n": 1,
+          "p10": 0.82296,
+          "p90": 0.82296,
+          "q25": 0.82296,
+          "q75": 0.82296
+        },
+        "end_lateral_m": {
+          "median": 5.212080000000003,
+          "n": 1,
+          "p10": 5.212080000000003,
+          "p90": 5.212080000000003,
+          "q25": 5.212080000000003,
+          "q75": 5.212080000000003
+        },
+        "goal_plane_inside_aim_interval": 0,
+        "goal_plane_inside_mouth": 0,
+        "goal_plane_lateral_m": {
+          "n": 0
+        },
+        "shots": 1
+      },
+      "Saved to Post": {
+        "end_depth_m": {
+          "median": 2.834640000000001,
+          "n": 2,
+          "p10": 1.5910560000000045,
+          "p90": 4.078223999999999,
+          "q25": 2.0574000000000034,
+          "q75": 3.6118799999999993
+        },
+        "end_height_m": {
+          "median": 1.69164,
+          "n": 2,
+          "p10": 1.50876,
+          "p90": 1.8745200000000002,
+          "q25": 1.5773400000000002,
+          "q75": 1.80594
+        },
+        "end_lateral_m": {
+          "median": -0.5486400000000011,
+          "n": 2,
+          "p10": -3.8404800000000012,
+          "p90": 2.743199999999999,
+          "q25": -2.6060400000000015,
+          "q75": 1.5087599999999988
+        },
+        "goal_plane_inside_aim_interval": 0,
+        "goal_plane_inside_mouth": 0,
+        "goal_plane_lateral_m": {
+          "n": 0
+        },
+        "shots": 2
+      },
+      "Wayward": {
+        "end_depth_m": {
+          "median": 1.9202400000000013,
+          "n": 4,
+          "p10": 0.38404800000000167,
+          "p90": 4.224528000000003,
+          "q25": 0.960120000000004,
+          "q75": 3.154679999999999
+        },
+        "end_height_m": {
+          "n": 0
+        },
+        "end_lateral_m": {
+          "median": -16.55064,
+          "n": 4,
+          "p10": -35.66159999999999,
+          "p90": 25.795224000000008,
+          "q25": -34.42716,
+          "q75": 9.624060000000002
+        },
+        "goal_plane_inside_aim_interval": 0,
+        "goal_plane_inside_mouth": 0,
+        "goal_plane_lateral_m": {
+          "median": -33.74136,
+          "n": 1,
+          "p10": -33.74136,
+          "p90": -33.74136,
+          "q25": -33.74136,
+          "q75": -33.74136
+        },
+        "shots": 4
+      }
+    },
+    "file_sha256": {
+      "data/events/3857254.json": "05b8584eea49fb178102bc067ccb5dad82c1c1988ec971a875a9229e27badb5a",
+      "data/events/3857255.json": "dec08979312350b0c3910b5ed15c7e4f7c10f438b733be0231d47a487b74e7a0",
+      "data/events/3857256.json": "e1c5c6d486cac99e336669951946b5d31983b28285089470943f42d16ced7337",
+      "data/events/3857257.json": "a9cc7eef2a5f15d49f2fe5bc2b0040732862c500b1363b3c0f6694cf41498cbf",
+      "data/events/3857258.json": "0b47aafb78f7a131cf536753291ec3be96a54509407ec7e400c143730ae4db74",
+      "data/events/3857259.json": "54006e5292f8a12a121d39c68a796d8fbe94c0f93304558a40bb80d81972f264",
+      "data/events/3857260.json": "7d619884b464cb63bb5ae13085cc3e6f2390cb2c6ef42107e2f85abb751579e7",
+      "data/events/3857261.json": "ec4f9d3ebb2fe5dd32664a60fec79c4e5b4536748315f35fca050fd7f8bb23c2",
+      "data/events/3857262.json": "f67026e3be8362a24da7df778ca96cdfc631bef071b07b4edb6cef1cb1eafacf",
+      "data/events/3857263.json": "16617ba95154db870ba833156348acfafa037730391ec0f8fe3f2635eba135ad",
+      "data/events/3857264.json": "b5e2357a818badd8b294b854b2b327ea7a07cdf7a627973f20a81ebf98e494ce",
+      "data/events/3857265.json": "ed76f94790148cc865622a26fd3d29df3d5253bd04bf053c0207dc0d15e6c0a6",
+      "data/events/3857266.json": "f375137a64c13b2c22e456fae9394bc810ca2bb98a439d94da18fea1365a98a8",
+      "data/events/3857267.json": "7c05c6fa755649d4d882f98817944d6f90613ca424af061d0cfbc080585ac95d",
+      "data/events/3857268.json": "1e9c9f2cf8b229388e826a32bb04224ab9aadb91e5aa4614ecf66cc07c6caa48",
+      "data/events/3857269.json": "20c7d2dd0ca6ff6dbfb5ccebfd8dfb4483783de6afded86060aa0043943e258e",
+      "data/events/3857270.json": "29d7a2c5f589c6fe7ffbc97ca0738d0959e900d1f0f3f488d3ff7f91f94c30fb",
+      "data/events/3857271.json": "3195e45476b96c3257e15043ac4fe17bbb640c548a4edb74d2c3b3eb8b3519e3",
+      "data/events/3857272.json": "9d560f65771f71885fb97643240f0c858d7ddd66410d7fbc6e2783533eb6919b",
+      "data/events/3857273.json": "7bee8a23bbf5bf6db47d7668289e80cf8eb4f49cab46b449073f5839b15f450b",
+      "data/events/3857274.json": "40f8b9d5fe6e8e2cb9ea823a99485d142a67eba46b228d237774a687ab3a9d66",
+      "data/events/3857275.json": "8531cc2ce4bfab163e2660f8e5dea4f88d97794423ef3d894f789602b1fab610",
+      "data/events/3857276.json": "8320cf567b912bac1ff9f5a49deb1263ba5aa2610cf6f3dcf6db60f065bf1e99",
+      "data/events/3857277.json": "0bb3e4c8ad11587af05ca6734d50e6f7ea883db9ff73d79540c434bc50715a0f",
+      "data/events/3857278.json": "63962cc1cc2b6b0c7e9e12e3e9e9ee855ce7036b8f0aa123e3bdd297a99ec095",
+      "data/events/3857279.json": "6e35ec73c164565b99684ab534efed808f23f6cb2c75842c8f2b413501ec96fb",
+      "data/events/3857280.json": "78ea79b4145e6d694180fe8eef748531ea96b0d75d18c1f9ccebd0228c7bf017",
+      "data/events/3857281.json": "f99ed7e0cb4f7a9c28b05ecae768bd10812f52987060f0edb324fb77ac610375",
+      "data/events/3857282.json": "2a6d3d04b6257bfc35a2e0c5a35f05a8997a089191ce27d0c2a5f02108f3b9db",
+      "data/events/3857283.json": "9dd25252fdcfa200588ad3b8d66b618fa6a01633d34b0327776a006ffd6ba5a3",
+      "data/events/3857284.json": "669bc6550cbe4dfb70305b04b2b8eacb0de676e576c69e4be209826bb425f0c6",
+      "data/events/3857285.json": "b97e53a23b76d1fd7b4895cf68820539e24300e7e0032e4cfe429fca7a95b0fa",
+      "data/events/3857286.json": "27c12e2f24a7679d7bf60690c0832e61e04e56bdf1d62323c33b93829c673ea9",
+      "data/events/3857287.json": "5cf5213afda5d31a431fb1dc26d8f5403aea0d7f9dec82a04fe4787ef0152f2c",
+      "data/events/3857288.json": "850f40e36dfadd46ae4660e15558308b5855406821c32d477648272e3fd6be11",
+      "data/events/3857289.json": "8c0d993f9e80602812ec0e73959a4a88a617d14414a2decd3ecfbfebdfab2e08",
+      "data/events/3857290.json": "eb446ea4a6227a31b589a2c9e4b3c557a15a763723326611e1c03ec90640e97c",
+      "data/events/3857291.json": "85918fc69760bc1b208f5cfb49ef4f44337673558b5d1e00909844e91810a570",
+      "data/events/3857292.json": "1836a8dbdd33472eb3f1e57a898abfd9a944870e45dce8a83984445281ac2fb0",
+      "data/events/3857293.json": "a995a7ced8343eb536cbfd8cd16a42f8613312672b3485baed1d573fc2c341f7",
+      "data/events/3857294.json": "a5f13d9cb976c9e695ccd4ef449ff63ae1c5a1f7da2ecfb00603f23d6dc65a56",
+      "data/events/3857295.json": "a59119793b57b85db364f1c9148f2c8ba1243555c7a25972e947b4d0aa36bb37",
+      "data/events/3857296.json": "e86579ac60aa4fec884716d3cc438610cc1a61c8453cd339c9223098be665a7c",
+      "data/events/3857297.json": "ba51d6820d4b5e19e3dc858d4e111b9214696c5d5ccd78eae6eb97306d26a49d",
+      "data/events/3857298.json": "1d83208ea85fbadbacf2a8886a62a14bb5202bd57b494606b0ccdbe10709ab51",
+      "data/events/3857299.json": "b5e3534f6838cba64bcc46dfbef5bc14b768f35ad5aea2038e2990fe19c989c0",
+      "data/events/3857300.json": "76fa92d3cc2d235a47eed0a7a722332a7c3ec5d3386a8785102eeec69db80ee8",
+      "data/events/3857301.json": "6a211a48871d386e146b6cd416d47d1e94244c5798feedce121e6d169286f0a3",
+      "data/events/3869117.json": "1b0e02160e25013b840c716b304ba1bc7b9254cb044e2ca216d582f0ede3eaf0",
+      "data/events/3869118.json": "b9a98ce90b475f5308bca34d6dde87f332091e61fe78d45badbf3fed53dffc9f",
+      "data/events/3869151.json": "0157c399b6ff7ec46b265024b5a98ee878d73a8a1a0d5966de3a3d1cfb56a414",
+      "data/events/3869152.json": "750ec4a0672adb8c85e89c7bc9e150b911d21a4d2172652273094c8aa7d4c095",
+      "data/events/3869219.json": "717f0a1e9923bc43528546c29267c5195e071fdc3f6d63563c0d58e58fb3ec40",
+      "data/events/3869220.json": "ca1d27f3a1b2454bf9d0b0b5e44aedecf01f39dde8ee1f3b6198acad3f24f966",
+      "data/events/3869253.json": "c6081e65da563f21c7f902bcf2f70d4fe26f4ac7d34a867388c1d5e6f21091d5",
+      "data/events/3869254.json": "8317fefc7c2c0e4e072064b844077849856860ef81ef29c97916fd1c19ba7d44",
+      "data/events/3869321.json": "dd0472e758207eea4dc1726c778f506e91c1f630b3020b101cf111267c2621ed",
+      "data/events/3869354.json": "50c32503dc49d25430e9cbf254160bce7e1c7ee0975be826dbf4da413f4c280e",
+      "data/events/3869420.json": "0936838f0a1a27df11352a4b96c6265b3ef89b164ff96817e46ae6619f0ab164",
+      "data/events/3869486.json": "455127b456021593874476ee8b5dad01b0166b8da814c095300b6ed608a08993",
+      "data/events/3869519.json": "4ee7a0a1484045f49d42e74b7ca1881446ca7245087c6b6d47e536d47d58da6d",
+      "data/events/3869552.json": "a8d0c4c65503004d6e12403815b21f65c101b394b7b42bd6c84fc26357d3868e",
+      "data/events/3869684.json": "2206de792571a821d762a34c63d189db62f7a9bdacab80ef497545f4191fdd28",
+      "data/events/3869685.json": "a0b0036d50c10a4c8879d1ee9f24a7502ec2cfb264a61951c8d500dfc897ec35",
+      "data/events/3893787.json": "ea1ddf4d1aff1f7f5ede0af972b165ebcfee5473833c8359d96a79d4d7735f36",
+      "data/events/3893788.json": "c674346c39ed85dedfd577925177df2761bd58c4f94b44ea11aed304802e59e2",
+      "data/events/3893789.json": "e9b6bcc8ab07aa2a54daf553a99530311cfcbfb4ba77a9b92d3e724f6ed6476d",
+      "data/events/3893790.json": "075bceb7555dd820434a564d258cca098f183e35005fa29983865a5f704082bc",
+      "data/events/3893791.json": "5f01634c1a50348a9ea2d3eed7e6ea03ffce8dca33a84afae95ed99a06aa2834",
+      "data/events/3893792.json": "038e96c31d3ba47c9834c1a2063e3be12e7b3d5659d8d591b1fb2a785387d536",
+      "data/events/3893793.json": "cad53a269d4af50422c53c82ba842fe57ee6c8a58026bc599cca2a702a7093ad",
+      "data/events/3893794.json": "2f7ca6fb91b8de41dd928c01aef1c6e2919aa1de0e11a613c31c399c0f242ecc",
+      "data/events/3893795.json": "691cbb1ed8dec8b4b9d87b42d79cb4be4af9381bd6267fb7a33368a89c84e1c8",
+      "data/events/3893796.json": "136dcafbb168ec1e9631c5654858a6662735e5e73ab24e26dcf14fa13960d323",
+      "data/events/3893797.json": "e25a3ae4b9f53945fece957c77846bdae4c2369605d20758b55a95a9ed7c858e",
+      "data/events/3893798.json": "9ba1a592bec4930fe4822db4e6c3ede606941fff07f99a901ed566c48b3acab2",
+      "data/events/3893799.json": "27b83b6319a47f151335a28872d8d1bedffaabe0d4d16eb2492df2fb23bba488",
+      "data/events/3893800.json": "bcc99d1d2cf2c8680969fbf4dd1fe62f5a8973ede904a411fb2f110850754d64",
+      "data/events/3893801.json": "5970a310da617dff714abc94a7ebabb6e35d1bb2c53ecbfba9d86e49ee7bbdc4",
+      "data/events/3893802.json": "cbc8d1848fbf2555feece8e55dd3512fe577402400a23a51bc057e70d419ba3d",
+      "data/events/3893803.json": "593f8e5c822fc44739b8ba3eb2b8ea48d82cda7251b60eb375340e8640d804f4",
+      "data/events/3893804.json": "9f94d13d4807f4c7fb4219175f65d6181111d6343896a5da5c53451c5b41c3e4",
+      "data/events/3893805.json": "6a01a09fb4f4369259d4ddc6d575e4196514eaf3fe064500faeeb290b6f1d78e",
+      "data/events/3893806.json": "4142e3ab41601f20734d7dc3e8c74f92a6a38498ccdf53e0a411fcb74db951ee",
+      "data/events/3893807.json": "3144ddff09a25dfe0986cd8fdfc404752cae2f508f683692c37431a9a50c6994",
+      "data/events/3893808.json": "0df29c7963182ad158edc844aa4a797e316dc1dbd705456a53948dde7e4a7596",
+      "data/events/3893809.json": "6991d417744238903f877eb405cae7691939b6053fb5bd47a9af0ce35e63b170",
+      "data/events/3893810.json": "98844e67faf3f570d6f884c449b1c644b3ed744f49a3032b04328dc8b242f5c7",
+      "data/events/3893811.json": "f3020c7cfd769cdb00c0af056b00680f942160bc53de9f125702e309fa859f33",
+      "data/events/3893812.json": "13185cfe9589b9552ede74da3cc406de4c7b8c9996d1ea89b309f90d8fbe84e9",
+      "data/events/3893813.json": "8a668450510eab7f79ffb92609e8cc483d946700334861f97c39a091a5b66cce",
+      "data/events/3893814.json": "f6cc0e92e314b960c6c8579251f260f3ca55e1701c670a73c37034c5d9c1a1a4",
+      "data/events/3893815.json": "055f8744846d1524f4c1d9e15205b22de3309d7f0637640ff26ff298b0cfe3ab",
+      "data/events/3893816.json": "877c990cf6cd44bae292336101b6edc5eda31e8b55cbc47635de2cb00fff77c8",
+      "data/events/3893817.json": "7fd33ffe2d5ad3a41467780fb389fed0bdd1b2e436f5e769eebe08dfba19a9a1",
+      "data/events/3893818.json": "5b40b1f7844959aaa689f03aefd2648382fe0026d4459d45607e87d952d14cfd",
+      "data/events/3893819.json": "6a5753f3c4b00b185ca9cbc8db6b6f5e6ff5e14c4f06e6530796ac398c96e614",
+      "data/events/3893820.json": "73b0c27f6b2c763fcb7b4316a94ba578d4231800b9eb1f143c592cf1ca351c29",
+      "data/events/3893821.json": "69794eda779e48101ba46c27ac5b1b810f0961c06698cff251ff3ae7afc1d712",
+      "data/events/3893822.json": "24c812c5ce88a2657e775c08396a57915a25012e19af0d8547e9c5f812a7e1f6",
+      "data/events/3893823.json": "2b1bc3beff0be0e5a45674d60303fe2c2f6bd2646b22e3d31e30ff830e3a6085",
+      "data/events/3893824.json": "518b893c54984d9e3a34b01a02d367d2e195d8a3f1a670bd5ccac39c6c6e0b31",
+      "data/events/3893825.json": "13e8887c8da6b922783ac1bfef50f75ec956edbe7617e7ae30c2fcd8f6f19702",
+      "data/events/3893826.json": "a61d711068b0dd8f3f56a01032fd0802c60f61d5f1eb57bb8c7b9eeaf1cf70da",
+      "data/events/3893827.json": "034b29cae15a3ebcbbf67c9c2836a07b641b62ca3ce82d3348a0b81d4969ff77",
+      "data/events/3893828.json": "91730a164ff67cd196d375cc419aed3faa7b76532e4c54b5b4e49cddc9a37679",
+      "data/events/3893829.json": "4ac8cf51cd0a4613754cc10c97a2c7b13f988767cf06356fa2fe314ed6b5c2c2",
+      "data/events/3893830.json": "d52a7b6374fd503439155517aa4b833d588eaaa78416cb5c23570eacccb05f45",
+      "data/events/3893831.json": "e5682f8a6c92805bc5cefa33236b52bf02a32a3cd7b8d98c097d90af069a3dab",
+      "data/events/3893832.json": "2483ad130cb2f2b3882e48be777fa67c105afbaf7679d554cf7dfad1c5ad1f9e",
+      "data/events/3893833.json": "7ae88ec8d4e5e4a410b4a95d53a5c744d90bf98377e888a3cf92dc2b1fe7667d",
+      "data/events/3893834.json": "1d4dafa5dfb04a0be8e636266f60260f368c65d4cf84429388a75fddb42858ef",
+      "data/events/3901733.json": "0815f375ad27b178217196d1b18e4a338485a8e95889a77be881c2f36b02d878",
+      "data/events/3901734.json": "8232cdd3de36ed72a68f6d2a8cbecba3538d5b097538a7464d3640cca5be443b",
+      "data/events/3901735.json": "0fdbd6e74b69be62c5791c87a56763e5d8fde3545a4749279c2fd45b2d9cd61e",
+      "data/events/3901736.json": "32d1680dc7a20cd28dd438a678eec0e43eba6d441f791113c38b244a80c60ed8",
+      "data/events/3901796.json": "940efe61f70044ed84d2bfd2152dc4883b72f2182c4908f1b1e383da69eff078",
+      "data/events/3901797.json": "1b2b85223d09e1eebe81020dc2ed5c8d1431d244f5c2ec721889c0f269142f56",
+      "data/events/3901832.json": "256b89a55572f23012c7afe15ff41a9c0b69d72c4b0825c8648b31c99357e1cf",
+      "data/events/3901833.json": "eb4f0ebac3662d2dc4ea386009f1fac4b597c2089142351a7cf055644fdb522d",
+      "data/events/3902239.json": "2157591f4a612336338dc341324bfc72b4b48ba646321bf5813e3c6ae2e91a34",
+      "data/events/3902240.json": "5accdcecad40b447ffa5f4ac24154fcdf33b89a93c84a74b5f56541c45a2306f",
+      "data/events/3902967.json": "f0c6124e775c6161d8857fa948a9545caf0d06c66e48e4ae77625b0803db824b",
+      "data/events/3902968.json": "605c25e4ce31d2d48b58be824b213d55e15e41f3a58c08e37866f58f33a9f123",
+      "data/events/3904628.json": "69be1318c3a57f2d788d1940b49c1d3adf3e551646d85e46c0a033e07a8381ca",
+      "data/events/3904629.json": "67feebf407c377999153b4b195f705d4effccc1a68eaa566af4c358c8f5426ce",
+      "data/events/3906389.json": "30768852f7f9924dae61780e432c05cf673f576055c4e87340ae206687b5daa2",
+      "data/events/3906390.json": "42ed44eb66f79f214bbeaa8bfba57ede42f5544a05c101bf844ced440999281a",
+      "data/matches/43/106.json": "b9d7516dc9919a825f04c204ca85487958c8a2431e84140a48e944934661efc7",
+      "data/matches/72/107.json": "55af7b1e0ba323e8b277467673856cf1549417159d677ba11718814bfa19f9b9",
+      "img/SB%20-%20Icon%20Lockup%20-%20Colour%20positive.png": "8ba5480785f0dc4be2342ec47c70509483eb79287f85f92be1dfba36fc2872a7"
+    },
+    "flow": {
+      "Men's World Cup 2022": {
+        "end_location": 85,
+        "matches": 64,
+        "missing_freeze_frame": 0,
+        "one_on_one": 85,
+        "open_play_footed": 50,
+        "shot_location": 85,
+        "shots": 1494,
+        "unique_keeper_location": 85
+      },
+      "Women's World Cup 2023": {
+        "end_location": 80,
+        "matches": 64,
+        "missing_freeze_frame": 0,
+        "one_on_one": 80,
+        "open_play_footed": 40,
+        "shot_location": 80,
+        "shots": 1678,
+        "unique_keeper_location": 80
+      }
+    },
+    "footed_technique_counts": {
+      "Half Volley": 17,
+      "Lob": 5,
+      "Normal": 66,
+      "Volley": 2
+    },
+    "geometry": {
+      "Men's World Cup 2022": {
+        "abs_keep_y_m": {
+          "median": 3.7490400000000013,
+          "n": 50,
+          "p10": 1.3716,
+          "p90": 6.236207999999998,
+          "q25": 3.1318199999999994,
+          "q75": 4.274820000000002
+        },
+        "abs_lateral_m": {
+          "median": 10.92708,
+          "n": 50,
+          "p10": 2.3591520000000012,
+          "p90": 14.959583999999998,
+          "q25": 5.897879999999999,
+          "q75": 12.3444
+        },
+        "depth_affine_m": {
+          "median": 7.743749999999995,
+          "n": 50,
+          "p10": 3.8587499999999997,
+          "p90": 11.121250000000002,
+          "q25": 5.2937499999999975,
+          "q75": 9.231249999999998
+        },
+        "depth_m": {
+          "median": 8.092439999999995,
+          "n": 50,
+          "p10": 4.032503999999999,
+          "p90": 11.622024000000001,
+          "q25": 5.532119999999997,
+          "q75": 9.646919999999998
+        },
+        "goal_angle_deg": {
+          "median": 18.40479526167832,
+          "n": 50,
+          "p10": 9.607293525014256,
+          "p90": 39.534513232801686,
+          "q25": 14.224460454059765,
+          "q75": 26.120305319799535
+        },
+        "keep_depth_m": {
+          "median": 2.7432,
+          "n": 50,
+          "p10": 1.088136000000002,
+          "p90": 7.562088000000004,
+          "q25": 1.7373600000000051,
+          "q75": 4.8005999999999975
+        },
+        "keep_y_m": {
+          "median": 3.108959999999999,
+          "n": 50,
+          "p10": -4.297680000000001,
+          "p90": 5.221224000000002,
+          "q25": -3.0860999999999983,
+          "q75": 3.9090599999999984
+        },
+        "keeper_gap_m": {
+          "median": 7.822881538321664,
+          "n": 50,
+          "p10": 2.76463631442995,
+          "p90": 11.870050465364198,
+          "q25": 4.277749252638835,
+          "q75": 10.214653377303165
+        },
+        "lateral_m": {
+          "median": 5.349239999999998,
+          "n": 50,
+          "p10": -11.896344,
+          "p90": 12.920472000000002,
+          "q25": -7.635239999999998,
+          "q75": 11.29284
+        },
+        "radial_m": {
+          "median": 13.58463222316756,
+          "n": 50,
+          "p10": 8.595406751059816,
+          "p90": 16.582556590821568,
+          "q25": 11.274961372150447,
+          "q75": 15.401691845941672
+        }
+      },
+      "Women's World Cup 2023": {
+        "abs_keep_y_m": {
+          "median": 3.6576,
+          "n": 40,
+          "p10": 2.990087999999998,
+          "p90": 5.4041039999999985,
+          "q25": 3.3832800000000027,
+          "q75": 4.503419999999999
+        },
+        "abs_lateral_m": {
+          "median": 10.5156,
+          "n": 40,
+          "p10": 5.696711999999998,
+          "p90": 15.288768000000003,
+          "q25": 8.161019999999999,
+          "q75": 12.6873
+        },
+        "depth_affine_m": {
+          "median": 7.8312500000000025,
+          "n": 40,
+          "p10": 3.4737500000000003,
+          "p90": 11.637500000000003,
+          "q25": 5.643749999999999,
+          "q75": 10.390624999999996
+        },
+        "depth_m": {
+          "median": 8.183880000000002,
+          "n": 40,
+          "p10": 3.6301680000000003,
+          "p90": 12.161520000000005,
+          "q25": 5.897879999999999,
+          "q75": 10.858499999999996
+        },
+        "goal_angle_deg": {
+          "median": 19.755247448226363,
+          "n": 40,
+          "p10": 6.910124232125667,
+          "p90": 29.59542742963662,
+          "q25": 12.089147983704802,
+          "q75": 24.927893319368806
+        },
+        "keep_depth_m": {
+          "median": 2.6517599999999986,
+          "n": 40,
+          "p10": 0.9875519999999959,
+          "p90": 6.227063999999999,
+          "q25": 1.3487400000000012,
+          "q75": 4.777740000000001
+        },
+        "keep_y_m": {
+          "median": -2.8803599999999987,
+          "n": 40,
+          "p10": -4.855463999999998,
+          "p90": 4.489703999999999,
+          "q25": -3.68046,
+          "q75": 3.5890199999999988
+        },
+        "keeper_gap_m": {
+          "median": 8.793942193373528,
+          "n": 40,
+          "p10": 4.194052803940849,
+          "p90": 12.663042028361415,
+          "q25": 6.035663628039471,
+          "q75": 11.500422543034627
+        },
+        "lateral_m": {
+          "median": -5.4406799999999995,
+          "n": 40,
+          "p10": -14.429231999999999,
+          "p90": 12.335256,
+          "q25": -10.46988,
+          "q75": 10.14984
+        },
+        "radial_m": {
+          "median": 13.660022345045949,
+          "n": 40,
+          "p10": 10.951025980919527,
+          "p90": 17.454657932300393,
+          "q25": 12.235973779286054,
+          "q75": 15.877002832211655
+        }
+      },
+      "central lane |y| <= 5 m": {
+        "abs_keep_y_m": {
+          "median": 1.4630400000000012,
+          "n": 13,
+          "p10": 0.5852160000000006,
+          "p90": 3.291840000000003,
+          "q25": 1.2801599999999986,
+          "q75": 2.7432
+        },
+        "abs_lateral_m": {
+          "median": 3.0175199999999975,
+          "n": 13,
+          "p10": 0.8046719999999985,
+          "p90": 4.8280319999999985,
+          "q25": 1.1887199999999973,
+          "q75": 4.480559999999999
+        },
+        "depth_affine_m": {
+          "median": 9.800000000000002,
+          "n": 13,
+          "p10": 6.790000000000002,
+          "p90": 14.420000000000002,
+          "q25": 7.962499999999995,
+          "q75": 11.550000000000002
+        },
+        "depth_m": {
+          "median": 10.241280000000003,
+          "n": 13,
+          "p10": 7.095744000000002,
+          "p90": 15.069312000000002,
+          "q25": 8.321039999999995,
+          "q75": 12.070080000000003
+        },
+        "goal_angle_deg": {
+          "median": 35.92291477765773,
+          "n": 13,
+          "p10": 25.12480392043155,
+          "p90": 50.89583276048695,
+          "q25": 31.23220823914468,
+          "q75": 41.65655108447965
+        },
+        "keep_depth_m": {
+          "median": 5.852160000000005,
+          "n": 13,
+          "p10": 4.498848000000004,
+          "p90": 9.491472000000002,
+          "q25": 4.663439999999995,
+          "q75": 8.138160000000005
+        },
+        "keep_y_m": {
+          "median": 1.3716,
+          "n": 13,
+          "p10": -1.2435839999999994,
+          "p90": 3.291840000000003,
+          "q25": -0.5486400000000013,
+          "q75": 2.7432
+        },
+        "keeper_gap_m": {
+          "median": 4.2280495452158515,
+          "n": 13,
+          "p10": 2.2069966620129096,
+          "p90": 8.507959387951965,
+          "q25": 3.232892203584889,
+          "q75": 5.237684477094817
+        },
+        "lateral_m": {
+          "median": 2.1945599999999987,
+          "n": 13,
+          "p10": -2.1214080000000015,
+          "p90": 4.8280319999999985,
+          "q25": -0.7315199999999974,
+          "q75": 4.480559999999999
+        },
+        "radial_m": {
+          "median": 10.970132675806617,
+          "n": 13,
+          "p10": 7.3843539747306055,
+          "p90": 15.835109721842985,
+          "q25": 9.023418549352565,
+          "q75": 12.437184633187687
+        }
+      },
+      "normal technique and end height <= 0.30 m": {
+        "abs_keep_y_m": {
+          "median": 3.4747199999999974,
+          "n": 24,
+          "p10": 1.8196560000000008,
+          "p90": 6.318504000000001,
+          "q25": 3.2232600000000007,
+          "q75": 4.25196
+        },
+        "abs_lateral_m": {
+          "median": 10.104119999999998,
+          "n": 24,
+          "p10": 3.374135999999999,
+          "p90": 14.831568,
+          "q25": 6.309359999999998,
+          "q75": 12.13866
+        },
+        "depth_affine_m": {
+          "median": 8.881250000000005,
+          "n": 24,
+          "p10": 4.506250000000003,
+          "p90": 12.162500000000001,
+          "q25": 7.524999999999995,
+          "q75": 10.062500000000004
+        },
+        "depth_m": {
+          "median": 9.281160000000005,
+          "n": 24,
+          "p10": 4.7091600000000025,
+          "p90": 12.710160000000002,
+          "q25": 7.863839999999994,
+          "q75": 10.515600000000003
+        },
+        "goal_angle_deg": {
+          "median": 20.706327711206658,
+          "n": 24,
+          "p10": 8.17203036942204,
+          "p90": 32.78962118101309,
+          "q25": 15.923604903100504,
+          "q75": 26.43745448026967
+        },
+        "keep_depth_m": {
+          "median": 3.7490399999999946,
+          "n": 24,
+          "p10": 0.8138159999999967,
+          "p90": 7.671816000000003,
+          "q25": 1.6687800000000026,
+          "q75": 5.875020000000004
+        },
+        "keep_y_m": {
+          "median": -3.337560000000002,
+          "n": 24,
+          "p10": -4.709159999999997,
+          "p90": 3.986783999999999,
+          "q25": -3.7490400000000013,
+          "q75": 2.743199999999998
+        },
+        "keeper_gap_m": {
+          "median": 8.149160921760593,
+          "n": 24,
+          "p10": 3.6896385103083986,
+          "p90": 11.828212753547279,
+          "q25": 5.049102935280798,
+          "q75": 10.236714864074223
+        },
+        "lateral_m": {
+          "median": -7.4066399999999994,
+          "n": 24,
+          "p10": -13.450824,
+          "p90": 10.277856,
+          "q25": -10.99566,
+          "q75": 4.3662600000000005
+        },
+        "radial_m": {
+          "median": 13.325508452676885,
+          "n": 24,
+          "p10": 11.949975514751491,
+          "p90": 16.018676663283937,
+          "q25": 12.435923852102551,
+          "q75": 15.723847841797918
+        }
+      },
+      "open-play footed": {
+        "abs_keep_y_m": {
+          "median": 3.6576,
+          "n": 90,
+          "p10": 2.624327999999999,
+          "p90": 5.632704000000006,
+          "q25": 3.2918400000000014,
+          "q75": 4.366259999999999
+        },
+        "abs_lateral_m": {
+          "median": 10.65276,
+          "n": 90,
+          "p10": 4.4531279999999995,
+          "p90": 15.288768000000005,
+          "q25": 7.4523600000000005,
+          "q75": 12.572999999999999
+        },
+        "depth_affine_m": {
+          "median": 7.8312500000000025,
+          "n": 90,
+          "p10": 3.4737500000000003,
+          "p90": 11.235000000000001,
+          "q25": 5.556249999999999,
+          "q75": 9.931250000000004
+        },
+        "depth_m": {
+          "median": 8.183880000000002,
+          "n": 90,
+          "p10": 3.6301680000000003,
+          "p90": 11.740896000000001,
+          "q25": 5.8064399999999985,
+          "q75": 10.378440000000005
+        },
+        "goal_angle_deg": {
+          "median": 18.79746407635054,
+          "n": 90,
+          "p10": 8.334578735752242,
+          "p90": 37.77839132211384,
+          "q25": 13.72409853593358,
+          "q75": 25.513753866039252
+        },
+        "keep_depth_m": {
+          "median": 2.7432,
+          "n": 90,
+          "p10": 1.0058399999999947,
+          "p90": 6.419088000000002,
+          "q25": 1.4858999999999967,
+          "q75": 4.823459999999999
+        },
+        "keep_y_m": {
+          "median": 2.697479999999999,
+          "n": 90,
+          "p10": -4.855463999999998,
+          "p90": 4.636008000000006,
+          "q25": -3.4747199999999974,
+          "q75": 3.8176200000000025
+        },
+        "keeper_gap_m": {
+          "median": 8.518045167319098,
+          "n": 90,
+          "p10": 3.242188083445047,
+          "p90": 12.132402015241562,
+          "q25": 5.270010995046534,
+          "q75": 11.168990419328207
+        },
+        "lateral_m": {
+          "median": 4.61772,
+          "n": 90,
+          "p10": -12.975336,
+          "p90": 12.911328000000003,
+          "q25": -9.98982,
+          "q75": 10.94994
+        },
+        "radial_m": {
+          "median": 13.646054515117996,
+          "n": 90,
+          "p10": 8.984398145965919,
+          "p90": 16.818547118555482,
+          "q25": 11.91239197293776,
+          "q75": 15.76672878686042
+        }
+      },
+      "recorded end height <= 0.30 m": {
+        "abs_keep_y_m": {
+          "median": 3.4290000000000003,
+          "n": 26,
+          "p10": 1.9202400000000013,
+          "p90": 6.263640000000001,
+          "q25": 3.0860999999999983,
+          "q75": 4.114800000000002
+        },
+        "abs_lateral_m": {
+          "median": 10.104119999999998,
+          "n": 26,
+          "p10": 3.4747199999999974,
+          "p90": 14.538960000000003,
+          "q25": 5.394959999999999,
+          "q75": 12.047220000000003
+        },
+        "depth_affine_m": {
+          "median": 9.1875,
+          "n": 26,
+          "p10": 4.7687500000000025,
+          "p90": 11.987500000000002,
+          "q25": 7.5906249999999975,
+          "q75": 10.237499999999999
+        },
+        "depth_m": {
+          "median": 9.6012,
+          "n": 26,
+          "p10": 4.983480000000002,
+          "p90": 12.527280000000003,
+          "q25": 7.932419999999997,
+          "q75": 10.69848
+        },
+        "goal_angle_deg": {
+          "median": 20.706327711206658,
+          "n": 26,
+          "p10": 9.253201997170171,
+          "p90": 34.24295680825888,
+          "q25": 16.41528613546294,
+          "q75": 27.45050119254556
+        },
+        "keep_depth_m": {
+          "median": 3.7490399999999946,
+          "n": 26,
+          "p10": 0.8686799999999961,
+          "p90": 7.360920000000004,
+          "q25": 1.9888200000000038,
+          "q75": 5.920740000000001
+        },
+        "keep_y_m": {
+          "median": -3.0175200000000006,
+          "n": 26,
+          "p10": -4.617719999999998,
+          "p90": 3.8404799999999994,
+          "q25": -3.726180000000001,
+          "q75": 2.926079999999998
+        },
+        "keeper_gap_m": {
+          "median": 8.149160921760593,
+          "n": 26,
+          "p10": 3.709473993133246,
+          "p90": 12.038004509964491,
+          "q25": 4.671939851652759,
+          "q75": 10.914282118341918
+        },
+        "lateral_m": {
+          "median": -6.8122799999999994,
+          "n": 26,
+          "p10": -13.213080000000001,
+          "p90": 11.612880000000002,
+          "q25": -10.88136,
+          "q75": 4.686299999999998
+        },
+        "radial_m": {
+          "median": 13.325508452676885,
+          "n": 26,
+          "p10": 11.421804376793013,
+          "p90": 16.17668596922266,
+          "q25": 12.433402289932278,
+          "q75": 15.76672878686042
+        }
+      },
+      "within simulated segment": {
+        "abs_keep_y_m": {
+          "median": 3.6118799999999993,
+          "n": 62,
+          "p10": 1.5361920000000013,
+          "p90": 6.208775999999998,
+          "q25": 3.1318199999999994,
+          "q75": 4.572
+        },
+        "abs_lateral_m": {
+          "median": 9.00684,
+          "n": 62,
+          "p10": 3.108959999999998,
+          "p90": 11.33856,
+          "q25": 5.326379999999998,
+          "q75": 10.83564
+        },
+        "depth_affine_m": {
+          "median": 8.268749999999997,
+          "n": 62,
+          "p10": 4.1125000000000025,
+          "p90": 12.101250000000004,
+          "q25": 6.0812500000000025,
+          "q75": 10.653125000000001
+        },
+        "depth_m": {
+          "median": 8.641079999999995,
+          "n": 62,
+          "p10": 4.297680000000002,
+          "p90": 12.646152000000004,
+          "q25": 6.355080000000003,
+          "q75": 11.13282
+        },
+        "goal_angle_deg": {
+          "median": 22.64468964745133,
+          "n": 62,
+          "p10": 14.891454579134273,
+          "p90": 39.248267696321456,
+          "q25": 18.48886236277825,
+          "q75": 29.42093505111611
+        },
+        "keep_depth_m": {
+          "median": 4.251960000000006,
+          "n": 62,
+          "p10": 1.1887199999999973,
+          "p90": 7.415784,
+          "q25": 2.1259799999999993,
+          "q75": 5.852160000000005
+        },
+        "keep_y_m": {
+          "median": 1.4173200000000006,
+          "n": 62,
+          "p10": -4.818887999999998,
+          "p90": 5.294375999999998,
+          "q25": -3.4518599999999986,
+          "q75": 3.794760000000002
+        },
+        "keeper_gap_m": {
+          "median": 6.065773145294226,
+          "n": 62,
+          "p10": 2.8292772479738697,
+          "p90": 9.828053599068813,
+          "q25": 4.077648050530946,
+          "q75": 8.766800095313188
+        },
+        "lateral_m": {
+          "median": 2.6060399999999984,
+          "n": 62,
+          "p10": -10.963655999999999,
+          "p90": 10.881359999999999,
+          "q25": -8.618219999999999,
+          "q75": 9.075420000000001
+        },
+        "radial_m": {
+          "median": 12.439201146989788,
+          "n": 62,
+          "p10": 8.60079937665772,
+          "p90": 15.8409772796494,
+          "q25": 10.826832464153433,
+          "q75": 14.535793869322104
+        }
+      }
+    },
+    "goal_endpoint_orientation_check": {
+      "attacking_goal_x": 120,
+      "goal_endpoints_at_x_120": 19
+    },
+    "license": "https://github.com/hudl/open-data/blob/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/LICENSE.pdf",
+    "match_indices": {
+      "Men's World Cup 2022": "data/matches/43/106.json",
+      "Women's World Cup 2023": "data/matches/72/107.json"
+    },
+    "repository": "https://github.com/hudl/open-data",
+    "revision": "4b73468fc5b0f1950f9f66fada70ad3a4f9327cb"
+  }
+}
