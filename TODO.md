@@ -6,9 +6,187 @@ Single shared task tracker for humans and coding agents. [PROJECT_SCOPE.md](PROJ
 
 ## Current coordination checkpoint — December 3
 
-M0/M1 accepted and integrated; M2 implementation and development evidence reviewed through [18b8708](https://github.com/assortedsphinx6/football-1v1-rl/commit/18b870855580e843baacbf3b0bcae3225a37ed9e), not merged. Technical acceptance is distinct from final configuration freeze. Current parallel work: (1) Sandbox B resumed after usage-limit interruption, owner reports execution running; (2) approved isolated PPO diagnostics, owner reports execution running; (3) calibration evidence delivered and coordinator reviewed, physical parameter approval pending. Sandbox A is complete. Neither Codex session's completion is verified; wait for actual handoffs and review before further RL training. See v3.1 scope for the clarified, unchanged scientific contract.
+M0/M1 accepted and integrated; M2 implementation and development evidence reviewed through [18b8708](https://github.com/assortedsphinx6/football-1v1-rl/commit/18b870855580e843baacbf3b0bcae3225a37ed9e), not merged. Technical acceptance is distinct from final configuration freeze. Current parallel work: (1) Sandbox B eight-run archive and executed notebook delivered at [61d81bd](https://github.com/assortedsphinx6/football-1v1-rl/commit/61d81bd2d1df50a67ec59097177f9e754e3cbd29), notebook outputs inspected; full handoff and technical/ledger audit pending; (2) approved isolated PPO diagnostics, results/handoff pending; (3) calibration delivered and coordinator reviewed, Mohzak assigned follow-up on four limitations; owner physical parameter approval pending. Sandbox A is complete. No additional RL training authorized. Review actual handoffs before deciding further work. See v3.1 scope for the clarified, unchanged scientific contract.
 
-Protect M3 (official PPO/SAC and generalization) and the Dec 4 M4 feasibility gate. Aim to resolve M2 and calibration today, then freeze and launch official training as soon as approved. Dec 5 results freeze/slides, Dec 6 rehearsal, Dec 7 presentation at 3 PM (10 minutes + 5 minutes Q&A; all teammates participate). Do not extend exploratory tuning at the expense of E1/E2. A defensible negative PPO result is acceptable. Mohzak completed empirical calibration on December 3; reviewed [89367a9](https://github.com/assortedsphinx6/football-1v1-rl/commit/89367a9bedb4168ff569aceae57e87646e943779). Recommend retaining all physical defaults, pending owner approval; no source changes or integration yet. Remaining teammate ownership and clean-checkout reproduction remain open. Transfer the complete tracker, evidence, pending work and exact integrated SHA to Master Coordinator 02 at the M2 integration checkpoint.
+Protect M3 (official PPO/SAC and generalization) and the Dec 4 M4 feasibility gate. Aim to resolve M2 and calibration today, then freeze and launch official training as soon as approved. Dec 5 results freeze/slides, Dec 6 rehearsal, Dec 7 presentation at 3 PM (10 minutes + 5 minutes Q&A; all teammates participate). Do not extend exploratory tuning at the expense of E1/E2. A defensible negative PPO result is acceptable. Mohzak completed empirical calibration on December 3; reviewed [89367a9](https://github.com/assortedsphinx6/football-1v1-rl/commit/89367a9bedb4168ff569aceae57e87646e943779). Recommend retaining all physical defaults, pending owner approval; no source changes or integration yet. Remaining teammate ownership and clean-checkout reproduction remain open. Transfer the complete tracker, evidence, pending work and exact integrated SHA to Master Coordinator 02 at the M2 integration checkpoint, or use the emergency transition below if context capacity/reliability becomes a blocker earlier.
+
+## Master milestone tracker (December 3 checkpoint)
+
+This is the consolidated coordination view, maintained alongside the detailed evidence/checklists below in this same file. [x] means completed/delivered at the stated validation level; [ ] means open. **In progress** and **optional/deferred** are labeled explicitly. A delivered development artifact is not an integrated or official result. If a summary checkbox conflicts with the detailed evidence, resolve the discrepancy against the evidence before updating either. Update both views at each substantive checkpoint; do not create a second tracker.
+
+### M0 — Original IIT Kanpur replication
+- [x] Reference repository/report audit
+- [x] Independent mathematical implementation
+- [x] Original acceleration/movement rules
+- [x] Original terminal-event fixtures
+- [x] Executed reference notebook
+- [x] Attribution and limitations
+- [x] M0 accepted and integrated
+- [ ] Optional/deferred: full historical PPO learning replication (not required)
+
+### M1 — Enhanced environment
+- [x] Shared 2D ground-shot simulator
+- [x] Randomized encounter initialization
+- [x] Bounded keeper speed and acceleration
+- [x] Independent ball flight and swept collision
+- [x] Observation/action interface
+- [x] Terminal rewards/outcomes
+- [x] Physics regression tests
+- [x] Gymnasium and SB3 environment checks
+- [x] Football visualization/replay
+- [x] Initial heuristic baselines
+- [x] PPO smoke training and checkpoint reload
+- [x] End-to-end notebook execution
+- [x] M1 accepted and integrated
+
+### M2 — Environment and online learning readiness
+- [x] Direct attacker
+- [x] Sinusoidal dribbling attacker
+- [x] Held-out adaptive attacker implemented (not officially evaluated)
+- [x] Stationary goalkeeper
+- [x] Random goalkeeper
+- [x] Greedy pursuit goalkeeper
+- [x] Aggressive rush goalkeeper
+- [x] Angle-aware goalkeeper
+- [x] Independent scenario banks
+- [x] PPO/SAC training infrastructure
+- [x] Multi-seed short pilots
+- [x] Extended sparse pilots at seeds 17 and 23
+- [x] Learning failure and behavioral diagnostics
+- [x] Successful SAC learning replicated across two seeds
+- [x] Potential-based shaping sandbox
+- [x] Training-buffer/reward correctness audits
+- [x] M1 backward compatibility
+- [x] Sandbox A PPO action distributions
+- [x] Sandbox A IITK-inspired terminal reward
+- [x] Coordinator review through 18b8708
+- [x] Sandbox B eight new optimization runs delivered (notebook evidence at 61d81bd; validation pending)
+- [ ] In progress: Sandbox B full handoff and technical/numerical audit
+- [x] Independent PPO research report
+- [ ] In progress: independent actor-capacity and reflection-symmetry diagnostics
+- [ ] In progress: independent frozen-policy GAE and critic analysis
+- [ ] Reconcile Sandbox B and independent findings
+- [ ] Optional/deferred: additional targeted GAE training only if justified and separately owner-approved
+- [ ] Optional/deferred: asymmetric goal penalty
+- [ ] Select defensible PPO candidate
+- [ ] M2 owner acceptance and integration
+
+### Parallel calibration workstream
+- [x] Literature investigation
+- [x] Provisional recommendations
+- [x] Mohzak assigned and delivered empirical execution
+- [x] Executed 05_data_calibration.ipynb
+- [x] StatsBomb extraction
+- [x] Shot release depth/lateral offset/radial distance/angle
+- [x] Shot outcomes and endpoint analysis
+- [x] Goalkeeper shot-time positioning
+- [x] Bounded Metrica movement and planar ball-speed sanity checks
+- [x] Physical parameter sensitivity checks
+- [x] Coordinator source and aggregate review
+- [x] Recommendation to retain current physical parameters (not approval)
+- [ ] In progress: Mohzak follow-up on four limitations
+- [ ] Independent reproduction if feasible (a same-author rerun is repeatability, not independent reproduction)
+- [ ] Source/licensing/attribution verification
+- [ ] Owner physical parameter approval
+- [ ] Integrate reviewed calibration deliverables
+
+### Master Coordinator 01 retirement / contingency
+- [ ] In progress: remaining M2 evidence reviews
+- [ ] In progress: calibration decision
+- [ ] Record final development decisions and limitations
+- [ ] Integrate reviewed M2 and calibration work with owner approval
+- [ ] Verify integrated commit and protected documents
+- [ ] Prepare comprehensive Coordinator 02 handover (emergency bootstrap available below)
+- [ ] Synchronize outdated ChatGPT Project Markdown uploads (GitHub main governs in the meantime)
+
+### Final experimental configuration freeze
+- [ ] Final physical environment
+- [ ] Final PPO distribution and hyperparameters
+- [ ] Final SAC configuration
+- [ ] Shared training reward
+- [ ] Common discount factor
+- [ ] Exact training budget and seed selection
+- [ ] Final evaluation protocol and fixed checkpoint rule
+- [ ] Regression checks under frozen configuration
+- [ ] Explicit owner authorization for official runs
+
+### M3 — Official online RL and generalization
+- [ ] Official PPO across three seeds
+- [ ] Official SAC across three seeds
+- [ ] Learning curves and sample-efficiency comparison
+- [ ] Training time and optimizer-update comparison
+- [ ] Final direct-attacker evaluation
+- [ ] Final dribbling-attacker evaluation
+- [ ] Held-out adaptive-attacker evaluation
+- [ ] All five heuristic baseline comparisons
+- [ ] Saves, interceptions, misses, concessions and technical truncations
+- [ ] Across-seed uncertainty and generalization gaps
+- [ ] Executed official 02_online_learning.ipynb
+- [ ] Executed 03_evaluation.ipynb
+- [ ] Verified research conclusions
+
+### M4 — Conditional offline RL
+- [ ] December 4 feasibility decision
+- [ ] Mixed-quality demonstration dataset generation
+- [ ] Freeze dataset, episode splits, hashes and provenance
+- [ ] Behavioral cloning implementation/training
+- [ ] Implicit Q-learning implementation/training
+- [ ] Verify zero environment interaction during offline optimization
+- [ ] Common evaluation against online policies and baselines
+- [ ] Executed 04_offline_learning.ipynb or documented deferral
+
+### Team, presentation and final delivery
+- [ ] Confirm other teammate assignments (QA and visual assets proposed, not confirmed)
+- [ ] Independent clean-checkout reproduction if feasible
+- [ ] Final results and configuration freeze
+- [ ] Research figures and visual demonstrations
+- [ ] Presentation narrative and slide deck
+- [ ] Reference and literature attribution
+- [ ] Team presentation responsibilities
+- [ ] 10-minute rehearsal and 5-minute Q&A preparation
+- [ ] Final repository cleanup and reproducibility review
+- [ ] December 7 presentation at 3 PM and slide submission
+
+## Coordinator transition / emergency recovery checkpoint
+
+**Both planned and early handover are valid.** Normal retirement follows reviewed M2 integration. If Coordinator 01 becomes context-limited or unreliable before then, open Master Coordinator 02 immediately and carry forward every incomplete M2 task. No need to finish this chat first. Transition is not approval, merge, parameter freeze or permission to train. The successor may continue M2 review from the exact pinned evidence below.
+
+### Durable evidence and restart points
+
+| Evidence | Pinned reference / status |
+| --- | --- |
+| Governance before this checkpoint | [55aa3d9](https://github.com/assortedsphinx6/football-1v1-rl/commit/55aa3d99d0a71e8531c1afcabf8c0ca765fd071b); use latest main, not stale project uploads |
+| M0/M1 integrated | PR #1, merge 3e30d261a9ac764133319a05e58d63b5bad7c6b4 |
+| Initial M2 readiness | 60281b8347f10ee74b2778de6ee9de7efcbe850d |
+| Extended behavior diagnostics | 6dfec52abb89f34f4f615ae59a498b58431b3a21 |
+| Sparse replication/potential shaping | eb89a6d2393cf9d2344e38fee67dc97fee81bf87 |
+| Sandbox A reviewed | 18b870855580e843baacbf3b0bcae3225a37ed9e |
+| Sandbox B delivered | [61d81bd](https://github.com/assortedsphinx6/football-1v1-rl/commit/61d81bd2d1df50a67ec59097177f9e754e3cbd29); full audit pending |
+| Calibration delivered/reviewed | [89367a9](https://github.com/assortedsphinx6/football-1v1-rl/commit/89367a9bedb4168ff569aceae57e87646e943779); Mohzak follow-up and approval pending |
+| Independent static PPO investigation | https://chatgpt.com/share/6b11a602-7334-83ea-a889-2b8b752a1d05 |
+| Original calibration research | https://chatgpt.com/share/6b1192d8-ddf4-83e9-98bf-de431200dbe5 |
+| Independent runtime diagnostics | Local isolated Codex session pinned to 18b8708; owner to supply handoff/artifacts; no remote result verified |
+
+Repository: https://github.com/assortedsphinx6/football-1v1-rl. Training branch `phase-m2-training-readiness`; calibration branch `phase-m2-data-calibration` (based on Sandbox A, not main). Re-read current remote heads before action. Checkpoints and scratch artifacts are local/ignored; GitHub notebooks/manifests/ledgers are portable evidence, not proof that local binaries are accessible. The isolated diagnostics must not write/push to training branch. If shared chat links or local artifacts are unavailable, ask owner for the specific handoff, not a repeat of the whole project.
+
+### Decisions to preserve
+- Approved v3.1 scope, unchanged enhanced 2D ground-shot dynamics; no realism/algorithm expansion. M0/M1 complete; M2 not integrated.
+- Sparse terminal reward and gamma .99 leading shared candidates; potential shaping not adopted, adapted terminal-distance reward rejected for observed misalignment. Final experiment settings not frozen.
+- Calibration recommends retaining every physical parameter. No owner approval yet. Four limitations, attribution and feasible independent rerun remain open; same-author rerun does not establish independent reproduction.
+- PPO improvement does not require beating SAC/greedy. Long rollouts promising; B1/B3 tied mean endpoint 42%, B3 provisional candidate under predeclared criteria; await full audit and independent diagnostics. GAE is hypothesis, not established causal explanation. No further RL training authorized.
+- Final and held-out banks reserved; fixed final checkpoint; do not use test outcomes to tune. Protect M3 generalization and the Dec 4 offline feasibility gate. M4 conditional; deadline Dec 7 at 3 PM.
+
+### Emergency bootstrap instructions for Coordinator 02
+Read current main PROJECT_SCOPE.md, AGENTS.md, TODO.md, README.md, docs/RESEARCH_NOTES.md and docs/REPLICATION_AUDIT.md before acting. Treat GitHub as authoritative over older ChatGPT Project attachments. Verify current branch heads and exact commits. Read the latest supplied Codex/teammate handoffs and inspect artifacts; distinguish delivered, reviewed, tested, integrated and officially evaluated. Start from the first unfinished task in this checklist; never restart completed experiments or assume an approval. Keep this TODO updated after each review. If a handoff arrives while the prior chat is unavailable, review it here and record results/limitations. Resolve bounded diagnostics, select a defensible PPO candidate, review calibration and obtain owner acceptance before integration. Merge only with explicit owner approval, preserve latest main governance and all reviewed historical evidence, verify exact merge content. Then freeze settings and get explicit official training authorization. Do not make additional tuning or independent reruns hard blockers unless needed to resolve a concrete validity problem. Preserve all negative results. No background work or assumption that running sessions have completed.
+
+### Next inputs expected from owner
+- [ ] Sandbox B complete Codex handoff and validation evidence
+- [ ] Independent PPO runtime diagnostic handoff and local artifact details
+- [ ] Mohzak calibration follow-up (four limitations and any repeatability evidence)
+- [ ] Owner decisions on configuration, acceptance and integration
+- [ ] Confirmation of other teammate assignments if applicable
+
+At each new handoff, update this checkpoint and the relevant detailed section before beginning another major task. If context becomes constrained, the owner can open Coordinator 02 and paste the bootstrap instructions immediately. The successor inherits the open tasks, not an assumption that M2 is finished.
 
 ## Completed setup
 - [x] Create private GitHub repository, shared scope and coding-agent instructions.
@@ -143,6 +321,8 @@ Timestep tests change decision frequency as well as discretization; not a proof 
 
 #### Remaining calibration limitations / verification checklist
 
+Mohzak has been asked by the owner to follow up on the first four items below. Results not yet received. A rerun by Mohzak confirms repeatability; independent reproduction requires a different investigator or independently executed verification. The optional clean-checkout QA teammate can help if feasible.
+
 - [ ] Independently download/check raw inputs and rerun the notebook if feasible (coordinator has not independently downloaded all 128 matches or rerun it). Verify pinned hashes, filter counts, deterministic sensitivity output; if deadline prevents rerun, record reliance on reviewed teammate execution and preserve this limitation.
 - [ ] Disclose StatsBomb coordinates use nominal yard markings, not measured venue dimensions; retain the alternative affine-depth calculation and check its effect on interpretation.
 - [ ] Disclose empirical sample conditional on shots occurring (pre-shot interceptions excluded) and the central-lane subset is small (n=13). Do not infer reset, intended aim, unforced miss probability or whole-encounter outcomes from shot events.
@@ -219,9 +399,25 @@ Evidence: [commit 18b8708](https://github.com/assortedsphinx6/football-1v1-rl/co
 
 A2 leads sparse PPO by curve area, A1 by mean and worst-seed final prevention; neither reliably exceeds stationary 35%. A0 raw means outside Box, final sample clipping 99.6/99.97%; A1 53.6/64.1%; A2 zero clipping but near-boundary action saturation 1.4/93.9%. A2 seed 23 first interception at 19,913, 53 training interceptions but 14% final prevention. Discovery does not guarantee retention. Low surrogate clip fractions are distinct from action clipping. The adapted IITK reward (2 exp(-3 d^2)-1, d=2|dx|/25+|dy|/12) rewards close concessions: 548/549 concessions positive across eight distance-trained policies; all eight reached goal-side wall on every final encounter, zero training/final interceptions; SAC loses 28 pp both seeds despite higher distance reward. Original IITK keeper fixed longitudinally. Reject this adapted reward for official training; retain sparse candidate. No universal ranking or isolated causal conclusion from reused dev bank and two seeds. Historical reference learning performance not replicated, only dynamics/fixtures.
 
-### Sandbox B — bounded PPO optimization (resumed per owner; completion state unverified)
+### Sandbox B — bounded PPO optimization (archive delivered; full handoff and audit pending)
 
-- [ ] Run the prescribed eight new sparse PPO runs, from initialization, paired policy/scenario seeds 17/27183 and 23/27184, 102,400 actual transitions, evaluation every 4,096, identical provisional physics and development bank. Reuse archived A1/A2 controls. All other parameters unchanged except as listed.
+[61d81bd](https://github.com/assortedsphinx6/football-1v1-rl/commit/61d81bd2d1df50a67ec59097177f9e754e3cbd29) includes all eight run manifests/ledgers, profiles and the executed online notebook. Coordinator inspected saved notebook outputs (80 cells, 33 code cells), not the full ledger/source/test audit. Preliminary notebook results below are development evidence only. Full handoff expected from owner.
+
+| Sparse PPO | Seed 17 final | Seed 23 final | Mean final | Worst final | Mean curve area |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| A1 | 18% | 35% | 26.5% | 18% | 17.07% |
+| A2 | 34% | 14% | 24% | 14% | 22.32% |
+| B1 | 35% | 49% | 42% | 35% | 35.40% |
+| B2 | 24% | 28% | 26% | 24% | 20.58% |
+| B3 | 39% | 45% | 42% | 39% | 37.48% |
+| B4 | 46% | 26% | 36% | 26% | 30.94% |
+
+B3 recommended by Codex based on endpoint tie and stronger worst seed/area; no final selection. B1 seed 23 final 38 saves/11 interceptions, B3 both seeds no training/final interceptions. Entropy alone reduced saturation but did not reliably improve prevention. Longer rollout collected ~46–47 completed encounters vs ~2.9; causal mechanisms not isolated. B3 combined recipe and two reused development seeds limit causal claims. Sparse SAC 70/74%, greedy 81% remain stronger on this development bank. No official or held-out result.
+
+- [x] Eight Sandbox B runs delivered in committed archive; notebook summaries inspected.
+- [ ] Full coordinator audit of actual configurations, manifests, ledgers, implementation, notebook preservation, optimizer/entropy checks, checkpoint reload and test evidence. Review owner handoff before acceptance.
+
+- [x] Delivered run archive for the prescribed eight new sparse PPO runs, from initialization, paired policy/scenario seeds 17/27183 and 23/27184, 102,400 actual transitions, evaluation every 4,096, identical provisional physics and development bank. Reuse archived A1/A2 controls. All other parameters unchanged except as listed.
  
 | Setting | A2 control | B1 rollout | B2 entropy | B3 course-inspired | B4 A1 comparator |
 | --- | --- | --- | --- | --- | --- |
