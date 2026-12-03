@@ -1,0 +1,63 @@
+{
+  "config_id": "m2-optimization-v1",
+  "reviewed_commit": "18b870855580e843baacbf3b0bcae3225a37ed9e",
+  "base_config": "configs/m2_readiness.json",
+  "control_plan": "configs/m2_action_sandbox.json",
+  "reward": "sparse",
+  "seeds": [
+    [
+      17,
+      27183
+    ],
+    [
+      23,
+      27184
+    ]
+  ],
+  "steps": 102400,
+  "evaluation_interval": 4096,
+  "selection": "Mean prevention at 102400 across both seeds; worst seed, normalized full-curve area, behavioral stability and simplicity support interpretation.",
+  "conditions": {
+    "b1": {
+      "variant": "a2",
+      "ppo": {
+        "n_steps": 2048
+      }
+    },
+    "b2": {
+      "variant": "a2",
+      "ppo": {
+        "ent_coef": 0.01
+      }
+    },
+    "b3": {
+      "variant": "a2",
+      "ppo": {
+        "n_steps": 2048,
+        "n_epochs": 10,
+        "batch_size": 256,
+        "policy_kwargs": {
+          "net_arch": {
+            "pi": [
+              128,
+              128
+            ],
+            "vf": [
+              128,
+              128
+            ]
+          }
+        },
+        "ent_coef": 0.01,
+        "clip_range": 0.05,
+        "target_kl": 0.03
+      }
+    },
+    "b4": {
+      "variant": "a1",
+      "ppo": {
+        "n_steps": 2048
+      }
+    }
+  }
+}
