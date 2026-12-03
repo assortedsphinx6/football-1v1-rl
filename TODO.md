@@ -6,7 +6,7 @@ Single shared task tracker for humans and coding agents. [PROJECT_SCOPE.md](PROJ
 
 ## Current coordination checkpoint — December 3
 
-M0/M1 accepted and integrated; M2 implementation and development evidence reviewed through [61d81bd](https://github.com/assortedsphinx6/football-1v1-rl/commit/61d81bd2d1df50a67ec59097177f9e754e3cbd29), not merged. Technical acceptance is distinct from final configuration freeze. Current parallel work: (1) Sandbox B handoff received; eight-run archive, source and numerical evidence reviewed at [61d81bd](https://github.com/assortedsphinx6/football-1v1-rl/commit/61d81bd2d1df50a67ec59097177f9e754e3cbd29); technical acceptance recommended, not integrated; (2) approved isolated PPO diagnostics delivered and reviewed; no evidence sufficient to justify another lambda training sandbox; B3 with lambda .95 selected by owner; exploratory PPO tuning closed; (3) calibration delivered and coordinator reviewed, Mohzak assigned follow-up on four limitations; owner physical parameter approval pending. Sandbox A is complete. No additional RL training authorized. Review actual handoffs before deciding further work. See v3.1 scope for the clarified, unchanged scientific contract.
+M0/M1 accepted and integrated; M2 implementation and development evidence reviewed through [61d81bd](https://github.com/assortedsphinx6/football-1v1-rl/commit/61d81bd2d1df50a67ec59097177f9e754e3cbd29), not merged. Technical acceptance is distinct from final configuration freeze. Current parallel work: (1) Sandbox B handoff received; eight-run archive, source and numerical evidence reviewed at [61d81bd](https://github.com/assortedsphinx6/football-1v1-rl/commit/61d81bd2d1df50a67ec59097177f9e754e3cbd29); technical acceptance recommended, not integrated; (2) approved isolated PPO diagnostics delivered and reviewed; no evidence sufficient to justify another lambda training sandbox; B3 with lambda .95 selected by owner; exploratory PPO tuning closed; (3) calibration delivered and coordinator reviewed, Mohzak follow-up on four limitations received and reviewed; owner physical parameter approval pending. Sandbox A is complete. No additional RL training authorized. Review actual handoffs before deciding further work. See v3.1 scope for the clarified, unchanged scientific contract.
 
 Protect M3 (official PPO/SAC and generalization) and the Dec 4 M4 feasibility gate. Aim to resolve M2 and calibration today, then freeze and launch official training as soon as approved. Dec 5 results freeze/slides, Dec 6 rehearsal, Dec 7 presentation at 3 PM (10 minutes + 5 minutes Q&A; all teammates participate). Do not extend exploratory tuning at the expense of E1/E2. A defensible negative PPO result is acceptable. Mohzak completed empirical calibration on December 3; reviewed [89367a9](https://github.com/assortedsphinx6/football-1v1-rl/commit/89367a9bedb4168ff569aceae57e87646e943779). Recommend retaining all physical defaults, pending owner approval; no source changes or integration yet. Remaining teammate ownership and clean-checkout reproduction remain open. Transfer the complete tracker, evidence, pending work and exact integrated SHA to Master Coordinator 02 at the M2 integration checkpoint, or use the emergency transition below if context capacity/reliability becomes a blocker earlier.
 
@@ -21,7 +21,7 @@ The owner explicitly approved the following after the Sandbox B and independent 
 - [x] Prioritize official generalization (M3 mandatory). Independent direct/dribbling scenario evaluation and reserved adaptive opponent evaluation after freeze; no final/held-out access for tuning. Report absolute prevention and generalization gaps with uncertainty and retain negative results. Greedy may remain stronger; no practical RL advantage claimed unless supported by official evidence.
 - [x] Retain conditional BC/IQL (M4), decide at December 4 feasibility gate; no implementation/training authorization yet.
 
-Next M2 gate: receive/review Mohzak's follow-up, record unresolved calibration limitations and obtain explicit owner approval of physical parameters. Then obtain explicit M2 acceptance/integration authorization; integrate reviewed training and calibration changes preserving latest governance and historical evidence, verify exact resulting tree/commit, and transfer to Coordinator 02 (or use emergency handover if context capacity requires earlier transition). Final freeze still needs exact executable config IDs, seeds/streams, matched interaction budget, evaluation counts/schedule, fixed checkpoint rule, regression checks and explicit official-run authorization. Independent QA/reload checks are desirable within deadline, not a mandate to repeat all development training.
+Next M2 gate: Mohzak's follow-up reviewed and limitations recorded; obtain explicit owner approval of unchanged physical parameters. Then obtain explicit M2 acceptance/integration authorization; integrate reviewed training and calibration changes preserving latest governance and historical evidence, verify exact resulting tree/commit, and transfer to Coordinator 02 (or use emergency handover if context capacity requires earlier transition). Final freeze still needs exact executable config IDs, seeds/streams, matched interaction budget, evaluation counts/schedule, fixed checkpoint rule, regression checks and explicit official-run authorization. Independent QA/reload checks are desirable within deadline, not a mandate to repeat all development training.
 
 ## Master milestone tracker (December 3 checkpoint)
 
@@ -97,8 +97,8 @@ This is the consolidated coordination view, maintained alongside the detailed ev
 - [x] Physical parameter sensitivity checks
 - [x] Coordinator source and aggregate review
 - [x] Recommendation to retain current physical parameters (not approval)
-- [ ] In progress: Mohzak follow-up on four limitations
-- [ ] Independent reproduction if feasible (a same-author rerun is repeatability, not independent reproduction)
+- [x] Mohzak follow-up on four limitations received/reviewed (same-author clean rerun reported)
+- [ ] Optional: independent reproduction by a different investigator if feasible (Mohzak's clean same-author rerun reported complete; not a prerequisite for M2 acceptance)
 - [ ] Source/licensing/attribution verification
 - [ ] Owner physical parameter approval
 - [ ] Integrate reviewed calibration deliverables
@@ -175,7 +175,7 @@ This is the consolidated coordination view, maintained alongside the detailed ev
 | Sparse replication/potential shaping | eb89a6d2393cf9d2344e38fee67dc97fee81bf87 |
 | Sandbox A reviewed | 18b870855580e843baacbf3b0bcae3225a37ed9e |
 | Sandbox B reviewed | [61d81bd](https://github.com/assortedsphinx6/football-1v1-rl/commit/61d81bd2d1df50a67ec59097177f9e754e3cbd29); source/ledger audit complete, technical acceptance recommended; integration and PPO selection pending |
-| Calibration delivered/reviewed | [89367a9](https://github.com/assortedsphinx6/football-1v1-rl/commit/89367a9bedb4168ff569aceae57e87646e943779); Mohzak follow-up and approval pending |
+| Calibration delivered/reviewed | [89367a9](https://github.com/assortedsphinx6/football-1v1-rl/commit/89367a9bedb4168ff569aceae57e87646e943779); Mohzak follow-up reviewed; physical approval pending |
 | Independent static PPO investigation | https://chatgpt.com/share/6b11a602-7334-83ea-a889-2b8b752a1d05 |
 | Original calibration research | https://chatgpt.com/share/6b1192d8-ddf4-83e9-98bf-de431200dbe5 |
 | Independent runtime diagnostics | Owner-uploaded `independent-ppo-diagnostics-18b8708.zip`, SHA-256 `b4159845116bf293f5de801296a717a96ca08bd95f4fc5c401cbeab357b8dd95`; 37 inventoried artifacts verified, selected computations independently reproduced; detached clone at 18b8708; detailed findings below. ZIP not committed; retain durable owner copy. |
@@ -195,7 +195,7 @@ Read current main PROJECT_SCOPE.md, AGENTS.md, TODO.md, README.md, docs/RESEARCH
 ### Next inputs expected from owner
 - [x] Sandbox B complete Codex handoff and validation evidence received/reviewed
 - [x] Independent PPO runtime diagnostic handoff and ZIP artifacts received/reviewed
-- [ ] Mohzak calibration follow-up (four limitations and any repeatability evidence)
+- [x] Mohzak calibration follow-up (four limitations and reported clean rerun) received/reviewed
 - [x] Owner development decisions: B3, lambda .95, sparse SAC/reward, gamma .99, preserve environment/greedy, prioritize generalization, conditional BC/IQL
 - [ ] Remaining owner decisions: physical parameter approval, M2 acceptance/integration and subsequent official freeze/authorization
 - [ ] Confirmation of other teammate assignments if applicable
@@ -335,12 +335,14 @@ Timestep tests change decision frequency as well as discretization; not a proof 
 
 #### Remaining calibration limitations / verification checklist
 
-Mohzak has been asked by the owner to follow up on the first four items below. Results not yet received. A rerun by Mohzak confirms repeatability; independent reproduction requires a different investigator or independently executed verification. The optional clean-checkout QA teammate can help if feasible.
+Mohzak's December 3 follow-up received and reviewed: he reports an empty-data-directory rerun with all 137 pinned source files downloaded/hash-verified and all nine code cells executed in a fresh kernel; regenerated JSON byte-identical. Coordinator confirmed the manifest contains 131 StatsBomb and 6 Metrica source hashes, that nondeterministic elapsed time is excluded from the written manifest, and the reported geometry/limitations agree with the committed notebook/manifest. No new branch commit (still 89367a9); clean rerun evidence is teammate-reported, not independently executed or log-verified by coordinator. Same-author repeatability is established as reported, not independent reproduction. Nominal/affine median release depth 8.18/7.83 m (n=90), central lane 10.24/9.80 m (n=13); small conversion differences do not justify changing the controlled 8–12 m release range. Shot-conditioned selection excludes pre-shot interceptions. Reset conditions, 8 m/s² acceleration and 0.7 m effective reach remain modeling assumptions. Recommend retaining all existing physical defaults. Calibration review complete; independent rerun optional and presentation attribution/limitations still to be checked. Explicit owner physical approval remains pending.
 
-- [ ] Independently download/check raw inputs and rerun the notebook if feasible (coordinator has not independently downloaded all 128 matches or rerun it). Verify pinned hashes, filter counts, deterministic sensitivity output; if deadline prevents rerun, record reliance on reviewed teammate execution and preserve this limitation.
-- [ ] Disclose StatsBomb coordinates use nominal yard markings, not measured venue dimensions; retain the alternative affine-depth calculation and check its effect on interpretation.
-- [ ] Disclose empirical sample conditional on shots occurring (pre-shot interceptions excluded) and the central-lane subset is small (n=13). Do not infer reset, intended aim, unforced miss probability or whole-encounter outcomes from shot events.
-- [ ] Disclose reset conditions, maximum acceleration (8 m/s²) and interception radius (0.7 m) remain modeling assumptions. Tracking cannot establish these capability limits or verified ground-only speed; reach sensitivity materially affects prevention. Preserve these caveats in slides/results.
+- [x] Mohzak reports a clean rerun from empty data directory, downloading/verifying 137 pinned source files, executing nine code cells and reproducing JSON byte-for-byte. Coordinator verified manifest hash inventory and reported statistics, not the downloads or fresh execution.
+- [ ] Optional independent rerun by a different investigator; disclose reliance on reviewed teammate execution if not performed.
+- [x] Coordinate-conversion limitation documented in notebook and manifest; overall median nominal/affine 8.18/7.83 m, central lane 10.24/9.80 m. Carry caveat into slides.
+- [x] Shot-conditioned selection and central-lane n=13 documented; pre-shot interceptions excluded. Do not infer reset, intended aim, unforced miss probability or whole-encounter outcomes from shot events.
+- [x] Reset conditions, maximum acceleration (8 m/s²), interception radius (0.7 m) documented as assumptions; tracking cannot establish capability bounds or ground-only speed; reach sensitivity material.
+- [ ] Carry all calibration caveats (repeatability boundary, nominal scale, conditional selection, small samples, modeling assumptions and reach sensitivity) into final results/slides.
 - [ ] Verify primary-source citations, data-use terms and required attribution/logo before presentation/publication. Notebook includes source links and StatsBomb logo; independent terms check remains outstanding.
 - [ ] Owner explicitly approve recommended unchanged physical parameters or document a justified alternative. If changed, repeat relevant regression checks and development sanity tests before freeze.
 - [ ] Integrate the two calibration deliverables at M2 integration after owner approval. Calibration branch inherits Sandbox A, so preserve the latest training branch and main governance files; verify exact reviewed file blobs and merge result. No merge authorized yet.
