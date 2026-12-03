@@ -12,7 +12,7 @@ Can RL develop effective goalkeeping strategies? We independently reproduce the 
 - [Research notes](docs/RESEARCH_NOTES.md) — detailed shared rationale, literature, alternatives, data sources and decisions.
 - [Reference audit](docs/REPLICATION_AUDIT.md) — historical source analysis and exact terminal probes.
 
-**Status (December 3):** M0/M1 accepted and integrated on December 1 ([PR #1](https://github.com/assortedsphinx6/football-1v1-rl/pull/1)). M2 development evidence reviewed through [Sandbox B `61d81bd`](https://github.com/assortedsphinx6/football-1v1-rl/commit/61d81bd2d1df50a67ec59097177f9e754e3cbd29) on `phase-m2-training-readiness`, not yet merged into main. Isolated PPO runtime diagnostic handoff pending. Mohzak's calibration is delivered and reviewed, physical parameter approval and integration pending. Official experiments and held-out evaluation are not authorized. See TODO.md on main for current status and owner-approved gates.
+**Status (December 3):** M0/M1 accepted and integrated on December 1 ([PR #1](https://github.com/assortedsphinx6/football-1v1-rl/pull/1)). M2 development evidence reviewed through [Sandbox B `61d81bd`](https://github.com/assortedsphinx6/football-1v1-rl/commit/61d81bd2d1df50a67ec59097177f9e754e3cbd29) on `phase-m2-training-readiness`, not yet merged into main. Isolated PPO runtime diagnostics delivered and reviewed; recommend B3 with unchanged lambda .95, no additional tuning, pending owner approval. See TODO.md for archive verification and limitations. Mohzak's calibration is delivered and reviewed, physical parameter approval and integration pending. Official experiments and held-out evaluation are not authorized. See TODO.md on main for current status and owner-approved gates.
 
 ## Run the M0/M1 prototype
 
