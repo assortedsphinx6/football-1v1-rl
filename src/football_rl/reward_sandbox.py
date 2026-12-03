@@ -25,8 +25,10 @@ from .training import ALGORITHMS, bounded_prediction, train_run
 class RewardTrace(BufferAudit):
     """Keep the two reward channels, including partial episodes across learn() calls."""
 
-    def __init__(self, *, shaped):
-        super().__init__(shaped=shaped)
+    def __init__(self, *, shaped, terminal_distance_reward=False):
+        super().__init__(
+            shaped=shaped, terminal_distance_reward=terminal_distance_reward
+        )
         self.base = []
         self.training_rewards = []
         self.window_end = {}

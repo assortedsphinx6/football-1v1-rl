@@ -129,6 +129,7 @@ def train_run(
     trace=None,
     training_wrapper=None,
     development_probe=None,
+    algorithm_class=None,
 ):
     budget = settings[f"{stage}_steps"]
     interval = settings["evaluation_interval"]
@@ -136,7 +137,7 @@ def train_run(
         raise ValueError(
             "Both budgets and evaluation points must align with PPO rollouts"
         )
-    alg = ALGORITHMS[algo]
+    alg = algorithm_class or ALGORITHMS[algo]
     seed = settings["policy_seed"]
     run_id = f"{settings['config_id']}-{algo}-{stage}-s{seed}"
     checkpoint = directory / f"{run_id}.zip"

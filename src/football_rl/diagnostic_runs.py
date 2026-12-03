@@ -20,9 +20,10 @@ from .training import ALGORITHMS, TrainingTrace, train_run
 class BufferAudit(TrainingTrace):
     """Compare SB3's real buffers with transitions seen at the vector env boundary."""
 
-    def __init__(self, *, shaped=False):
+    def __init__(self, *, shaped=False, terminal_distance_reward=False):
         super().__init__()
         self.shaped = shaped
+        self.terminal_distance_reward = terminal_distance_reward
         self.block = []
         self.advantages = []
         self.values = []
@@ -41,7 +42,12 @@ class BufferAudit(TrainingTrace):
         assert (
             info["bank"] == "train" and info["base_reward"] == REWARDS[info["outcome"]]
         )
-        if self.shaped:
+        if self.terminal_distance_reward:
+            d = info["terminal_distance"]
+            expected = 2 * np.exp(-3 * d**2) - 1 if done and not timeout else 0.0
+            assert abs(info["training_reward"] - expected) < 1e-12
+            assert step["rewards"][0] == np.float32(info["training_reward"])
+        elif self.shaped:
             expected = (
                 info["base_reward"]
                 + self.model.gamma * info["phi_next"]

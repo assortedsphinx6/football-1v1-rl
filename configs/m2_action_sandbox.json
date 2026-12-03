@@ -1,0 +1,11 @@
+{
+  "config_id": "m2-action-v1",
+  "reviewed_commit": "eb89a6d2393cf9d2344e38fee67dc97fee81bf87",
+  "base_config": "configs/m2_readiness.json",
+  "profile_config": "configs/m2_diagnostics.json",
+  "seeds": [[17,27183],[23,27184]],
+  "steps": 102400,
+  "new_runs": {"a0":["distance"],"a1":["sparse","distance"],"a2":["sparse","distance"],"sac":["distance"]},
+  "action_probe_seed": 69573,
+  "samples_per_observation": 16
+}
