@@ -167,11 +167,13 @@ Owner requested group delegation and repository-hosted handoffs. These supportin
 
 | Teammate | Scope | Branch | Handoff |
 | --- | --- | --- | --- |
-| Konark | Independent clean-checkout QA of integrated M2, existing tests and bounded notebook reproduction; report defects, no fixes | qa-konark-reproduction | [Konark QA](docs/handoffs/konark_qa_handoff.md) |
-| Harley | Editable introductory slides, reference comparison, pitch/interface/opponent diagrams, recorded replay inventory and references | presentation-harley-assets | [Harley presentation](docs/handoffs/harley_presentation_handoff.md) |
-| Mohzak | Two editable calibration slides, empirical/sensitivity plots, limitations, source terms and attribution; no new experiments | presentation-mohzak-calibration | Use integrated calibration notebook/manifest and documented limitations |
+| Konark | Independent clean-checkout QA first; optional reference observation/causal-feature readiness audit | qa-konark-reproduction | [Konark QA](docs/handoffs/konark_qa_handoff.md) |
+| Harley | Offline BC/IQL readiness design package and synthetic numeric fixture specifications, plus editable introductory slides and visuals | presentation-harley-assets | [Harley presentation and offline readiness](docs/handoffs/harley_presentation_handoff.md) |
+| Mohzak | Calibration slides/attribution first; minimal reactive timing/evasion extension design and bounded backlog matrix | presentation-mohzak-calibration | [Mohzak calibration and design](docs/handoffs/mohzak_calibration_handoff.md) |
 
 All three use isolated checkouts from integrated checkpoint a9b3bf9 (read current main governance), push only their own compact deliverables, return exact remote commit SHA and stop for review. No edits to simulator, tests, configs, dependency pins, historical outputs or owner governance; no merges or reserved performance evaluation. Target December 4 morning for QA and December 4 first drafts for slides. Assignments prepared for owner group message; teammate acceptance and delivery not confirmed. Independent QA is distinct from the new M3 executable preflight and is not a reason to duplicate long training or delay M3 absent a concrete validity issue.
+
+Owner requested additional technical groundwork before teammates begin. These assignments authorize only review documents, conceptual diagrams and hand-computable synthetic fixtures; no new environment or algorithm implementation, dataset generation, training, reserved performance evaluation, or official config decisions. Harley's offline readiness is preparation for the existing conditional M4 gate, not M4 approval. Mohzak's reactive-opponent proposal is a separate future research option, not a new primary requirement. Konark's secondary feature audit is optional after QA. Do not hold up M3 or presentation for future-extension work. Coordinator 02 reviews any proposed implementation after official generalization and the Dec 4 M4 feasibility decision; explicit owner approval and distinct experiment versions/banks required. All assignments remain pending teammate acceptance/delivery.
 
 ## Coordinator 01 retirement handover — December 3 (integrated checkpoint)
 
