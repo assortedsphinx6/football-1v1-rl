@@ -6,9 +6,22 @@ Single shared task tracker for humans and coding agents. [PROJECT_SCOPE.md](PROJ
 
 ## Current coordination checkpoint — December 3
 
-M0/M1 accepted and integrated; M2 implementation and development evidence reviewed through [61d81bd](https://github.com/assortedsphinx6/football-1v1-rl/commit/61d81bd2d1df50a67ec59097177f9e754e3cbd29), not merged. Technical acceptance is distinct from final configuration freeze. Current parallel work: (1) Sandbox B handoff received; eight-run archive, source and numerical evidence reviewed at [61d81bd](https://github.com/assortedsphinx6/football-1v1-rl/commit/61d81bd2d1df50a67ec59097177f9e754e3cbd29); technical acceptance recommended, not integrated; (2) approved isolated PPO diagnostics delivered and reviewed; no evidence sufficient to justify another lambda training sandbox; B3 with lambda .95 remains recommended pending owner decision; (3) calibration delivered and coordinator reviewed, Mohzak assigned follow-up on four limitations; owner physical parameter approval pending. Sandbox A is complete. No additional RL training authorized. Review actual handoffs before deciding further work. See v3.1 scope for the clarified, unchanged scientific contract.
+M0/M1 accepted and integrated; M2 implementation and development evidence reviewed through [61d81bd](https://github.com/assortedsphinx6/football-1v1-rl/commit/61d81bd2d1df50a67ec59097177f9e754e3cbd29), not merged. Technical acceptance is distinct from final configuration freeze. Current parallel work: (1) Sandbox B handoff received; eight-run archive, source and numerical evidence reviewed at [61d81bd](https://github.com/assortedsphinx6/football-1v1-rl/commit/61d81bd2d1df50a67ec59097177f9e754e3cbd29); technical acceptance recommended, not integrated; (2) approved isolated PPO diagnostics delivered and reviewed; no evidence sufficient to justify another lambda training sandbox; B3 with lambda .95 selected by owner; exploratory PPO tuning closed; (3) calibration delivered and coordinator reviewed, Mohzak assigned follow-up on four limitations; owner physical parameter approval pending. Sandbox A is complete. No additional RL training authorized. Review actual handoffs before deciding further work. See v3.1 scope for the clarified, unchanged scientific contract.
 
 Protect M3 (official PPO/SAC and generalization) and the Dec 4 M4 feasibility gate. Aim to resolve M2 and calibration today, then freeze and launch official training as soon as approved. Dec 5 results freeze/slides, Dec 6 rehearsal, Dec 7 presentation at 3 PM (10 minutes + 5 minutes Q&A; all teammates participate). Do not extend exploratory tuning at the expense of E1/E2. A defensible negative PPO result is acceptable. Mohzak completed empirical calibration on December 3; reviewed [89367a9](https://github.com/assortedsphinx6/football-1v1-rl/commit/89367a9bedb4168ff569aceae57e87646e943779). Recommend retaining all physical defaults, pending owner approval; no source changes or integration yet. Remaining teammate ownership and clean-checkout reproduction remain open. Transfer the complete tracker, evidence, pending work and exact integrated SHA to Master Coordinator 02 at the M2 integration checkpoint, or use the emergency transition below if context capacity/reliability becomes a blocker earlier.
+
+### December 3 owner-approved development decisions
+
+The owner explicitly approved the following after the Sandbox B and independent PPO diagnostic reviews. This closes exploratory PPO tuning, but is **not** M2 integration approval, final physical parameter approval, a frozen official experiment configuration, or authorization for official training/evaluation.
+
+- [x] Select B3 exactly as tested in `m2-optimization-v1` at reviewed commit `61d81bd`: A2 transformed Gaussian with stored latent action and corrected likelihood, actor/critic 128×128 each, rollout 2,048, minibatch 256, 10 epochs, learning rate .0003, ratio clip .05, transformed entropy .01, target KL .03, value coefficient .5, gradient norm cap .5. Retain GAE lambda .95 and gamma .99. Preserve all other tested settings; do not infer B3 is optimal or that any individual ingredient caused the gain.
+- [x] Close further exploratory PPO tuning. Do not delegate or launch an additional lambda sandbox; reopen only upon concrete validity defect and explicit owner approval. GAE intervention was not tested; retain diagnostic uncertainty.
+- [x] Retain the existing sparse SAC recipe (32×32, twin critics, learning rate .0003, replay 100,000, learning starts 512, batch 64, tau .005, train frequency 1, gradient steps 1, automatic entropy coefficient and target entropy, target update interval 1, gamma .99), with shared sparse terminal reward and gamma .99. No reward or physics changes to favor an algorithm. Potential shaping not adopted; adapted IITK terminal-distance reward rejected.
+- [x] Preserve the existing stylized 2D environment and all five heuristics, including unchanged greedy. Final physical parameter sign-off is explicitly conditional on Mohzak's calibration follow-up. No defenders, additional reactive timing, new physics, or reward variants in the primary experiment. Any later extension requires a separate scientific rationale, owner approval, version and independent evaluation bank; do not modify the primary task after seeing final outcomes to manufacture RL superiority.
+- [x] Prioritize official generalization (M3 mandatory). Independent direct/dribbling scenario evaluation and reserved adaptive opponent evaluation after freeze; no final/held-out access for tuning. Report absolute prevention and generalization gaps with uncertainty and retain negative results. Greedy may remain stronger; no practical RL advantage claimed unless supported by official evidence.
+- [x] Retain conditional BC/IQL (M4), decide at December 4 feasibility gate; no implementation/training authorization yet.
+
+Next M2 gate: receive/review Mohzak's follow-up, record unresolved calibration limitations and obtain explicit owner approval of physical parameters. Then obtain explicit M2 acceptance/integration authorization; integrate reviewed training and calibration changes preserving latest governance and historical evidence, verify exact resulting tree/commit, and transfer to Coordinator 02 (or use emergency handover if context capacity requires earlier transition). Final freeze still needs exact executable config IDs, seeds/streams, matched interaction budget, evaluation counts/schedule, fixed checkpoint rule, regression checks and explicit official-run authorization. Independent QA/reload checks are desirable within deadline, not a mandate to repeat all development training.
 
 ## Master milestone tracker (December 3 checkpoint)
 
@@ -65,10 +78,10 @@ This is the consolidated coordination view, maintained alongside the detailed ev
 - [x] Independent PPO research report
 - [x] Independent actor-capacity and reflection-symmetry diagnostics delivered and reviewed
 - [x] Independent frozen-policy GAE and critic analysis delivered and reviewed
-- [x] Reconcile Sandbox B and independent findings (coordinator recommends B3, unchanged lambda; owner decision pending)
-- [ ] Deferred/not recommended: additional targeted GAE training (no consistent diagnostic gain; no authorization; reopen only for concrete validity defect or explicit owner-approved reason)
+- [x] Reconcile Sandbox B and independent findings (B3, unchanged lambda; owner approved)
+- [x] Decision: further targeted GAE training deferred/not authorized; exploratory tuning closed by owner (not an executed experiment)
 - [ ] Optional/deferred: asymmetric goal penalty
-- [ ] Select defensible PPO candidate
+- [x] Select B3 as PPO candidate (owner approved; official freeze pending)
 - [ ] M2 owner acceptance and integration
 
 ### Parallel calibration workstream
@@ -101,10 +114,10 @@ This is the consolidated coordination view, maintained alongside the detailed ev
 
 ### Final experimental configuration freeze
 - [ ] Final physical environment
-- [ ] Final PPO distribution and hyperparameters
-- [ ] Final SAC configuration
-- [ ] Shared training reward
-- [ ] Common discount factor
+- [x] Development choice: B3 PPO distribution/hyperparameters approved; executable official config verification remains open
+- [x] Development choice: existing sparse SAC recipe approved; official config verification remains open
+- [x] Development choice: shared sparse terminal reward approved
+- [x] Development choice: shared gamma .99 approved
 - [ ] Exact training budget and seed selection
 - [ ] Final evaluation protocol and fixed checkpoint rule
 - [ ] Regression checks under frozen configuration
@@ -173,17 +186,18 @@ Repository: https://github.com/assortedsphinx6/football-1v1-rl. Training branch 
 - Approved v3.1 scope, unchanged enhanced 2D ground-shot dynamics; no realism/algorithm expansion. M0/M1 complete; M2 not integrated.
 - Sparse terminal reward and gamma .99 leading shared candidates; potential shaping not adopted, adapted terminal-distance reward rejected for observed misalignment. Final experiment settings not frozen.
 - Calibration recommends retaining every physical parameter. No owner approval yet. Four limitations, attribution and feasible independent rerun remain open; same-author rerun does not establish independent reproduction.
-- PPO improvement does not require beating SAC/greedy. Long rollouts promising; B1/B3 tied mean endpoint 42%, B3 recommended under predeclared criteria after full source/ledger review and isolated diagnostic review; retain gamma .99 and lambda .95. GAE effect on training untested; no evidence sufficient for another training sandbox. Final selection still owner-approved. No further RL training authorized.
+- PPO improvement does not require beating SAC/greedy. Long rollouts promising; B1/B3 tied mean endpoint 42%, B3 recommended under predeclared criteria after full source/ledger review and isolated diagnostic review; retain gamma .99 and lambda .95. GAE effect on training untested; no evidence sufficient for another training sandbox. Owner approved B3, lambda .95, sparse SAC, shared sparse reward/gamma .99 and closure of tuning on December 3. Preserve environment and all heuristics; physical parameter approval, M2 integration and official freeze remain open. Conditional M4 retained. No further RL training authorized.
 - Final and held-out banks reserved; fixed final checkpoint; do not use test outcomes to tune. Protect M3 generalization and the Dec 4 offline feasibility gate. M4 conditional; deadline Dec 7 at 3 PM.
 
 ### Emergency bootstrap instructions for Coordinator 02
-Read current main PROJECT_SCOPE.md, AGENTS.md, TODO.md, README.md, docs/RESEARCH_NOTES.md and docs/REPLICATION_AUDIT.md before acting. Treat GitHub as authoritative over older ChatGPT Project attachments. Verify current branch heads and exact commits. Read the latest supplied Codex/teammate handoffs and inspect artifacts; distinguish delivered, reviewed, tested, integrated and officially evaluated. Start from the first unfinished task in this checklist; never restart completed experiments or assume an approval. Keep this TODO updated after each review. If a handoff arrives while the prior chat is unavailable, review it here and record results/limitations. Resolve bounded diagnostics, select a defensible PPO candidate, review calibration and obtain owner acceptance before integration. Merge only with explicit owner approval, preserve latest main governance and all reviewed historical evidence, verify exact merge content. Then freeze settings and get explicit official training authorization. Do not make additional tuning or independent reruns hard blockers unless needed to resolve a concrete validity problem. Preserve all negative results. No background work or assumption that running sessions have completed.
+Read current main PROJECT_SCOPE.md, AGENTS.md, TODO.md, README.md, docs/RESEARCH_NOTES.md and docs/REPLICATION_AUDIT.md before acting. Treat GitHub as authoritative over older ChatGPT Project attachments. Verify current branch heads and exact commits. Read the latest supplied Codex/teammate handoffs and inspect artifacts; distinguish delivered, reviewed, tested, integrated and officially evaluated. Start from the first unfinished task in this checklist; never restart completed experiments or assume an approval. Keep this TODO updated after each review. If a handoff arrives while the prior chat is unavailable, review it here and record results/limitations. Bounded diagnostics are closed and B3 is owner-selected; review calibration and obtain owner acceptance before integration. Merge only with explicit owner approval, preserve latest main governance and all reviewed historical evidence, verify exact merge content. Then freeze settings and get explicit official training authorization. Do not make additional tuning or independent reruns hard blockers unless needed to resolve a concrete validity problem. Preserve all negative results. No background work or assumption that running sessions have completed.
 
 ### Next inputs expected from owner
 - [x] Sandbox B complete Codex handoff and validation evidence received/reviewed
 - [x] Independent PPO runtime diagnostic handoff and ZIP artifacts received/reviewed
 - [ ] Mohzak calibration follow-up (four limitations and any repeatability evidence)
-- [ ] Owner decisions on configuration, acceptance and integration
+- [x] Owner development decisions: B3, lambda .95, sparse SAC/reward, gamma .99, preserve environment/greedy, prioritize generalization, conditional BC/IQL
+- [ ] Remaining owner decisions: physical parameter approval, M2 acceptance/integration and subsequent official freeze/authorization
 - [ ] Confirmation of other teammate assignments if applicable
 
 At each new handoff, update this checkpoint and the relevant detailed section before beginning another major task. If context becomes constrained, the owner can open Coordinator 02 and paste the bootstrap instructions immediately. The successor inherits the open tasks, not an assumption that M2 is finished.
@@ -444,7 +458,7 @@ Independent report (December 3, owner supplied): static audit anchored at 18b870
 - [x] Sandbox B recovery handoff: Codex reported all eight completed before interruption; no active/incomplete workers, no restarts; archive independently reconciled.
 - [x] Isolated supervised greedy capacity/symmetry probe: ~10,000 train-bank observations split by scenario, 32x32 vs 128x128 A2 actors, same supervised protocol, closed-loop dev outcomes. Diagnostic weights never initialize official agents and do not count as formal BC.
 - [x] Frozen-policy GAE/critic probe: archived A2 seeds 17 and 23 (if available), ~512 stochastic training-bank diagnostic encounters per policy, lambda .95/.98/1.0 on identical trajectories, gamma .99, raw and normalized advantages, Monte Carlo residuals (not true counterfactual advantages), phase-specific critic error and gradient estimates across encounter subsets. No weight updates; completed Sandbox B checkpoint only after separate review. Separate worktree/artifacts, one Torch thread. No new RL training or further lambda intervention authorized.
-- [x] Reconcile independent findings with Sandbox B: bounded diagnostic results below support retaining the B3 candidate and lambda .95, not another RL run. No claim that GAE causes failure. Owner selection remains pending.
+- [x] Reconcile independent findings with Sandbox B: bounded diagnostic results below support retaining the B3 candidate and lambda .95, not another RL run. No claim that GAE causes failure. Owner approved this selection and closed further exploratory tuning.
 - [ ] For local inspection and approved bounded diagnostics, use separate read-only/isolated Codex session; no active checkout edits/switches, process interference, artifact overwrites, remote writes, duplicate B runs or final/held-out access. Any executable source changes require isolated temporary clone/detached worktree, separate artifact paths and approval of substantial computation. No open-ended additional tuning.
 
 ### December 3 isolated PPO diagnostic handoff and coordinator review
@@ -479,8 +493,8 @@ Longer lambda closer to realized residual on raw advantages but no consistent st
 **Reconciliation:** discovery/retention and useful physical exploration more plausible than a representational impossibility. A2 seed 17 rarely sustains useful approach (5% of pre-release decisions reach >=1 m/s); seed 23 often advances (87.4%) but saturates ~94% of Box draws, effective forward SD .095 versus .568 in seed 17. Critic weak realized-return prediction and asymmetry supported; causal roles inconclusive. B1 long rollout alone improves A2 endpoints/area with equal interactions/Adam steps; B2 entropy alone reduces saturation but inconsistent prevention. B3 selected provisionally by fixed-endpoint mean tie, better worst seed and curve area, not by claim that width or GAE caused improvement. Recommend B3 sparse gamma=.99, lambda=.95 as-is, no additional GAE sandbox. B3 still conservative and zero interceptions; sparse SAC 70/74% and greedy 81% beat B3 39/45% on reused development bank. No claim of superiority or generalization yet. Retain strong heuristic; do not manipulate physics or baselines to force RL win.
 
 - [x] Verify diagnostic artifact inventory and selected calculations; document limitations.
-- [x] Complete coordinator recommendation: close exploratory PPO tuning; retain B3 candidate, unchanged lambda, pending owner approval.
-- [ ] Owner explicitly approve B3 candidate/no further tuning, or give concrete justification for alternative.
+- [x] Coordinator recommendation accepted: close exploratory PPO tuning; retain B3 candidate, unchanged lambda.
+- [x] Owner explicitly approved B3 candidate, lambda .95 and no further exploratory tuning on December 3.
 - [ ] Preserve owner ZIP outside ephemeral directory; make it accessible for successor and final reproducibility review. Consider a compact reviewed evidence/source archive as part of integration (no raw large arrays or fitted binaries required in Git).
 - [ ] Independent clean-checkout QA of final integrated code and final config, if feasible; optional independent Sandbox B reload if local binaries available. No full development retraining required. Official M3 checkpoints must pass documented reload checks.
 - [ ] Final narrative: compare reward-only learning with strong domain-designed heuristic and characterize discovery, retention, sample efficiency, and held-out robustness. If heuristic wins, report it directly. Report absolute held-out prevention alongside within-method generalization gap. Do not claim RL is necessary for this simplified task. Do not downgrade heuristic or alter dynamics after looking at outcomes. M3 remains mandatory.
@@ -488,7 +502,8 @@ Longer lambda closer to realized residual on raw advantages but no consistent st
 ### Final experimental configuration freeze (separate from implementation integration)
 
 - [ ] Approve unchanged physical parameters as recommended by reviewed calibration; baseline geometry/timestep/reach sensitivity delivered, remaining limitations above. Verify regression checks under final configuration and preserve M1 historical config.
-- [ ] Approve final PPO distribution, architecture, optimizer and exploration settings; approve SAC settings and common training reward/discount, shared observation/action and attacker mix.
+- [x] Owner approved B3 and existing sparse SAC development recipes, common sparse reward and gamma .99, unchanged environment/heuristics.
+- [ ] Resolve exact executable official configuration and verify approved PPO/SAC settings, shared observation/action and attacker mix before freeze.
 - [ ] Freeze exact config IDs, training seeds and scenario-stream seeds, matched interaction budget and evaluation schedule. Candidate 204,800 actual transitions per method per seed, seeds 0/1/2; not approved yet. Target 100 intermediate dev episodes/checkpoint, 500 final per opponent per seed if affordable. Predeclare fixed final checkpoint, bank membership, metrics and no final/held-out tuning.
 - [ ] Verify final configuration and issue explicit owner/coordinator authorization before official runs. If calibration changes physics, rerun bounded development sanity checks; do not mix incompatible environment versions in official comparison.
 
