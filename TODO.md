@@ -110,7 +110,7 @@ This is the consolidated coordination view, maintained alongside the detailed ev
 - [x] Integrate reviewed M2 and calibration work with owner approval
 - [x] Verify integrated commit and protected documents (105/105 blobs/modes)
 - [x] Prepare comprehensive Coordinator 02 handover (see retirement checkpoint below)
-- [ ] Owner opens Coordinator 02 and transfers coordination
+- [x] Owner opened Coordinator 02 and transferred coordination (successor proposal received December 3)
 - [ ] Synchronize outdated ChatGPT Project Markdown uploads (GitHub main governs in the meantime)
 
 ### Final experimental configuration freeze
@@ -150,7 +150,7 @@ This is the consolidated coordination view, maintained alongside the detailed ev
 - [ ] Executed 04_offline_learning.ipynb or documented deferral
 
 ### Team, presentation and final delivery
-- [ ] Confirm other teammate assignments (QA and visual assets proposed, not confirmed)
+- [ ] Confirm teammate acceptance: Konark assigned independent QA; Harley assigned introductory presentation assets; Mohzak requested calibration slides and attribution follow-up. Handoffs published in docs/handoffs/; responses pending.
 - [ ] Independent clean-checkout reproduction if feasible
 - [ ] Final results and configuration freeze
 - [ ] Research figures and visual demonstrations
@@ -160,6 +160,18 @@ This is the consolidated coordination view, maintained alongside the detailed ev
 - [ ] 10-minute rehearsal and 5-minute Q&A preparation
 - [ ] Final repository cleanup and reproducibility review
 - [ ] December 7 presentation at 3 PM and slide submission
+
+## Supporting teammate assignments — December 3
+
+Owner requested group delegation and repository-hosted handoffs. These supporting tasks do not authorize official experiments. Coordinator 02 owns scientific freeze, official runner/preflight, M3 training/evaluation, M4 gate and final narrative.
+
+| Teammate | Scope | Branch | Handoff |
+| --- | --- | --- | --- |
+| Konark | Independent clean-checkout QA of integrated M2, existing tests and bounded notebook reproduction; report defects, no fixes | qa-konark-reproduction | [Konark QA](docs/handoffs/konark_qa_handoff.md) |
+| Harley | Editable introductory slides, reference comparison, pitch/interface/opponent diagrams, recorded replay inventory and references | presentation-harley-assets | [Harley presentation](docs/handoffs/harley_presentation_handoff.md) |
+| Mohzak | Two editable calibration slides, empirical/sensitivity plots, limitations, source terms and attribution; no new experiments | presentation-mohzak-calibration | Use integrated calibration notebook/manifest and documented limitations |
+
+All three use isolated checkouts from integrated checkpoint a9b3bf9 (read current main governance), push only their own compact deliverables, return exact remote commit SHA and stop for review. No edits to simulator, tests, configs, dependency pins, historical outputs or owner governance; no merges or reserved performance evaluation. Target December 4 morning for QA and December 4 first drafts for slides. Assignments prepared for owner group message; teammate acceptance and delivery not confirmed. Independent QA is distinct from the new M3 executable preflight and is not a reason to duplicate long training or delay M3 absent a concrete validity issue.
 
 ## Coordinator 01 retirement handover — December 3 (integrated checkpoint)
 
@@ -219,7 +231,7 @@ Read current main PROJECT_SCOPE.md, AGENTS.md, TODO.md, README.md, docs/RESEARCH
 - [x] Owner development decisions: B3, lambda .95, sparse SAC/reward, gamma .99, preserve environment/greedy, prioritize generalization, conditional BC/IQL
 - [x] Owner approved calibration, physical parameters and M2 integration; merged and verified
 - [ ] Remaining owner decision: official configuration freeze/authorization
-- [ ] Confirmation of other teammate assignments if applicable
+- [ ] Confirm teammate acceptance and receive branch handoffs (Konark QA, Harley presentation assets, Mohzak calibration slides/attribution)
 
 At each new handoff, update this checkpoint and the relevant detailed section before beginning another major task. If context becomes constrained, the owner can open Coordinator 02 and paste the bootstrap instructions immediately. The successor inherits the open tasks, not an assumption that M2 is finished.
 
