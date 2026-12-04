@@ -1,0 +1,16 @@
+policy,opponent,episodes,goals,saves,interceptions,misses,truncations,steps,prevention,conditional_save,mean_resolved_return
+stationary,all,100,65,35,0,0,0,4324,0.35,0.35,-0.3
+stationary,direct,50,32,18,0,0,0,2068,0.36,0.36,-0.28
+stationary,dribbling,50,33,17,0,0,0,2256,0.34,0.34,-0.32
+random,all,100,71,29,0,0,0,4332,0.29,0.29,-0.42
+random,direct,50,37,13,0,0,0,2078,0.26,0.26,-0.48
+random,dribbling,50,34,16,0,0,0,2254,0.32,0.32,-0.36
+greedy,all,100,19,54,27,0,0,3551,0.81,0.7397260273972602,0.62
+greedy,direct,50,10,28,12,0,0,1702,0.8,0.7368421052631579,0.6
+greedy,dribbling,50,9,26,15,0,0,1849,0.82,0.7428571428571429,0.64
+rush,all,100,25,47,28,0,0,3607,0.75,0.6527777777777778,0.5
+rush,direct,50,14,23,13,0,0,1747,0.72,0.6216216216216216,0.44
+rush,dribbling,50,11,24,15,0,0,1860,0.78,0.6857142857142857,0.56
+angle,all,100,44,56,0,0,0,4129,0.56,0.56,0.12
+angle,direct,50,25,25,0,0,0,1983,0.5,0.5,0.0
+angle,dribbling,50,19,31,0,0,0,2146,0.62,0.62,0.24
