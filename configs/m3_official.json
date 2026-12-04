@@ -1,0 +1,247 @@
+{
+  "config_id": "m3-official-v1",
+  "pitch": {
+    "length": 25.0,
+    "half_width": 12.0,
+    "goal_half_width": 3.66,
+    "dt": 0.05,
+    "start_distance": [
+      14.0,
+      20.0
+    ],
+    "start_y_limit": 5.0,
+    "keeper_start": [
+      23.5,
+      0.0
+    ],
+    "keeper_x_bounds": [
+      13.0,
+      24.5
+    ],
+    "dribble_speed": [
+      3.0,
+      6.0
+    ],
+    "keeper_speed": 4.5,
+    "keeper_accel": 8.0,
+    "reach": 0.7,
+    "shot_speed": [
+      15.0,
+      25.0
+    ],
+    "release_distance": [
+      8.0,
+      12.0
+    ],
+    "target_y_limit": 3.4,
+    "dribble_deadline": 5.0,
+    "horizon": 8.0
+  },
+  "observation": {
+    "fields": [
+      "attacker_x",
+      "attacker_y",
+      "attacker_vx",
+      "attacker_vy",
+      "keeper_x",
+      "keeper_y",
+      "keeper_vx",
+      "keeper_vy",
+      "ball_x",
+      "ball_y",
+      "ball_vx",
+      "ball_vy",
+      "shot_phase",
+      "elapsed_time"
+    ],
+    "dtype": "float32",
+    "scales": [
+      25,
+      12,
+      6,
+      6,
+      25,
+      12,
+      4.5,
+      4.5,
+      25,
+      12,
+      25,
+      25,
+      1,
+      8
+    ],
+    "low": [
+      0,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      -1,
+      0,
+      0
+    ],
+    "high": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "action": {
+    "shape": [
+      2
+    ],
+    "dtype": "float32",
+    "low": -1,
+    "high": 1,
+    "meaning": "Desired keeper velocity, Euclidean norm capped at one before shared acceleration and wall limits."
+  },
+  "reward": {
+    "ongoing": 0,
+    "goal": -1,
+    "interception": 1,
+    "save": 1,
+    "miss": 1,
+    "truncated": 0
+  },
+  "device": "cpu",
+  "torch_threads": 1,
+  "algorithms": {
+    "ppo": {
+      "model": "TransformedPPO",
+      "policy": "TransformedPolicy",
+      "buffer": "LatentRolloutBuffer"
+    },
+    "sac": {
+      "model": "SAC",
+      "policy": "MlpPolicy",
+      "buffer": "ReplayBuffer"
+    }
+  },
+  "ppo": {
+    "n_steps": 2048,
+    "batch_size": 256,
+    "n_epochs": 10,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "learning_rate": 0.0003,
+    "clip_range": 0.05,
+    "ent_coef": 0.01,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "policy_kwargs": {
+      "net_arch": {
+        "pi": [
+          128,
+          128
+        ],
+        "vf": [
+          128,
+          128
+        ]
+      }
+    },
+    "target_kl": 0.03,
+    "use_sde": false
+  },
+  "sac": {
+    "learning_rate": 0.0003,
+    "buffer_size": 100000,
+    "learning_starts": 512,
+    "batch_size": 64,
+    "tau": 0.005,
+    "gamma": 0.99,
+    "train_freq": 1,
+    "gradient_steps": 1,
+    "ent_coef": "auto",
+    "target_entropy": "auto",
+    "target_update_interval": 1,
+    "policy_kwargs": {
+      "net_arch": [
+        32,
+        32
+      ],
+      "n_critics": 2
+    },
+    "use_sde": false
+  },
+  "training_mixture": {
+    "direct": 0.5,
+    "dribbling": 0.5
+  },
+  "training_sampling": "Uniform integer scenario IDs with replacement. Even IDs are direct and odd IDs are dribbling.",
+  "banks": {
+    "train": [
+      1000000,
+      901000000
+    ],
+    "development": [
+      910000000,
+      910000100
+    ],
+    "final_id": [
+      920000000,
+      920001000
+    ],
+    "held_out": [
+      930000000,
+      930000500
+    ]
+  },
+  "heuristics": [
+    "stationary",
+    "random",
+    "greedy",
+    "rush",
+    "angle"
+  ],
+  "random_keeper_seed": 3901,
+  "fresh_initialization": true,
+  "deterministic_evaluation": true,
+  "checkpoint_rule": "Fixed endpoint of each run",
+  "official": {
+    "seed_pairs": [
+      [
+        0,
+        38101
+      ],
+      [
+        1,
+        38102
+      ],
+      [
+        2,
+        38103
+      ]
+    ],
+    "steps": 204800,
+    "evaluation_interval": 20480
+  },
+  "preflight": {
+    "seed_pairs": [
+      [
+        907,
+        38199
+      ]
+    ],
+    "steps": 4096,
+    "evaluation_interval": 2048
+  }
+}

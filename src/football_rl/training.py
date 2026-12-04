@@ -2,11 +2,13 @@
 
 import argparse
 import csv
+from contextlib import nullcontext
 from hashlib import sha256
 from importlib.metadata import version
 import json
 from pathlib import Path
 import platform
+import random
 from tempfile import mkdtemp
 from time import perf_counter
 
@@ -41,14 +43,18 @@ def policy_summary(rows):
     }
 
 
-def baseline_development(pitch, random_seed):
-    factories = {
+def keeper_factories(pitch, random_seed):
+    return {
         "stationary": lambda i: stationary,
         "random": lambda i: random_keeper(random_seed, i),
         "greedy": lambda i: greedy(pitch),
         "rush": lambda i: positioning_keeper(pitch, "rush"),
         "angle": lambda i: positioning_keeper(pitch, "angle"),
     }
+
+
+def baseline_development(pitch, random_seed):
+    factories = keeper_factories(pitch, random_seed)
     summary, episodes = {}, []
     for name, factory in factories.items():
         rows = evaluate(pitch, BANKS["development"], factory, bank="development")
@@ -119,6 +125,17 @@ def optimizer_counts(model):
     }
 
 
+def load_checkpoint(algorithm, checkpoint, device):
+    """SB3 reconstructs and seeds a model on load. Preserve the CPU worker RNGs."""
+    py_state, np_state = random.getstate(), np.random.get_state()
+    try:
+        with torch.random.fork_rng(devices=[]):
+            return algorithm.load(checkpoint, device=device)
+    finally:
+        random.setstate(py_state)
+        np.random.set_state(np_state)
+
+
 def train_run(
     settings,
     pitch,
@@ -130,6 +147,7 @@ def train_run(
     training_wrapper=None,
     development_probe=None,
     algorithm_class=None,
+    evaluation_context=None,
 ):
     budget = settings[f"{stage}_steps"]
     interval = settings["evaluation_interval"]
@@ -170,20 +188,21 @@ def train_run(
                 raise FloatingPointError(f"Nonfinite training diagnostic at {steps}")
         if model.num_timesteps != steps:
             raise RuntimeError("Unexpected actual interaction budget")
-        evaluated = model
-        if steps == budget:
-            model.save(checkpoint)
-            evaluated = alg.load(checkpoint, device=settings["device"])
-            assert evaluated.num_timesteps == steps
-            matched = check_reload(model, evaluated, pitch)
-        start = perf_counter()
-        dev = evaluate(
-            pitch,
-            BANKS["development"],
-            lambda i: lambda obs: bounded_prediction(evaluated, obs),
-            bank="development",
-        )
-        elapsed = perf_counter() - start
+        with evaluation_context(model, steps) if evaluation_context else nullcontext():
+            evaluated = model
+            if steps == budget:
+                model.save(checkpoint)
+                evaluated = load_checkpoint(alg, checkpoint, settings["device"])
+                assert evaluated.num_timesteps == steps
+                matched = check_reload(model, evaluated, pitch)
+            start = perf_counter()
+            dev = evaluate(
+                pitch,
+                BANKS["development"],
+                lambda i: lambda obs: bounded_prediction(evaluated, obs),
+                bank="development",
+            )
+            elapsed = perf_counter() - start
         eval_seconds += elapsed
         curve.append(
             dict(
