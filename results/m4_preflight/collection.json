@@ -1,0 +1,672 @@
+{
+  "calls": {
+    "reset": 8,
+    "step": 276
+  },
+  "coverage": {
+    "behavior_shares": {
+      "angle": {
+        "episode_share": 0.25,
+        "row_share": 0.27898550724637683,
+        "rows": 77
+      },
+      "greedy": {
+        "episode_share": 0.25,
+        "row_share": 0.2210144927536232,
+        "rows": 61
+      },
+      "random": {
+        "episode_share": 0.25,
+        "row_share": 0.27898550724637683,
+        "rows": 77
+      },
+      "rush": {
+        "episode_share": 0.25,
+        "row_share": 0.2210144927536232,
+        "rows": 61
+      }
+    },
+    "depth_edges_m": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12.5
+    ],
+    "issues": [],
+    "lateral_edges_m": [
+      -12,
+      -8,
+      -4,
+      0,
+      4,
+      8,
+      12
+    ],
+    "official_gate_applied": false,
+    "strata": [
+      {
+        "behavior": "greedy",
+        "component_lower_mass": [
+          0.0,
+          0.0
+        ],
+        "component_quantiles": [
+          [
+            -0.9989045858383179,
+            0.046793993562459946
+          ],
+          [
+            -0.9986068308353424,
+            0.052765702828764915
+          ],
+          [
+            -0.9981075525283813,
+            0.0614924319088459
+          ],
+          [
+            -0.9970346689224243,
+            0.07694263011217117
+          ],
+          [
+            -0.9341195225715637,
+            0.3569604158401489
+          ]
+        ],
+        "component_upper_mass": [
+          0.0,
+          0.0
+        ],
+        "episodes": 1,
+        "flight_rows": 2,
+        "interception_frequency": 0.0,
+        "keeper_depth_m_hist": [
+          7,
+          10,
+          9,
+          9,
+          0,
+          0
+        ],
+        "keeper_lateral_m_hist": [
+          0,
+          0,
+          0,
+          35,
+          0,
+          0
+        ],
+        "mean_return": 1.0,
+        "norm_above_one": 0.5142857142857142,
+        "opponent": "direct",
+        "outcomes": {
+          "save": 1
+        },
+        "rows": 35,
+        "split": "smoke"
+      },
+      {
+        "behavior": "rush",
+        "component_lower_mass": [
+          0.0,
+          0.0
+        ],
+        "component_quantiles": [
+          [
+            -0.9973424077033997,
+            0.07285676896572113
+          ],
+          [
+            -0.9972524344921112,
+            0.07407327741384506
+          ],
+          [
+            -0.9955615997314453,
+            0.09411213546991348
+          ],
+          [
+            -0.9941970407962799,
+            0.1075742319226265
+          ],
+          [
+            -0.7538126111030579,
+            0.6570894718170166
+          ]
+        ],
+        "component_upper_mass": [
+          0.0,
+          0.0
+        ],
+        "episodes": 1,
+        "flight_rows": 2,
+        "interception_frequency": 0.0,
+        "keeper_depth_m_hist": [
+          7,
+          10,
+          9,
+          9,
+          0,
+          0
+        ],
+        "keeper_lateral_m_hist": [
+          0,
+          0,
+          0,
+          35,
+          0,
+          0
+        ],
+        "mean_return": 1.0,
+        "norm_above_one": 0.2857142857142857,
+        "opponent": "direct",
+        "outcomes": {
+          "save": 1
+        },
+        "rows": 35,
+        "split": "smoke"
+      },
+      {
+        "behavior": "angle",
+        "component_lower_mass": [
+          0.0,
+          0.0
+        ],
+        "component_quantiles": [
+          [
+            -0.9977197647094727,
+            -0.054406099021434784
+          ],
+          [
+            -0.9967101812362671,
+            0.060093339532613754
+          ],
+          [
+            0.37925273180007935,
+            0.07755021750926971
+          ],
+          [
+            0.7245581746101379,
+            0.27431750297546387
+          ],
+          [
+            0.9616391658782959,
+            0.9252931475639343
+          ]
+        ],
+        "component_upper_mass": [
+          0.0,
+          0.0
+        ],
+        "episodes": 1,
+        "flight_rows": 12,
+        "interception_frequency": 0.0,
+        "keeper_depth_m_hist": [
+          7,
+          16,
+          22,
+          0,
+          0,
+          0
+        ],
+        "keeper_lateral_m_hist": [
+          0,
+          0,
+          0,
+          45,
+          0,
+          0
+        ],
+        "mean_return": -1.0,
+        "norm_above_one": 0.2,
+        "opponent": "direct",
+        "outcomes": {
+          "goal": 1
+        },
+        "rows": 45,
+        "split": "smoke"
+      },
+      {
+        "behavior": "random",
+        "component_lower_mass": [
+          0.0,
+          0.0
+        ],
+        "component_quantiles": [
+          [
+            -0.9486606121063232,
+            -0.8909893035888672
+          ],
+          [
+            -0.29741349816322327,
+            -0.5200898051261902
+          ],
+          [
+            0.16510683298110962,
+            0.029135797172784805
+          ],
+          [
+            0.5733636021614075,
+            0.5124170184135437
+          ],
+          [
+            0.9891241192817688,
+            0.9830763339996338
+          ]
+        ],
+        "component_upper_mass": [
+          0.0,
+          0.0
+        ],
+        "episodes": 1,
+        "flight_rows": 12,
+        "interception_frequency": 0.0,
+        "keeper_depth_m_hist": [
+          45,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "keeper_lateral_m_hist": [
+          0,
+          0,
+          33,
+          12,
+          0,
+          0
+        ],
+        "mean_return": -1.0,
+        "norm_above_one": 0.3333333333333333,
+        "opponent": "direct",
+        "outcomes": {
+          "goal": 1
+        },
+        "rows": 45,
+        "split": "smoke"
+      },
+      {
+        "behavior": "greedy",
+        "component_lower_mass": [
+          0.0,
+          0.0
+        ],
+        "component_quantiles": [
+          [
+            -0.9811782836914062,
+            0.19310398399829865
+          ],
+          [
+            -0.9768257886171341,
+            0.2139969915151596
+          ],
+          [
+            -0.968212753534317,
+            0.2501070946455002
+          ],
+          [
+            -0.9435622245073318,
+            0.3307547867298126
+          ],
+          [
+            -0.8299726247787476,
+            0.5578041672706604
+          ]
+        ],
+        "component_upper_mass": [
+          0.0,
+          0.0
+        ],
+        "episodes": 1,
+        "flight_rows": 2,
+        "interception_frequency": 0.0,
+        "keeper_depth_m_hist": [
+          7,
+          10,
+          9,
+          0,
+          0,
+          0
+        ],
+        "keeper_lateral_m_hist": [
+          0,
+          0,
+          0,
+          26,
+          0,
+          0
+        ],
+        "mean_return": 1.0,
+        "norm_above_one": 0.6153846153846154,
+        "opponent": "dribbling",
+        "outcomes": {
+          "save": 1
+        },
+        "rows": 26,
+        "split": "smoke"
+      },
+      {
+        "behavior": "rush",
+        "component_lower_mass": [
+          0.0,
+          0.0
+        ],
+        "component_quantiles": [
+          [
+            -0.9998136162757874,
+            -0.5694563388824463
+          ],
+          [
+            -0.9943088591098785,
+            -0.013960376381874084
+          ],
+          [
+            -0.9616308212280273,
+            0.2689037024974823
+          ],
+          [
+            -0.6612827926874161,
+            0.74971804022789
+          ],
+          [
+            -0.5095892548561096,
+            0.8604177832603455
+          ]
+        ],
+        "component_upper_mass": [
+          0.0,
+          0.0
+        ],
+        "episodes": 1,
+        "flight_rows": 2,
+        "interception_frequency": 0.0,
+        "keeper_depth_m_hist": [
+          7,
+          10,
+          9,
+          0,
+          0,
+          0
+        ],
+        "keeper_lateral_m_hist": [
+          0,
+          0,
+          0,
+          26,
+          0,
+          0
+        ],
+        "mean_return": 1.0,
+        "norm_above_one": 0.5,
+        "opponent": "dribbling",
+        "outcomes": {
+          "save": 1
+        },
+        "rows": 26,
+        "split": "smoke"
+      },
+      {
+        "behavior": "angle",
+        "component_lower_mass": [
+          0.0,
+          0.0
+        ],
+        "component_quantiles": [
+          [
+            -0.958876371383667,
+            -0.9230460524559021
+          ],
+          [
+            -0.9354409873485565,
+            -0.016423478722572327
+          ],
+          [
+            -0.727746456861496,
+            0.2691773325204849
+          ],
+          [
+            0.652793824672699,
+            0.3227936178445816
+          ],
+          [
+            0.8850721120834351,
+            0.364841103553772
+          ]
+        ],
+        "component_upper_mass": [
+          0.0,
+          0.0
+        ],
+        "episodes": 1,
+        "flight_rows": 8,
+        "interception_frequency": 0.0,
+        "keeper_depth_m_hist": [
+          7,
+          13,
+          12,
+          0,
+          0,
+          0
+        ],
+        "keeper_lateral_m_hist": [
+          0,
+          0,
+          0,
+          32,
+          0,
+          0
+        ],
+        "mean_return": -1.0,
+        "norm_above_one": 0.3125,
+        "opponent": "dribbling",
+        "outcomes": {
+          "goal": 1
+        },
+        "rows": 32,
+        "split": "smoke"
+      },
+      {
+        "behavior": "random",
+        "component_lower_mass": [
+          0.0,
+          0.0
+        ],
+        "component_quantiles": [
+          [
+            -0.9771295189857483,
+            -0.985332190990448
+          ],
+          [
+            -0.3139645606279373,
+            -0.27083268016576767
+          ],
+          [
+            0.004756297450512648,
+            0.033424753695726395
+          ],
+          [
+            0.635535255074501,
+            0.4915234223008156
+          ],
+          [
+            0.8870561718940735,
+            0.699611246585846
+          ]
+        ],
+        "component_upper_mass": [
+          0.0,
+          0.0
+        ],
+        "episodes": 1,
+        "flight_rows": 8,
+        "interception_frequency": 0.0,
+        "keeper_depth_m_hist": [
+          32,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "keeper_lateral_m_hist": [
+          0,
+          0,
+          31,
+          1,
+          0,
+          0
+        ],
+        "mean_return": -1.0,
+        "norm_above_one": 0.15625,
+        "opponent": "dribbling",
+        "outcomes": {
+          "goal": 1
+        },
+        "rows": 32,
+        "split": "smoke"
+      }
+    ]
+  },
+  "episodes": [
+    {
+      "behavior": "greedy",
+      "episode": 0,
+      "opponent": "direct",
+      "outcome": "save",
+      "reward": 1,
+      "rows": 35,
+      "scenario_id": 88913462,
+      "split": "smoke"
+    },
+    {
+      "behavior": "rush",
+      "episode": 1,
+      "opponent": "direct",
+      "outcome": "save",
+      "reward": 1,
+      "rows": 35,
+      "scenario_id": 88913462,
+      "split": "smoke"
+    },
+    {
+      "behavior": "angle",
+      "episode": 2,
+      "opponent": "direct",
+      "outcome": "goal",
+      "reward": -1,
+      "rows": 45,
+      "scenario_id": 88913462,
+      "split": "smoke"
+    },
+    {
+      "behavior": "random",
+      "episode": 3,
+      "opponent": "direct",
+      "outcome": "goal",
+      "reward": -1,
+      "rows": 45,
+      "scenario_id": 88913462,
+      "split": "smoke"
+    },
+    {
+      "behavior": "greedy",
+      "episode": 4,
+      "opponent": "dribbling",
+      "outcome": "save",
+      "reward": 1,
+      "rows": 26,
+      "scenario_id": 289542831,
+      "split": "smoke"
+    },
+    {
+      "behavior": "rush",
+      "episode": 5,
+      "opponent": "dribbling",
+      "outcome": "save",
+      "reward": 1,
+      "rows": 26,
+      "scenario_id": 289542831,
+      "split": "smoke"
+    },
+    {
+      "behavior": "angle",
+      "episode": 6,
+      "opponent": "dribbling",
+      "outcome": "goal",
+      "reward": -1,
+      "rows": 32,
+      "scenario_id": 289542831,
+      "split": "smoke"
+    },
+    {
+      "behavior": "random",
+      "episode": 7,
+      "opponent": "dribbling",
+      "outcome": "goal",
+      "reward": -1,
+      "rows": 32,
+      "scenario_id": 289542831,
+      "split": "smoke"
+    }
+  ],
+  "files": {
+    "episodes.json": "45ad4681cdb01f674cb1613d6ff9e90817acdc1d26994ab07bee9e3ce5be0310",
+    "partition.json": "4e1ba28930d8b2a6245ac75e3d140c6202fef5d7467a42190e2da014f06e2e5b",
+    "transitions.npz": "4792eca2983123a98bccfbb3d7c87a96b2b72ba783497bc2f11d7ebce0cb55a7"
+  },
+  "historical_sources": 299,
+  "independent_step_comparisons": 276,
+  "kind": "empirical-smoke",
+  "manifest_sha256": "7c27c1c1ad929419195486e95df1810066009cc42a984a3649a7e1838c8bcdc2",
+  "official_exclusion_snapshot_sha256": "e30b3b5459326c7e612e939788783f870307c955a6c3962639fc18682bcc1553",
+  "provenance": {
+    "bank": "train",
+    "config_sha256": "6d2b9ac15ff98226d3d4d685ab5e4d7e7e7b4ec34986575d8111093fd7a55e9a",
+    "excluded_count": 20364,
+    "head": "e23be31b520a13bc506f70a934a3184b4463fead",
+    "ids_sha256": "1c5e01f6beb3dfd8945e483d76554e9d6a69f6efdc4703ede712570b5b5f1112",
+    "inventory_sha256": "eb18ba9f81d1aa6ba48dea8332b33c072ff028afcc6d62d4a7064df3436d1b56",
+    "plan_sha256": "99a430e16f94d0ccba5e775d0261bdd714c06a723bcbe2cfcffe0b2fc435c4c3",
+    "python": "3.11.4",
+    "random_keeper_seed": 48102,
+    "source_hashes": {
+      "__init__.py": "2489858f72a6aa479b5444c639a85b857721e8335a027cc2937607446028960a",
+      "action_profiles.py": "43c148485dc180514ceea152ee10c289dc5fc681eaaa555031ef4117fe19b8fc",
+      "action_sandbox.py": "37a02e93bd5c4b8857e3eacb2d4e61a4d0bc7c3a6d8ca7ca5c45d6c80b27c44c",
+      "behavior_diagnostics.py": "6af0c5609df84bf2fbe146d9a1f982fbb67070c589d217be5e0a5df862c6d960",
+      "config.py": "385042f5e9e081c0075dc0cb8a289bdf1c31d305eb0c77ebda7293d4c4d8d44b",
+      "diagnostic_runs.py": "a1691b9edf0042158334828f76c5a47d3b87fc6de99b4eb603114da4cfea8e4d",
+      "env.py": "6c67931a90ebb3215b9b36a4797f42f09e9ac25a28f048837fc4ce96e0a18b54",
+      "evaluation.py": "fdbd2e79eabf117b85d95490f150c79cb8f71cc91606646312f31df5dd17e7fc",
+      "geometry.py": "f1c02ef752aeeda3623c0490e4379da3c997ba66911f10121caf219a23c38eff",
+      "official.py": "450dfabd4a01beca744b6eb433a8affa864c97d9819b67ae3a90f43888713fdb",
+      "offline_collect.py": "e43627ef22cf3afb56aa69eb2e3ee50797bb81b0576269ea005d779f1bbcfd99",
+      "offline_data.py": "af56f1c17c9485a9064414a1ecd0ca45af91fea12ebba40da3ed2c67504cd035",
+      "offline_learning.py": "ee8e6bf55cd7730e31c692b62433b6765e2943ae12fa6fd4cf8caf045e148523",
+      "opponents.py": "d458af7c8c3b0d1dd7732de69c6204de458defdbb6ae3680e23df10546665945",
+      "optimization_sandbox.py": "35d6650580df9561fc03f5ba47d3968570bd52f2a78f2a030b0da9ed7a6c1004",
+      "ppo_actions.py": "268ecb8c286327225267d2c0a24cff3ddd74dd9848826ba4b7945394a8cc022a",
+      "reference.py": "a618b389b83b1b3297bfaacc359b1a70b87e027f52b109fb570a5ca87d74dc92",
+      "render.py": "fef67b8b2026ba3a55140c2866a5a219d7a23ed0bef48f0cc288bc3c2a10a136",
+      "reward_sandbox.py": "44a88f3434eb9e41e7834f3e6f9f4971f9becdf844a8305a55ace4e01e24432e",
+      "shaping.py": "55ddb188ecec119a0d6a1da2225734a758cc315af05959b0aaffc3e91ad9c3cb",
+      "terminal_reward.py": "ce2df7e8fb855c360c8308dd0103732326af8b57026a913c15ed3982ca70424f",
+      "training.py": "9ccedc1bcf8917cffcb59188bbdf06c2df0cf7de400b79d0c33472785de04f18"
+    },
+    "submitted_action_sha256": "f18304e027e8669ce18b1f0a39d457c822b590e6495b672825d79f1f1c58ae24",
+    "terminal_observation_sha256": "fa2352c6a1ba4d3222cbca966f6fa8206660338faf2db71c2c45e52f096b6098",
+    "versions": {
+      "gymnasium": "1.2.2",
+      "numpy": "2.2.6",
+      "stable-baselines3": "2.7.1",
+      "torch": "2.9.1"
+    }
+  },
+  "smoke_ids": [
+    88913462,
+    289542831
+  ],
+  "source_inventory_sha256": "a90cac60ba92e32a8ebc9ca5c1ee18c04f5799fcb1b82827cc2138dda65a0daa"
+}

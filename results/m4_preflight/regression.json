@@ -1,0 +1,142 @@
+{
+  "counts": {
+    "failed": 1,
+    "passed": 110,
+    "unbanked_fixture_constructions": 165
+  },
+  "exit_code": 1,
+  "skipped": [
+    {
+      "reason": "Skipped: Phase B excludes online learning",
+      "test": "tests/test_action_sandbox.py::test_training_buffers_and_reloaded_inference[False-a0]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes online learning",
+      "test": "tests/test_action_sandbox.py::test_training_buffers_and_reloaded_inference[False-a1]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes online learning",
+      "test": "tests/test_action_sandbox.py::test_training_buffers_and_reloaded_inference[False-a2]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes online learning",
+      "test": "tests/test_action_sandbox.py::test_training_buffers_and_reloaded_inference[False-sac]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes online learning",
+      "test": "tests/test_action_sandbox.py::test_training_buffers_and_reloaded_inference[True-a0]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes online learning",
+      "test": "tests/test_action_sandbox.py::test_training_buffers_and_reloaded_inference[True-a1]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes online learning",
+      "test": "tests/test_action_sandbox.py::test_training_buffers_and_reloaded_inference[True-a2]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes online learning",
+      "test": "tests/test_action_sandbox.py::test_training_buffers_and_reloaded_inference[True-sac]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes historical experiment-bank encounters",
+      "test": "tests/test_action_sandbox.py::test_terminal_geometry_and_zero_nonterminal_reward"
+    },
+    {
+      "reason": "Skipped: Phase B excludes online learning",
+      "test": "tests/test_action_sandbox.py::test_rounded_box_endpoints_retain_distinct_preimages"
+    },
+    {
+      "reason": "Skipped: Phase B excludes historical evaluation",
+      "test": "tests/test_env.py::test_baselines_and_empty_goal_bank"
+    },
+    {
+      "reason": "Skipped: Phase B excludes historical experiment-bank encounters",
+      "test": "tests/test_learning_diagnostics.py::test_stochastic_evaluation_is_reproducible_and_preserves_rng"
+    },
+    {
+      "reason": "Skipped: Phase B excludes historical experiment-bank encounters",
+      "test": "tests/test_learning_diagnostics.py::test_displacement_and_discount_use_physical_steps"
+    },
+    {
+      "reason": "Skipped: Phase B excludes historical experiment-bank encounters",
+      "test": "tests/test_learning_diagnostics.py::test_vecenv_and_direct_evaluation_match_through_terminal[0.1]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes historical experiment-bank encounters",
+      "test": "tests/test_learning_diagnostics.py::test_vecenv_and_direct_evaluation_match_through_terminal[8.0]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes historical experiment-bank encounters",
+      "test": "tests/test_m2.py::test_m1_golden_trajectory[1000-34-save-4aa902d22b312322e77e19156a091b22ddd5ebfe7bd5a526f79ff3315e594b23]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes historical experiment-bank encounters",
+      "test": "tests/test_m2.py::test_m1_golden_trajectory[1001-46-interception-fe086ef3c8a542369242eca33510ee04cd2a0b78ac831b6b24a0a9289c2ad2fd]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes historical experiment-bank encounters",
+      "test": "tests/test_m2.py::test_m1_golden_trajectory[1005-28-goal-f0636bf745b02ad51ac35d530effacca259f230565482a06319c64aa80caee0d]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes historical experiment-bank encounters",
+      "test": "tests/test_m2.py::test_split_contract_and_rng_streams"
+    },
+    {
+      "reason": "Skipped: Phase B excludes historical experiment-bank encounters",
+      "test": "tests/test_m2.py::test_m2_checkers"
+    },
+    {
+      "reason": "Skipped: Phase B excludes historical experiment-bank encounters",
+      "test": "tests/test_m2.py::test_keepers_use_shared_actuator_and_finish[rush]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes historical experiment-bank encounters",
+      "test": "tests/test_m2.py::test_keepers_use_shared_actuator_and_finish[angle]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes historical experiment-bank encounters",
+      "test": "tests/test_m3.py::test_initialization_reload_and_rng_guard[ppo]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes historical experiment-bank encounters",
+      "test": "tests/test_m3.py::test_initialization_reload_and_rng_guard[sac]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes historical experiment-bank encounters",
+      "test": "tests/test_optimization_sandbox.py::test_long_rollouts_partial_encounters_and_actual_steps[b1-False]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes historical experiment-bank encounters",
+      "test": "tests/test_optimization_sandbox.py::test_long_rollouts_partial_encounters_and_actual_steps[b3-True]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes historical experiment-bank encounters",
+      "test": "tests/test_shaping.py::test_dynamics_reset_and_telescoping[8.0]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes historical experiment-bank encounters",
+      "test": "tests/test_shaping.py::test_dynamics_reset_and_telescoping[0.1]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes historical experiment-bank encounters",
+      "test": "tests/test_shaping.py::test_shaping_checkers"
+    },
+    {
+      "reason": "Skipped: Phase B excludes online learning",
+      "test": "tests/test_shaping.py::test_actual_timeout_buffers_use_final_observation[PPO]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes online learning",
+      "test": "tests/test_shaping.py::test_actual_timeout_buffers_use_final_observation[SAC]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes online learning",
+      "test": "tests/test_shaping.py::test_actual_buffers_at_genuine_terminals[PPO]"
+    },
+    {
+      "reason": "Skipped: Phase B excludes online learning",
+      "test": "tests/test_shaping.py::test_actual_buffers_at_genuine_terminals[SAC]"
+    }
+  ]
+}

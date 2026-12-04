@@ -361,10 +361,117 @@ def synthetic():
     return 0
 
 
+def verify():
+    """Read local frozen artifacts and public receipts. Never reset an env or take an optimizer step."""
+    receipt = json.loads((HERE / "collection.json").read_text())
+    emp = LOCAL / "empirical"
+    arrays, manifest = load_frozen(emp, receipt["manifest_sha256"])
+    inv = json.loads((emp / "inventory.json").read_text())
+    prov = manifest["provenance"]
+    for name in ("inventory", "plan"):
+        require(file_hash(emp / f"{name}.json") == prov[name + "_sha256"], name)
+    require(
+        inv["sources"]
+        == json.loads(
+            gzip.decompress((HERE / "historical_sources.json.gz").read_bytes())
+        ),
+        "source list",
+    )
+    require(
+        file_hash(collector.SNAPSHOT) == receipt["official_exclusion_snapshot_sha256"],
+        "snapshot",
+    )
+    require(
+        set(json.loads(gzip.decompress(collector.SNAPSHOT.read_bytes())))
+        == set(inv["ids"]) | set(receipt["smoke_ids"]),
+        "snapshot contents",
+    )
+    for name, digest in prov["source_hashes"].items():
+        require(file_hash(ROOT / "src/football_rl" / name) == digest, name)
+    plan = schedule(config(), inv["ids"], smoke=True)
+    episodes = validate(arrays, plan=plan, excluded=inv["ids"])
+    require(episodes == receipt["episodes"] and len(episodes) == 8, "empirical plan")
+    ends = arrays["terminated"] | arrays["truncated"]
+    require(
+        hashlib.sha256(arrays["action"].tobytes()).hexdigest()
+        == prov["submitted_action_sha256"],
+        "commands",
+    )
+    require(
+        hashlib.sha256(arrays["next_obs"][ends].tobytes()).hexdigest()
+        == prov["terminal_observation_sha256"],
+        "final observations",
+    )
+    physics = json.loads((ROOT / config()["environment"]["config"]).read_text())[
+        "pitch"
+    ]
+    frame = physics["dt"] / physics["horizon"]
+    times = (arrays["step"] * frame).astype("f4")
+    following = ((arrays["step"] + 1) * frame).astype("f4")
+    clock = arrays["next_obs"][:, 13]
+    require(
+        np.array_equal(arrays["obs"][:, 13], times)
+        and np.array_equal(clock[~ends], following[~ends])
+        and ((times <= clock) & (clock <= following)).all(),
+        "physical clocks",
+    )
+    syn = json.loads((HERE / "synthetic.json").read_text())
+    require(
+        len(syn["runs"]) == 4 and not any(syn["trap_calls"].values()),
+        "synthetic isolation/budget",
+    )
+    d, _ = load_frozen(LOCAL / "synthetic/fixture", syn["runs"][0]["manifest_sha256"])
+    require(
+        array_hash(d) == array_hash(synthetic_arrays()),
+        "independent synthetic fixture rebuild",
+    )
+    cfg = config()["learning"]
+    for run in syn["runs"]:
+        folder = LOCAL / "synthetic" / f"{run['method']}-{run['repeat']}"
+        disk = json.loads((folder / "run.json").read_text())
+        require(all(run[k] == v for k, v in disk.items()), "run receipt")
+        require(
+            file_hash(folder / "checkpoint.pt") == run["checkpoint_sha256"]
+            and file_hash(folder / "diagnostics.json") == run["diagnostics_sha256"],
+            "checkpoint/diagnostics digests",
+        )
+        saved = torch.load(
+            folder / "checkpoint.pt", weights_only=True, map_location="cpu"
+        )
+        require(
+            all(torch.isfinite(t).all() for t in saved["state"].values()),
+            "checkpoint parameters",
+        )
+        require(
+            all(
+                {int(v["step"]) for v in opt["state"].values()} == {100}
+                for opt in saved["optimizers"].values()
+            ),
+            "actual Adam steps",
+        )
+        rng = np.random.default_rng(cfg["row_seed_base"] + run["seed"])
+        draws = rng.choice(
+            np.flatnonzero(d["split"] == 0), size=(100, cfg["batch_size"])
+        )
+        require(
+            hashlib.sha256(draws.astype("<i8").tobytes()).hexdigest()
+            == run["row_indices_sha256"],
+            "sampled row sequence",
+        )
+        require(
+            run["dataset_before"] == run["dataset_after"] == array_hash(d),
+            "dataset immutability",
+        )
+    print(
+        f"Verified {len(episodes)} empirical episodes, {len(clock)} transitions, four synthetic checkpoints and optimizer states."
+    )
+    return 0
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "mode", nargs="?", choices=("regression", "empirical", "synthetic")
+        "mode", nargs="?", choices=("regression", "empirical", "synthetic", "verify")
     )
     parser.add_argument(
         "--regression-report", type=Path, default=HERE / "regression.json"
@@ -373,5 +480,7 @@ if __name__ == "__main__":
     if args.mode == "regression":
         sys.exit(regression(args.regression_report))
     if args.mode:
-        sys.exit(dict(empirical=empirical, synthetic=synthetic)[args.mode]())
+        sys.exit(
+            dict(empirical=empirical, synthetic=synthetic, verify=verify)[args.mode]()
+        )
     parser.print_help()

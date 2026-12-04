@@ -1,0 +1,172 @@
+{
+  "dependencies": {
+    "config_sha256": "6d2b9ac15ff98226d3d4d685ab5e4d7e7e7b4ec34986575d8111093fd7a55e9a",
+    "imported_package": "src/football_rl/offline_learning.py",
+    "pip_check": "No broken requirements found.",
+    "platform": "macOS-26.3-arm64-arm-64bit",
+    "python": "3.11.4",
+    "source_commit": "e23be31b520a13bc506f70a934a3184b4463fead",
+    "versions": {
+      "gymnasium": "1.2.2",
+      "ipykernel": "7.1.0",
+      "matplotlib": "3.10.7",
+      "nbconvert": "7.16.6",
+      "numpy": "2.2.6",
+      "pandas": "2.3.3",
+      "pillow": "12.0.0",
+      "pytest": "8.4.2",
+      "setuptools": "80.9.0",
+      "stable-baselines3": "2.7.1",
+      "torch": "2.9.1"
+    }
+  },
+  "kind": "synthetic only",
+  "projected_optimizer_seconds_with_2x_margin": 146.71613852551673,
+  "runs": [
+    {
+      "checkpoint_sha256": "ed81b31a4997f31bf9b233ac5435c7831ffb1ecd6149620f53302ac308932fa3",
+      "config_sha256": "6d2b9ac15ff98226d3d4d685ab5e4d7e7e7b4ec34986575d8111093fd7a55e9a",
+      "counters": {
+        "actor": 100
+      },
+      "dataset_after": "a6cc9ae23adbcbae8a0561427ddc246b6bce5a4bdb31b715f2dd8afea41da78e",
+      "dataset_before": "a6cc9ae23adbcbae8a0561427ddc246b6bce5a4bdb31b715f2dd8afea41da78e",
+      "device": "cpu",
+      "diagnostics_sha256": "31a28d9fc61205cb71fb88bb00546feb88b5d307133cbf7048c5c8b41d480c2d",
+      "final_actor_sha256": "b9240fb966f617b4c8807fb134788cea04674f496b2c996fe7a37c8a020a1006",
+      "final_model_sha256": "f897ee2231e4fead87ab987fbbd153690e20dce5ed105c26a38fb0d1923d0e3c",
+      "fit_wall_seconds": 1.0077053749992047,
+      "initial_actor_sha256": "8c3ff987ca2abacdbf1bd8b94b79c4cf54f265b764f32bfc3f0bed65fb3dff1a",
+      "kind": "synthetic",
+      "loop_diagnostics_and_reload_seconds": 0.1779638750012964,
+      "manifest_sha256": "f2885b651fe5acd48ba35ba7c40b41fdcf2588916ea0942c613b7a9235ea4798",
+      "method": "bc",
+      "optimizer_loop_seconds": 0.15139033604646102,
+      "partition_hashes": {
+        "train": "d8423c28f6b8e06018377d260307f87aa783d2f69037b66260083881653a3a8e",
+        "validation": "aa1e27d0b86a927c816105206f874c6a19a50e29bae8b0b7fae13cf697712ef8"
+      },
+      "prediction_sha256": "5b3ed73639ee93b93eef0cdfccaa8d40b75d9ea50280e7924c6dd99585f1cc69",
+      "reload_equal_actions": 383,
+      "repeat": 1,
+      "row_indices_sha256": "fe89a7cd2376fd99f5ed153518f32748556eb5a8d96ffdbb69027ed0dfb50c70",
+      "seed": 908,
+      "torch_threads": 1,
+      "updates": 100
+    },
+    {
+      "checkpoint_sha256": "9c599d433ab353f2afae051407f4eac5e29dd58ee81957524c3c0d5952a660f0",
+      "config_sha256": "6d2b9ac15ff98226d3d4d685ab5e4d7e7e7b4ec34986575d8111093fd7a55e9a",
+      "counters": {
+        "actor": 100,
+        "joint_critics": 100,
+        "value": 100
+      },
+      "dataset_after": "a6cc9ae23adbcbae8a0561427ddc246b6bce5a4bdb31b715f2dd8afea41da78e",
+      "dataset_before": "a6cc9ae23adbcbae8a0561427ddc246b6bce5a4bdb31b715f2dd8afea41da78e",
+      "device": "cpu",
+      "diagnostics_sha256": "c2a302666741296903f8139ea91e02fc582255669eed10d337ffb7222806a3c9",
+      "final_actor_sha256": "5e88f57fe76cfe460af94cc8ca1cd17e6f3c69d66d4e39d05e969eab35490bd8",
+      "final_model_sha256": "c17f24c87ffdc3646834349b5c317c405eba831aa6062d6b96bb20278cf2ab2e",
+      "fit_wall_seconds": 0.4032510419783648,
+      "initial_actor_sha256": "8c3ff987ca2abacdbf1bd8b94b79c4cf54f265b764f32bfc3f0bed65fb3dff1a",
+      "kind": "synthetic",
+      "loop_diagnostics_and_reload_seconds": 0.376282084005652,
+      "manifest_sha256": "f2885b651fe5acd48ba35ba7c40b41fdcf2588916ea0942c613b7a9235ea4798",
+      "method": "iql",
+      "optimizer_loop_seconds": 0.33387575289816596,
+      "partition_hashes": {
+        "train": "d8423c28f6b8e06018377d260307f87aa783d2f69037b66260083881653a3a8e",
+        "validation": "aa1e27d0b86a927c816105206f874c6a19a50e29bae8b0b7fae13cf697712ef8"
+      },
+      "prediction_sha256": "507d191a962618c68068c60d29940e67b4d15df7fdcf15567f563a78483f04d3",
+      "reload_equal_actions": 383,
+      "repeat": 1,
+      "row_indices_sha256": "fe89a7cd2376fd99f5ed153518f32748556eb5a8d96ffdbb69027ed0dfb50c70",
+      "seed": 908,
+      "torch_threads": 1,
+      "updates": 100
+    },
+    {
+      "checkpoint_sha256": "ed81b31a4997f31bf9b233ac5435c7831ffb1ecd6149620f53302ac308932fa3",
+      "config_sha256": "6d2b9ac15ff98226d3d4d685ab5e4d7e7e7b4ec34986575d8111093fd7a55e9a",
+      "counters": {
+        "actor": 100
+      },
+      "dataset_after": "a6cc9ae23adbcbae8a0561427ddc246b6bce5a4bdb31b715f2dd8afea41da78e",
+      "dataset_before": "a6cc9ae23adbcbae8a0561427ddc246b6bce5a4bdb31b715f2dd8afea41da78e",
+      "device": "cpu",
+      "diagnostics_sha256": "31a28d9fc61205cb71fb88bb00546feb88b5d307133cbf7048c5c8b41d480c2d",
+      "final_actor_sha256": "b9240fb966f617b4c8807fb134788cea04674f496b2c996fe7a37c8a020a1006",
+      "final_model_sha256": "f897ee2231e4fead87ab987fbbd153690e20dce5ed105c26a38fb0d1923d0e3c",
+      "fit_wall_seconds": 0.16599779098760337,
+      "initial_actor_sha256": "8c3ff987ca2abacdbf1bd8b94b79c4cf54f265b764f32bfc3f0bed65fb3dff1a",
+      "kind": "synthetic",
+      "loop_diagnostics_and_reload_seconds": 0.153596624993952,
+      "manifest_sha256": "f2885b651fe5acd48ba35ba7c40b41fdcf2588916ea0942c613b7a9235ea4798",
+      "method": "bc",
+      "optimizer_loop_seconds": 0.13329812209121883,
+      "partition_hashes": {
+        "train": "d8423c28f6b8e06018377d260307f87aa783d2f69037b66260083881653a3a8e",
+        "validation": "aa1e27d0b86a927c816105206f874c6a19a50e29bae8b0b7fae13cf697712ef8"
+      },
+      "prediction_sha256": "5b3ed73639ee93b93eef0cdfccaa8d40b75d9ea50280e7924c6dd99585f1cc69",
+      "reload_equal_actions": 383,
+      "repeat": 2,
+      "row_indices_sha256": "fe89a7cd2376fd99f5ed153518f32748556eb5a8d96ffdbb69027ed0dfb50c70",
+      "seed": 908,
+      "torch_threads": 1,
+      "updates": 100
+    },
+    {
+      "checkpoint_sha256": "9c599d433ab353f2afae051407f4eac5e29dd58ee81957524c3c0d5952a660f0",
+      "config_sha256": "6d2b9ac15ff98226d3d4d685ab5e4d7e7e7b4ec34986575d8111093fd7a55e9a",
+      "counters": {
+        "actor": 100,
+        "joint_critics": 100,
+        "value": 100
+      },
+      "dataset_after": "a6cc9ae23adbcbae8a0561427ddc246b6bce5a4bdb31b715f2dd8afea41da78e",
+      "dataset_before": "a6cc9ae23adbcbae8a0561427ddc246b6bce5a4bdb31b715f2dd8afea41da78e",
+      "device": "cpu",
+      "diagnostics_sha256": "c2a302666741296903f8139ea91e02fc582255669eed10d337ffb7222806a3c9",
+      "final_actor_sha256": "5e88f57fe76cfe460af94cc8ca1cd17e6f3c69d66d4e39d05e969eab35490bd8",
+      "final_model_sha256": "c17f24c87ffdc3646834349b5c317c405eba831aa6062d6b96bb20278cf2ab2e",
+      "fit_wall_seconds": 0.4010845000157133,
+      "initial_actor_sha256": "8c3ff987ca2abacdbf1bd8b94b79c4cf54f265b764f32bfc3f0bed65fb3dff1a",
+      "kind": "synthetic",
+      "loop_diagnostics_and_reload_seconds": 0.3798887500015553,
+      "manifest_sha256": "f2885b651fe5acd48ba35ba7c40b41fdcf2588916ea0942c613b7a9235ea4798",
+      "method": "iql",
+      "optimizer_loop_seconds": 0.33766345903859474,
+      "partition_hashes": {
+        "train": "d8423c28f6b8e06018377d260307f87aa783d2f69037b66260083881653a3a8e",
+        "validation": "aa1e27d0b86a927c816105206f874c6a19a50e29bae8b0b7fae13cf697712ef8"
+      },
+      "prediction_sha256": "507d191a962618c68068c60d29940e67b4d15df7fdcf15567f563a78483f04d3",
+      "reload_equal_actions": 383,
+      "repeat": 2,
+      "row_indices_sha256": "fe89a7cd2376fd99f5ed153518f32748556eb5a8d96ffdbb69027ed0dfb50c70",
+      "seed": 908,
+      "torch_threads": 1,
+      "updates": 100
+    }
+  ],
+  "trap_calls": {
+    "FootballEnv.__init__": 0,
+    "FootballEnv.reset": 0,
+    "FootballEnv.step": 0,
+    "Scenario.from_id": 0,
+    "football_rl.action_profiles.rollout": 0,
+    "football_rl.behavior_diagnostics.profile": 0,
+    "football_rl.evaluation.evaluate": 0,
+    "football_rl.evaluation.rollout": 0,
+    "football_rl.official.evaluate": 0,
+    "football_rl.official.train_run": 0,
+    "football_rl.training.baseline_development": 0,
+    "football_rl.training.evaluate": 0,
+    "football_rl.training.train_run": 0,
+    "gymnasium.envs.registration.make": 0,
+    "gymnasium.make": 0
+  }
+}
