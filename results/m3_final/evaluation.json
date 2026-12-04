@@ -1,0 +1,568 @@
+{
+  "frozen_set_sha256": "26a0eca2aed8835b25ed8221d8b001e2983af5c2217872890153b092b920f09a",
+  "evaluation_seconds": 112.84183087499696,
+  "metrics": {
+    "stationary": {
+      "direct": {
+        "episodes": 500,
+        "goals": 381,
+        "saves": 119,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 21123,
+        "prevention": 0.238,
+        "conditional_save": 0.238,
+        "mean_resolved_return": -0.524
+      },
+      "dribbling": {
+        "episodes": 500,
+        "goals": 373,
+        "saves": 127,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 23005,
+        "prevention": 0.254,
+        "conditional_save": 0.254,
+        "mean_resolved_return": -0.492
+      },
+      "adaptive": {
+        "episodes": 500,
+        "goals": 500,
+        "saves": 0,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 21878,
+        "prevention": 0.0,
+        "conditional_save": 0.0,
+        "mean_resolved_return": -1.0
+      },
+      "iid": {
+        "episodes": 1000,
+        "goals": 754,
+        "saves": 246,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 44128,
+        "prevention": 0.246,
+        "conditional_save": 0.246,
+        "mean_resolved_return": -0.508
+      },
+      "generalization_gap_pp": 24.6
+    },
+    "random": {
+      "direct": {
+        "episodes": 500,
+        "goals": 362,
+        "saves": 138,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 21064,
+        "prevention": 0.276,
+        "conditional_save": 0.276,
+        "mean_resolved_return": -0.448
+      },
+      "dribbling": {
+        "episodes": 500,
+        "goals": 365,
+        "saves": 135,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 22974,
+        "prevention": 0.27,
+        "conditional_save": 0.27,
+        "mean_resolved_return": -0.46
+      },
+      "adaptive": {
+        "episodes": 500,
+        "goals": 500,
+        "saves": 0,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 21993,
+        "prevention": 0.0,
+        "conditional_save": 0.0,
+        "mean_resolved_return": -1.0
+      },
+      "iid": {
+        "episodes": 1000,
+        "goals": 727,
+        "saves": 273,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 44038,
+        "prevention": 0.273,
+        "conditional_save": 0.273,
+        "mean_resolved_return": -0.454
+      },
+      "generalization_gap_pp": 27.3
+    },
+    "greedy": {
+      "direct": {
+        "episodes": 500,
+        "goals": 142,
+        "saves": 258,
+        "interceptions": 100,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 17630,
+        "prevention": 0.716,
+        "conditional_save": 0.645,
+        "mean_resolved_return": 0.432
+      },
+      "dribbling": {
+        "episodes": 500,
+        "goals": 119,
+        "saves": 243,
+        "interceptions": 138,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 18761,
+        "prevention": 0.762,
+        "conditional_save": 0.6712707182320442,
+        "mean_resolved_return": 0.524
+      },
+      "adaptive": {
+        "episodes": 500,
+        "goals": 329,
+        "saves": 38,
+        "interceptions": 133,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 19491,
+        "prevention": 0.342,
+        "conditional_save": 0.10354223433242507,
+        "mean_resolved_return": -0.316
+      },
+      "iid": {
+        "episodes": 1000,
+        "goals": 261,
+        "saves": 501,
+        "interceptions": 238,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 36391,
+        "prevention": 0.739,
+        "conditional_save": 0.65748031496063,
+        "mean_resolved_return": 0.478
+      },
+      "generalization_gap_pp": 39.699999999999996
+    },
+    "rush": {
+      "direct": {
+        "episodes": 500,
+        "goals": 86,
+        "saves": 314,
+        "interceptions": 100,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 17316,
+        "prevention": 0.828,
+        "conditional_save": 0.785,
+        "mean_resolved_return": 0.656
+      },
+      "dribbling": {
+        "episodes": 500,
+        "goals": 74,
+        "saves": 283,
+        "interceptions": 143,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 18492,
+        "prevention": 0.852,
+        "conditional_save": 0.7927170868347339,
+        "mean_resolved_return": 0.704
+      },
+      "adaptive": {
+        "episodes": 500,
+        "goals": 290,
+        "saves": 76,
+        "interceptions": 134,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 19550,
+        "prevention": 0.42,
+        "conditional_save": 0.20765027322404372,
+        "mean_resolved_return": -0.16
+      },
+      "iid": {
+        "episodes": 1000,
+        "goals": 160,
+        "saves": 597,
+        "interceptions": 243,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 35808,
+        "prevention": 0.84,
+        "conditional_save": 0.7886393659180978,
+        "mean_resolved_return": 0.68
+      },
+      "generalization_gap_pp": 42.0
+    },
+    "angle": {
+      "direct": {
+        "episodes": 500,
+        "goals": 227,
+        "saves": 273,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 20051,
+        "prevention": 0.546,
+        "conditional_save": 0.546,
+        "mean_resolved_return": 0.092
+      },
+      "dribbling": {
+        "episodes": 500,
+        "goals": 230,
+        "saves": 270,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 22004,
+        "prevention": 0.54,
+        "conditional_save": 0.54,
+        "mean_resolved_return": 0.08
+      },
+      "adaptive": {
+        "episodes": 500,
+        "goals": 496,
+        "saves": 4,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 21981,
+        "prevention": 0.008,
+        "conditional_save": 0.008,
+        "mean_resolved_return": -0.984
+      },
+      "iid": {
+        "episodes": 1000,
+        "goals": 457,
+        "saves": 543,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 42055,
+        "prevention": 0.543,
+        "conditional_save": 0.543,
+        "mean_resolved_return": 0.086
+      },
+      "generalization_gap_pp": 53.5
+    },
+    "ppo-s0": {
+      "direct": {
+        "episodes": 500,
+        "goals": 318,
+        "saves": 182,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 20485,
+        "prevention": 0.364,
+        "conditional_save": 0.364,
+        "mean_resolved_return": -0.272
+      },
+      "dribbling": {
+        "episodes": 500,
+        "goals": 307,
+        "saves": 193,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 22303,
+        "prevention": 0.386,
+        "conditional_save": 0.386,
+        "mean_resolved_return": -0.228
+      },
+      "adaptive": {
+        "episodes": 500,
+        "goals": 500,
+        "saves": 0,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 21917,
+        "prevention": 0.0,
+        "conditional_save": 0.0,
+        "mean_resolved_return": -1.0
+      },
+      "iid": {
+        "episodes": 1000,
+        "goals": 625,
+        "saves": 375,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 42788,
+        "prevention": 0.375,
+        "conditional_save": 0.375,
+        "mean_resolved_return": -0.25
+      },
+      "generalization_gap_pp": 37.5
+    },
+    "sac-s0": {
+      "direct": {
+        "episodes": 500,
+        "goals": 300,
+        "saves": 200,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 21106,
+        "prevention": 0.4,
+        "conditional_save": 0.4,
+        "mean_resolved_return": -0.2
+      },
+      "dribbling": {
+        "episodes": 500,
+        "goals": 290,
+        "saves": 210,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 23006,
+        "prevention": 0.42,
+        "conditional_save": 0.42,
+        "mean_resolved_return": -0.16
+      },
+      "adaptive": {
+        "episodes": 500,
+        "goals": 500,
+        "saves": 0,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 22288,
+        "prevention": 0.0,
+        "conditional_save": 0.0,
+        "mean_resolved_return": -1.0
+      },
+      "iid": {
+        "episodes": 1000,
+        "goals": 590,
+        "saves": 410,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 44112,
+        "prevention": 0.41,
+        "conditional_save": 0.41,
+        "mean_resolved_return": -0.18
+      },
+      "generalization_gap_pp": 41.0
+    },
+    "ppo-s1": {
+      "direct": {
+        "episodes": 500,
+        "goals": 346,
+        "saves": 154,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 20792,
+        "prevention": 0.308,
+        "conditional_save": 0.308,
+        "mean_resolved_return": -0.384
+      },
+      "dribbling": {
+        "episodes": 500,
+        "goals": 333,
+        "saves": 167,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 22621,
+        "prevention": 0.334,
+        "conditional_save": 0.334,
+        "mean_resolved_return": -0.332
+      },
+      "adaptive": {
+        "episodes": 500,
+        "goals": 500,
+        "saves": 0,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 21943,
+        "prevention": 0.0,
+        "conditional_save": 0.0,
+        "mean_resolved_return": -1.0
+      },
+      "iid": {
+        "episodes": 1000,
+        "goals": 679,
+        "saves": 321,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 43413,
+        "prevention": 0.321,
+        "conditional_save": 0.321,
+        "mean_resolved_return": -0.358
+      },
+      "generalization_gap_pp": 32.1
+    },
+    "sac-s1": {
+      "direct": {
+        "episodes": 500,
+        "goals": 126,
+        "saves": 297,
+        "interceptions": 77,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 17792,
+        "prevention": 0.748,
+        "conditional_save": 0.7021276595744681,
+        "mean_resolved_return": 0.496
+      },
+      "dribbling": {
+        "episodes": 500,
+        "goals": 150,
+        "saves": 255,
+        "interceptions": 95,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 19650,
+        "prevention": 0.7,
+        "conditional_save": 0.6296296296296297,
+        "mean_resolved_return": 0.4
+      },
+      "adaptive": {
+        "episodes": 500,
+        "goals": 364,
+        "saves": 33,
+        "interceptions": 103,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 20250,
+        "prevention": 0.272,
+        "conditional_save": 0.08312342569269521,
+        "mean_resolved_return": -0.456
+      },
+      "iid": {
+        "episodes": 1000,
+        "goals": 276,
+        "saves": 552,
+        "interceptions": 172,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 37442,
+        "prevention": 0.724,
+        "conditional_save": 0.6666666666666666,
+        "mean_resolved_return": 0.448
+      },
+      "generalization_gap_pp": 45.199999999999996
+    },
+    "ppo-s2": {
+      "direct": {
+        "episodes": 500,
+        "goals": 342,
+        "saves": 158,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 20696,
+        "prevention": 0.316,
+        "conditional_save": 0.316,
+        "mean_resolved_return": -0.368
+      },
+      "dribbling": {
+        "episodes": 500,
+        "goals": 329,
+        "saves": 171,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 22541,
+        "prevention": 0.342,
+        "conditional_save": 0.342,
+        "mean_resolved_return": -0.316
+      },
+      "adaptive": {
+        "episodes": 500,
+        "goals": 500,
+        "saves": 0,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 21951,
+        "prevention": 0.0,
+        "conditional_save": 0.0,
+        "mean_resolved_return": -1.0
+      },
+      "iid": {
+        "episodes": 1000,
+        "goals": 671,
+        "saves": 329,
+        "interceptions": 0,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 43237,
+        "prevention": 0.329,
+        "conditional_save": 0.329,
+        "mean_resolved_return": -0.342
+      },
+      "generalization_gap_pp": 32.9
+    },
+    "sac-s2": {
+      "direct": {
+        "episodes": 500,
+        "goals": 265,
+        "saves": 224,
+        "interceptions": 11,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 20465,
+        "prevention": 0.47,
+        "conditional_save": 0.45807770961145194,
+        "mean_resolved_return": -0.06
+      },
+      "dribbling": {
+        "episodes": 500,
+        "goals": 268,
+        "saves": 222,
+        "interceptions": 10,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 22483,
+        "prevention": 0.464,
+        "conditional_save": 0.4530612244897959,
+        "mean_resolved_return": -0.072
+      },
+      "adaptive": {
+        "episodes": 500,
+        "goals": 480,
+        "saves": 8,
+        "interceptions": 12,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 22115,
+        "prevention": 0.04,
+        "conditional_save": 0.01639344262295082,
+        "mean_resolved_return": -0.92
+      },
+      "iid": {
+        "episodes": 1000,
+        "goals": 533,
+        "saves": 446,
+        "interceptions": 21,
+        "misses": 0,
+        "truncations": 0,
+        "steps": 42948,
+        "prevention": 0.467,
+        "conditional_save": 0.45556690500510727,
+        "mean_resolved_return": -0.066
+      },
+      "generalization_gap_pp": 42.7
+    }
+  },
+  "ledger_sha256": "1500a863a3db60d7b9bc6ca73514ff56e5b8c115d7e2170dade9c3397d844055"
+}
