@@ -8,18 +8,24 @@ Single shared task tracker for humans and coding agents. [PROJECT_SCOPE.md](PROJ
 
 ### Current M3 gate — owner authorization, December 3, 2026
 
-**M3 preflight accepted, configuration frozen, six official training runs authorized. Reserved final IID and held-out adaptive evaluation remain explicitly unauthorized until the coordinator reviews the complete six-checkpoint set and the owner separately approves final evaluation.** Official training has not yet been launched by the coordinator. M4 implementation/training and any environment extensions remain unauthorized.
+**M3 official training complete, evidence accepted, integration and frozen final IID/held-out adaptive evaluation explicitly authorized by the owner on December 3, 2026.** Final evaluation has not yet been executed. M4 is tabled until the December 4 feasibility review; no offline implementation, collection, training or environment extension authorized.
+
+- Owner-approved results commit [`0b313d9`](https://github.com/assortedsphinx6/football-1v1-rl/commit/0b313d936c8e4bb6752ef1d50a9a0fbfec022e84), training source checkpoint `b16aef38ce4bdbf63138b597cc0b4fbccd8ebab3`. [Verification report](results/m3_official/verification.md), [learning curves](results/m3_official/learning_curves.pdf), [endpoint comparison](results/m3_official/endpoint_comparison.pdf). All 26 evidence files approved for integration without edits. Reviewed official set SHA-256 `26a0eca2aed8835b25ed8221d8b001e2983af5c2217872890153b092b920f09a`.
+- Six fixed endpoints, exactly 204,800 transitions per run; 1,228,800 total. Coordinator independently decompressed six ledgers, validated original ledger/run/config/set/provenance hashes, reconciled 34,497 rows, 6,600 development episodes, all 198 overall/opponent summaries, six partial tails, all 15 overlaps and paired prefixes. Codex local checkpoint reload/optimizer checks and seeded stream regeneration passed; coordinator did not independently reload local binaries or regenerate NumPy streams. PDF bytes retrieved, pages not visually reviewed. Empty training log limits independent elapsed-wall-time verification; recorded interval clocks reconcile. No protocol deviation found in inspected evidence.
+- Development only: PPO endpoints 51/43/45%, mean 46.33% ± 4.16 pp; SAC 53/66/52%, mean 57.00% ± 7.81 pp (sample SD); normalized AUC .3873/.4497; paired SAC advantages 2/23/7 pp. Greedy 81%, rush 75%; all learned endpoints below both. SAC seed 1 recorded 464 training interceptions and 15 endpoint interceptions; PPO endpoints zero. No causal attribution or independent generalization claim. Fixed endpoints retained, no extra tuning.
+- Authorized once: evaluate the six reviewed checkpoint policies and all five heuristics on the frozen banks (500 direct, 500 dribbling, 500 adaptive encounters per policy; 16,500 total). Use `football_rl.official final` with reviewed set digest and fresh `artifacts/m3-official-v1/final-01` output. No training, selection, source/config change or alternate bank. Preserve any failed attempt; stop/report before retry. Verify final ledger and manifests before accepting conclusions. Final notebook work remains pending.
+- Owner-provided independent M4 research assessment accepted for planning only. Candidate 300-episode mixed BC/IQL design and possible paired demonstration scenarios remain proposals, not frozen settings. Await teammate handoffs until Dec 4; do not make them blockers for M3. Preserve pre-test design reasoning; no M4 choices based on reserved M3 outcomes. M4 remains tabled, not canceled.
 
 Reviewed branch [24d091c](https://github.com/assortedsphinx6/football-1v1-rl/commit/24d091c351859e7309b30624e0f3a243a1e277d2), tested implementation [69250f4](https://github.com/assortedsphinx6/football-1v1-rl/commit/69250f42f985821fedf6433878417c04a140204d). [Preflight handoff](docs/handoffs/m3_preflight.md), [verification manifest](results/m3_preflight/manifest.json), [frozen config](configs/m3_official.json). Owner expressly approved integration into main based on 115a60260e3e9a7061dbe4bf836fee25e407da4b, preserving all three teammate handoffs and historical evidence. Merge preserves exact reviewed M3 blobs; only current governance/status and this tracker are reconciled. No branch deletion or force push.
 
 - Config ID `m3-official-v1`; SHA-256 `ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644`. Unchanged approved pitch, 14-field observations, 2D bounded actions, sparse reward, gamma .99, B3 PPO (TransformedPPO/TransformedPolicy/LatentRolloutBuffer, GAE .95) and existing sparse SAC, all five unchanged heuristics.
 - Fresh policy seeds 0/1/2 paired with scenario-stream seeds 38101/38102/38103 across methods; 204,800 actual training transitions each, 1,228,800 total; CPU, one Torch thread, fixed endpoint. Uniform training IDs sampled with replacement; audit realized overlap rather than assert disjoint streams.
-- Deterministic development evaluation on existing 100 scenarios at 0 and every 20,480 transitions (11 points per run). Final protocol fixed: common 500 direct, 500 dribbling and 500 adaptive encounters per policy, random heuristic seed 3901; final access still locked. Report prevention/outcomes, conditional saves, returns, truncations, normalized curve area, actual optimizer steps and separate clocks, across-seed variation and generalization gap. No best-checkpoint selection.
-- Codex reported 115 passed / 0 failed / 0 skipped (one historical wrapper advisory), 11 pinned dependencies and pip check, both environment checkers, two exactly 4,096-transition smoke runs at policy/stream 907/38199, zero reserved attempts, 56/56 reload action parity each, unchanged RNG/parameter fingerprints across six dev passes. PPO 160 Adam steps; SAC 3,584 each actor/critic/temperature. Coordinator independently inspected source, reconciled all 782 ledger rows and hashes, checked paired smoke scenario IDs and uploaded checkpoint hashes/tensors/counters. Runtime tests/training/full SB3 inference remain Codex-reported, not independently rerun. No official outcome yet.
-- Before execution verify clean checkout, imported package source, frozen config hash and reviewed source provenance. Use fresh artifact directory and one serial worker; preserve failures and completed cells. No automatic resume; stop/report on interruption, do not blindly rerun completed cells. Use the reviewed official runner only, never the final invocation until separately authorized. Review all six checkpoint/ledger hashes and identities, source and dependency provenance, 11 checkpoint summaries per run and scenario overlaps before requesting final access.
+- Deterministic development evaluation on existing 100 scenarios at 0 and every 20,480 transitions (11 points per run). Final protocol fixed: common 500 direct, 500 dribbling and 500 adaptive encounters per policy, random heuristic seed 3901; final access now authorized only for the frozen M3 set. Report prevention/outcomes, conditional saves, returns, truncations, normalized curve area, actual optimizer steps and separate clocks, across-seed variation and generalization gap. No best-checkpoint selection.
+- Codex reported 115 passed / 0 failed / 0 skipped (one historical wrapper advisory), 11 pinned dependencies and pip check, both environment checkers, two exactly 4,096-transition smoke runs at policy/stream 907/38199, zero reserved attempts, 56/56 reload action parity each, unchanged RNG/parameter fingerprints across six dev passes. PPO 160 Adam steps; SAC 3,584 each actor/critic/temperature. Coordinator independently inspected source, reconciled all 782 ledger rows and hashes, checked paired smoke scenario IDs and uploaded checkpoint hashes/tensors/counters. Preflight runtime tests/training/full SB3 inference remain Codex-reported, not independently rerun. Official training outcomes are recorded above.
+- Before final execution verify clean checkout, imported package source, frozen config hash and reviewed set digest. Use fresh artifact directory and one serial worker; preserve failures and completed artifacts. No automatic resume; stop/report on interruption. Use only the reviewed final runner; all six checkpoint identities, hashes, development summaries and overlaps have been reviewed as documented above.
 - Independent Konark QA, Harley offline readiness/introductory assets and Mohzak calibration/extension-design handoffs remain pending acceptance/delivery and non-blocking absent a concrete validity defect. No duplicate M3 preparation task.
 
-The earlier M2/Coordinator 01 records below are historical checkpoints; their statements that freeze/official training were not yet authorized are superseded by this current gate, not retroactive changes to historical evidence.
+Earlier M2, preflight and Coordinator 01 records below are historical checkpoints; any statements that freeze, official training or final evaluation were not yet authorized are superseded by this current gate, not retroactive changes to historical evidence.
 
 ### Historical M2 integration checkpoint
 
@@ -137,17 +143,17 @@ This is the consolidated coordination view, maintained alongside the detailed ev
 - [x] Development choice: shared sparse terminal reward approved
 - [x] Development choice: shared gamma .99 approved
 - [x] Exact training budget and seed selection (204,800 per cell; policy 0/1/2, streams 38101/38102/38103)
-- [x] Final evaluation protocol and fixed checkpoint rule (protocol frozen; access not authorized)
+- [x] Final evaluation protocol and fixed checkpoint rule (frozen; owner authorized final execution after six-checkpoint review)
 - [x] Regression checks under frozen configuration (115 passed, Codex-reported; two bounded smokes reviewed)
 - [x] M3 preflight accepted and reviewed branch integrated by explicit owner approval
 - [x] Explicit owner configuration freeze and authorization for six official runs
-- [ ] Review complete official checkpoint set and obtain separate owner authorization for reserved evaluation
+- [x] Review complete official checkpoint set and obtain separate owner authorization for reserved evaluation (December 3)
 
 ### M3 — Official online RL and generalization
-- [ ] Official PPO across three seeds
-- [ ] Official SAC across three seeds
-- [ ] Learning curves and sample-efficiency comparison
-- [ ] Training time and optimizer-update comparison
+- [x] Official PPO across three seeds (204,800 transitions each; verified)
+- [x] Official SAC across three seeds (204,800 transitions each; verified)
+- [x] Learning curves and sample-efficiency comparison (development evidence, fixed endpoints and normalized AUC)
+- [x] Training time and optimizer-update comparison (recorded interval clocks, local optimizer verification; independent elapsed wall time unavailable)
 - [ ] Final direct-attacker evaluation
 - [ ] Final dribbling-attacker evaluation
 - [ ] Held-out adaptive-attacker evaluation
@@ -252,7 +258,7 @@ Read current main PROJECT_SCOPE.md, AGENTS.md, TODO.md, README.md, docs/RESEARCH
 - [x] Owner development decisions: B3, lambda .95, sparse SAC/reward, gamma .99, preserve environment/greedy, prioritize generalization, conditional BC/IQL
 - [x] Owner approved calibration, physical parameters and M2 integration; merged and verified
 - [x] Owner approved M3 preflight, integration, configuration freeze and six official training runs
-- [ ] Separate owner decision after six-checkpoint review: final IID/adaptive evaluation
+- [x] Separate owner decision after six-checkpoint review: final IID/adaptive evaluation (authorized December 3; not yet executed)
 - [ ] Confirm teammate acceptance and receive branch handoffs (Konark QA, Harley presentation assets, Mohzak calibration slides/attribution)
 
 At each new handoff, update this checkpoint and the relevant detailed section before beginning another major task. If context becomes constrained, the owner can open Coordinator 02 and paste the bootstrap instructions immediately. The successor inherits the open tasks, not an assumption that M2 is finished.
@@ -569,16 +575,16 @@ Longer lambda closer to realized residual on raw advantages but no consistent st
 
 
 ## M3 — Substantive training and evaluation
-- [ ] Train PPO and SAC on enhanced environment using frozen m3-official-v1 (authorized; not yet executed). Six fresh runs, 204,800 transitions each, seeds 0/1/2; same config and compatible dependency versions.
-- [ ] Verify complete six-checkpoint set and obtain separate owner approval for reserved evaluation.
-- [ ] Save checkpoints and compact reproducible logs; report learning curves, wall time and across-seed variation; retain failures.
+- [x] Train PPO and SAC on enhanced environment using frozen m3-official-v1. Six fresh runs completed and verified, 204,800 transitions each, seeds 0/1/2; same config and pinned dependencies.
+- [x] Verify complete six-checkpoint set and obtain separate owner approval for reserved evaluation (December 3; reviewed set SHA above).
+- [x] Save checkpoints and compact reproducible evidence; report learning curves, recorded training/evaluation clocks and across-seed variation; retain failures. Separate training log empty; elapsed-wall-time confirmation unavailable.
 - [ ] Evaluate frozen final PPO/SAC policies and all five strong heuristic baselines on common independent direct and dribbling in-distribution scenarios and held-out adaptive attacker. Record goals, saves, pre-shot interceptions, misses, truncations and goal-prevention rates; conditional shot save denominator and base return. Report mean/std across independent training seeds, per-opponent results and in-distribution minus held-out gap in percentage points. Generalization is mandatory E2, not optional. Do not use final banks for selection.
 - [ ] Report sample efficiency versus actual transitions, wall time and actual optimizer steps separately; compare conditionally on selected configurations, not universal algorithm superiority. Verify figures and conclusions against records.
 - [ ] Execute 02_online_learning.ipynb and 03_evaluation.ipynb; reproduce figures from actual records.
 - [ ] Optional only if capacity remains: train original IITK environment more extensively for a separate replication comparison, with separate settings/results and explicit differences. Reference fixtures/heuristic validation are required; full duplicate multi-seed training is not. Main enhanced-environment training is a core deliverable, not optional.
 
 ## M4 — Conditional extensions
-- [ ] By Dec 4, decide whether BC/IQL can be completed without sacrificing M3.
+- [ ] By Dec 4, decide whether BC/IQL can be completed without sacrificing M3 (tabled by owner until reconvening; independent research assessment available; no execution approved).
 - [ ] If approved, freeze and hash same mixed-quality simulated demonstrations; episode-based split and recorded provenance. Record the actual Box action submitted to the environment consistently for BC/IQL (not a mixture of raw unclipped network output and effective norm-capped velocity); document the deterministic action transform and terminal/truncation fields.
 - [ ] If approved, generate 300 pilot demonstrations and scale toward 1,500 only if useful. Verify frozen dataset hashes and train-only normalization; same dataset for BC/IQL.
 - [ ] Train continuous BC and true IQL offline (no simulator interactions during optimization); verify true terminal mask and distinct truncations, evaluate afterward on common scenarios and compare with dataset behavior, online policies and heuristics.

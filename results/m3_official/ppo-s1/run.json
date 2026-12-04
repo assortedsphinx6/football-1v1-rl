@@ -1,0 +1,862 @@
+{
+  "run_id": "m3-official-v1-ppo-official-s1",
+  "algorithm": "ppo",
+  "stage": "official",
+  "actual_transitions": 204800,
+  "completed_episodes": 4582,
+  "training_seconds": 83.06931345706107,
+  "evaluation_seconds": 9.011716417007847,
+  "transitions_per_second": 2465.41101011822,
+  "optimizer_steps": {
+    "actor_value": 8000
+  },
+  "sb3_n_updates": 1000,
+  "curve": [
+    {
+      "transitions": 0,
+      "training_seconds": 0.0,
+      "evaluation_seconds": 0.8711047919932753,
+      "development": {
+        "all": {
+          "episodes": 100,
+          "goals": 64,
+          "saves": 36,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 4323,
+          "prevention": 0.36,
+          "conditional_save": 0.36,
+          "mean_resolved_return": -0.28
+        },
+        "direct": {
+          "episodes": 50,
+          "goals": 32,
+          "saves": 18,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2068,
+          "prevention": 0.36,
+          "conditional_save": 0.36,
+          "mean_resolved_return": -0.28
+        },
+        "dribbling": {
+          "episodes": 50,
+          "goals": 32,
+          "saves": 18,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2255,
+          "prevention": 0.36,
+          "conditional_save": 0.36,
+          "mean_resolved_return": -0.28
+        }
+      },
+      "diagnostics": {},
+      "optimizer_steps": {}
+    },
+    {
+      "transitions": 20480,
+      "training_seconds": 8.246458958019502,
+      "evaluation_seconds": 0.8137119169987272,
+      "development": {
+        "all": {
+          "episodes": 100,
+          "goals": 66,
+          "saves": 34,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 4321,
+          "prevention": 0.34,
+          "conditional_save": 0.34,
+          "mean_resolved_return": -0.32
+        },
+        "direct": {
+          "episodes": 50,
+          "goals": 32,
+          "saves": 18,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2069,
+          "prevention": 0.36,
+          "conditional_save": 0.36,
+          "mean_resolved_return": -0.28
+        },
+        "dribbling": {
+          "episodes": 50,
+          "goals": 34,
+          "saves": 16,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2252,
+          "prevention": 0.32,
+          "conditional_save": 0.32,
+          "mean_resolved_return": -0.36
+        }
+      },
+      "diagnostics": {
+        "learning_rate": 0.0003,
+        "entropy_loss": -1.3394234046339988,
+        "policy_gradient_loss": -0.0006496810878161341,
+        "value_loss": 0.1493957858532667,
+        "approx_kl": 0.00028129047132097185,
+        "clip_fraction": 0.03115234375,
+        "loss": 0.058268073946237564,
+        "explained_variance": 0.14215093851089478,
+        "std": 0.9927157163619995,
+        "n_updates": 100.0,
+        "clip_range": 0.05
+      },
+      "optimizer_steps": {
+        "actor_value": 800
+      }
+    },
+    {
+      "transitions": 40960,
+      "training_seconds": 16.511345792008797,
+      "evaluation_seconds": 0.8234451669850387,
+      "development": {
+        "all": {
+          "episodes": 100,
+          "goals": 66,
+          "saves": 34,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 4307,
+          "prevention": 0.34,
+          "conditional_save": 0.34,
+          "mean_resolved_return": -0.32
+        },
+        "direct": {
+          "episodes": 50,
+          "goals": 32,
+          "saves": 18,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2061,
+          "prevention": 0.36,
+          "conditional_save": 0.36,
+          "mean_resolved_return": -0.28
+        },
+        "dribbling": {
+          "episodes": 50,
+          "goals": 34,
+          "saves": 16,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2246,
+          "prevention": 0.32,
+          "conditional_save": 0.32,
+          "mean_resolved_return": -0.36
+        }
+      },
+      "diagnostics": {
+        "learning_rate": 0.0003,
+        "entropy_loss": -1.3317211911082267,
+        "policy_gradient_loss": -0.0016798667173134163,
+        "value_loss": 0.15765627939254045,
+        "approx_kl": 0.0004468109691515565,
+        "clip_fraction": 0.074072265625,
+        "loss": 0.06624676287174225,
+        "explained_variance": 0.07387661933898926,
+        "std": 0.9793715476989746,
+        "n_updates": 200.0,
+        "clip_range": 0.05
+      },
+      "optimizer_steps": {
+        "actor_value": 1600
+      }
+    },
+    {
+      "transitions": 61440,
+      "training_seconds": 25.066052917012712,
+      "evaluation_seconds": 0.8186205420061015,
+      "development": {
+        "all": {
+          "episodes": 100,
+          "goals": 66,
+          "saves": 34,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 4304,
+          "prevention": 0.34,
+          "conditional_save": 0.34,
+          "mean_resolved_return": -0.32
+        },
+        "direct": {
+          "episodes": 50,
+          "goals": 32,
+          "saves": 18,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2060,
+          "prevention": 0.36,
+          "conditional_save": 0.36,
+          "mean_resolved_return": -0.28
+        },
+        "dribbling": {
+          "episodes": 50,
+          "goals": 34,
+          "saves": 16,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2244,
+          "prevention": 0.32,
+          "conditional_save": 0.32,
+          "mean_resolved_return": -0.36
+        }
+      },
+      "diagnostics": {
+        "learning_rate": 0.0003,
+        "entropy_loss": -1.3306118831038476,
+        "policy_gradient_loss": -0.001516511684167199,
+        "value_loss": 0.10789476125501096,
+        "approx_kl": 0.00043139205081388354,
+        "clip_fraction": 0.076708984375,
+        "loss": 0.05558832362294197,
+        "explained_variance": 0.12868380546569824,
+        "std": 0.9810284376144409,
+        "n_updates": 300.0,
+        "clip_range": 0.05
+      },
+      "optimizer_steps": {
+        "actor_value": 2400
+      }
+    },
+    {
+      "transitions": 81920,
+      "training_seconds": 33.2616236670292,
+      "evaluation_seconds": 0.8152163750200998,
+      "development": {
+        "all": {
+          "episodes": 100,
+          "goals": 65,
+          "saves": 35,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 4295,
+          "prevention": 0.35,
+          "conditional_save": 0.35,
+          "mean_resolved_return": -0.3
+        },
+        "direct": {
+          "episodes": 50,
+          "goals": 32,
+          "saves": 18,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2057,
+          "prevention": 0.36,
+          "conditional_save": 0.36,
+          "mean_resolved_return": -0.28
+        },
+        "dribbling": {
+          "episodes": 50,
+          "goals": 33,
+          "saves": 17,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2238,
+          "prevention": 0.34,
+          "conditional_save": 0.34,
+          "mean_resolved_return": -0.32
+        }
+      },
+      "diagnostics": {
+        "learning_rate": 0.0003,
+        "entropy_loss": -1.3161153629422189,
+        "policy_gradient_loss": -0.0013701860036235303,
+        "value_loss": 0.16411729520186782,
+        "approx_kl": 0.0003118747554253787,
+        "clip_fraction": 0.095458984375,
+        "loss": 0.06315422058105469,
+        "explained_variance": 0.1048327088356018,
+        "std": 0.9615713357925415,
+        "n_updates": 400.0,
+        "clip_range": 0.05
+      },
+      "optimizer_steps": {
+        "actor_value": 3200
+      }
+    },
+    {
+      "transitions": 102400,
+      "training_seconds": 41.44254350004485,
+      "evaluation_seconds": 0.8150771249784157,
+      "development": {
+        "all": {
+          "episodes": 100,
+          "goals": 64,
+          "saves": 36,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 4305,
+          "prevention": 0.36,
+          "conditional_save": 0.36,
+          "mean_resolved_return": -0.28
+        },
+        "direct": {
+          "episodes": 50,
+          "goals": 31,
+          "saves": 19,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2058,
+          "prevention": 0.38,
+          "conditional_save": 0.38,
+          "mean_resolved_return": -0.24
+        },
+        "dribbling": {
+          "episodes": 50,
+          "goals": 33,
+          "saves": 17,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2247,
+          "prevention": 0.34,
+          "conditional_save": 0.34,
+          "mean_resolved_return": -0.32
+        }
+      },
+      "diagnostics": {
+        "learning_rate": 0.0003,
+        "entropy_loss": -1.3238014623522758,
+        "policy_gradient_loss": -0.0008973309915745631,
+        "value_loss": 0.1812135586515069,
+        "approx_kl": 0.00040627620182931423,
+        "clip_fraction": 0.063720703125,
+        "loss": 0.06465691328048706,
+        "explained_variance": 0.055544912815093994,
+        "std": 0.9420034885406494,
+        "n_updates": 500.0,
+        "clip_range": 0.05
+      },
+      "optimizer_steps": {
+        "actor_value": 4000
+      }
+    },
+    {
+      "transitions": 122880,
+      "training_seconds": 49.64908266704879,
+      "evaluation_seconds": 0.8164580830198247,
+      "development": {
+        "all": {
+          "episodes": 100,
+          "goals": 63,
+          "saves": 37,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 4291,
+          "prevention": 0.37,
+          "conditional_save": 0.37,
+          "mean_resolved_return": -0.26
+        },
+        "direct": {
+          "episodes": 50,
+          "goals": 30,
+          "saves": 20,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2050,
+          "prevention": 0.4,
+          "conditional_save": 0.4,
+          "mean_resolved_return": -0.2
+        },
+        "dribbling": {
+          "episodes": 50,
+          "goals": 33,
+          "saves": 17,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2241,
+          "prevention": 0.34,
+          "conditional_save": 0.34,
+          "mean_resolved_return": -0.32
+        }
+      },
+      "diagnostics": {
+        "learning_rate": 0.0003,
+        "entropy_loss": -1.3197536170482635,
+        "policy_gradient_loss": -0.0013163224270101638,
+        "value_loss": 0.13574503753334283,
+        "approx_kl": 0.0002794995962176472,
+        "clip_fraction": 0.083642578125,
+        "loss": 0.05434822291135788,
+        "explained_variance": 0.17727482318878174,
+        "std": 0.9267847537994385,
+        "n_updates": 600.0,
+        "clip_range": 0.05
+      },
+      "optimizer_steps": {
+        "actor_value": 4800
+      }
+    },
+    {
+      "transitions": 143360,
+      "training_seconds": 57.84231787506724,
+      "evaluation_seconds": 0.8124847089929972,
+      "development": {
+        "all": {
+          "episodes": 100,
+          "goals": 58,
+          "saves": 42,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 4260,
+          "prevention": 0.42,
+          "conditional_save": 0.42,
+          "mean_resolved_return": -0.16
+        },
+        "direct": {
+          "episodes": 50,
+          "goals": 27,
+          "saves": 23,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2032,
+          "prevention": 0.46,
+          "conditional_save": 0.46,
+          "mean_resolved_return": -0.08
+        },
+        "dribbling": {
+          "episodes": 50,
+          "goals": 31,
+          "saves": 19,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2228,
+          "prevention": 0.38,
+          "conditional_save": 0.38,
+          "mean_resolved_return": -0.24
+        }
+      },
+      "diagnostics": {
+        "learning_rate": 0.0003,
+        "entropy_loss": -1.3034162536263465,
+        "policy_gradient_loss": -0.000803698600793723,
+        "value_loss": 0.14999663457274437,
+        "approx_kl": 0.0002900236868299544,
+        "clip_fraction": 0.036962890625,
+        "loss": 0.05129547417163849,
+        "explained_variance": 0.13974636793136597,
+        "std": 0.9191723465919495,
+        "n_updates": 700.0,
+        "clip_range": 0.05
+      },
+      "optimizer_steps": {
+        "actor_value": 5600
+      }
+    },
+    {
+      "transitions": 163840,
+      "training_seconds": 66.30037170805736,
+      "evaluation_seconds": 0.8039637909969315,
+      "development": {
+        "all": {
+          "episodes": 100,
+          "goals": 58,
+          "saves": 42,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 4250,
+          "prevention": 0.42,
+          "conditional_save": 0.42,
+          "mean_resolved_return": -0.16
+        },
+        "direct": {
+          "episodes": 50,
+          "goals": 27,
+          "saves": 23,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2027,
+          "prevention": 0.46,
+          "conditional_save": 0.46,
+          "mean_resolved_return": -0.08
+        },
+        "dribbling": {
+          "episodes": 50,
+          "goals": 31,
+          "saves": 19,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2223,
+          "prevention": 0.38,
+          "conditional_save": 0.38,
+          "mean_resolved_return": -0.24
+        }
+      },
+      "diagnostics": {
+        "learning_rate": 0.0003,
+        "entropy_loss": -1.2932842373847961,
+        "policy_gradient_loss": -0.001220341766747879,
+        "value_loss": 0.1504365276545286,
+        "approx_kl": 0.0003883858153130859,
+        "clip_fraction": 0.066845703125,
+        "loss": 0.04331764206290245,
+        "explained_variance": 0.22541463375091553,
+        "std": 0.9123863577842712,
+        "n_updates": 800.0,
+        "clip_range": 0.05
+      },
+      "optimizer_steps": {
+        "actor_value": 6400
+      }
+    },
+    {
+      "transitions": 184320,
+      "training_seconds": 74.8279907910619,
+      "evaluation_seconds": 0.8057774580083787,
+      "development": {
+        "all": {
+          "episodes": 100,
+          "goals": 57,
+          "saves": 43,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 4250,
+          "prevention": 0.43,
+          "conditional_save": 0.43,
+          "mean_resolved_return": -0.14
+        },
+        "direct": {
+          "episodes": 50,
+          "goals": 27,
+          "saves": 23,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2027,
+          "prevention": 0.46,
+          "conditional_save": 0.46,
+          "mean_resolved_return": -0.08
+        },
+        "dribbling": {
+          "episodes": 50,
+          "goals": 30,
+          "saves": 20,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2223,
+          "prevention": 0.4,
+          "conditional_save": 0.4,
+          "mean_resolved_return": -0.2
+        }
+      },
+      "diagnostics": {
+        "learning_rate": 0.0003,
+        "entropy_loss": -1.302383154630661,
+        "policy_gradient_loss": -0.0013686285092262551,
+        "value_loss": 0.12112410767003894,
+        "approx_kl": 0.0005031879991292953,
+        "clip_fraction": 0.084814453125,
+        "loss": 0.03735832870006561,
+        "explained_variance": 0.24615132808685303,
+        "std": 0.9012175798416138,
+        "n_updates": 900.0,
+        "clip_range": 0.05
+      },
+      "optimizer_steps": {
+        "actor_value": 7200
+      }
+    },
+    {
+      "transitions": 204800,
+      "training_seconds": 83.06931345706107,
+      "evaluation_seconds": 0.8158564580080565,
+      "development": {
+        "all": {
+          "episodes": 100,
+          "goals": 57,
+          "saves": 43,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 4245,
+          "prevention": 0.43,
+          "conditional_save": 0.43,
+          "mean_resolved_return": -0.14
+        },
+        "direct": {
+          "episodes": 50,
+          "goals": 28,
+          "saves": 22,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2027,
+          "prevention": 0.44,
+          "conditional_save": 0.44,
+          "mean_resolved_return": -0.12
+        },
+        "dribbling": {
+          "episodes": 50,
+          "goals": 29,
+          "saves": 21,
+          "interceptions": 0,
+          "misses": 0,
+          "truncations": 0,
+          "steps": 2218,
+          "prevention": 0.42,
+          "conditional_save": 0.42,
+          "mean_resolved_return": -0.16
+        }
+      },
+      "diagnostics": {
+        "learning_rate": 0.0003,
+        "entropy_loss": -1.2957398518919945,
+        "policy_gradient_loss": -0.0004621927844709717,
+        "value_loss": 0.15307213887572288,
+        "approx_kl": 0.00032137861126102507,
+        "clip_fraction": 0.057470703125,
+        "loss": 0.047432247549295425,
+        "explained_variance": 0.26030677556991577,
+        "std": 0.8900038003921509,
+        "n_updates": 1000.0,
+        "clip_range": 0.05
+      },
+      "optimizer_steps": {
+        "actor_value": 8000
+      }
+    }
+  ],
+  "checkpoint": "m3-official-v1-ppo-official-s1.zip",
+  "checkpoint_sha256": "a795d4384e094c215736795e687d357a6d929ebf1ea8ef44be3ec14e28dc5384",
+  "reload_equal_actions": 56,
+  "reloaded_recipe": {
+    "model": "TransformedPPO",
+    "policy": "TransformedPolicy",
+    "buffer": "LatentRolloutBuffer"
+  },
+  "reloaded_parameters_sha256": "55711a20718926d6b4f56254282ac3e2009b3699f4da50684d5955375cfe2182",
+  "reloaded_optimizer_steps": {
+    "actor_value": 8000
+  },
+  "policy_seed": 1,
+  "scenario_stream_seed": 38102,
+  "audit": [
+    {
+      "transitions": 0,
+      "recipe": {
+        "model": "TransformedPPO",
+        "policy": "TransformedPolicy",
+        "buffer": "LatentRolloutBuffer"
+      },
+      "unchanged_rng_sha256": {
+        "python": "35908915e51c2498bb4a9b6610560986649eb62d40e71466d2d8600eb7d31109",
+        "numpy": "7be0b90b4d90d99da8aef1589eff980eba5604317f61d523b56bd2f7a44f4b5a",
+        "torch": "6ce1b6cc072bf0aad94b59ccbfef135c3e66b1159ad16381c2eabccb88b1558f",
+        "scenario": "6c09635decb8153d3c12e3782a69fd2eb097426f912547d351a8647b27d5580a",
+        "action_space": "e6a5241a0976127ddde53e1180e5c9f0ea8be1cf55d5b9077e5536284b857f85",
+        "queued_seeds": "84b05363a8ce389dcacf05c7b11fb7dc708105179e60e720ae2da029f44c29b4"
+      },
+      "unchanged_parameters_sha256": "6852747367264d981306942da99ebecc6bddba075424c25849f9f17c7d7ba818"
+    },
+    {
+      "transitions": 20480,
+      "recipe": {
+        "model": "TransformedPPO",
+        "policy": "TransformedPolicy",
+        "buffer": "LatentRolloutBuffer"
+      },
+      "unchanged_rng_sha256": {
+        "python": "35908915e51c2498bb4a9b6610560986649eb62d40e71466d2d8600eb7d31109",
+        "numpy": "63e498e0021017ce300730cd2e83c126dc5ead8f3032cdb23b18d486a1edbbb1",
+        "torch": "6f2ae211a7d5c1d5846950379fc27f16a743078e036cfd63740c2e294e60edd3",
+        "scenario": "16fc4d502653be346929f1c14f372aac49f84338d80ca6a9694220895bf50abe",
+        "action_space": "e6a5241a0976127ddde53e1180e5c9f0ea8be1cf55d5b9077e5536284b857f85",
+        "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+      },
+      "unchanged_parameters_sha256": "a30edf04402a951ce91b80ddfba7821219ec96f371ea3308f4da9d72eb051e42"
+    },
+    {
+      "transitions": 40960,
+      "recipe": {
+        "model": "TransformedPPO",
+        "policy": "TransformedPolicy",
+        "buffer": "LatentRolloutBuffer"
+      },
+      "unchanged_rng_sha256": {
+        "python": "35908915e51c2498bb4a9b6610560986649eb62d40e71466d2d8600eb7d31109",
+        "numpy": "16aa159741baa31955ce5a7059e334bf9ce99ad1fadf39078e15af124e4506da",
+        "torch": "a445ef79e9e507dace7d945d93891e9f8d4fa5c500ead8787e181a44a8114b01",
+        "scenario": "cc792a75c1d9108292de8273ed9ed6beba10395bb3632cbc3da51f5d876f5d80",
+        "action_space": "e6a5241a0976127ddde53e1180e5c9f0ea8be1cf55d5b9077e5536284b857f85",
+        "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+      },
+      "unchanged_parameters_sha256": "b5e4f54ed83c630813a132888e426b96afe64020eac49072fcae31f91adcd5db"
+    },
+    {
+      "transitions": 61440,
+      "recipe": {
+        "model": "TransformedPPO",
+        "policy": "TransformedPolicy",
+        "buffer": "LatentRolloutBuffer"
+      },
+      "unchanged_rng_sha256": {
+        "python": "35908915e51c2498bb4a9b6610560986649eb62d40e71466d2d8600eb7d31109",
+        "numpy": "fd0af6dfee9368f5165dd7e81fc27fc707cf5aab0eab319eec2251816a20f535",
+        "torch": "dc5aab3b3feaf68b61c824859e925ed064547dfcf7b86a4cec512883d52cc96d",
+        "scenario": "7d02ddd0c474bde8a4cbea98dbb8b8ed42a2bc988465c3988254b5499f82a8c7",
+        "action_space": "e6a5241a0976127ddde53e1180e5c9f0ea8be1cf55d5b9077e5536284b857f85",
+        "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+      },
+      "unchanged_parameters_sha256": "296f0edca447bc1745c6bd645ed1064e471e85508fb29c3abb6592bf6e1cd3cf"
+    },
+    {
+      "transitions": 81920,
+      "recipe": {
+        "model": "TransformedPPO",
+        "policy": "TransformedPolicy",
+        "buffer": "LatentRolloutBuffer"
+      },
+      "unchanged_rng_sha256": {
+        "python": "35908915e51c2498bb4a9b6610560986649eb62d40e71466d2d8600eb7d31109",
+        "numpy": "51e68c0f2ff464cffc157d4f72944370ff0f2a6ebd179e03d2cafeb277e82630",
+        "torch": "21b6ddefd7387163a4d07661c8fe21f1a7dbded23a7cf8121a297357573b1689",
+        "scenario": "49afbcc3f6025cd9e1cbdde3f2f9f44736c6bfae98781fa2f5053c80b1fca87c",
+        "action_space": "e6a5241a0976127ddde53e1180e5c9f0ea8be1cf55d5b9077e5536284b857f85",
+        "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+      },
+      "unchanged_parameters_sha256": "3ed371bf820ecdabd99b66a94c59852562ce096fdc0d1af8e6fb3b6e1915abc0"
+    },
+    {
+      "transitions": 102400,
+      "recipe": {
+        "model": "TransformedPPO",
+        "policy": "TransformedPolicy",
+        "buffer": "LatentRolloutBuffer"
+      },
+      "unchanged_rng_sha256": {
+        "python": "35908915e51c2498bb4a9b6610560986649eb62d40e71466d2d8600eb7d31109",
+        "numpy": "648d5149b7a4c21037567a5106ac6b9cacf2c72a294e710e06006fb28233062c",
+        "torch": "3fad310966eaf276fd10def08ab19829eab793fdd64c44c1de1b3e53e296433d",
+        "scenario": "f02dc98914798756df3d546450bc672ab9940440a13188ff2b66f9ea030646fd",
+        "action_space": "e6a5241a0976127ddde53e1180e5c9f0ea8be1cf55d5b9077e5536284b857f85",
+        "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+      },
+      "unchanged_parameters_sha256": "1dab4066de3f7386756db2a00123632f89c4695c955ecdd189e895fc7f1f4ea5"
+    },
+    {
+      "transitions": 122880,
+      "recipe": {
+        "model": "TransformedPPO",
+        "policy": "TransformedPolicy",
+        "buffer": "LatentRolloutBuffer"
+      },
+      "unchanged_rng_sha256": {
+        "python": "35908915e51c2498bb4a9b6610560986649eb62d40e71466d2d8600eb7d31109",
+        "numpy": "7c8c1afc9c1f61c3356179ba844433b92e3ab9534913f6c9157ac37b8f2ebc82",
+        "torch": "dd4aec57d458e4b0bfd498016edae5fdebc08c9c789a8d202a23645728322faa",
+        "scenario": "7b5ec471a7b7a5e760db4f1036097746ef297c436809d77b6f2ef2acf947882b",
+        "action_space": "e6a5241a0976127ddde53e1180e5c9f0ea8be1cf55d5b9077e5536284b857f85",
+        "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+      },
+      "unchanged_parameters_sha256": "b47ba6f3c8ac3b3427a51bc397e7d707d77f98bdf08160c5b20ec7d73d2ed012"
+    },
+    {
+      "transitions": 143360,
+      "recipe": {
+        "model": "TransformedPPO",
+        "policy": "TransformedPolicy",
+        "buffer": "LatentRolloutBuffer"
+      },
+      "unchanged_rng_sha256": {
+        "python": "35908915e51c2498bb4a9b6610560986649eb62d40e71466d2d8600eb7d31109",
+        "numpy": "ea3775b190d6e37aaaa7827ff3eb3dd6abaee096b826f7d30369a2d55eecbd0e",
+        "torch": "00c631f64a71b231c24007cde6a776e69eeb21af4addbdc69bfa4c64441a8d73",
+        "scenario": "d7653cc1887bb610757b8d0e0015c351a5c058a78f657fd6cbc6acb259706f5b",
+        "action_space": "e6a5241a0976127ddde53e1180e5c9f0ea8be1cf55d5b9077e5536284b857f85",
+        "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+      },
+      "unchanged_parameters_sha256": "e26619ef98872dfd6040693f5a11d8aa3b1ec0ecc691d954892329396f2568e6"
+    },
+    {
+      "transitions": 163840,
+      "recipe": {
+        "model": "TransformedPPO",
+        "policy": "TransformedPolicy",
+        "buffer": "LatentRolloutBuffer"
+      },
+      "unchanged_rng_sha256": {
+        "python": "35908915e51c2498bb4a9b6610560986649eb62d40e71466d2d8600eb7d31109",
+        "numpy": "ee53c8320539b8f97f047478e47b96aad1838d5b076231af45ef8f3e724d266a",
+        "torch": "9be5c98107cb923543bee30c9f01470240afe36d41233f962f8ff3c2cfe0813d",
+        "scenario": "3e29178a16980214b78b3feb48beab3f2dc7a79137605f48231234e89b61fd6f",
+        "action_space": "e6a5241a0976127ddde53e1180e5c9f0ea8be1cf55d5b9077e5536284b857f85",
+        "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+      },
+      "unchanged_parameters_sha256": "de50b3c19d9bd0f4129754561e1b2c3bdc751415df56ace24525be0f5ad77a1e"
+    },
+    {
+      "transitions": 184320,
+      "recipe": {
+        "model": "TransformedPPO",
+        "policy": "TransformedPolicy",
+        "buffer": "LatentRolloutBuffer"
+      },
+      "unchanged_rng_sha256": {
+        "python": "35908915e51c2498bb4a9b6610560986649eb62d40e71466d2d8600eb7d31109",
+        "numpy": "3eb67d7458f9263ae83df0b74b6ffff964a665db56f6fc10371b322850bf43d2",
+        "torch": "762acfb86d0eb661447d7e25e844873bf7e82f8b20c9090f652083bd7f51223c",
+        "scenario": "ce389556bf43d4199e93536abd0b65536ffc576a63c71ba3a69fb2769eb1dd60",
+        "action_space": "e6a5241a0976127ddde53e1180e5c9f0ea8be1cf55d5b9077e5536284b857f85",
+        "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+      },
+      "unchanged_parameters_sha256": "4b362a96b6936068dff6f16ef791dff3920dd5a12f19e2e471d5f8b7ba5c2b91"
+    },
+    {
+      "transitions": 204800,
+      "recipe": {
+        "model": "TransformedPPO",
+        "policy": "TransformedPolicy",
+        "buffer": "LatentRolloutBuffer"
+      },
+      "unchanged_rng_sha256": {
+        "python": "35908915e51c2498bb4a9b6610560986649eb62d40e71466d2d8600eb7d31109",
+        "numpy": "d69d22a2097e455f24c20f9e7d0dd76ad426eb78f93de8058501f2c93f90725f",
+        "torch": "25a9034faa8a448c20706e5b8b73617820539bf8af6fd5433497304495814591",
+        "scenario": "0d95c16c0b0992154511762cbfa8cf369cab8691f38be0aa91a4393fdde8a266",
+        "action_space": "e6a5241a0976127ddde53e1180e5c9f0ea8be1cf55d5b9077e5536284b857f85",
+        "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+      },
+      "unchanged_parameters_sha256": "55711a20718926d6b4f56254282ac3e2009b3699f4da50684d5955375cfe2182"
+    }
+  ],
+  "training_outcomes": {
+    "goal": 3280,
+    "save": 1302,
+    "ongoing": 1
+  },
+  "repeated_training_ids": {},
+  "ledger": "episodes.csv",
+  "ledger_sha256": "b0c05cb07b9c648cbb4c220bbe42859c6c0637e85309dea34568de2457d52274"
+}
