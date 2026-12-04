@@ -1,0 +1,31 @@
+{
+  "checkpoint_sha256": "6f562ff5668feeb57f44d9091307e623fdad44cb3441182cda6693dce1d975aa",
+  "config_sha256": "6d2b9ac15ff98226d3d4d685ab5e4d7e7e7b4ec34986575d8111093fd7a55e9a",
+  "counters": {
+    "actor": 5000,
+    "joint_critics": 5000,
+    "value": 5000
+  },
+  "dataset_after": "6639203c371447b114540ed91bcb2e6633a4827d7ddc26584a05d2a03592d450",
+  "dataset_before": "6639203c371447b114540ed91bcb2e6633a4827d7ddc26584a05d2a03592d450",
+  "device": "cpu",
+  "diagnostics_sha256": "4127b093eb0ad6692a2519e8f4759b52b5f6d2d2ee5c9013fdcb7fbfbc6ee452",
+  "final_actor_sha256": "edd95d1de96d99ba895a10551b24938bd567fe0a4e418de72596af886a72184a",
+  "final_model_sha256": "2f77a5c1f83120f413a92195995f4ec05b850f64635cb5ca74da558be557d4d5",
+  "initial_actor_sha256": "179151355288adc093e48b5ea8449a7e45d0e6065d8d1afc847a1d0c68fa498f",
+  "kind": "official",
+  "loop_diagnostics_and_reload_seconds": 19.25597141700564,
+  "manifest_sha256": "1486614c9bbe60b0105bcad2685a08fe27615c43ba9ae6ca0fc450ac3128b77b",
+  "method": "iql",
+  "optimizer_loop_seconds": 18.22171550738858,
+  "partition_hashes": {
+    "train": "84371926b97bd2aa36d3d1f8ae773d0cd93b9ead74cd8be5ee5f68620c6abad9",
+    "validation": "e16f15b32e276fdc4b8133ff03d57497504b7702d278442a32ca6242bd80109a"
+  },
+  "prediction_sha256": "52ba886980358ff2947d0bd8787f6b335b724e09b76be4098283d4d49c490774",
+  "reload_equal_actions": 11433,
+  "row_indices_sha256": "d848284a1a6d631291160d31677764d968fc9ee11b4dc0c5e8aad109f732ee17",
+  "seed": 1,
+  "torch_threads": 1,
+  "updates": 5000
+}

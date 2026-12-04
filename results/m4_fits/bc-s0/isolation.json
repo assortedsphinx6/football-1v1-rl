@@ -1,0 +1,33 @@
+{
+  "calls": {
+    "FootballEnv.__init__": 0,
+    "FootballEnv.reset": 0,
+    "FootballEnv.step": 0,
+    "PPO.learn": 0,
+    "PPO.train": 0,
+    "SAC.learn": 0,
+    "SAC.train": 0,
+    "Scenario.__init__": 0,
+    "Scenario.from_id": 0,
+    "TransformedPPO.learn": 0,
+    "TransformedPPO.train": 0,
+    "football_rl.action_profiles.rollout": 0,
+    "football_rl.behavior_diagnostics.profile": 0,
+    "football_rl.evaluation.evaluate": 0,
+    "football_rl.evaluation.rollout": 0,
+    "football_rl.official.evaluate": 0,
+    "football_rl.official.final_evaluation": 0,
+    "football_rl.official.train_cell": 0,
+    "football_rl.official.train_run": 0,
+    "football_rl.offline_collect.collect": 0,
+    "football_rl.training.baseline_development": 0,
+    "football_rl.training.evaluate": 0,
+    "football_rl.training.train_run": 0,
+    "gymnasium.envs.registration.make": 0,
+    "gymnasium.envs.registration.make_vec": 0,
+    "gymnasium.make": 0,
+    "gymnasium.make_vec": 0
+  },
+  "name": "bc-s0",
+  "seconds": 10.353488500026288
+}
