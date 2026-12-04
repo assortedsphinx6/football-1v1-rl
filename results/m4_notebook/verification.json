@@ -1,0 +1,37 @@
+{
+  "base": "e5032a1f72f009c872b81c7a9899f1456fc6105e",
+  "seconds": 2.8154688339855056,
+  "bytes": 205140,
+  "sha256": "526a2457ade88724c677f7d207efb65693def134d29217bc44d1979da5c55e5a",
+  "cells": 17,
+  "code_cells": 8,
+  "png_figures": 3,
+  "streams": [
+    "31 evidence payloads authenticated\n"
+  ],
+  "python": "3.11.4 (v3.11.4:d2340ef257, Jun  6 2023, 19:15:51) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "environment": {
+    "ipykernel": "7.1.0",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.7",
+    "nbclient": "0.11.0"
+  },
+  "checks": [
+    "Fresh python3 kernel, notebook directory working directory",
+    "Sequential execution counts, all code cells with output, no error outputs",
+    "Static import allowlist: standard library, NumPy, pandas, matplotlib and IPython only",
+    "C1, C2, D1 and Phase B read-only verifiers passed before execution"
+  ],
+  "warnings": [
+    "Scaffold read emitted MissingIDFieldWarning before notebook construction. Final cells all have IDs and pass validation. No kernel warnings."
+  ],
+  "authenticated_input_sha256": {
+    "configs/m4_offline.json": "6d2b9ac15ff98226d3d4d685ab5e4d7e7e7b4ec34986575d8111093fd7a55e9a",
+    "results/m4_dataset/manifest.json": "1486614c9bbe60b0105bcad2685a08fe27615c43ba9ae6ca0fc450ac3128b77b",
+    "results/m4_fits/set.json": "42b7dbb8e21aba94678a62b99d136b6de0ce93050f2432cf353d8839fdb663d3",
+    "results/m4_final/evaluation.json": "e96dc289d50ba612397c0bf33f818d16a35a57d4bc415d914b1cfd02996a2e00",
+    "results/m4_final/episodes.csv.gz": "09c0b2085411749bd4c90f3b6cbdf64384a912d6050a529b4acee4658a31cd27",
+    "results/m3_final/episodes.csv.gz": "1500a863a3db60d7b9bc6ca73514ff56e5b8c115d7e2170dade9c3397d844055"
+  }
+}
