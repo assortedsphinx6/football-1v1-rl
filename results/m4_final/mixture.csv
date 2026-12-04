@@ -1,0 +1,5 @@
+opponent,expected_prevention
+iid,0.6268
+direct,0.6164
+dribbling,0.6372000000000001
+adaptive,0.2224
