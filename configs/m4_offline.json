@@ -1,0 +1,98 @@
+{
+  "config_id": "m4-mixed-paired-v1",
+  "provenance": {
+    "pre_final_design": "a07c8e0f7a2e4e0bb42fcafe979288eca29450bc:TODO.md",
+    "m3_closure": "615b96c9e4b75461eeb52b90728ebf2f0b1f9fe7",
+    "design_freeze_proposal": "December 4 Phase A handoff; paired allocation, streams, thresholds, likelihood and fixed update recipe accepted for Phase B."
+  },
+  "environment": {
+    "config": "configs/m3_official.json",
+    "sha256": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644",
+    "bank": "train",
+    "range": [
+      1000000,
+      901000000
+    ],
+    "additional_normalization": false
+  },
+  "collection": {
+    "behaviors": [
+      "greedy",
+      "rush",
+      "angle",
+      "random"
+    ],
+    "cells": [
+      "common/direct",
+      "common/dribbling",
+      "extra/direct",
+      "extra/dribbling"
+    ],
+    "ids_per_cell": 30,
+    "training_ids_per_cell": 24,
+    "episodes": 300,
+    "rng": "PCG64",
+    "scenario_seed": 48101,
+    "random_keeper_seed": 48102,
+    "split_seed": 48103,
+    "exclusions": "Enumerated historical manifests, ledgers, diagnostic IDs and both empirical smoke IDs."
+  },
+  "coverage": {
+    "min_positive_per_train_opponent": 10,
+    "min_negative_per_train_opponent": 10,
+    "min_flight_rows_per_train_opponent": 50,
+    "min_train_interceptions": 10
+  },
+  "learning": {
+    "device": "cpu",
+    "torch_threads": 1,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "row_seed_base": 48200,
+    "critic_seed_base": 48300,
+    "actor_hidden": [
+      32,
+      32
+    ],
+    "critic_value_hidden": [
+      64,
+      64
+    ],
+    "activation": "ReLU",
+    "init": "torch.nn.Linear defaults",
+    "likelihood": "componentwise censored Gaussian",
+    "sigma_min": 0.05,
+    "sigma_init": 0.3,
+    "sigma_max": 1,
+    "optimizer": "Adam",
+    "lr": 0.0003,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-8,
+    "weight_decay": 0,
+    "batch_size": 128,
+    "gamma": 0.99,
+    "expectile": 0.8,
+    "advantage_multiplier": 3,
+    "weight_cap": 100,
+    "polyak": 0.005,
+    "updates": 5000,
+    "diagnostic_interval": 500,
+    "sampling": "uniform training rows with replacement",
+    "endpoint": "fixed"
+  },
+  "preflight": {
+    "scenario_seed": 48104,
+    "random_keeper_seed": 48102,
+    "synthetic_seed": 908,
+    "fixture_seed": 48105,
+    "updates": 100,
+    "repetitions": 2,
+    "empirical_episodes": 8
+  }
+}
