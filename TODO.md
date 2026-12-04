@@ -6,9 +6,11 @@ Single shared task tracker for humans and coding agents. [PROJECT_SCOPE.md](PROJ
 
 ## Current coordination checkpoint — December 3
 
-### Current M3 gate — owner authorization, December 3, 2026
+### Current M3 gate — notebook and figure review
 
-**M3 official training complete, evidence accepted, integration and frozen final IID/held-out adaptive evaluation explicitly authorized by the owner on December 3, 2026.** Final evaluation has not yet been executed. M4 is tabled until the December 4 feasibility review; no offline implementation, collection, training or environment extension authorized.
+Official M3 training and the single authorized final evaluation are complete. Coordinator 02 independently reconciled 16,500 encounters, 691,717 simulator steps, 44 outcome summaries and 132 paired-scenario intervals. Main fast-forwarded to the exact reviewed final evidence commit `0e999d2a32dafa14711877ac003fccd63ddfaa60`. The authorization for reserved access has been consumed. Further reserved access requires new owner approval. Notebooks 02 and 03 have been executed from saved evidence and await coordinator review, as does overall M3 acceptance. M4 remains tabled until the December 4 feasibility decision. Environment extensions require separate approval, configuration and independent evaluation. [Final verification](results/m3_final/verification.md) · [Notebook review](notebooks/review/README.md)
+
+### Historical training and preflight decisions
 
 - Owner-approved results commit [`0b313d9`](https://github.com/assortedsphinx6/football-1v1-rl/commit/0b313d936c8e4bb6752ef1d50a9a0fbfec022e84), training source checkpoint `b16aef38ce4bdbf63138b597cc0b4fbccd8ebab3`. [Verification report](results/m3_official/verification.md), [learning curves](results/m3_official/learning_curves.pdf), [endpoint comparison](results/m3_official/endpoint_comparison.pdf). All 26 evidence files approved for integration without edits. Reviewed official set SHA-256 `26a0eca2aed8835b25ed8221d8b001e2983af5c2217872890153b092b920f09a`.
 - Six fixed endpoints, exactly 204,800 transitions per run; 1,228,800 total. Coordinator independently decompressed six ledgers, validated original ledger/run/config/set/provenance hashes, reconciled 34,497 rows, 6,600 development episodes, all 198 overall/opponent summaries, six partial tails, all 15 overlaps and paired prefixes. Codex local checkpoint reload/optimizer checks and seeded stream regeneration passed; coordinator did not independently reload local binaries or regenerate NumPy streams. PDF bytes retrieved, pages not visually reviewed. Empty training log limits independent elapsed-wall-time verification; recorded interval clocks reconcile. No protocol deviation found in inspected evidence.
@@ -154,15 +156,15 @@ This is the consolidated coordination view, maintained alongside the detailed ev
 - [x] Official SAC across three seeds (204,800 transitions each; verified)
 - [x] Learning curves and sample-efficiency comparison (development evidence, fixed endpoints and normalized AUC)
 - [x] Training time and optimizer-update comparison (recorded interval clocks, local optimizer verification; independent elapsed wall time unavailable)
-- [ ] Final direct-attacker evaluation
-- [ ] Final dribbling-attacker evaluation
-- [ ] Held-out adaptive-attacker evaluation
-- [ ] All five heuristic baseline comparisons
-- [ ] Saves, interceptions, misses, concessions and technical truncations
-- [ ] Across-seed uncertainty and generalization gaps
-- [ ] Executed official 02_online_learning.ipynb
-- [ ] Executed 03_evaluation.ipynb
-- [ ] Verified research conclusions
+- [x] Final direct-attacker evaluation
+- [x] Final dribbling-attacker evaluation
+- [x] Held-out adaptive-attacker evaluation
+- [x] All five heuristic baseline comparisons
+- [x] Saves, interceptions, misses, concessions and technical truncations
+- [x] Across-seed uncertainty and generalization gaps
+- [x] Executed official 02_online_learning.ipynb
+- [x] Executed 03_evaluation.ipynb
+- [ ] Coordinator review of notebook evidence, figures and conclusions; overall M3 acceptance
 
 ### M4 — Conditional offline RL
 - [ ] December 4 feasibility decision
@@ -258,7 +260,7 @@ Read current main PROJECT_SCOPE.md, AGENTS.md, TODO.md, README.md, docs/RESEARCH
 - [x] Owner development decisions: B3, lambda .95, sparse SAC/reward, gamma .99, preserve environment/greedy, prioritize generalization, conditional BC/IQL
 - [x] Owner approved calibration, physical parameters and M2 integration; merged and verified
 - [x] Owner approved M3 preflight, integration, configuration freeze and six official training runs
-- [x] Separate owner decision after six-checkpoint review: final IID/adaptive evaluation (authorized December 3; not yet executed)
+- [x] Separate owner decision after six-checkpoint review: final IID/adaptive evaluation (executed once and independently reviewed December 3)
 - [ ] Confirm teammate acceptance and receive branch handoffs (Konark QA, Harley presentation assets, Mohzak calibration slides/attribution)
 
 At each new handoff, update this checkpoint and the relevant detailed section before beginning another major task. If context becomes constrained, the owner can open Coordinator 02 and paste the bootstrap instructions immediately. The successor inherits the open tasks, not an assumption that M2 is finished.
@@ -578,9 +580,9 @@ Longer lambda closer to realized residual on raw advantages but no consistent st
 - [x] Train PPO and SAC on enhanced environment using frozen m3-official-v1. Six fresh runs completed and verified, 204,800 transitions each, seeds 0/1/2; same config and pinned dependencies.
 - [x] Verify complete six-checkpoint set and obtain separate owner approval for reserved evaluation (December 3; reviewed set SHA above).
 - [x] Save checkpoints and compact reproducible evidence; report learning curves, recorded training/evaluation clocks and across-seed variation; retain failures. Separate training log empty; elapsed-wall-time confirmation unavailable.
-- [ ] Evaluate frozen final PPO/SAC policies and all five strong heuristic baselines on common independent direct and dribbling in-distribution scenarios and held-out adaptive attacker. Record goals, saves, pre-shot interceptions, misses, truncations and goal-prevention rates; conditional shot save denominator and base return. Report mean/std across independent training seeds, per-opponent results and in-distribution minus held-out gap in percentage points. Generalization is mandatory E2, not optional. Do not use final banks for selection.
-- [ ] Report sample efficiency versus actual transitions, wall time and actual optimizer steps separately; compare conditionally on selected configurations, not universal algorithm superiority. Verify figures and conclusions against records.
-- [ ] Execute 02_online_learning.ipynb and 03_evaluation.ipynb; reproduce figures from actual records.
+- [x] Evaluate frozen final PPO/SAC policies and all five strong heuristic baselines on common independent direct and dribbling in-distribution scenarios and held-out adaptive attacker. Record goals, saves, pre-shot interceptions, misses, truncations and goal-prevention rates; conditional shot save denominator and base return. Report mean/std across independent training seeds, per-opponent results and in-distribution minus held-out gap in percentage points. Generalization is mandatory E2, not optional. Do not use final banks for selection.
+- [x] Report sample efficiency versus actual transitions, wall time and actual optimizer steps separately; compare conditionally on selected configurations, not universal algorithm superiority. Verify figures and conclusions against records.
+- [x] Execute 02_online_learning.ipynb and 03_evaluation.ipynb; reproduce figures from actual records.
 - [ ] Optional only if capacity remains: train original IITK environment more extensively for a separate replication comparison, with separate settings/results and explicit differences. Reference fixtures/heuristic validation are required; full duplicate multi-seed training is not. Main enhanced-environment training is a core deliverable, not optional.
 
 ## M4 — Conditional extensions
