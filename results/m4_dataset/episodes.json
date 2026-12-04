@@ -1,0 +1,3002 @@
+[
+  {
+    "behavior": "greedy",
+    "episode": 0,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 40,
+    "scenario_id": 223710806,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 1,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 33,
+    "scenario_id": 223710806,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 2,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 35,
+    "scenario_id": 223710806,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 3,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 38,
+    "scenario_id": 223710806,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 4,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 24,
+    "scenario_id": 804701648,
+    "split": "validation"
+  },
+  {
+    "behavior": "rush",
+    "episode": 5,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 31,
+    "scenario_id": 804701648,
+    "split": "validation"
+  },
+  {
+    "behavior": "angle",
+    "episode": 6,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 31,
+    "scenario_id": 804701648,
+    "split": "validation"
+  },
+  {
+    "behavior": "random",
+    "episode": 7,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 31,
+    "scenario_id": 804701648,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 8,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 34,
+    "scenario_id": 340855702,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 9,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 43,
+    "scenario_id": 340855702,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 10,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 43,
+    "scenario_id": 340855702,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 11,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 43,
+    "scenario_id": 340855702,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 12,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 24,
+    "scenario_id": 26815276,
+    "split": "validation"
+  },
+  {
+    "behavior": "rush",
+    "episode": 13,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 24,
+    "scenario_id": 26815276,
+    "split": "validation"
+  },
+  {
+    "behavior": "angle",
+    "episode": 14,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 25,
+    "scenario_id": 26815276,
+    "split": "validation"
+  },
+  {
+    "behavior": "random",
+    "episode": 15,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 27,
+    "scenario_id": 26815276,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 16,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 31,
+    "scenario_id": 812173332,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 17,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 31,
+    "scenario_id": 812173332,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 18,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 32,
+    "scenario_id": 812173332,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 19,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 36,
+    "scenario_id": 812173332,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 20,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 42,
+    "scenario_id": 838494714,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 21,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 41,
+    "scenario_id": 838494714,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 22,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 52,
+    "scenario_id": 838494714,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 23,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 52,
+    "scenario_id": 838494714,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 24,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 44,
+    "scenario_id": 867167510,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 25,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 43,
+    "scenario_id": 867167510,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 26,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 52,
+    "scenario_id": 867167510,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 27,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 55,
+    "scenario_id": 867167510,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 28,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 38,
+    "scenario_id": 403662118,
+    "split": "validation"
+  },
+  {
+    "behavior": "rush",
+    "episode": 29,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 38,
+    "scenario_id": 403662118,
+    "split": "validation"
+  },
+  {
+    "behavior": "angle",
+    "episode": 30,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 38,
+    "scenario_id": 403662118,
+    "split": "validation"
+  },
+  {
+    "behavior": "random",
+    "episode": 31,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 38,
+    "scenario_id": 403662118,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 32,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 38,
+    "scenario_id": 594798674,
+    "split": "validation"
+  },
+  {
+    "behavior": "rush",
+    "episode": 33,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 38,
+    "scenario_id": 594798674,
+    "split": "validation"
+  },
+  {
+    "behavior": "angle",
+    "episode": 34,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 43,
+    "scenario_id": 594798674,
+    "split": "validation"
+  },
+  {
+    "behavior": "random",
+    "episode": 35,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 49,
+    "scenario_id": 594798674,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 36,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 40,
+    "scenario_id": 331690954,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 37,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 40,
+    "scenario_id": 331690954,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 38,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 57,
+    "scenario_id": 331690954,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 39,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 57,
+    "scenario_id": 331690954,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 40,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 34,
+    "scenario_id": 478049282,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 41,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 34,
+    "scenario_id": 478049282,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 42,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 40,
+    "scenario_id": 478049282,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 43,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 43,
+    "scenario_id": 478049282,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 44,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 38,
+    "scenario_id": 127369714,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 45,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 38,
+    "scenario_id": 127369714,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 46,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 42,
+    "scenario_id": 127369714,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 47,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 45,
+    "scenario_id": 127369714,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 48,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 31,
+    "scenario_id": 460049582,
+    "split": "validation"
+  },
+  {
+    "behavior": "rush",
+    "episode": 49,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 31,
+    "scenario_id": 460049582,
+    "split": "validation"
+  },
+  {
+    "behavior": "angle",
+    "episode": 50,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 31,
+    "scenario_id": 460049582,
+    "split": "validation"
+  },
+  {
+    "behavior": "random",
+    "episode": 51,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 31,
+    "scenario_id": 460049582,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 52,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 27,
+    "scenario_id": 243049262,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 53,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 27,
+    "scenario_id": 243049262,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 54,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 29,
+    "scenario_id": 243049262,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 55,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 36,
+    "scenario_id": 243049262,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 56,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 35,
+    "scenario_id": 326586936,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 57,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 35,
+    "scenario_id": 326586936,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 58,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 38,
+    "scenario_id": 326586936,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 59,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 42,
+    "scenario_id": 326586936,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 60,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 42,
+    "scenario_id": 399321656,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 61,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 43,
+    "scenario_id": 399321656,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 62,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 64,
+    "scenario_id": 399321656,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 63,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 64,
+    "scenario_id": 399321656,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 64,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 29,
+    "scenario_id": 206801702,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 65,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 29,
+    "scenario_id": 206801702,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 66,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 30,
+    "scenario_id": 206801702,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 67,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 34,
+    "scenario_id": 206801702,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 68,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 37,
+    "scenario_id": 528511824,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 69,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 45,
+    "scenario_id": 528511824,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 70,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 45,
+    "scenario_id": 528511824,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 71,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 45,
+    "scenario_id": 528511824,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 72,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 31,
+    "scenario_id": 855898080,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 73,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 31,
+    "scenario_id": 855898080,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 74,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 31,
+    "scenario_id": 855898080,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 75,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 31,
+    "scenario_id": 855898080,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 76,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 30,
+    "scenario_id": 28952376,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 77,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 38,
+    "scenario_id": 28952376,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 78,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 38,
+    "scenario_id": 28952376,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 79,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 35,
+    "scenario_id": 28952376,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 80,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 29,
+    "scenario_id": 798756348,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 81,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 23,
+    "scenario_id": 798756348,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 82,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 24,
+    "scenario_id": 798756348,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 83,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 29,
+    "scenario_id": 798756348,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 84,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 47,
+    "scenario_id": 622767922,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 85,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 47,
+    "scenario_id": 622767922,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 86,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 61,
+    "scenario_id": 622767922,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 87,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 61,
+    "scenario_id": 622767922,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 88,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 31,
+    "scenario_id": 889909974,
+    "split": "validation"
+  },
+  {
+    "behavior": "rush",
+    "episode": 89,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 31,
+    "scenario_id": 889909974,
+    "split": "validation"
+  },
+  {
+    "behavior": "angle",
+    "episode": 90,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 39,
+    "scenario_id": 889909974,
+    "split": "validation"
+  },
+  {
+    "behavior": "random",
+    "episode": 91,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 39,
+    "scenario_id": 889909974,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 92,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 36,
+    "scenario_id": 119036518,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 93,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 36,
+    "scenario_id": 119036518,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 94,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 42,
+    "scenario_id": 119036518,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 95,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 45,
+    "scenario_id": 119036518,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 96,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 42,
+    "scenario_id": 24069486,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 97,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 42,
+    "scenario_id": 24069486,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 98,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 57,
+    "scenario_id": 24069486,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 99,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 58,
+    "scenario_id": 24069486,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 100,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 32,
+    "scenario_id": 474109978,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 101,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 32,
+    "scenario_id": 474109978,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 102,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 36,
+    "scenario_id": 474109978,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 103,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 40,
+    "scenario_id": 474109978,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 104,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 24,
+    "scenario_id": 896334208,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 105,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 32,
+    "scenario_id": 896334208,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 106,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 32,
+    "scenario_id": 896334208,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 107,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 29,
+    "scenario_id": 896334208,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 108,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 34,
+    "scenario_id": 248453488,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 109,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 28,
+    "scenario_id": 248453488,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 110,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 31,
+    "scenario_id": 248453488,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 111,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 34,
+    "scenario_id": 248453488,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 112,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 36,
+    "scenario_id": 306107036,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 113,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 30,
+    "scenario_id": 306107036,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 114,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 32,
+    "scenario_id": 306107036,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 115,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 36,
+    "scenario_id": 306107036,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 116,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 43,
+    "scenario_id": 550697638,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 117,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 43,
+    "scenario_id": 550697638,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 118,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 58,
+    "scenario_id": 550697638,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 119,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 58,
+    "scenario_id": 550697638,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 120,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 35,
+    "scenario_id": 248543689,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 121,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 35,
+    "scenario_id": 248543689,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 122,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 38,
+    "scenario_id": 248543689,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 123,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 42,
+    "scenario_id": 248543689,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 124,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 43,
+    "scenario_id": 753624927,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 125,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 43,
+    "scenario_id": 753624927,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 126,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 48,
+    "scenario_id": 753624927,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 127,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 52,
+    "scenario_id": 753624927,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 128,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 40,
+    "scenario_id": 285303521,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 129,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 40,
+    "scenario_id": 285303521,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 130,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 50,
+    "scenario_id": 285303521,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 131,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 50,
+    "scenario_id": 285303521,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 132,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 53,
+    "scenario_id": 294290281,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 133,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 41,
+    "scenario_id": 294290281,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 134,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 48,
+    "scenario_id": 294290281,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 135,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 53,
+    "scenario_id": 294290281,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 136,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 36,
+    "scenario_id": 766538551,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 137,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 36,
+    "scenario_id": 766538551,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 138,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 39,
+    "scenario_id": 766538551,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 139,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 45,
+    "scenario_id": 766538551,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 140,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 32,
+    "scenario_id": 66829933,
+    "split": "validation"
+  },
+  {
+    "behavior": "rush",
+    "episode": 141,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 32,
+    "scenario_id": 66829933,
+    "split": "validation"
+  },
+  {
+    "behavior": "angle",
+    "episode": 142,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 34,
+    "scenario_id": 66829933,
+    "split": "validation"
+  },
+  {
+    "behavior": "random",
+    "episode": 143,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 39,
+    "scenario_id": 66829933,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 144,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 50,
+    "scenario_id": 243015629,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 145,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 42,
+    "scenario_id": 243015629,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 146,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 47,
+    "scenario_id": 243015629,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 147,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 50,
+    "scenario_id": 243015629,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 148,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 34,
+    "scenario_id": 890792295,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 149,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 34,
+    "scenario_id": 890792295,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 150,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 46,
+    "scenario_id": 890792295,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 151,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 46,
+    "scenario_id": 890792295,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 152,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 29,
+    "scenario_id": 708472233,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 153,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 29,
+    "scenario_id": 708472233,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 154,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 32,
+    "scenario_id": 708472233,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 155,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 38,
+    "scenario_id": 708472233,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 156,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 34,
+    "scenario_id": 593740247,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 157,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 26,
+    "scenario_id": 593740247,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 158,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 34,
+    "scenario_id": 593740247,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 159,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 34,
+    "scenario_id": 593740247,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 160,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 49,
+    "scenario_id": 336056571,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 161,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 38,
+    "scenario_id": 336056571,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 162,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 44,
+    "scenario_id": 336056571,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 163,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 49,
+    "scenario_id": 336056571,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 164,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 31,
+    "scenario_id": 281308811,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 165,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 31,
+    "scenario_id": 281308811,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 166,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 33,
+    "scenario_id": 281308811,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 167,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 38,
+    "scenario_id": 281308811,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 168,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 37,
+    "scenario_id": 335654553,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 169,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 37,
+    "scenario_id": 335654553,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 170,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 45,
+    "scenario_id": 335654553,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 171,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 45,
+    "scenario_id": 335654553,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 172,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 30,
+    "scenario_id": 627669219,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 173,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 30,
+    "scenario_id": 627669219,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 174,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 38,
+    "scenario_id": 627669219,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 175,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 38,
+    "scenario_id": 627669219,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 176,
+    "opponent": "dribbling",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 39,
+    "scenario_id": 558205549,
+    "split": "validation"
+  },
+  {
+    "behavior": "rush",
+    "episode": 177,
+    "opponent": "dribbling",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 39,
+    "scenario_id": 558205549,
+    "split": "validation"
+  },
+  {
+    "behavior": "angle",
+    "episode": 178,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 47,
+    "scenario_id": 558205549,
+    "split": "validation"
+  },
+  {
+    "behavior": "random",
+    "episode": 179,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 47,
+    "scenario_id": 558205549,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 180,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 32,
+    "scenario_id": 687688545,
+    "split": "validation"
+  },
+  {
+    "behavior": "rush",
+    "episode": 181,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 26,
+    "scenario_id": 687688545,
+    "split": "validation"
+  },
+  {
+    "behavior": "angle",
+    "episode": 182,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 28,
+    "scenario_id": 687688545,
+    "split": "validation"
+  },
+  {
+    "behavior": "random",
+    "episode": 183,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 32,
+    "scenario_id": 687688545,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 184,
+    "opponent": "dribbling",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 41,
+    "scenario_id": 544110125,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 185,
+    "opponent": "dribbling",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 41,
+    "scenario_id": 544110125,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 186,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 50,
+    "scenario_id": 544110125,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 187,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 50,
+    "scenario_id": 544110125,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 188,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 35,
+    "scenario_id": 403464165,
+    "split": "validation"
+  },
+  {
+    "behavior": "rush",
+    "episode": 189,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 28,
+    "scenario_id": 403464165,
+    "split": "validation"
+  },
+  {
+    "behavior": "angle",
+    "episode": 190,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 30,
+    "scenario_id": 403464165,
+    "split": "validation"
+  },
+  {
+    "behavior": "random",
+    "episode": 191,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 35,
+    "scenario_id": 403464165,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 192,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 28,
+    "scenario_id": 403428579,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 193,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 28,
+    "scenario_id": 403428579,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 194,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 28,
+    "scenario_id": 403428579,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 195,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 28,
+    "scenario_id": 403428579,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 196,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 27,
+    "scenario_id": 803157581,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 197,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 28,
+    "scenario_id": 803157581,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 198,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 35,
+    "scenario_id": 803157581,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 199,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 35,
+    "scenario_id": 803157581,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 200,
+    "opponent": "dribbling",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 45,
+    "scenario_id": 167867471,
+    "split": "validation"
+  },
+  {
+    "behavior": "rush",
+    "episode": 201,
+    "opponent": "dribbling",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 45,
+    "scenario_id": 167867471,
+    "split": "validation"
+  },
+  {
+    "behavior": "angle",
+    "episode": 202,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 60,
+    "scenario_id": 167867471,
+    "split": "validation"
+  },
+  {
+    "behavior": "random",
+    "episode": 203,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 60,
+    "scenario_id": 167867471,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 204,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 36,
+    "scenario_id": 386032807,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 205,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 36,
+    "scenario_id": 386032807,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 206,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 42,
+    "scenario_id": 386032807,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 207,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 44,
+    "scenario_id": 386032807,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 208,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 27,
+    "scenario_id": 380230427,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 209,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 27,
+    "scenario_id": 380230427,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 210,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 28,
+    "scenario_id": 380230427,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 211,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 33,
+    "scenario_id": 380230427,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 212,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 34,
+    "scenario_id": 443600897,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 213,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 34,
+    "scenario_id": 443600897,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 214,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 37,
+    "scenario_id": 443600897,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 215,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 42,
+    "scenario_id": 443600897,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 216,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 37,
+    "scenario_id": 519476057,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 217,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 37,
+    "scenario_id": 519476057,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 218,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 39,
+    "scenario_id": 519476057,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 219,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 45,
+    "scenario_id": 519476057,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 220,
+    "opponent": "dribbling",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 48,
+    "scenario_id": 732192685,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 221,
+    "opponent": "dribbling",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 49,
+    "scenario_id": 732192685,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 222,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 57,
+    "scenario_id": 732192685,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 223,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 63,
+    "scenario_id": 732192685,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 224,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 25,
+    "scenario_id": 829438431,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 225,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 25,
+    "scenario_id": 829438431,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 226,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 26,
+    "scenario_id": 829438431,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 227,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 31,
+    "scenario_id": 829438431,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 228,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 40,
+    "scenario_id": 527276617,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 229,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 40,
+    "scenario_id": 527276617,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 230,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 44,
+    "scenario_id": 527276617,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 231,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 45,
+    "scenario_id": 527276617,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 232,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 38,
+    "scenario_id": 83830543,
+    "split": "validation"
+  },
+  {
+    "behavior": "rush",
+    "episode": 233,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 38,
+    "scenario_id": 83830543,
+    "split": "validation"
+  },
+  {
+    "behavior": "angle",
+    "episode": 234,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 47,
+    "scenario_id": 83830543,
+    "split": "validation"
+  },
+  {
+    "behavior": "random",
+    "episode": 235,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 47,
+    "scenario_id": 83830543,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 236,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 32,
+    "scenario_id": 141787511,
+    "split": "train"
+  },
+  {
+    "behavior": "rush",
+    "episode": 237,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 40,
+    "scenario_id": 141787511,
+    "split": "train"
+  },
+  {
+    "behavior": "angle",
+    "episode": 238,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 40,
+    "scenario_id": 141787511,
+    "split": "train"
+  },
+  {
+    "behavior": "random",
+    "episode": 239,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 40,
+    "scenario_id": 141787511,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 240,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 32,
+    "scenario_id": 555304108,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 241,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 43,
+    "scenario_id": 169941118,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 242,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 24,
+    "scenario_id": 685077538,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 243,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 36,
+    "scenario_id": 612924376,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 244,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 45,
+    "scenario_id": 650693990,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 245,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 34,
+    "scenario_id": 89942576,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 246,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 39,
+    "scenario_id": 613802704,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 247,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 34,
+    "scenario_id": 364893560,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 248,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 37,
+    "scenario_id": 392633766,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 249,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 33,
+    "scenario_id": 350714138,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 250,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 24,
+    "scenario_id": 829256876,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 251,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 37,
+    "scenario_id": 199978674,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 252,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 48,
+    "scenario_id": 694925002,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 253,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 27,
+    "scenario_id": 824387334,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 254,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 42,
+    "scenario_id": 122403882,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 255,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 33,
+    "scenario_id": 434333400,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 256,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 29,
+    "scenario_id": 286424038,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 257,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 34,
+    "scenario_id": 726585664,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 258,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 34,
+    "scenario_id": 602537458,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 259,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 31,
+    "scenario_id": 837195408,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 260,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 21,
+    "scenario_id": 170964706,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 261,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 35,
+    "scenario_id": 588924052,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 262,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 47,
+    "scenario_id": 273595822,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 263,
+    "opponent": "direct",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 42,
+    "scenario_id": 356249096,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 264,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 34,
+    "scenario_id": 824098502,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 265,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 35,
+    "scenario_id": 234507898,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 266,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 25,
+    "scenario_id": 617017460,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 267,
+    "opponent": "direct",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 39,
+    "scenario_id": 22604942,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 268,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 44,
+    "scenario_id": 893343474,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 269,
+    "opponent": "direct",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 31,
+    "scenario_id": 473896098,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 270,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 45,
+    "scenario_id": 510386851,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 271,
+    "opponent": "dribbling",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 41,
+    "scenario_id": 80176235,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 272,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 44,
+    "scenario_id": 528124585,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 273,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 31,
+    "scenario_id": 745592049,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 274,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 28,
+    "scenario_id": 129132445,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 275,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 29,
+    "scenario_id": 112914603,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 276,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 34,
+    "scenario_id": 294551823,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 277,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 37,
+    "scenario_id": 342205793,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 278,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 30,
+    "scenario_id": 691218463,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 279,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 34,
+    "scenario_id": 356209757,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 280,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 37,
+    "scenario_id": 774096037,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 281,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 26,
+    "scenario_id": 403041189,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 282,
+    "opponent": "dribbling",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 48,
+    "scenario_id": 241710583,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 283,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 29,
+    "scenario_id": 290900451,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 284,
+    "opponent": "dribbling",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 44,
+    "scenario_id": 398880643,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 285,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 46,
+    "scenario_id": 662181381,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 286,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 38,
+    "scenario_id": 49655373,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 287,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 47,
+    "scenario_id": 493795819,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 288,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 43,
+    "scenario_id": 196015769,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 289,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 50,
+    "scenario_id": 876443009,
+    "split": "validation"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 290,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 42,
+    "scenario_id": 199863563,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 291,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 45,
+    "scenario_id": 101924751,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 292,
+    "opponent": "dribbling",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 45,
+    "scenario_id": 465172395,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 293,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 38,
+    "scenario_id": 71399597,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 294,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 45,
+    "scenario_id": 165431571,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 295,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 24,
+    "scenario_id": 842343707,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 296,
+    "opponent": "dribbling",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 44,
+    "scenario_id": 419623989,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 297,
+    "opponent": "dribbling",
+    "outcome": "save",
+    "reward": 1,
+    "rows": 29,
+    "scenario_id": 412833133,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 298,
+    "opponent": "dribbling",
+    "outcome": "interception",
+    "reward": 1,
+    "rows": 36,
+    "scenario_id": 36041507,
+    "split": "train"
+  },
+  {
+    "behavior": "greedy",
+    "episode": 299,
+    "opponent": "dribbling",
+    "outcome": "goal",
+    "reward": -1,
+    "rows": 44,
+    "scenario_id": 692236519,
+    "split": "train"
+  }
+]

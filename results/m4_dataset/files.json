@@ -1,0 +1,42 @@
+[
+  {
+    "name": "manifest.json",
+    "bytes": 26014,
+    "sha256": "1486614c9bbe60b0105bcad2685a08fe27615c43ba9ae6ca0fc450ac3128b77b"
+  },
+  {
+    "name": "completed.jsonl",
+    "bytes": 29088,
+    "sha256": "2433a8c9a207cd70ded43d41f6b30bb39bb60fdf3b00b03fa8314d85edd20ae5"
+  },
+  {
+    "name": "inventory.json",
+    "bytes": 366376,
+    "sha256": "7cfe187885ef92feff4e0db0d2cc66febfd2b913aa65cb09696e60c15c84ea9d"
+  },
+  {
+    "name": "episodes.json",
+    "bytes": 57256,
+    "sha256": "89c2ec0d3f9b54060e3c22208ef1b0f5f79f4bd3cb84e7fc7877b63ff9a5469a"
+  },
+  {
+    "name": "partition.json",
+    "bytes": 3592,
+    "sha256": "2583b255789e6616453c95086108a550788e6f465d609abff469b33fc80b81a8"
+  },
+  {
+    "name": "plan.json",
+    "bytes": 13177,
+    "sha256": "eaaa2c24599b89aff26d3e96f74c9f54517858761675c52c0c2e4aeabacda096"
+  },
+  {
+    "name": "transitions.npz",
+    "bytes": 634162,
+    "sha256": "9cc8b63ce4f3c3d18c28657a900903686f75482de556b328b7c732816217eae2"
+  },
+  {
+    "name": "witness.json",
+    "bytes": 760,
+    "sha256": "eab5ce591f57f8ad46b5d0df2bf0ced0458f8e7aef3ba9dae50d95fdc79ca73f"
+  }
+]
