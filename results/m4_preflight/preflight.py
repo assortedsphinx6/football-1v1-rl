@@ -3,6 +3,7 @@
 import argparse
 from collections import Counter
 from contextlib import ExitStack
+from functools import wraps
 import gzip
 import hashlib
 from importlib import metadata
@@ -91,12 +92,13 @@ def dependency_check():
     )
 
 
-def regression():
+def regression(report_path):
     """Exercise historical unit fixtures; skip before a bank encounter, evaluation or online learn."""
     counts = Counter()
     skipped = []
     orig_reset, orig_from = FootballEnv.reset, Scenario.from_id
 
+    @wraps(orig_reset)
     def guard_reset(env, *args, **kw):
         sid = (kw.get("options") or {}).get("scenario_id")
         if env.bank or (
@@ -142,7 +144,7 @@ def regression():
             stack.enter_context(patch.object(module, "evaluate", no_eval))
         code = pytest.main(["-q", "-ra", str(ROOT / "tests")], plugins=[Report()])
     write_json(
-        HERE / "regression.json",
+        report_path,
         dict(exit_code=int(code), counts=dict(counts), skipped=skipped),
     )
     return int(code)
@@ -364,11 +366,12 @@ if __name__ == "__main__":
     parser.add_argument(
         "mode", nargs="?", choices=("regression", "empirical", "synthetic")
     )
+    parser.add_argument(
+        "--regression-report", type=Path, default=HERE / "regression.json"
+    )
     args = parser.parse_args()
+    if args.mode == "regression":
+        sys.exit(regression(args.regression_report))
     if args.mode:
-        sys.exit(
-            dict(regression=regression, empirical=empirical, synthetic=synthetic)[
-                args.mode
-            ]()
-        )
+        sys.exit(dict(empirical=empirical, synthetic=synthetic)[args.mode]())
     parser.print_help()
