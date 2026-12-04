@@ -6,11 +6,13 @@ Single shared task tracker for humans and coding agents. [PROJECT_SCOPE.md](PROJ
 
 ## Current coordination checkpoint — December 4
 
-### M3 closure and next decision
+### M3 and M4 closure
 
-Official M3 training and the single authorized final evaluation are complete. Coordinator 02 independently reconciled 16,500 encounters, 691,717 simulator steps, 44 outcome summaries and 132 paired-scenario intervals. Main fast-forwarded to the exact reviewed final evidence commit `0e999d2a32dafa14711877ac003fccd63ddfaa60`. The authorization for reserved access has been consumed. Further reserved access requires new owner approval. Coordinator 02 accepted the code and saved outputs of both official notebooks at `dba3a26d2de9ffe69678946cc087b7ded5d97e35`. M3 is accepted and integrated into main. The next major gate is the December 4 M4 feasibility decision. Offline data collection and BC/IQL implementation require separate approval. Environment extensions require separate approval, configuration and independent evaluation. [Final verification](results/m3_final/verification.md) · [Notebook review](notebooks/review/README.md)
+Official M3 training and the single authorized final evaluation are complete. Coordinator 02 independently reconciled 16,500 encounters, 691,717 simulator steps, 44 outcome summaries and 132 paired-scenario intervals. Main fast-forwarded to the exact reviewed final evidence commit `0e999d2a32dafa14711877ac003fccd63ddfaa60`. The authorization for reserved access has been consumed. Further reserved access requires new owner approval. Coordinator 02 accepted the code and saved outputs of both official notebooks at `dba3a26d2de9ffe69678946cc087b7ded5d97e35`. M3 is accepted and integrated into main. M0–M4 are accepted and integrated. All original training, demonstration collection and evaluation authorizations have been consumed. The frozen scientific checkpoint is `27527610ce9f31cf62d5ba95ccd2f526e74a1114`. Presentation preparation is current; further research requires separate owner approval. [Baseline and evidence](README.md#scientific-baseline--december-4) Environment extensions require separate approval, configuration and independent evaluation. [Final verification](results/m3_final/verification.md) · [Notebook review](notebooks/review/README.md)
 
 Coordinator 02 independently inspected all five standalone PNGs, verified their byte identity with the embedded notebook images, and confirmed the M2 archive matches the original Git blob. Codex performed fresh-kernel execution and full-page HTML/PDF rendering. Coordinator 02 reviewed the saved code and outputs without independently repeating those runs or renders.
+
+The accepted offline dataset, six fits, final evaluation and executed notebook are complete. Preserve the dated checklists below as historical records. Coordinate presentation roles and rehearse. Scope any Gate A request separately from Mohzak’s feinting and Konark’s audit. [Reviewed research register](https://github.com/assortedsphinx6/football-1v1-rl/blob/afcdc52669d4a47c05f938c8c381318adcbd15db/docs/handoffs/m3_failure_mode_investigation.md)
 
 ### Historical training and preflight decisions
 

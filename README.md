@@ -2,7 +2,26 @@
 
 **Deep reinforcement learning in 1v1 football.** University of Chicago graduate group project, FINM 33165 (Autumn 2026).
 
-Can RL develop effective goalkeeping strategies? We independently reproduce the mathematical dynamics of IIT Kanpur's interception task as a reference, then build a lightweight top-down football encounter with dribbling, a separate ground shot, a finite goal and bounded two-dimensional goalkeeper movement. The learned goalkeeper is compared against meaningful heuristics using PPO and SAC, including unfamiliar opponents. BC and IQL on frozen simulation demonstrations are conditional on time.
+Can RL develop effective goalkeeping strategies? We independently reproduce the mathematical dynamics of IIT Kanpur's interception task as a reference, then build a lightweight top-down football encounter with dribbling, a separate ground shot, a finite goal and bounded two-dimensional goalkeeper movement. The learned goalkeeper is compared against meaningful heuristics using PPO and SAC, including unfamiliar opponents. BC and IQL learn from one frozen dataset of simulated demonstrations.
+
+## Scientific baseline · December 4
+
+M0–M4 are accepted and integrated. All original training, demonstration collection and evaluation authorizations have been consumed. Six online policies used 1,228,800 training interactions. Six offline policies used 300 frozen demonstration episodes (11,433 transitions) and 60,000 Adam steps. The 12 trained policies and historical heuristic comparisons account for 25,500 official final evaluation encounters with zero truncations across M3 and M4.
+
+| Method | Mean IID prevention | Mean adaptive prevention |
+|---|---:|---:|
+| PPO | 34.17% | 0% |
+| SAC | 53.37% | 10.40% |
+| BC | 58.33% | 12.07% |
+| IQL | 55.67% | 11.93% |
+
+Rush and greedy remain the strongest comparators. The paired IID difference for IQL minus BC was −2.67 percentage points (sample SD 6.53 pp across seeds). The matched-scenario 95% interval was [−4.24, −1.10] pp conditional on the fixed policies. Three seeds and one offline dataset limit generalization. Different data access and optimization budgets preclude a causal online-versus-offline comparison. [M3 results](results/m3_final/) · [M4 results](results/m4_final/)
+
+All six official notebooks are available: [00 reference](notebooks/00_reference.ipynb), [01 environment](notebooks/01_football_end_to_end.ipynb), [02 online learning](notebooks/02_online_learning.ipynb), [03 evaluation](notebooks/03_evaluation.ipynb), [04 offline learning](notebooks/04_offline_learning.ipynb) and [05 calibration](notebooks/05_data_calibration.ipynb).
+
+Accepted checkpoints: [M3 615b96c](https://github.com/assortedsphinx6/football-1v1-rl/commit/615b96c9e4b75461eeb52b90728ebf2f0b1f9fe7) · [B e679ec1](https://github.com/assortedsphinx6/football-1v1-rl/commit/e679ec1d79f3d91527a050d6404062e0b5e4b212) · [C1 5d0e5f7](https://github.com/assortedsphinx6/football-1v1-rl/commit/5d0e5f786612f6cb0415519f08b353c343c64400) · [C2 16b66bc](https://github.com/assortedsphinx6/football-1v1-rl/commit/16b66bc8a970a22149a8255056f88816de7e8337) · [D1 e5032a1](https://github.com/assortedsphinx6/football-1v1-rl/commit/e5032a1f72f009c872b81c7a9899f1456fc6105e) · [D2 2752761](https://github.com/assortedsphinx6/football-1v1-rl/commit/27527610ce9f31cf62d5ba95ccd2f526e74a1114). [Preflight](results/m4_preflight/) · [Dataset](results/m4_dataset/) · [Fits](results/m4_fits/) · [Notebook receipt](results/m4_notebook/verification.json)
+
+Prepare and rehearse the December 7 presentation using the frozen evidence. Failure mechanisms remain open. Mohzak’s feinting and Konark’s independent audit remain separate workstreams. Proposed Gate A requires new owner approval, an isolated worktree on `research-m3-failure-modes-v1` and a new Codex conversation. [Reviewed research register · H1–H15 and A01–A33](https://github.com/assortedsphinx6/football-1v1-rl/blob/afcdc52669d4a47c05f938c8c381318adcbd15db/docs/handoffs/m3_failure_mode_investigation.md)
 
 ## Start here
 
@@ -14,7 +33,7 @@ Can RL develop effective goalkeeping strategies? We independently reproduce the 
 
 ## Official M3 results
 
-M3 was accepted and integrated on December 4. The single authorized final IID and held-out adaptive evaluation is complete and its authorization is consumed. The next gate is the December 4 M4 feasibility decision. Offline data collection and BC/IQL implementation remain pending that decision and separate approval.
+M3 was accepted and integrated on December 4. The single authorized final IID and held-out adaptive evaluation is complete and its authorization is consumed.
 
 Both official notebooks reproduce their tables and figures from committed evidence without simulation, training or private checkpoints.
 
@@ -66,7 +85,7 @@ Each invocation writes to a fresh directory under `artifacts/m2-provisional-v1/`
 
 Mohzak completed [empirical calibration](https://github.com/assortedsphinx6/football-1v1-rl/commit/89367a9bedb4168ff569aceae57e87646e943779): [executed notebook](https://github.com/assortedsphinx6/football-1v1-rl/blob/89367a9bedb4168ff569aceae57e87646e943779/notebooks/05_data_calibration.ipynb) and [aggregate manifest](https://github.com/assortedsphinx6/football-1v1-rl/blob/89367a9bedb4168ff569aceae57e87646e943779/results/m2_data_calibration.json), originally on `phase-m2-data-calibration`, now integrated. It examines 128 World Cup matches, 90 open-play footed one-on-one shots, two Metrica tracking matches and 2,600 development-only simulator encounters. Owner approved retaining existing physics. The original research report's unavailable draft notebook is superseded. See TODO.md for limitations, verification and the current decision gate. Do not interpret shot-time data as reset distributions or claim fitted capability bounds.
 
-The [Sandbox A results](https://github.com/assortedsphinx6/football-1v1-rl/tree/18b870855580e843baacbf3b0bcae3225a37ed9e/results/m2_action_sandbox) are development evidence only. Additional PPO diagnostics require isolation and explicit approval; neither the terminal-distance reward nor potential shaping is adopted for official training. The frozen M3 configuration, official training evidence and final evaluation are integrated. BC/IQL remains conditional on the M4 decision.
+The [Sandbox A results](https://github.com/assortedsphinx6/football-1v1-rl/tree/18b870855580e843baacbf3b0bcae3225a37ed9e/results/m2_action_sandbox) are development evidence only. Additional PPO diagnostics require isolation and explicit approval; neither the terminal-distance reward nor potential shaping is adopted for official training. The frozen M3 configuration, official training evidence and final evaluation are integrated.
 
 ## Repository workflow
 
