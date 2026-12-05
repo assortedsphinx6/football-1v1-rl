@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "exit_code": 0,
+  "attempts": 1,
+  "elapsed_seconds": 2.7462098749820143,
+  "reviewed_commit": "96cb18732834b2434586fc300da5771a338ad184",
+  "working_directory": "/private/tmp/c1-reviewed-fixture.CBwmukW0/results/m3_failure_modes/gate_c1",
+  "command": [
+    "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl/.venv/bin/python",
+    "-IB",
+    "verifier_fixture.py"
+  ],
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "torch_intra_op_threads_requested": 1,
+  "torch_inter_op_threads_requested": 1,
+  "device": "cpu",
+  "python": "3.11.4",
+  "torch": "2.9.1",
+  "numpy": "2.2.6",
+  "architecture": "arm64",
+  "byteorder": "little",
+  "sha256": {
+    "run.py": "fc4f78669468b70e8672ce630fae02d90f908896be7ee7cb40bd65b863460df8",
+    "verifier_fixture.py": "f2447b70294751ad6238c5770467807f74f97842862442f3780a0e1c2e4eac00",
+    "proposed.patch": "8f3ac4d59834112b2b2a2d5d97107c30100886a8162f40d7978d4783d7954dd1",
+    "output.txt": "fb7db4f7849ff8ba9e8500299391256a5432c5873a52c83bc79adea6139056ba"
+  },
+  "acceptance_basis": "All assertions in the single reviewed unittest passed. Expected exceptions were caught by the test.",
+  "passed_assertions": [
+    "Legacy finite check succeeded inside inference mode and raised RuntimeError matching 'requires grad' outside it on the reloaded inference tensor.",
+    "Policy-only and policy-plus-temperature digests matched the independent float32 packing oracle in both caller contexts, including both temperature shapes.",
+    "Exactly one finite tensor byte changed and the verifier raised frozen learner identity.",
+    "Positive infinity raised nonfinite model even with the matching infinity-byte digest.",
+    "A failed subsequent check preserved the earlier successful receipt on disk and identified the failing phase and endpoint in memory.",
+    "The reloaded temperature retained requires_grad and its grad was None."
+  ],
+  "original_evidence_verified": {
+    "registration_sha256": "1bb9206ad91e2608cd56734dcb49315b216bcd537bbf9cef8306826b01e017b0",
+    "sealed_members": 5,
+    "stopped_receipt_sha256": "ce2942e87f8b937555c09b85e6d7ae66569dd9ab5ad6badfb47ff72077dca6f8",
+    "ledger_sha256": "85af5a4b02d31f9794352be5e8d5ab29fd5bdcb44014718d59f6db8636b1ec83"
+  }
+}
