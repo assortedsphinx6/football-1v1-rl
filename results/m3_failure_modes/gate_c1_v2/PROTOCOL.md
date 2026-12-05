@@ -1,0 +1,7 @@
+# C1 technical reproduction proposal
+
+The original [scientific protocol](../gate_c1/PROTOCOL.md) governs pairing, keepers, aim rules, metrics and bootstrap. Reuse the 64 consumed IDs only for technical reproduction. The ledger has already been examined. A repeat cannot provide independent evidence. Keep both receipts and ledgers separate. The primary remains the 128 untouched rush pairs under complete aim rules.
+
+The stopped v1 debit is 1,024 encounters, 42,495 transitions and 49.05969587498112 seconds. Request 1,024 repeat encounters (≤163,840 transitions). The distinct fresh allocation remains 2,048 encounters (≤327,680 transitions). Proposed lifetime ceilings including the actual debit are **4,096 encounters, 534,015 transitions and 1,800 seconds**. Each future stage requires separate approval. The v2 runner exclusively creates its stage directory under artifacts/c1-aim-rules-v2. Assessment requires the independently reviewed v2 diagnostic receipt digest. Launch with the pinned interpreter in isolated mode, the published registration identity, explicit stage and authenticated ZIP root. The v1 scientific and artifact files remain sealed.
+
+The shared receipt contract checks the complete official digest maps, stage, version, seal, prior elapsed debit, output inventory and hashes, and integer reset, completion and transition counts. Passing also requires reconciliation against the per-pair steps in the runner. Synthetic fixtures use temporary directories and invented endpoints.

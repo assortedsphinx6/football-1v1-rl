@@ -1,0 +1,14 @@
+{
+  "version": "gate_c1_v2",
+  "sha256": {
+    "run.py": "0d10937c04aa3537d7d2574b8ce3e32e1976ea422a1c9a402fb314c12f1be457",
+    "contract.py": "2b6396c1219a821ad46785a65213f4c62e481657aa8d6f7d44db9ee55f2f3d3b",
+    "PROTOCOL.md": "818a7b1fecab4710c85be32016d7cec81a484171fe8a9921ec81655d53dd0beb",
+    "test_contract.py": "0667d2042d679bda42541fef02f517d5d428e06e1b9d528cfb29bbd071922514",
+    "test_output.txt": "c3dc4ce80790d0a5a68dcff2d3009be59564c24dfe01144e0f6b50051e539cc3",
+    "../gate_c1/PROTOCOL.md": "c6c6ea18c10f9dbf51720616d1a42092e2565da284471d1cf84684fa94f008d3",
+    "../gate_c1/ranges.json": "7a7086b01368d76fcae226a08f962a12cb6d022429c4339bd4512526c5347f3e",
+    "../gate_c1/verifier_revision/fixture_result/receipt.json": "fba6d5acabd6ab8b5b79afd46d9102f41d3225d2626325c035f8d1dab300e599",
+    "../gate_c1/diagnostic/checks.json": "ce2942e87f8b937555c09b85e6d7ae66569dd9ab5ad6badfb47ff72077dca6f8"
+  }
+}
