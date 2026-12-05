@@ -3,7 +3,7 @@
 **FINM 33165 · University of Chicago · Master Coordinator 03**  
 **Purpose:** Team meeting, scientific synthesis, presentation decisions and Q&A preparation.  
 **Presentation:** Monday, December 7, 2026, 3 PM Chicago time · 10 minutes + 5 minutes Q&A · all four members participate.  
-**Evidence cutoff:** Accepted central Gate B1, commit `a5a0eca886d70e7cf4ac2955f12b09e99036c721`. B2 has been proposed, not verified as executed. Mohzak reports completion of feinting research; the last independently checked remote branch contained the design only.
+**Evidence cutoff:** Accepted central Gate B2, commit `534bd3cd9d6eb73c67466ae45a6e98f0444c0ded` (Coordinator 03 review, December 5). Mohzak reports completion of feinting research; the independently checked remote branch still contains the design only.
 
 > This is a meeting decision brief, not a replacement for the consolidated research register (H1–H15, A01–A34). No new scientific authorization or speaking assignment is implied. Preserve the frozen M0–M4 baseline and distinguish accepted findings, interpretations and pending work.
 
@@ -17,7 +17,7 @@
 | P0 | Mohzak's research | What was actually executed, verified and concluded? | Obtain commit, protocol, actual counts, activation, matched contrasts, uncertainty and failure evidence. Accept only after independent review. | 5 min |
 | P0 | Calibration and reference attribution | What is empirically supported versus engineered? | Verify provider citations, reference authorship, coordinate conversions and limitations. No claim of realistic football physics. | 3 min |
 | P0 | Presentation ownership | Who owns each section, editable figure and transition? | Confirm four speakers and one integrated deck. Assign every slide to a named owner. | 4 min |
-| P1 | Remaining experiments | Is B2 or a tightly controlled aim-only test worth doing before the deadline? | B2 is the next recommended bounded probe; decide later gates only after evidence review. Presentation must not depend on new runs. | 3 min |
+| P1 | Remaining experiments | Is a tightly controlled paired aim-rule test worth doing before the deadline? | B2 accepted; consider C1 static registration first, then a separately approved diagnostic and assessment. Defer C2 and new training. Presentation must not depend on new runs. | 3 min |
 | P0 | Closure and rehearsal | When do we freeze the deck and stop experimenting? | Agree on Sunday research cutoff and a full timed rehearsal; reserve Monday for final checks. | 3 min |
 
 **Proposed meeting duration: 32 minutes.** Compress discussion if needed; do not compress scientific caveats out of the deck.
@@ -48,6 +48,25 @@ Goal prevention includes saves, interceptions and misses among resolved encounte
 | Historical PPO | A1/A2/B1/B2/B4 recorded interceptions; B3 selected using development criteria and recorded none | PPO is not inherently incapable of contact. Historical discovery, sustained motion and retention are distinct. Do not replace B3 retrospectively. |
 | Capacity / credit | 32×32 supervised actors reached 75/78% on development; historical A2 pre-release value EV .00356/.09089; higher λ did not consistently improve frozen gradient agreement | Simple actor capacity alone is not a convincing explanation; poor historical value fit is real, but no universal λ remedy is established. |
 | Comparison fairness | 204,800 environment interactions each; PPO 8,000 joint Adam steps vs SAC 204,288 actor steps plus critic/temperature steps; 25.536× actor-step ratio | Interaction-matched recipe comparison, not compute-matched intrinsic algorithm ranking. Three training seeds only. |
+
+### B2: Matched-state online behavior (accepted December 5)
+
+On identical 7,990 pre-release training observations from 240 demonstrations on 96 distinct starts (9,245 total rows), define closing command as projected desired velocity dotted with the unit keeper-to-ball direction. This is a command, not realized movement.
+
+| Seed | PPO deterministic closing (m/s) | SAC deterministic closing (m/s) | SAC minus PPO (m/s) |
+|---|---:|---:|---:|
+| 0 | +0.806 | −3.549 | −4.355 |
+| 1 | −0.277 | +3.559 | +3.837 |
+| 2 | +0.847 | −1.291 | −2.138 |
+
+| Meeting takeaway | Evidence | Interpretation boundary |
+|---|---|---|
+| Seed-specific pursuit | SAC 1 exceeds SAC 0 by 7.108 m/s and SAC 2 by 4.851 m/s; leads both in each demonstrator group; own flight mean −1.096 m/s. | Supports state-local prospective pursuit rather than a purely compositional explanation; not proof of sustained pursuit or cause of learning. Two PPO seeds command positive closing on average. |
+| Action geometry | Sampled radial projection 67.0–77.9% SAC vs 26.3–29.7% PPO; spread falls in all six. SAC 2 reflection error 5.724 m/s. | Compression and asymmetry are established on these rows; neither alone explains failure. |
+| Entropy | Endpoint sampled Box entropy 1.150–1.283 nats PPO vs −3.376 to −2.345 SAC, under native density conventions. | Eight independent draws per state measure within-state variation, not temporal coherence; not evidence of early-collapse causality. |
+| Verification | All five contrasts reconciled, official hashes and caps passed; 34.94 s, 319.44 MiB, zero environment interactions or optimizer steps. | Coordinator source/output audit, not an independent local rerun. Uniform row weighting favors longer demonstrator encounters. |
+
+**Recommended visual:** A compact diverging bar chart of the six deterministic pre-release closing means beside the final outcome comparison. This is stronger evidence of strategy specialization than interception counts alone. Use the official final results as the outcome evidence and B2 as a separate static diagnostic; do not label desired speed as observed speed.
 
 ### M4: Offline RL and the accepted B1 diagnostic
 
@@ -105,7 +124,7 @@ Speaking allocations are proposals for team confirmation, not assignments. Keep 
 |---|---|---|---|
 | 0:00–2:15 | Research question, reference, model and calibration — Mohzak (proposal) | Why 1v1 finishing; dynamics, state/action/reward; empirical scale and limitations. | One field schematic and small calibration funnel. |
 | 2:15–4:45 | Online methods and results — Utsav (proposal) | PPO vs SAC, equal interaction budget, all-seed curves, rush/greedy baselines, seed variability. | Official learning curves and compact final prevention plot. |
-| 4:45–6:45 | Strategy and generalization — Konark (proposal) | Pre-release vs flight, adaptive aim, contact vs sustained pursuit, historical diagnostics; feint results only if accepted. | One mechanism/outcome figure or analytical schematic. |
+| 4:45–6:45 | Strategy and generalization — Konark (proposal) | Pre-release vs flight, adaptive aim, B2 matched closing commands versus contact outcomes; feint results only if accepted. | One mechanism/outcome figure or analytical schematic. |
 | 6:45–9:15 | Offline methods and B1 — Harley (proposal) | Mixed demonstrations, BC/IQL objective contrast, heterogeneous performance, ESS vs gradient rotation. | Paired seed results and compact gradient angle figure. |
 | 9:15–10:00 | Conclusion — Utsav (proposal) | Strong heuristics, seed-sensitive strategy discovery, phase-dependent offline errors, limitations. | Three bounded conclusions, no speculative causal claims. |
 
@@ -130,14 +149,14 @@ If the team prefers a different division, retain a clear mathematical story and 
 | Decision | Proposed owner | Current status / recommended action |
 |---|---|---|
 | Accept B1 evidence | Coordinator 03 | Accepted; record in the existing research register at next authorized update. |
-| B2 endpoint diagnostic | Utsav + Codex | Proposed; authorize only the bounded static protocol if desired. No results assumed. |
+| B2 endpoint diagnostic | Coordinator 03 | Accepted; record acceptance in the existing research register at next authorized update. |
 | Final feint handoff | Mohzak | Reported complete; request remote publication and independent review. |
 | Calibration attribution and figures | Mohzak | Confirm delivery and permitted usage. |
 | Independent QA / defect review | Konark | Confirm status; do not infer completion from assignment. |
 | Offline presentation material | Harley | Confirm ownership and delivery status. |
 | Deck integration and evidence checks | Utsav + all | Choose shared deck, figure ownership, captions, fixed claims and slide transitions. |
 | Research cutoff and timed rehearsal | All | Proposed Sunday, December 6; owner/team to approve. No new experiments on presentation day recommended. |
-| Gates C/D, portability repair | Coordinator 03 + owner | Deferred; no automatic progression. Consider only separately approved high-information work. |
+| Gates C/D, portability repair | Coordinator 03 + owner | C1 static registration recommended; diagnostic and assessment separately gated. Original C1 compares complete aim rules (continuous presampled direct aim vs five-target adaptive choice), not adaptivity alone. C2, D and repair deferred. |
 
 ## 8. Evidence links (pinned)
 
@@ -145,11 +164,12 @@ If the team prefers a different division, retain a clear mathematical story and 
 - [Integrated main checkpoint](https://github.com/assortedsphinx6/football-1v1-rl/tree/1c82861d5062ea5e2f39d749b05f37de68e16413)
 - [Gate A evidence audit, full hypothesis dispositions, literature and prospective protocols](https://github.com/assortedsphinx6/football-1v1-rl/blob/86b8d09d66433b784c3b7de793a7778e1032d868/results/m3_failure_modes/HANDOFF.md)
 - [Gate B1 interpretation and checks](https://github.com/assortedsphinx6/football-1v1-rl/blob/a5a0eca886d70e7cf4ac2955f12b09e99036c721/results/m3_failure_modes/gate_b1/INTERPRETATION.md)
-- [Latest candidate consolidated register (through B1)](https://github.com/assortedsphinx6/football-1v1-rl/blob/a5a0eca886d70e7cf4ac2955f12b09e99036c721/docs/handoffs/m3_failure_mode_investigation.md)
+- [Gate B2 interpretation and checks](https://github.com/assortedsphinx6/football-1v1-rl/blob/534bd3cd9d6eb73c67466ae45a6e98f0444c0ded/results/m3_failure_modes/gate_b2/INTERPRETATION.md)
+- [Latest candidate consolidated register (through B2)](https://github.com/assortedsphinx6/football-1v1-rl/blob/534bd3cd9d6eb73c67466ae45a6e98f0444c0ded/docs/handoffs/m3_failure_mode_investigation.md)
 - [Mohzak's design-only handoff; not the completed experimental evidence](https://github.com/assortedsphinx6/football-1v1-rl/blob/17306369d0039df66e982dbf9d2bd30f32ba7c8f/results/reactive_feint_v1/REACTIVE_FEINT_HANDOFF.md)
 - [Official online learning curves](https://github.com/assortedsphinx6/football-1v1-rl/blob/615b96c9e4b75461eeb52b90728ebf2f0b1f9fe7/results/m3_official/learning_curves.pdf)
 - [Official M3 final prevention](https://github.com/assortedsphinx6/football-1v1-rl/blob/615b96c9e4b75461eeb52b90728ebf2f0b1f9fe7/results/m3_final/final_prevention.pdf)
 - [Official M4 prevention](https://github.com/assortedsphinx6/football-1v1-rl/blob/27527610ce9f31cf62d5ba95ccd2f526e74a1114/results/m4_final/prevention.png)
 - [Official M4 outcome counts](https://github.com/assortedsphinx6/football-1v1-rl/blob/27527610ce9f31cf62d5ba95ccd2f526e74a1114/results/m4_final/outcomes.png)
 
-**Maintenance rule:** Revise this brief after B2 and Mohzak review only if the evidence changes what the team should discuss, present or decide. All scientific status changes and experimental approvals belong in the single consolidated research register.
+**Maintenance rule:** Revise this brief after Mohzak review and subsequent accepted gates only if the evidence changes what the team should discuss, present or decide. All scientific status changes and experimental approvals belong in the single consolidated research register.
