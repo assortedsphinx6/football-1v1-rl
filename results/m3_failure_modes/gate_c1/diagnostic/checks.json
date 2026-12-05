@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "completed": 1024,
+    "resets": 1024,
+    "steps": 42495
+  },
+  "current_pair": [
+    950000063,
+    "sac-s2"
+  ],
+  "failure": "RuntimeError(\"abs(): functions with out=... arguments don't support automatic differentiation, but one of the arguments requires grad.\")",
+  "prior_seconds": 0.0,
+  "registration_sha256": "1bb9206ad91e2608cd56734dcb49315b216bcd537bbf9cef8306826b01e017b0",
+  "seconds": 49.05969587498112,
+  "stage": "diagnostic",
+  "status": "stopped"
+}

@@ -1,0 +1,44 @@
+import hashlib,sys,sysconfig,runpy,json,os,shlex
+from importlib.machinery import PathFinder
+from pathlib import Path
+from importlib.metadata import version
+root=Path.cwd()
+here=root/'results/m3_failure_modes/gate_c1'
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def check(ok,msg):
+    if not ok: raise RuntimeError(msg)
+seal=json.loads((here/'registration.json').read_bytes())
+check(all(sha(here/k)==v for k,v in seal['sha256'].items()),'seal')
+b2=here.parent/'gate_b2/outputs/provenance.json'
+check(sha(b2)=='3569d736efcb095a477435068c20a2dfddad769b47f7ae6da2776de67d11f59e','B2 provenance')
+b=json.loads(b2.read_bytes()); site=Path(sysconfig.get_paths()['purelib'])
+z=Path(b['official_zip_root'])
+expected={}
+for k,h in b['inputs_before'].items():
+    p=(z/k[12:]) if k.startswith('official-01/') else ((site/k[14:]) if k.startswith('site-packages/') else root/k)
+    check(sha(p)==h,k);expected[p.resolve()]=h
+check({k:version(k) for k in b['versions']}==b['versions'],'versions')
+loaded={}
+class Guard:
+    @staticmethod
+    def find_spec(fullname,path=None,target=None):
+        if fullname.split('.')[0] not in ('football_rl','stable_baselines3'):return None
+        spec=PathFinder.find_spec(fullname,path,target)
+        check(spec is not None,fullname)
+        origin=Path(spec.origin).resolve()
+        check(origin in expected and sha(origin)==expected[origin],fullname+' source '+str(origin))
+        loaded[fullname]=str(origin)
+        return spec
+sys.meta_path.insert(0,Guard)
+check(not any(k.split('.')[0] in ('football_rl','stable_baselines3') for k in sys.modules),'preloaded module')
+sys.argv=[str(here/'run.py'),'--released-stage','diagnostic','--official-zips',str(z)]
+try:
+    runpy.run_path(sys.argv[0],run_name='__main__')
+finally:
+    receipt=dict(command=shlex.join(sys.orig_argv),runner_argv=sys.argv,isolated=sys.flags.isolated,python=sys.version,
+                 versions=b['versions'],authenticated_inputs=len(expected),sealed_files=seal['sha256'],
+                 module_origins={k:(str(Path(v).relative_to(site)) if Path(v).is_relative_to(site) else str(Path(v).relative_to(root))) for k,v in sorted(loaded.items())},
+                 imported_roots={'project':str(root/'src'),'site_packages':str(site)})
+    if 'torch' in sys.modules:
+        t=sys.modules['torch'];receipt['torch_threads']=[t.get_num_threads(),t.get_num_interop_threads()]
+    Path(__file__).with_name('runtime.json').write_text(json.dumps(receipt,indent=2)+'\n')
