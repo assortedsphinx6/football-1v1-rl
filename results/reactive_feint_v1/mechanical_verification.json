@@ -1,0 +1,1910 @@
+{
+  "study": "Reactive Feint v1 Section 6",
+  "scope": "Owner-authorized mechanical fixtures in one serial invocation",
+  "branch": "research-mohzak-reactive-feint-v1",
+  "approval": "Repository owner approval relayed by Mohzak on December 5, 2026",
+  "implementation_parent_commit": "7682d3de24600746e8569dd586fb92206af698a6",
+  "frozen_m3_commit": "615b96c9e4b75461eeb52b90728ebf2f0b1f9fe7",
+  "frozen_m3_env_sha256": "6c67931a90ebb3215b9b36a4797f42f09e9ac25a28f048837fc4ce96e0a18b54",
+  "protected_m3_git_tree": {
+    "unchanged_git_blob_mode_entries": 161,
+    "git_ls_tree_entries_sha256": "a2a480120e422415231c0433d12ba5c066fd2729c629b536894352c5ec2f04db",
+    "excluded_section_6_paths": [
+      "configs/reactive_feint_v1.json",
+      "results/reactive_feint_v1/REACTIVE_FEINT_HANDOFF.md",
+      "results/reactive_feint_v1/mechanical_verification.json",
+      "src/football_rl/env.py",
+      "src/football_rl/reactive_feint.py",
+      "tests/test_reactive_feint.py"
+    ]
+  },
+  "source_and_configuration_sha256": {
+    "configs/m3_official.json": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644",
+    "configs/reactive_feint_v1.json": "92ce352b5b13828a092d5f96f07d8bd4fd51de6dedb3db0f6211730ff7ec0158",
+    "pyproject.toml": "0373f640ff62670bb9377fb1bd219a4736a53c710494e21a8aaae52ef857ab10",
+    "src/football_rl/config.py": "385042f5e9e081c0075dc0cb8a289bdf1c31d305eb0c77ebda7293d4c4d8d44b",
+    "src/football_rl/env.py": "01572eb67ca53a37c6abb498177367224a93c975f99b48e232ecb20bb9513e34",
+    "src/football_rl/evaluation.py": "fdbd2e79eabf117b85d95490f150c79cb8f71cc91606646312f31df5dd17e7fc",
+    "src/football_rl/geometry.py": "f1c02ef752aeeda3623c0490e4379da3c997ba66911f10121caf219a23c38eff",
+    "src/football_rl/opponents.py": "d458af7c8c3b0d1dd7732de69c6204de458defdbb6ae3680e23df10546665945",
+    "src/football_rl/reactive_feint.py": "bff7a7d52f50201c92ab4f351bd88f892f3f5499c599a668bbc14ed0127113d2",
+    "tests/test_geometry.py": "4032a2397de5f0b6e42028112e483ca8fda24d9ecdc099622914e0eb02701600",
+    "tests/test_reactive_feint.py": "de55f6aab1ea764ddf1ff1c084868a43d7f6ef77706c5ebaf2e2e46f6e9c732b"
+  },
+  "runtime": {
+    "python_version": "3.11.14 (main, Dec 17 2025, 21:09:14) [Clang 21.1.4 ]",
+    "python_executable_sha256": "4695e61f0cc7be76d68112103091aeb46625720608bd520de59a6885f7fa0227",
+    "operating_system": "Darwin",
+    "os_version": "15.3.1",
+    "machine": "arm64",
+    "dependencies": {
+      "numpy": {
+        "version": "2.2.6",
+        "installed_record_sha256": "b955ae96cfcee37f646e2395cf99aff67e38d47d625390ed3c8a360518a2d307"
+      },
+      "gymnasium": {
+        "version": "1.2.2",
+        "installed_record_sha256": "22a6b2a7dc68b1027a4a5b2264c57b14119adfb9235203dbe774bb5fed138e74"
+      },
+      "torch": {
+        "version": "2.9.1",
+        "installed_record_sha256": "778ef16bf4ff1523d7740931dc6bda91323544422fceb3b14c0b072b096255e6"
+      },
+      "stable-baselines3": {
+        "version": "2.7.1",
+        "installed_record_sha256": "258ac45867d4da394288ed695c6dd2595ff8ee3cd5225b7a2a36b495d897c601"
+      },
+      "matplotlib": {
+        "version": "3.10.7",
+        "installed_record_sha256": "a71b360f8e479d5876bd328fc4f2247e98c5828ff6024a91dbaf9ee6e5c07257"
+      },
+      "pytest": {
+        "version": "8.4.2",
+        "installed_record_sha256": "63190657e3b3a489b5be33f59498b307e67ba8c094bc52afdfe142f1e364be0c"
+      },
+      "ipykernel": {
+        "version": "7.1.0",
+        "installed_record_sha256": "ba2850bcda248bb9a0b82f0ed663d4fdb7ab9dc0a5d96725c07c4007557fcce3"
+      },
+      "nbconvert": {
+        "version": "7.16.6",
+        "installed_record_sha256": "0880aa3026fcf65d4eb66b1a532049feec7e1115c8cb9415e4034c21f3c3f030"
+      },
+      "pandas": {
+        "version": "2.3.3",
+        "installed_record_sha256": "e6a7f7bd161e5492ea0610dcc3a7e2fa9f7d197a0e07a29fad0c994c3f481670"
+      },
+      "pillow": {
+        "version": "12.0.0",
+        "installed_record_sha256": "3b66352ef597ba090d7b65643d138a6a32e85ccf9129037339a58255ce4cce55"
+      }
+    },
+    "dependencies_used_by_pytest": [
+      "numpy",
+      "gymnasium",
+      "pytest"
+    ]
+  },
+  "command": {
+    "env": {
+      "RFV1_RUN_DIR": "this fresh artifact directory",
+      "PYTHONPATH": "src",
+      "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+      "PYTHONDONTWRITEBYTECODE": "1"
+    },
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "pytest",
+      "-q",
+      "-ra",
+      "--maxfail=1",
+      "-p",
+      "no:cacheprovider",
+      "tests/test_reactive_feint.py::test_default_parity_and_contract",
+      "tests/test_reactive_feint.py::test_seeded_reset_mirror_and_shared_prefix",
+      "tests/test_reactive_feint.py::test_bait_and_reversal_clock",
+      "tests/test_reactive_feint.py::test_motion_wall_and_partial_segment",
+      "tests/test_reactive_feint.py::test_release_and_event_order",
+      "tests/test_geometry.py::test_swept_disc"
+    ],
+    "pre_run_file_sha256": {
+      "src/football_rl/env.py": "01572eb67ca53a37c6abb498177367224a93c975f99b48e232ecb20bb9513e34",
+      "src/football_rl/reactive_feint.py": "bff7a7d52f50201c92ab4f351bd88f892f3f5499c599a668bbc14ed0127113d2",
+      "tests/test_reactive_feint.py": "de55f6aab1ea764ddf1ff1c084868a43d7f6ef77706c5ebaf2e2e46f6e9c732b",
+      "tests/test_geometry.py": "4032a2397de5f0b6e42028112e483ca8fda24d9ecdc099622914e0eb02701600",
+      "configs/reactive_feint_v1.json": "92ce352b5b13828a092d5f96f07d8bd4fd51de6dedb3db0f6211730ff7ec0158",
+      "configs/m3_official.json": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644",
+      "pyproject.toml": "0373f640ff62670bb9377fb1bd219a4736a53c710494e21a8aaae52ef857ab10"
+    }
+  },
+  "exit": {
+    "elapsed_s": 0.4634417499182746,
+    "exit_code": 0
+  },
+  "fixture_verification": {
+    "exitstatus": 0,
+    "limits": {
+      "scenario_id_start": 940002000,
+      "scenario_id_stop_exclusive": 940002012,
+      "max_resets": 24,
+      "max_steps_per_reset": 160,
+      "max_total_steps": 3840
+    },
+    "reset_caps_by_node": {
+      "test_default_parity_and_contract": 7,
+      "test_seeded_reset_mirror_and_shared_prefix": 8,
+      "test_bait_and_reversal_clock": 0,
+      "test_motion_wall_and_partial_segment": 3,
+      "test_release_and_event_order": 6
+    },
+    "attempted_resets": 24,
+    "attempted_steps": 529,
+    "resets_by_node": {
+      "test_default_parity_and_contract": 7,
+      "test_seeded_reset_mirror_and_shared_prefix": 8,
+      "test_motion_wall_and_partial_segment": 3,
+      "test_release_and_event_order": 6
+    },
+    "steps_by_node": {
+      "test_default_parity_and_contract": 314,
+      "test_seeded_reset_mirror_and_shared_prefix": 197,
+      "test_motion_wall_and_partial_segment": 3,
+      "test_release_and_event_order": 15
+    },
+    "max_steps_in_one_reset": 56,
+    "fixture_ids": [
+      940002000,
+      940002001,
+      940002002,
+      940002003,
+      940002004,
+      940002009,
+      940002010,
+      940002011
+    ],
+    "rejected_attempts": 0,
+    "collected": [
+      "tests/test_reactive_feint.py::test_default_parity_and_contract",
+      "tests/test_reactive_feint.py::test_seeded_reset_mirror_and_shared_prefix",
+      "tests/test_reactive_feint.py::test_bait_and_reversal_clock",
+      "tests/test_reactive_feint.py::test_motion_wall_and_partial_segment",
+      "tests/test_reactive_feint.py::test_release_and_event_order",
+      "tests/test_geometry.py::test_swept_disc[start0-delta0-0]",
+      "tests/test_geometry.py::test_swept_disc[start1-delta1-0]",
+      "tests/test_geometry.py::test_swept_disc[start2-delta2-0.325]",
+      "tests/test_geometry.py::test_swept_disc[start3-delta3-0.5]",
+      "tests/test_geometry.py::test_swept_disc[start4-delta4-None]",
+      "tests/test_geometry.py::test_swept_disc[start5-delta5-0.4990645889940797]",
+      "tests/test_geometry.py::test_swept_disc[start6-delta6-None]",
+      "tests/test_geometry.py::test_swept_disc[start7-delta7-None]",
+      "tests/test_geometry.py::test_swept_disc[start8-delta8-None]",
+      "tests/test_geometry.py::test_swept_disc[start9-delta9-1]"
+    ],
+    "reports": {
+      "tests/test_reactive_feint.py::test_default_parity_and_contract": [
+        {
+          "phase": "setup",
+          "outcome": "passed"
+        },
+        {
+          "phase": "call",
+          "outcome": "passed"
+        },
+        {
+          "phase": "teardown",
+          "outcome": "passed"
+        }
+      ],
+      "tests/test_reactive_feint.py::test_seeded_reset_mirror_and_shared_prefix": [
+        {
+          "phase": "setup",
+          "outcome": "passed"
+        },
+        {
+          "phase": "call",
+          "outcome": "passed"
+        },
+        {
+          "phase": "teardown",
+          "outcome": "passed"
+        }
+      ],
+      "tests/test_reactive_feint.py::test_bait_and_reversal_clock": [
+        {
+          "phase": "setup",
+          "outcome": "passed"
+        },
+        {
+          "phase": "call",
+          "outcome": "passed"
+        },
+        {
+          "phase": "teardown",
+          "outcome": "passed"
+        }
+      ],
+      "tests/test_reactive_feint.py::test_motion_wall_and_partial_segment": [
+        {
+          "phase": "setup",
+          "outcome": "passed"
+        },
+        {
+          "phase": "call",
+          "outcome": "passed"
+        },
+        {
+          "phase": "teardown",
+          "outcome": "passed"
+        }
+      ],
+      "tests/test_reactive_feint.py::test_release_and_event_order": [
+        {
+          "phase": "setup",
+          "outcome": "passed"
+        },
+        {
+          "phase": "call",
+          "outcome": "passed"
+        },
+        {
+          "phase": "teardown",
+          "outcome": "passed"
+        }
+      ],
+      "tests/test_geometry.py::test_swept_disc[start0-delta0-0]": [
+        {
+          "phase": "setup",
+          "outcome": "passed"
+        },
+        {
+          "phase": "call",
+          "outcome": "passed"
+        },
+        {
+          "phase": "teardown",
+          "outcome": "passed"
+        }
+      ],
+      "tests/test_geometry.py::test_swept_disc[start1-delta1-0]": [
+        {
+          "phase": "setup",
+          "outcome": "passed"
+        },
+        {
+          "phase": "call",
+          "outcome": "passed"
+        },
+        {
+          "phase": "teardown",
+          "outcome": "passed"
+        }
+      ],
+      "tests/test_geometry.py::test_swept_disc[start2-delta2-0.325]": [
+        {
+          "phase": "setup",
+          "outcome": "passed"
+        },
+        {
+          "phase": "call",
+          "outcome": "passed"
+        },
+        {
+          "phase": "teardown",
+          "outcome": "passed"
+        }
+      ],
+      "tests/test_geometry.py::test_swept_disc[start3-delta3-0.5]": [
+        {
+          "phase": "setup",
+          "outcome": "passed"
+        },
+        {
+          "phase": "call",
+          "outcome": "passed"
+        },
+        {
+          "phase": "teardown",
+          "outcome": "passed"
+        }
+      ],
+      "tests/test_geometry.py::test_swept_disc[start4-delta4-None]": [
+        {
+          "phase": "setup",
+          "outcome": "passed"
+        },
+        {
+          "phase": "call",
+          "outcome": "passed"
+        },
+        {
+          "phase": "teardown",
+          "outcome": "passed"
+        }
+      ],
+      "tests/test_geometry.py::test_swept_disc[start5-delta5-0.4990645889940797]": [
+        {
+          "phase": "setup",
+          "outcome": "passed"
+        },
+        {
+          "phase": "call",
+          "outcome": "passed"
+        },
+        {
+          "phase": "teardown",
+          "outcome": "passed"
+        }
+      ],
+      "tests/test_geometry.py::test_swept_disc[start6-delta6-None]": [
+        {
+          "phase": "setup",
+          "outcome": "passed"
+        },
+        {
+          "phase": "call",
+          "outcome": "passed"
+        },
+        {
+          "phase": "teardown",
+          "outcome": "passed"
+        }
+      ],
+      "tests/test_geometry.py::test_swept_disc[start7-delta7-None]": [
+        {
+          "phase": "setup",
+          "outcome": "passed"
+        },
+        {
+          "phase": "call",
+          "outcome": "passed"
+        },
+        {
+          "phase": "teardown",
+          "outcome": "passed"
+        }
+      ],
+      "tests/test_geometry.py::test_swept_disc[start8-delta8-None]": [
+        {
+          "phase": "setup",
+          "outcome": "passed"
+        },
+        {
+          "phase": "call",
+          "outcome": "passed"
+        },
+        {
+          "phase": "teardown",
+          "outcome": "passed"
+        }
+      ],
+      "tests/test_geometry.py::test_swept_disc[start9-delta9-1]": [
+        {
+          "phase": "setup",
+          "outcome": "passed"
+        },
+        {
+          "phase": "call",
+          "outcome": "passed"
+        },
+        {
+          "phase": "teardown",
+          "outcome": "passed"
+        }
+      ]
+    },
+    "unrun": [],
+    "observations": [
+      {
+        "node": "test_default_parity_and_contract",
+        "label": "frozen_M3_parity",
+        "sid": 940002000,
+        "opponent": "direct",
+        "expected": "exact reset draws and every state and Gym return",
+        "outcome": "save",
+        "steps": 40
+      },
+      {
+        "node": "test_default_parity_and_contract",
+        "label": "A0_direct_identity",
+        "sid": 940002000,
+        "outcome": "save",
+        "steps": 40
+      },
+      {
+        "node": "test_default_parity_and_contract",
+        "label": "frozen_M3_parity",
+        "sid": 940002001,
+        "opponent": "dribbling",
+        "expected": "exact reset draws and every state and Gym return",
+        "outcome": "goal",
+        "steps": 41
+      },
+      {
+        "node": "test_default_parity_and_contract",
+        "label": "frozen_M3_parity",
+        "sid": 940002002,
+        "opponent": "adaptive",
+        "expected": "exact reset draws and every state and Gym return",
+        "outcome": "goal",
+        "steps": 56
+      },
+      {
+        "node": "test_seeded_reset_mirror_and_shared_prefix",
+        "label": "seeded_replay",
+        "sid": 940002003,
+        "steps": 32,
+        "random_policy_seed": 3901,
+        "outcome": "goal"
+      },
+      {
+        "node": "test_seeded_reset_mirror_and_shared_prefix",
+        "label": "path_prefix_and_reflection",
+        "sid": 940002004,
+        "exact_equal_pre_switch": {
+          "A1_A2": 8,
+          "A1_A4": 5
+        },
+        "mirrored_steps": 36,
+        "mirrored_outcome": "goal"
+      },
+      {
+        "node": "test_seeded_reset_mirror_and_shared_prefix",
+        "label": "matched_scripted_fixture_outcomes",
+        "sid": 940002004,
+        "cells": [
+          {
+            "arm": "A1",
+            "outcome": "interception",
+            "steps": 24,
+            "switch_step": null,
+            "terminal_time_s": 1.1955679585413614
+          },
+          {
+            "arm": "A2",
+            "outcome": "goal",
+            "steps": 35,
+            "switch_step": 8,
+            "terminal_time_s": 1.7498879620656673
+          },
+          {
+            "arm": "A4",
+            "outcome": "goal",
+            "steps": 36,
+            "switch_step": 5,
+            "terminal_time_s": 1.751094252276993
+          }
+        ]
+      },
+      {
+        "node": "test_seeded_reset_mirror_and_shared_prefix",
+        "label": "simulated_reactive_feint",
+        "sid": 940002004,
+        "arm": "A4",
+        "assignment": "hand-set legal pre-possession state and fixed keeper velocity request",
+        "lateral_bait_sign": -1,
+        "bait_step": 0,
+        "switch_step": 5,
+        "first_opposite_step": 9,
+        "release_step": 25,
+        "bait_time_s": 0.0,
+        "switch_time_s": 0.25,
+        "first_opposite_time_s": 0.45,
+        "first_opposite_lateral_displacement_m": 0.006249348978678071,
+        "keeper_lateral_velocity_at_bait_m_s": 0.0,
+        "keeper_lateral_velocity_at_switch_m_s": -1.9000000208616257,
+        "release_time_s": 1.25,
+        "terminal_time_s": 1.751094252276993,
+        "outcome": "goal",
+        "target_y_m": 0.0,
+        "trace": [
+          {
+            "step": 0,
+            "time_s": 0.0,
+            "end_time_s": 0.05,
+            "ball_start_m": [
+              9.0,
+              0.0
+            ],
+            "ball_end_m": [
+              9.249297204528052,
+              -0.01873242681818559
+            ],
+            "keeper_start_m": [
+              17.0,
+              0.0
+            ],
+            "keeper_end_m": [
+              16.930000000878383,
+              -0.019999999999999983
+            ],
+            "keeper_v_m_s": [
+              -1.4,
+              0.0
+            ],
+            "heading_rad": -0.07500000000000001,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "bait"
+          },
+          {
+            "step": 1,
+            "time_s": 0.05,
+            "end_time_s": 0.1,
+            "ball_start_m": [
+              9.249297204528052,
+              -0.01873242681818559
+            ],
+            "ball_end_m": [
+              9.496489974012063,
+              -0.0560919599365854
+            ],
+            "keeper_start_m": [
+              16.930000000878383,
+              -0.019999999999999983
+            ],
+            "keeper_end_m": [
+              16.86000000263515,
+              -0.05999999999999995
+            ],
+            "keeper_v_m_s": [
+              -1.3999999824323153,
+              -0.39999999999999963
+            ],
+            "heading_rad": -0.15000000000000002,
+            "ball_speed_m_s": 4.999999999999999,
+            "shot": false,
+            "mode": "bait"
+          },
+          {
+            "step": 2,
+            "time_s": 0.1,
+            "end_time_s": 0.15000000000000002,
+            "ball_start_m": [
+              9.496489974012063,
+              -0.0560919599365854
+            ],
+            "ball_end_m": [
+              9.740188500779299,
+              -0.1118685504695218
+            ],
+            "keeper_start_m": [
+              16.86000000263515,
+              -0.05999999999999995
+            ],
+            "keeper_end_m": [
+              16.790000005270304,
+              -0.11999999999999991
+            ],
+            "keeper_v_m_s": [
+              -1.3999999648646306,
+              -0.7999999999999993
+            ],
+            "heading_rad": -0.22500000000000003,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "bait"
+          },
+          {
+            "step": 3,
+            "time_s": 0.15000000000000002,
+            "end_time_s": 0.2,
+            "ball_start_m": [
+              9.740188500779299,
+              -0.1118685504695218
+            ],
+            "ball_end_m": [
+              9.9790226230607,
+              -0.18574860213485667
+            ],
+            "keeper_start_m": [
+              16.790000005270304,
+              -0.11999999999999991
+            ],
+            "keeper_end_m": [
+              16.720000008783842,
+              -0.19999999999999982
+            ],
+            "keeper_v_m_s": [
+              -1.3999999472969462,
+              -1.1999999999999988
+            ],
+            "heading_rad": -0.30000000000000004,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "bait"
+          },
+          {
+            "step": 4,
+            "time_s": 0.2,
+            "end_time_s": 0.25,
+            "ball_start_m": [
+              9.9790226230607,
+              -0.18574860213485667
+            ],
+            "ball_end_m": [
+              10.213865801272545,
+              -0.27147305399871946
+            ],
+            "keeper_start_m": [
+              16.720000008783842,
+              -0.19999999999999982
+            ],
+            "keeper_end_m": [
+              16.650000012956166,
+              -0.2950000010430811
+            ],
+            "keeper_v_m_s": [
+              -1.3999999297292616,
+              -1.5999999999999983
+            ],
+            "heading_rad": -0.35,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "bait"
+          },
+          {
+            "step": 5,
+            "time_s": 0.25,
+            "end_time_s": 0.30000000000000004,
+            "ball_start_m": [
+              10.213865801272545,
+              -0.27147305399871946
+            ],
+            "ball_end_m": [
+              10.454472100679606,
+              -0.3393597882377477
+            ],
+            "keeper_start_m": [
+              16.650000012956166,
+              -0.2950000010430811
+            ],
+            "keeper_end_m": [
+              16.58000001712849,
+              -0.3900000020861625
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": -0.2749999999999999,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "reverse"
+          },
+          {
+            "step": 6,
+            "time_s": 0.30000000000000004,
+            "end_time_s": 0.35000000000000003,
+            "ball_start_m": [
+              10.454472100679606,
+              -0.3393597882377477
+            ],
+            "ball_end_m": [
+              10.699488745139917,
+              -0.389027120936513
+            ],
+            "keeper_start_m": [
+              16.58000001712849,
+              -0.3900000020861625
+            ],
+            "keeper_end_m": [
+              16.510000021300815,
+              -0.48500000312924374
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": -0.19999999999999993,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "reverse"
+          },
+          {
+            "step": 7,
+            "time_s": 0.35000000000000003,
+            "end_time_s": 0.4,
+            "ball_start_m": [
+              10.699488745139917,
+              -0.389027120936513
+            ],
+            "ball_end_m": [
+              10.947538161947248,
+              -0.4201958042828199
+            ],
+            "keeper_start_m": [
+              16.510000021300815,
+              -0.48500000312924374
+            ],
+            "keeper_end_m": [
+              16.44000002547314,
+              -0.580000004172325
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": -0.12499999999999994,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "reverse"
+          },
+          {
+            "step": 8,
+            "time_s": 0.4,
+            "end_time_s": 0.45,
+            "ball_start_m": [
+              10.947538161947248,
+              -0.4201958042828199
+            ],
+            "ball_end_m": [
+              11.19722572704599,
+              -0.4326905966004895
+            ],
+            "keeper_start_m": [
+              16.44000002547314,
+              -0.580000004172325
+            ],
+            "keeper_end_m": [
+              16.370000029645464,
+              -0.6750000052154063
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": -0.04999999999999996,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "reverse"
+          },
+          {
+            "step": 9,
+            "time_s": 0.45,
+            "end_time_s": 0.5,
+            "ball_start_m": [
+              11.19722572704599,
+              -0.4326905966004895
+            ],
+            "ball_end_m": [
+              11.447147606114914,
+              -0.4264412476218114
+            ],
+            "keeper_start_m": [
+              16.370000029645464,
+              -0.6750000052154063
+            ],
+            "keeper_end_m": [
+              16.30000003381779,
+              -0.7700000062584875
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.025000000000000022,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "reverse"
+          },
+          {
+            "step": 10,
+            "time_s": 0.5,
+            "end_time_s": 0.55,
+            "ball_start_m": [
+              11.447147606114914,
+              -0.4264412476218114
+            ],
+            "ball_end_m": [
+              11.69589864743442,
+              -0.40148289346010435
+            ],
+            "keeper_start_m": [
+              16.30000003381779,
+              -0.7700000062584875
+            ],
+            "keeper_end_m": [
+              16.230000037990113,
+              -0.8650000073015689
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.10000000000000009,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "reverse"
+          },
+          {
+            "step": 11,
+            "time_s": 0.55,
+            "end_time_s": 0.6000000000000001,
+            "ball_start_m": [
+              11.69589864743442,
+              -0.40148289346010435
+            ],
+            "ball_end_m": [
+              11.942080282160655,
+              -0.3579558590617053
+            ],
+            "keeper_start_m": [
+              16.230000037990113,
+              -0.8650000073015689
+            ],
+            "keeper_end_m": [
+              16.160000042162437,
+              -0.9600000083446503
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.17500000000000016,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "reverse"
+          },
+          {
+            "step": 12,
+            "time_s": 0.6000000000000001,
+            "end_time_s": 0.65,
+            "ball_start_m": [
+              11.942080282160655,
+              -0.3579558590617053
+            ],
+            "ball_end_m": [
+              12.184308387588315,
+              -0.2961048692480746
+            ],
+            "keeper_start_m": [
+              16.160000042162437,
+              -0.9600000083446503
+            ],
+            "keeper_end_m": [
+              16.09000004633476,
+              -1.0550000093877314
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.25000000000000006,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "reverse"
+          },
+          {
+            "step": 13,
+            "time_s": 0.65,
+            "end_time_s": 0.7000000000000001,
+            "ball_start_m": [
+              12.184308387588315,
+              -0.2961048692480746
+            ],
+            "ball_end_m": [
+              12.421221069192018,
+              -0.21627767278382426
+            ],
+            "keeper_start_m": [
+              16.09000004633476,
+              -1.0550000093877314
+            ],
+            "keeper_end_m": [
+              16.020000050507086,
+              -1.1500000104308128
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.3250000000000001,
+            "ball_speed_m_s": 4.999999999999999,
+            "shot": false,
+            "mode": "reverse"
+          },
+          {
+            "step": 14,
+            "time_s": 0.7000000000000001,
+            "end_time_s": 0.75,
+            "ball_start_m": [
+              12.421221069192018,
+              -0.21627767278382426
+            ],
+            "ball_end_m": [
+              12.656064247403863,
+              -0.13055322091996152
+            ],
+            "keeper_start_m": [
+              16.020000050507086,
+              -1.1500000104308128
+            ],
+            "keeper_end_m": [
+              15.95000005467941,
+              -1.245000011473894
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "reverse"
+          },
+          {
+            "step": 15,
+            "time_s": 0.75,
+            "end_time_s": 0.8,
+            "ball_start_m": [
+              12.656064247403863,
+              -0.13055322091996152
+            ],
+            "ball_end_m": [
+              12.890907425615708,
+              -0.0448287690560986
+            ],
+            "keeper_start_m": [
+              15.95000005467941,
+              -1.245000011473894
+            ],
+            "keeper_end_m": [
+              15.880000058851735,
+              -1.3400000125169753
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "reverse"
+          },
+          {
+            "step": 16,
+            "time_s": 0.8,
+            "end_time_s": 0.8500000000000001,
+            "ball_start_m": [
+              12.890907425615708,
+              -0.0448287690560986
+            ],
+            "ball_end_m": [
+              13.125750603827553,
+              0.040895682807764316
+            ],
+            "keeper_start_m": [
+              15.880000058851735,
+              -1.3400000125169753
+            ],
+            "keeper_end_m": [
+              15.81000006302406,
+              -1.4350000135600567
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "reverse"
+          },
+          {
+            "step": 17,
+            "time_s": 0.8500000000000001,
+            "end_time_s": 0.9,
+            "ball_start_m": [
+              13.125750603827553,
+              0.040895682807764316
+            ],
+            "ball_end_m": [
+              13.360593782039398,
+              0.12662013467162703
+            ],
+            "keeper_start_m": [
+              15.81000006302406,
+              -1.4350000135600567
+            ],
+            "keeper_end_m": [
+              15.740000067196384,
+              -1.5300000146031378
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "reverse"
+          },
+          {
+            "step": 18,
+            "time_s": 0.9,
+            "end_time_s": 0.9500000000000001,
+            "ball_start_m": [
+              13.360593782039398,
+              0.12662013467162703
+            ],
+            "ball_end_m": [
+              13.595436960251243,
+              0.21234458653548993
+            ],
+            "keeper_start_m": [
+              15.740000067196384,
+              -1.5300000146031378
+            ],
+            "keeper_end_m": [
+              15.670000071368708,
+              -1.6250000156462192
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "reverse"
+          },
+          {
+            "step": 19,
+            "time_s": 0.9500000000000001,
+            "end_time_s": 1.0,
+            "ball_start_m": [
+              13.595436960251243,
+              0.21234458653548993
+            ],
+            "ball_end_m": [
+              13.830280138463088,
+              0.29806903839935267
+            ],
+            "keeper_start_m": [
+              15.670000071368708,
+              -1.6250000156462192
+            ],
+            "keeper_end_m": [
+              15.600000075541033,
+              -1.7200000166893004
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "reverse"
+          },
+          {
+            "step": 20,
+            "time_s": 1.0,
+            "end_time_s": 1.05,
+            "ball_start_m": [
+              13.830280138463088,
+              0.29806903839935267
+            ],
+            "ball_end_m": [
+              14.065123316674933,
+              0.3837934902632156
+            ],
+            "keeper_start_m": [
+              15.600000075541033,
+              -1.7200000166893004
+            ],
+            "keeper_end_m": [
+              15.530000079713357,
+              -1.8150000177323817
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "reverse"
+          },
+          {
+            "step": 21,
+            "time_s": 1.05,
+            "end_time_s": 1.1,
+            "ball_start_m": [
+              14.065123316674933,
+              0.3837934902632156
+            ],
+            "ball_end_m": [
+              14.299966494886778,
+              0.4695179421270785
+            ],
+            "keeper_start_m": [
+              15.530000079713357,
+              -1.8150000177323817
+            ],
+            "keeper_end_m": [
+              15.460000083885681,
+              -1.910000018775463
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "reverse"
+          },
+          {
+            "step": 22,
+            "time_s": 1.1,
+            "end_time_s": 1.1500000000000001,
+            "ball_start_m": [
+              14.299966494886778,
+              0.4695179421270785
+            ],
+            "ball_end_m": [
+              14.534809673098623,
+              0.5552423939909414
+            ],
+            "keeper_start_m": [
+              15.460000083885681,
+              -1.910000018775463
+            ],
+            "keeper_end_m": [
+              15.390000088058006,
+              -2.0050000198185445
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "reverse"
+          },
+          {
+            "step": 23,
+            "time_s": 1.1500000000000001,
+            "end_time_s": 1.2000000000000002,
+            "ball_start_m": [
+              14.534809673098623,
+              0.5552423939909414
+            ],
+            "ball_end_m": [
+              14.769652851310468,
+              0.6409668458548043
+            ],
+            "keeper_start_m": [
+              15.390000088058006,
+              -2.0050000198185445
+            ],
+            "keeper_end_m": [
+              15.32000009223033,
+              -2.100000020861626
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "reverse"
+          },
+          {
+            "step": 24,
+            "time_s": 1.2000000000000002,
+            "end_time_s": 1.25,
+            "ball_start_m": [
+              14.769652851310468,
+              0.6409668458548043
+            ],
+            "ball_end_m": [
+              15.004496029522311,
+              0.7266912977186669
+            ],
+            "keeper_start_m": [
+              15.32000009223033,
+              -2.100000020861626
+            ],
+            "keeper_end_m": [
+              15.250000096402657,
+              -2.1950000219047068
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 5.0,
+            "shot": false,
+            "mode": "reverse"
+          },
+          {
+            "step": 25,
+            "time_s": 1.25,
+            "end_time_s": 1.3,
+            "ball_start_m": [
+              15.004496029522311,
+              0.7266912977186669
+            ],
+            "ball_end_m": [
+              16.001863682918625,
+              0.6541808573757022
+            ],
+            "keeper_start_m": [
+              15.250000096402657,
+              -2.1950000219047068
+            ],
+            "keeper_end_m": [
+              15.180000100574981,
+              -2.290000022947788
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 20.0,
+            "shot": true,
+            "mode": "reverse"
+          },
+          {
+            "step": 26,
+            "time_s": 1.3,
+            "end_time_s": 1.35,
+            "ball_start_m": [
+              16.001863682918625,
+              0.6541808573757022
+            ],
+            "ball_end_m": [
+              16.99923133631494,
+              0.5816704170327375
+            ],
+            "keeper_start_m": [
+              15.180000100574981,
+              -2.290000022947788
+            ],
+            "keeper_end_m": [
+              15.110000104747305,
+              -2.3850000239908695
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 20.0,
+            "shot": true,
+            "mode": "reverse"
+          },
+          {
+            "step": 27,
+            "time_s": 1.35,
+            "end_time_s": 1.4000000000000001,
+            "ball_start_m": [
+              16.99923133631494,
+              0.5816704170327375
+            ],
+            "ball_end_m": [
+              17.996598989711252,
+              0.5091599766897728
+            ],
+            "keeper_start_m": [
+              15.110000104747305,
+              -2.3850000239908695
+            ],
+            "keeper_end_m": [
+              15.04000010891963,
+              -2.480000025033951
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 20.0,
+            "shot": true,
+            "mode": "reverse"
+          },
+          {
+            "step": 28,
+            "time_s": 1.4000000000000001,
+            "end_time_s": 1.4500000000000002,
+            "ball_start_m": [
+              17.996598989711252,
+              0.5091599766897728
+            ],
+            "ball_end_m": [
+              18.993966643107566,
+              0.43664953634680803
+            ],
+            "keeper_start_m": [
+              15.04000010891963,
+              -2.480000025033951
+            ],
+            "keeper_end_m": [
+              14.970000113091954,
+              -2.5750000260770323
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 20.0,
+            "shot": true,
+            "mode": "reverse"
+          },
+          {
+            "step": 29,
+            "time_s": 1.4500000000000002,
+            "end_time_s": 1.5,
+            "ball_start_m": [
+              18.993966643107566,
+              0.43664953634680803
+            ],
+            "ball_end_m": [
+              19.991334296503876,
+              0.36413909600384364
+            ],
+            "keeper_start_m": [
+              14.970000113091954,
+              -2.5750000260770323
+            ],
+            "keeper_end_m": [
+              14.90000011726428,
+              -2.670000027120113
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 20.0,
+            "shot": true,
+            "mode": "reverse"
+          },
+          {
+            "step": 30,
+            "time_s": 1.5,
+            "end_time_s": 1.55,
+            "ball_start_m": [
+              19.991334296503876,
+              0.36413909600384364
+            ],
+            "ball_end_m": [
+              20.98870194990019,
+              0.2916286556608789
+            ],
+            "keeper_start_m": [
+              14.90000011726428,
+              -2.670000027120113
+            ],
+            "keeper_end_m": [
+              14.830000121436605,
+              -2.7650000281631946
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 20.0,
+            "shot": true,
+            "mode": "reverse"
+          },
+          {
+            "step": 31,
+            "time_s": 1.55,
+            "end_time_s": 1.6,
+            "ball_start_m": [
+              20.98870194990019,
+              0.2916286556608789
+            ],
+            "ball_end_m": [
+              21.986069603296503,
+              0.2191182153179142
+            ],
+            "keeper_start_m": [
+              14.830000121436605,
+              -2.7650000281631946
+            ],
+            "keeper_end_m": [
+              14.76000012560893,
+              -2.860000029206276
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 20.0,
+            "shot": true,
+            "mode": "reverse"
+          },
+          {
+            "step": 32,
+            "time_s": 1.6,
+            "end_time_s": 1.6500000000000001,
+            "ball_start_m": [
+              21.986069603296503,
+              0.2191182153179142
+            ],
+            "ball_end_m": [
+              22.983437256692817,
+              0.14660777497494948
+            ],
+            "keeper_start_m": [
+              14.76000012560893,
+              -2.860000029206276
+            ],
+            "keeper_end_m": [
+              14.690000129781254,
+              -2.9550000302493573
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 20.0,
+            "shot": true,
+            "mode": "reverse"
+          },
+          {
+            "step": 33,
+            "time_s": 1.6500000000000001,
+            "end_time_s": 1.7000000000000002,
+            "ball_start_m": [
+              22.983437256692817,
+              0.14660777497494948
+            ],
+            "ball_end_m": [
+              23.98080491008913,
+              0.07409733463198476
+            ],
+            "keeper_start_m": [
+              14.690000129781254,
+              -2.9550000302493573
+            ],
+            "keeper_end_m": [
+              14.620000133953578,
+              -3.0500000312924387
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 20.0,
+            "shot": true,
+            "mode": "reverse"
+          },
+          {
+            "step": 34,
+            "time_s": 1.7000000000000002,
+            "end_time_s": 1.75,
+            "ball_start_m": [
+              23.98080491008913,
+              0.07409733463198476
+            ],
+            "ball_end_m": [
+              24.97817256348544,
+              0.0015868942890203547
+            ],
+            "keeper_start_m": [
+              14.620000133953578,
+              -3.0500000312924387
+            ],
+            "keeper_end_m": [
+              14.550000138125904,
+              -3.1450000323355196
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 20.0,
+            "shot": true,
+            "mode": "reverse"
+          },
+          {
+            "step": 35,
+            "time_s": 1.75,
+            "end_time_s": 1.751094252276993,
+            "ball_start_m": [
+              24.97817256348544,
+              0.0015868942890203547
+            ],
+            "ball_end_m": [
+              25.0,
+              0.0
+            ],
+            "keeper_start_m": [
+              14.550000138125904,
+              -3.1450000323355196
+            ],
+            "keeper_end_m": [
+              14.548468185029426,
+              -3.147079111684634
+            ],
+            "keeper_v_m_s": [
+              -1.3999999165534973,
+              -1.9000000208616257
+            ],
+            "heading_rad": 0.35,
+            "ball_speed_m_s": 20.0,
+            "shot": true,
+            "mode": "reverse"
+          }
+        ]
+      },
+      {
+        "node": "test_seeded_reset_mirror_and_shared_prefix",
+        "label": "current_keeper_action_isolation",
+        "sid": 940002004,
+        "ball_velocity": [
+          4.985944090561038,
+          -0.37464853636371176
+        ],
+        "left_keeper_velocity": [
+          -1.2811733789455022,
+          -0.3819427105323138
+        ],
+        "right_keeper_velocity": [
+          -1.2811733789455022,
+          0.3819427105323138
+        ]
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "reactive_commitment_boundary",
+        "boundary": "equal",
+        "expected_switch": true,
+        "observed_switch": true
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "reactive_commitment_boundary",
+        "boundary": "below_heading",
+        "expected_switch": false,
+        "observed_switch": false
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "reactive_commitment_boundary",
+        "boundary": "below_lateral",
+        "expected_switch": false,
+        "observed_switch": false
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "reactive_commitment_boundary",
+        "boundary": "equal_increment",
+        "expected_switch": true,
+        "observed_switch": true
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "reactive_commitment_boundary",
+        "boundary": "below_increment",
+        "expected_switch": false,
+        "observed_switch": false
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "reactive_commitment_boundary",
+        "boundary": "below_inward",
+        "expected_switch": false,
+        "observed_switch": false
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "reactive_window_or_pass",
+        "age": 11,
+        "keeper_x": 16,
+        "expected_switch": true,
+        "observed_switch": true,
+        "reason": null
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "reactive_window_or_pass",
+        "age": 12,
+        "keeper_x": 16,
+        "expected_switch": false,
+        "observed_switch": false,
+        "reason": "expired"
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "reactive_window_or_pass",
+        "age": 11,
+        "keeper_x": 8,
+        "expected_switch": false,
+        "observed_switch": false,
+        "reason": "pass_after_bait"
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "remaining_time_gate",
+        "arm": "A1",
+        "time_s": 4.3499,
+        "expected_activation": true,
+        "observed_mode": "bait"
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "remaining_time_gate",
+        "arm": "A1",
+        "time_s": 4.3501,
+        "expected_activation": false,
+        "observed_mode": "approach"
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "remaining_time_gate",
+        "arm": "A3",
+        "time_s": 4.7001,
+        "expected_activation": false,
+        "observed_mode": "approach"
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "remaining_time_gate",
+        "arm": "A3",
+        "time_s": 4.6999,
+        "expected_activation": true,
+        "observed_mode": "reverse"
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "bait_geometry_gate",
+        "boundary": "distance_equal",
+        "expected_activation": true,
+        "observed_mode": "bait"
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "bait_geometry_gate",
+        "boundary": "distance_over",
+        "expected_activation": false,
+        "observed_mode": "approach"
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "bait_geometry_gate",
+        "boundary": "closing_equal",
+        "expected_activation": true,
+        "observed_mode": "bait"
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "bait_geometry_gate",
+        "boundary": "closing_below",
+        "expected_activation": false,
+        "observed_mode": "approach"
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "bait_geometry_gate",
+        "boundary": "contact_time_below",
+        "expected_activation": false,
+        "observed_mode": "approach"
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "bait_geometry_gate",
+        "boundary": "contact_time_above_min",
+        "expected_activation": true,
+        "observed_mode": "bait"
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "bait_geometry_gate",
+        "boundary": "contact_time_below_max",
+        "expected_activation": true,
+        "observed_mode": "bait"
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "bait_geometry_gate",
+        "boundary": "contact_time_above",
+        "expected_activation": false,
+        "observed_mode": "approach"
+      },
+      {
+        "node": "test_bait_and_reversal_clock",
+        "label": "timing_and_locked_targets",
+        "timed_age": 8,
+        "genuine_target": -0.35,
+        "unbaited_cut_step": 1,
+        "before_onset_passes_locked": 4
+      },
+      {
+        "node": "test_motion_wall_and_partial_segment",
+        "label": "wall_guard_refuses_otherwise_eligible_bait",
+        "expected_mode": "approach",
+        "actual_mode": "approach",
+        "expected_remaining": 0.8,
+        "expected_contact_time": 1.0,
+        "actual_wall_projection": 18.2128217678899,
+        "wall_limit": 11.9,
+        "outcome": "ongoing"
+      },
+      {
+        "node": "test_motion_wall_and_partial_segment",
+        "label": "fractional_swept_contact_realizes_opposite_motion",
+        "expected_fraction": 0.5,
+        "actual_fraction": 0.5000000000000028,
+        "expected_heading": -0.04666666666666666,
+        "actual_heading": -0.046666666666666426,
+        "expected_elapsed": 0.025,
+        "actual_elapsed": 0.025000000000000355,
+        "expected_opposite_displacement": 0.0069974595359033505,
+        "actual_opposite_displacement": 0.006997459535902806,
+        "velocity_change": 0.399925930041042,
+        "full_tick_speed_change_limit": 0.4,
+        "wall_bound_start": 11.85573868447327,
+        "wall_bound_end": 11.79730655381905
+      },
+      {
+        "node": "test_motion_wall_and_partial_segment",
+        "label": "existing_overlap_has_zero_opposite_displacement",
+        "expected_fraction": 0.0,
+        "actual_fraction": 0.0,
+        "expected_heading": 0.02,
+        "actual_heading": 0.02,
+        "expected_elapsed": 0.0,
+        "actual_elapsed": 0.0,
+        "actual_opposite_displacement": 0.0
+      },
+      {
+        "node": "test_motion_wall_and_partial_segment",
+        "label": "cautious_pursuit_caps_and_shared_actuator",
+        "expected_side_cap": 3.3466401061363023,
+        "actual_side": 3.346640110015869,
+        "original_side": 4.178144931793213,
+        "original_x": 1.6712579727172852,
+        "actual_x": 1.6712579727172852,
+        "expected_radial_cap": 3.5777087639996634,
+        "actual_near_speed": 3.5777089595794678,
+        "original_near_speed": 3.7947332859039307,
+        "expected_free_speed_change": 0.4,
+        "actual_free_speed_change": 0.4,
+        "flight_equal": true,
+        "far_straight_equal": true,
+        "actual_wall_velocity": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "node": "test_release_and_event_order",
+        "label": "existing_contact_preempts_depth_release",
+        "expected": "interception",
+        "observed": "interception",
+        "expected_fraction": 0.0,
+        "actual_fraction": 0.0,
+        "actual_shot": false,
+        "expected_reward": 1.0,
+        "actual_reward": 1.0
+      },
+      {
+        "node": "test_release_and_event_order",
+        "label": "mandatory_depth_release_and_uninterrupted_empty_goal_flight",
+        "release_pre_step": 8,
+        "release_pre_time": 0.4,
+        "expected_velocity": [
+          19.89143517009731,
+          -9.108153798384338
+        ],
+        "actual_velocity": [
+          19.89143517009731,
+          -9.108153798384338
+        ],
+        "expected_target": -3.042333013451017,
+        "actual_target": -3.042333013451017,
+        "expected_goal_time": 0.871262684893663,
+        "actual_goal_time": 0.8712626848936633,
+        "expected": "goal",
+        "observed": "goal",
+        "expected_reward": -1.0,
+        "actual_reward": -1.0
+      },
+      {
+        "node": "test_release_and_event_order",
+        "label": "mandatory_deadline_release_preempts_aged_a2_timer",
+        "expected_release_pre_step": 100,
+        "actual_release_pre_step": 100,
+        "release_pre_time": 5.0,
+        "expected_switch": null,
+        "observed_switch": null,
+        "expected_velocity": [
+          16.476957506855406,
+          0.9556263597508421
+        ],
+        "actual_velocity": [
+          16.476957506855406,
+          0.9556263597508421
+        ],
+        "expected_target": 1.3539706691354985,
+        "actual_target": 1.3539706691354985
+      },
+      {
+        "node": "test_release_and_event_order",
+        "label": "swept_save_before_goal",
+        "expected_contact_fraction": 0.7402855011742433,
+        "expected_goal_fraction": 0.7999999999999972,
+        "expected_event_fraction": 0.7402855011742433,
+        "actual_event_fraction": 0.7402855011742435,
+        "expected": "save",
+        "observed": "save",
+        "expected_reward": 1.0,
+        "actual_reward": 1.0
+      },
+      {
+        "node": "test_release_and_event_order",
+        "label": "legal_goal_wins_contact_tie",
+        "expected_contact_fraction": 0.8000000000000018,
+        "expected_goal_fraction": 0.7999999999999972,
+        "expected_event_fraction": 0.7999999999999972,
+        "actual_event_fraction": 0.7999999999999972,
+        "expected": "goal",
+        "observed": "goal",
+        "expected_reward": -1.0,
+        "actual_reward": -1.0
+      },
+      {
+        "node": "test_release_and_event_order",
+        "label": "closed_reach_wins_illegal_exit_tie",
+        "expected": "save",
+        "observed": "save",
+        "event_fraction": 0.8,
+        "pure_geometry": true
+      },
+      {
+        "node": "test_release_and_event_order",
+        "label": "horizon_truncates_without_terminal_reward",
+        "expected": "truncated",
+        "observed": "truncated",
+        "expected_time": 8.0,
+        "actual_time": 8.0,
+        "expected_reward": 0.0,
+        "actual_reward": 0.0,
+        "terminated": false,
+        "truncated": true
+      }
+    ]
+  },
+  "journal_counts": {
+    "collection": 1,
+    "case_start": 15,
+    "case_report": 45,
+    "reset_attempt": 24,
+    "reset_result": 24,
+    "step_attempt": 529,
+    "step_result": 529,
+    "observed": 42,
+    "session_end": 1
+  },
+  "pytest_output": "...............                                                          [100%]\n15 passed in 0.32s\n",
+  "raw_artifact_sha256": {
+    "invocation.json": "2428213e66278b18b7a2bbdd594bed793aff0d02fd7d1ed9cfe8eaff17007a81",
+    "exit.json": "8e0171fe3545c7595b7d434a27a08d4731d021ce05ff2ce55b2aa03196457082",
+    "pytest.log": "328e8efaf2d8061aedd004133d30d5e8cbbf4e247243ce779d39c4c71fe90bb4",
+    "attempts.jsonl": "52eff12073f42b786638972f464c29a4d7acf10ae5b8194baecb2e38d7d0e9af",
+    "observations.json": "7702b524a3514d98a4491fa7d4a38ca7b68ba862c2b88a83bef2e5434066d8c4"
+  },
+  "section_7_recommendation": "CONDITIONAL GO after independent Coordinator 03 review and separate owner release",
+  "limits": [
+    "The legal hand-set A4 trajectory verifies mechanism execution under a scripted action.",
+    "The fixture population cannot estimate activation rates or paired goal-rate effects.",
+    "The separate owner-reported Feint execution remains unauthenticated in the central register."
+  ]
+}

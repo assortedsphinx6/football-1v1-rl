@@ -2,7 +2,7 @@
 
 ## 1. Executive decision and current gate
 
-**CONDITIONAL GO for a mechanical preflight after explicit owner authorization.** The pinned M3 transition has a narrow insertion point for a commitment-conditioned turn. The physical fallback is genuine continuation to the mandatory shot. The short interval between bait, keeper response and release can leave few opportunities to reverse. Review the exact rule, confirm the proposed ID reservations and authorize only the file list and fixture budget in §6. Gate A is source review and analytical work. The owner’s M3 conclusion, December 5 results freeze and December 7 presentation take priority. Defer this extension if the mechanical preflight competes with them.
+**Section 6 mechanical verification passed after owner authorization. CONDITIONAL GO for Section 7 after independent Coordinator 03 review and separate owner approval.** The single bounded invocation passed all 15 cases with 24 resets and 529 simulator transitions. A hand-set encounter produced an actual bait, commitment-conditioned reversal and goal. The scripted fixture establishes that the rule executes through the shared simulator. The registered diagnostic population is needed to estimate activation or goal effects. [Mechanical receipt](mechanical_verification.json)
 
 **Calibration and attribution status.** The owner accepted calibration and retained the physical defaults. The December 3 clean rerun demonstrated same-author reproducibility across 137 inputs. The separate presentation package now contains two editable slides, editable chart data, the StatsBomb logo, Metrica credit and source notes. [Calibration evidence](https://github.com/assortedsphinx6/football-1v1-rl/commit/89367a9bedb4168ff569aceae57e87646e943779) · [Calibration presentation package](https://github.com/assortedsphinx6/football-1v1-rl/tree/92b973a7182371c6cea29e20764a6aa5f7f1c75d/results/presentation/mohzak)
 
@@ -130,7 +130,7 @@ Store little-endian packed, unpadded step rows keyed by ledger offsets. Per row 
 
 ## 6. Implementation and mechanical verification
 
-**Readiness decision, December 5. CONDITIONAL GO for Section 6 after Coordinator 03 review and explicit owner authorization.** Preserve all five attacker arms, all six keepers, all trigger thresholds, and the caps in the published Gate A design. The proposed seam fits within the single shared simulator. This review used published evidence and analytical calculations. Mechanical verification is **NOT AUTHORIZED / NOT EXECUTED**. Sections 7 and 8 require separate approval. Current `main` records accepted and frozen M0–M4 results and consumed experiment authorizations. This branch remains based on the exact M3 parent of the Gate A report. [Current governance at `1c82861`](https://github.com/assortedsphinx6/football-1v1-rl/blob/1c82861d5062ea5e2f39d749b05f37de68e16413/PROJECT_SCOPE.md)
+**Readiness decision, December 5.** Preserve all five attacker arms, six keeper comparators, the registered thresholds and the fixture caps. Mohzak relayed the repository owner's explicit Section 6 approval on December 5. The implementation and measured results appear below. Sections 7 and 8 require separate approval. This branch retains the exact M3 parent of Gate A. [Current governance at `1c82861`](https://github.com/assortedsphinx6/football-1v1-rl/blob/1c82861d5062ea5e2f39d749b05f37de68e16413/PROJECT_SCOPE.md)
 
 ### Scientific checks and proposed reporting corrections
 
@@ -158,12 +158,15 @@ The central register records receipt of Gate A and an owner-reported separate Fe
 
 ### Exact Section 6 execution request
 
-**Proposed changes after approval.** Edit `src/football_rl/env.py` only in `FootballEnv.__init__`, `reset` and the possession clause of `step`. The optional hook receives immutable copies of pre-step positions/velocities, step index, clock and planned `dt`. It runs only after shared start-overlap and release checks have elected possession. It receives no current keeper action, planned keeper endpoint or mutable reference to the environment. Add `src/football_rl/reactive_feint.py`, `configs/reactive_feint_v1.json` and `tests/test_reactive_feint.py`. Refresh this handoff and write `results/reactive_feint_v1/mechanical_verification.json` as the compact receipt. Collection tooling belongs to a later Section 7 decision. The existing environment interface, rewards, scripted opponents, actuator and event order are the parity contract.
+**Authorized changes.** The `FootballEnv` modifications are confined to `__init__`, `reset` and the possession clause of `step`. The optional hook receives immutable copies of pre-step positions and velocities, step index, clock and planned `dt`. It runs only after shared start-overlap and release checks have elected possession. Its inputs exclude the current keeper action, planned keeper endpoint and environment reference. The new steering rules and cautious Rush wrapper live in `src/football_rl/reactive_feint.py`, with thresholds and assignments in `configs/reactive_feint_v1.json`. The remaining changes are the registered fixtures in `tests/test_reactive_feint.py`, this handoff and the receipt. Section 7 collection tooling requires its own review.
 
-**Single proposed execution.** Use the pinned project environment. Select only the following nodes. Gate before each reset/step across every test environment, including a reference environment used for parity. Require `bank is None`, a literal registered fixture ID, at most 24 attempted resets overall, at most 160 attempted transitions per reset, and at most 3,840 total transitions. Count the calls themselves, including a step that ends at zero elapsed time. No concurrency or empirical smoke is requested. Stop on the first failure and retain the attempted case and remaining unrun selections. A retry or changed test requires separate approval.
+**Single authorized execution.** The test harness gates each reset and step before dispatch across both the current and pinned parity environment. The namespace is `[940002000,940002012)` with `bank is None`. Attempt limits are 24 resets, 160 transitions per reset and 3,840 transitions overall. Each dispatched call counts, including steps that terminate at zero elapsed time. For an authorized replay, provision the pinned local environment and create a fresh ignored artifact directory. The suite uses the six registered node selectors in order and stops on the first failure.
 
 ~~~sh
-PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -m pytest -q -ra --maxfail=1 -p no:cacheprovider \
+mkdir -p artifacts/reactive-feint-v1
+RFV1_RUN_DIR="$(mktemp -d "$PWD/artifacts/reactive-feint-v1/section-6.XXXXXX")" \
+PYTHONPATH=src PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 \
+  .venv/bin/python -m pytest -q -ra --maxfail=1 -p no:cacheprovider \
   tests/test_reactive_feint.py::test_default_parity_and_contract \
   tests/test_reactive_feint.py::test_seeded_reset_mirror_and_shared_prefix \
   tests/test_reactive_feint.py::test_bait_and_reversal_clock \
@@ -181,9 +184,25 @@ PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 .venv/bin/python -m pytest -q -ra --maxfail=1 -
 | `test_release_and_event_order` | 6 | Force start overlap, release at depth, deadline release and horizon cases with hand-authored states. Confirm original aim and shot phase with unchanged flight, earliest swept event/tie, rewards and flags. For release time, use the pre-step clock on false-to-true shot phase. Combine legal on-target empty-goal resolution with the appropriate release fixture. |
 | `test_swept_disc` | 0 | Run only this existing pure numerical geometry node. Enumerate collected parameter cases in the receipt. |
 
-Record case progress incrementally under a fresh ignored artifact path before starting each node and after each attempted reset/step or case outcome. Record exact source, config and dependency hashes, runtime/toolchain, command, executed nodes and cases, expected/observed values, failures/skips, limits and actual counters. Publish a compact readback receipt and exact branch commit for Coordinator 03. A failed fixture preserves the existing thresholds and returns for review.
+### Measured mechanical verification
 
-**Decision requested from owner.** After Coordinator 03 review, confirm the fixture namespace, reconcile the separate reported Feint execution, and explicitly authorize the listed code edits and one capped mechanical run. Request separate sign-off on the proposed diagnostic reporting additions at Section 7. Until authorized, the Section 6 implementation and tests stay pending.
+The single serial pytest invocation returned exit code 0 in 0.46 s elapsed. All 15 collected cases passed, including the existing ten swept-disc geometry cases. Underlying calls reconciled exactly to the flushed JSONL journal. The busiest reset had 56 calls. There were zero rejected attempts, test failures, skips, or unrun cases. The local raw journal stays under ignored `artifacts/reactive-feint-v1/`. The compact receipt includes the command, per-case outcomes, input and artifact SHA-256 digests, exact dependencies and installed package RECORD digests, and selected state traces. [Mechanical receipt](mechanical_verification.json)
+
+| Fixture group | Resets | Transitions | Observed result |
+| --- | ---: | ---: | --- |
+| Default parity and contract | 7 | 314 | Exact parity with the pinned M3 source for fixed direct (40 steps, save), dribbling (41, goal) and adaptive (56, goal). A0 also exactly reproduced the 40-step direct fixture. Compared observations, raw states, rewards, flags, terminal diagnostics and seeded scenario values. |
+| Seeded replay, mirror and shared prefix | 8 | 197 | Exact 32-step same-ID random-keeper replay. The reflected A4 trajectory matched over all 36 steps. A1/A2 shared eight completed steps and A1/A4 shared five completed steps before their respective switches. Altering the current keeper action changed immediate keeper motion while leaving the attacker's steering decision and command identical. |
+| Bait and reversal clock | 0 | 0 | Pure fixtures passed the threshold, pass and lock checks. A2 switched at age 8 after a pass. A4 accepted age 11 and locked genuine continuation at age 12. A3 switched once away from the qualifying keeper velocity. |
+| Motion, wall and partial segment | 3 | 3 | A swept interception allowed 0.025 s and 0.0070 m of opposite motion. Existing overlap allowed zero motion. The cautious request matched Rush in distant straight pursuit and flight and respected the lateral and radial caps during possession. |
+| Release and event order | 6 | 15 | Existing overlap preempted release. Depth and deadline forcing preserved aim and shot velocity. An earlier swept save won, an exact legal goal tie scored, and the 8 s horizon truncated with zero reward. |
+| Swept-disc geometry | 0 | 0 | All ten original parameter cases passed. |
+| **Total** | **24** | **529** | **15 passed** |
+
+**Actual A4 fixture, ID `940002004`.** From a hand-set legal start, the attacker baited toward negative y at 0.00 s. The keeper followed a fixed requested velocity toward the bait side. Its realized lateral velocity changed from 0 to −1.90 m/s by the switch at 0.25 s. The first opposite segment began at 0.45 s and traveled 0.00625 m laterally over that full tick. The attacker released at 1.25 s, from x=15.0045 m, and the shot crossed at 1.7511 s for a goal. With the same hand-set start and keeper command, A1 was intercepted and A2 also scored. The A4 trigger demonstrates a response to realized keeper motion. The fixed action pattern leaves bait-induced commitment, effectiveness against Rush and population-level effects for the diagnostic. The receipt includes the entire recorded A4 path and matched outcomes.
+
+**Baseline integrity.** Compared Git tree entries against `615b96c`; 161 paths outside the Section 6 change list retain the same blob and mode. The production env diff contains only the opt-in seam. The official config, opponent source, shared geometry and baseline code hashes match M3. The suite used no official bank or learning checkpoint. The branch leaves the integrated M0–M4 evidence on `main` intact.
+
+**Section 7 recommendation. CONDITIONAL GO.** Request independent Coordinator 03 review of the opt-in seam, frozen hashes, counters and fixture choices. Reconcile the separate owner-reported Feint study before allocating the diagnostic, and obtain a distinct owner release for the registered 200 IDs and any reporting additions. Section 6 supplies mechanical evidence. It does not establish activation on seeded opponents, causal induction or an improvement over A2.
 
 ## 7. Pilot evidence
 
@@ -195,7 +214,7 @@ Record case progress incrementally under a fresh ignored artifact path before st
 
 ## 9. Figures and interpretation
 
-The bounds in §4 are analytical fixtures. Empirical figures are **NOT AUTHORIZED / NOT EXECUTED**. If a stage runs, show the lowest assigned ID in each predeclared pair (Rush A1 versus A4, cautious A2 versus A4), regardless of event or activation. Plot actual state traces with phase and terminal markers, alongside signed keeper velocity around matched onset when available. Display explicit missing markers if the chosen run lacks a bait or switch. Add compact paired contrasts with uncertainty. A hypothetical trace belongs in a separately labeled analytical illustration.
+The bounds in §4 are analytical. The Section 6 receipt contains a complete simulator trace for the hand-set A4 fixture. For either diagnostic stage, show the lowest assigned ID in each predeclared pair (Rush A1 versus A4, cautious A2 versus A4), regardless of event or activation. Plot actual state traces with phase and terminal markers, alongside signed keeper velocity around matched onset when available. Display explicit missing markers if the chosen run lacks a bait or switch. Add compact paired contrasts with uncertainty.
 
 ## 10. Review and decision log
 
@@ -203,7 +222,6 @@ The bounds in §4 are analytical fixtures. Empirical figures are **NOT AUTHORIZE
 | --- | --- | --- |
 | December 4, 2026 | A | Exact M3 base verified, pinned source and research precedents reviewed, executable proposal and registration prepared. Zero simulator constructions, rollouts, scenario draws, dataset creations or training. One Gate A report is the only branch addition. |
 | December 5, 2026 | Section 6 readiness | Reviewed B2, clarified interpretation and fixture execution, and found zero collisions in the audited allocations. Awaiting Coordinator 03 review and explicit owner authorization. No simulation or implementation. |
+| December 5, 2026 | Section 6 mechanical verification | Owner authorization relayed by Mohzak. Implemented the registered seam, rules and fixture guard. One bounded invocation passed 15 cases, used 24 resets and advanced 529 simulator transitions. Submitted for independent review. |
 
-**Requested next decision.** Coordinator 03 review of the December 5 Section 6 readiness protocol and the proposed Section 7 reporting additions. Owner confirmation of the candidate namespaces and any necessary scope authorization, then explicit approval for the Gate B files and fixture limits in §6. Gate C and Gate D remain separate decisions. If staffing or disk capacity threatens the presentation, defer the extension.
-
-**Proposed owner checklist update.** Record the separate design-only Gate A handoff and its exact base/report commit. Keep scope authorization, fixture verification, activation evidence and fresh assessment open. Keep the pending calibration presentation and attribution work on its separate track.
+**Proposed owner checklist update.** Record Gate A and the completed owner-authorized Section 6 mechanical verification with the exact branch commit and receipt. Leave independent review, Section 7 activation evidence and Section 8 fresh assessment open. Keep calibration presentation evidence on its separate track.

@@ -98,8 +98,9 @@ class FootballEnv(gym.Env):
         *,
         opponent=None,
         bank=None,
+        possession_steering_factory=None,
     ):
-        """Use a named M2 bank or a fixed opponent (historical default: direct)."""
+        """Use a named bank or a fixed opponent, with optional direct possession steering."""
         super().__init__()
         self.config = c = config if config is not None else PitchConfig()
         if render_mode not in (None, "rgb_array"):
@@ -112,6 +113,12 @@ class FootballEnv(gym.Env):
             raise ValueError(f"Unknown opponent: {opponent}")
         self.bank = bank
         self.fixed_opponent = opponent or "direct"
+        if possession_steering_factory is not None and (
+            bank is not None or self.fixed_opponent != "direct"
+        ):
+            raise ValueError("Custom possession steering requires fixed direct and no bank")
+        self.possession_steering_factory = possession_steering_factory
+        self.possession_steering = None
         self.contact_enabled = contact_enabled
         self.action_space = spaces.Box(-1, 1, shape=(2,), dtype=np.float32)
         self.scales = np.array(
@@ -173,6 +180,8 @@ class FootballEnv(gym.Env):
         super().reset(seed=seed)
         scenario_id = (options or {}).get("scenario_id")
         if scenario_id is None:
+            if self.possession_steering_factory is not None:
+                raise ValueError("Custom possession steering requires an explicit scenario_id")
             population = BANKS[self.bank] if self.bank else range(0, 2**63 - 1)
             scenario_id = self.np_random.integers(population.start, population.stop)
         if not isinstance(scenario_id, (int, np.integer)) or scenario_id < 0:
@@ -187,6 +196,10 @@ class FootballEnv(gym.Env):
             else None
         )
         self.scenario = p = Scenario.from_id(self.scenario_id, self.config)
+        if self.possession_steering_factory is not None:
+            self.possession_steering = self.possession_steering_factory(
+                self.scenario_id, p
+            )
         attacker = np.array([p.start_x, p.start_y])
         velocity = np.array([p.dribble_speed, 0.0])
         if self.steering:
@@ -230,6 +243,17 @@ class FootballEnv(gym.Env):
             if not shot and self.steering:
                 attacker_v = self.steering.velocity(
                     s.time, s.ball[1], self.scenario.dribble_speed, c.half_width, dt
+                )
+                ball_v = attacker_v
+            elif not shot and self.possession_steering is not None:
+                attacker_v = self.possession_steering.velocity(
+                    tuple(s.ball),
+                    tuple(s.ball_v),
+                    tuple(s.keeper),
+                    tuple(s.keeper_v),
+                    s.steps,
+                    s.time,
+                    dt,
                 )
                 ball_v = attacker_v
             if shot and not s.shot:

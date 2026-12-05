@@ -1,0 +1,35 @@
+{
+  "config_id": "reactive-feint-v1",
+  "m3_pitch": {
+    "path": "configs/m3_official.json",
+    "sha256": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644"
+  },
+  "steering": {
+    "heading_rad": 0.35,
+    "max_turn_rad_s": 1.5,
+    "max_attacker_accel_m_s2": 8,
+    "wall_limit_m": 11.9,
+    "max_distance_m": 11,
+    "min_closing_m_s": 1,
+    "bait_min_time_s": 0.65,
+    "cut_min_time_s": 0.3,
+    "max_contact_time_s": 2,
+    "min_inward_keeper_m_s": 1,
+    "min_bait_heading_rad": 0.315,
+    "min_lateral_keeper_m_s": 1.5,
+    "min_lateral_increment_m_s": 0.8,
+    "timed_age_steps": 8,
+    "expiry_age_steps": 12,
+    "bait_seed_tag": 1380341297
+  },
+  "arms": ["A0", "A1", "A2", "A3", "A4"],
+  "keepers": ["stationary", "random", "greedy", "rush", "angle-aware", "cautious"],
+  "random_keeper_seed": 3901,
+  "mechanical_fixtures": {
+    "scenario_id_start": 940002000,
+    "scenario_id_stop_exclusive": 940002012,
+    "max_resets": 24,
+    "max_steps_per_reset": 160,
+    "max_total_steps": 3840
+  }
+}
