@@ -1,5 +1,240 @@
 # Project TODO — The Art of the Finish
 
+**Current coordination checkpoint: December 5, 2026 · Coordinator 03 · Owner-directed documentation review**
+
+**Presentation: Monday, December 7, 2026, 3 PM Chicago time · 10 minutes + 5 minutes Q&A · all four teammates participate.**
+
+## 1. Authority, status conventions and evidence
+
+This is the existing project TODO, updated with a current decision/checklist section, not a new tracker or research specification. PROJECT_SCOPE.md remains binding; AGENTS.md governs work and approvals. The [consolidated research register](https://github.com/assortedsphinx6/football-1v1-rl/blob/5fcd241b0b3129c506acc8f7733bfd6edf9f629b/docs/handoffs/m3_failure_mode_investigation.md) remains the authoritative detailed H1–H15 / A01–A34 research history; this checklist crosswalks it without creating new action IDs. The complete December 4 TODO is retained verbatim in a collapsed historical section below. Historical unchecked items (especially M4) must not be mistaken for current work; the current section supersedes their status, not their evidence. Deferred items remain recorded, not cancelled or implicitly authorized. A checkmark means completed at its stated evidence level, not that all causal questions are solved. An unchecked item is pending, blocked, deferred, or an explicitly labelled candidate. P0 = mandatory presentation/validity or immediate blocker; P1 = informative near-term research; P2 = conditional follow-up; P3 = low-priority/future or rejected as core scope. No empirical authorization, scientific source/configuration change, final-bank access, integration/merge or new assignment is implied by this documentation update.
+
+| Authority / evidence | Verified checkpoint |
+|---|---|
+| Integrated main at review | [1c82861](https://github.com/assortedsphinx6/football-1v1-rl/commit/1c82861d5062ea5e2f39d749b05f37de68e16413) |
+| Frozen scientific baseline | [2752761](https://github.com/assortedsphinx6/football-1v1-rl/commit/27527610ce9f31cf62d5ba95ccd2f526e74a1114), tree 3ec68f974665be768d20587c543038d6204f12b1 |
+| Central research | [5fcd241](https://github.com/assortedsphinx6/football-1v1-rl/commit/5fcd241b0b3129c506acc8f7733bfd6edf9f629b); latest register §17 includes failed C1 acceptance, C2 blocker and D1 readiness |
+| Gate A / B1 / B2 accepted | [Gate A](https://github.com/assortedsphinx6/football-1v1-rl/blob/5fcd241b0b3129c506acc8f7733bfd6edf9f629b/results/m3_failure_modes/HANDOFF.md), [B1](https://github.com/assortedsphinx6/football-1v1-rl/blob/5fcd241b0b3129c506acc8f7733bfd6edf9f629b/results/m3_failure_modes/gate_b1/INTERPRETATION.md), [B2](https://github.com/assortedsphinx6/football-1v1-rl/blob/5fcd241b0b3129c506acc8f7733bfd6edf9f629b/results/m3_failure_modes/gate_b2/INTERPRETATION.md) |
+| Preparation batch accepted | [70c3955](https://github.com/assortedsphinx6/football-1v1-rl/commit/70c39559300f9140339ef62cfe2d36831c97ffc4), [batch handoff](https://github.com/assortedsphinx6/football-1v1-rl/blob/5fcd241b0b3129c506acc8f7733bfd6edf9f629b/results/m3_failure_modes/BATCH_HANDOFF.md) |
+| C1 failed acceptance | [f9742c7](https://github.com/assortedsphinx6/football-1v1-rl/commit/f9742c735da506923e2a1c5f137c036ad3d92906), [diagnostic](https://github.com/assortedsphinx6/football-1v1-rl/blob/5fcd241b0b3129c506acc8f7733bfd6edf9f629b/results/m3_failure_modes/gate_c1/diagnostic/HANDOFF.md), [revision request](https://github.com/assortedsphinx6/football-1v1-rl/blob/5fcd241b0b3129c506acc8f7733bfd6edf9f629b/results/m3_failure_modes/gate_c1/diagnostic/REVISION_REQUEST.md) |
+| C2 design / D1 plan | [C2 registration status](https://github.com/assortedsphinx6/football-1v1-rl/blob/5fcd241b0b3129c506acc8f7733bfd6edf9f629b/results/m3_failure_modes/gate_c2/REGISTRATION_STATUS.md), [D1 implementation readiness](https://github.com/assortedsphinx6/football-1v1-rl/blob/5fcd241b0b3129c506acc8f7733bfd6edf9f629b/results/m3_failure_modes/D1_IMPLEMENTATION_READINESS.md), [decision packets](https://github.com/assortedsphinx6/football-1v1-rl/blob/5fcd241b0b3129c506acc8f7733bfd6edf9f629b/results/m3_failure_modes/DECISION_PACKETS.md) |
+| Mohzak | [17306369](https://github.com/assortedsphinx6/football-1v1-rl/blob/17306369d0039df66e982dbf9d2bd30f32ba7c8f/results/reactive_feint_v1/REACTIVE_FEINT_HANDOFF.md); published Gate A design only; one added document, no empirical delivery visible |
+| Presentation | [Meeting brief](https://github.com/assortedsphinx6/football-1v1-rl/blob/6da76d2a7ba45b3c435f86f75a1c213cdd62e3c1/docs/handoffs/FINM33165_Final_Project_Meeting_Brief.md), [evidence index](https://github.com/assortedsphinx6/football-1v1-rl/blob/5fcd241b0b3129c506acc8f7733bfd6edf9f629b/results/m3_failure_modes/PRESENTATION_EVIDENCE.md) |
+
+**Current reality:** original M0–M4 complete and frozen. Gate A, B1 and B2 accepted. C1 registration accepted; its authorized diagnostic completed the ledger but failed final integrity verification. C2 methodology/reservations documented but executable registration blocked. D1 implementation-only request ready, not released. D2 deferred. Mohzak's theoretical design posted; Sections 6–8 remain unexecuted/unverified remotely. No evidence of final integrated deck, agreed speaker allocations, Konark's independent QA delivery or team rehearsal. No pending empirical experiment is needed to satisfy the original scientific scope.
+
+Verification boundary: coordinators checked published bytes, source logic, manifests and numerical evidence; local execution/checkpoint reloads/backup restoration are evidenced by Codex receipts, not independently repeated on the owner's Mac. No assumptions about unpublished teammate work, live process state or private scenario allocations. Check branch heads again before execution. The original M3/M4 one-time authorizations are consumed. Research preparation and execution require explicit separate release. Never reuse reserved final/development banks for follow-up tuning.
+
+## 2. Completed scientific work (accepted)
+
+- [x] M0: audited original IITK reference and independently reproduced mathematical reset, streak/acceleration and terminal fixtures (save step 88; unopposed goal step 90); executed notebook 00; distinguish original versus enhanced task. Historical original SAC/PPO curves not reproduced.
+- [x] M1: shared stylized 2D 1v1 ground-shot simulator; seeded randomized starts; bounded keeper speed/acceleration; independent ball flight; swept collision, strict posts/event ordering, terminal/truncation contract; observation/action and reward interfaces; physics tests and Gymnasium/SB3 checks; initial heuristics, replay visualization, PPO smoke/reload; notebook 01.
+- [x] M2: direct, seeded sinusoidal dribbling and held-out adaptive aim; stationary, random, greedy, rush and angle-aware heuristics; independent banks; PPO/SAC infrastructure and timed pilots; extended sparse seeds 17/23; historical reward and action sandboxes A/B; capacity/symmetry and frozen GAE diagnostics. B3 selected by development criteria; sparse SAC, gamma .99, unchanged pitch and GAE .95 approved. Potential shaping tested but not adopted; adapted IITK terminal-distance reward rejected; higher-lambda training not executed.
+- [x] Calibration: StatsBomb and Metrica extraction, 05 notebook, depth/angle/endpoints/keeper movement and planar ball-flight proxies, reach/dt sensitivity (2,600 historical encounters), four limitations follow-up, 137 source-file same-author cold rerun and acceptance of unchanged physical defaults. Do not rerun these solely for presentation. Independent reproduction and attribution remain below.
+- [x] M3 preflight: official config m3-official-v1 frozen, exact six-run allocation, test/reload receipts, separate one-time final access. All six runs (PPO/SAC seeds 0/1/2, 204,800 interactions each; 1,228,800 total), 6,600 development encounters; fixed endpoints, 16,500 final encounters / 691,717 steps, 44 outcome summaries and 132 paired intervals. Official learning/evaluation notebooks 02 and 03 accepted, figures and results integrated. No official reruns authorized.
+- [x] M4 feasibility decision and preflight (e679ec1); mixed-quality 300 demonstration episodes on 120 starts; episode-based 240/60 split, 9,245/2,188 rows, 11,433 total; dataset, partition, submitted action contract, exclusions and provenance frozen (5d0e5f7).
+- [x] M4 BC and IQL implementations and six fits (16b66bc); 5,000 updates each, 3.84m training row uses, 60,000 Adam steps, zero simulator calls during fitting and correct terminal-vs-timeout treatment. Original M4 C1/C2 names are dataset/fitting milestones, not the new Gate C1/C2 experiments.
+- [x] M4 final evaluation (e5032a1), 9,000 encounters / 368,861 transitions, paired BC/IQL and historical heuristic/online comparators; 04 notebook and figures executed/accepted (2752761); final integration. 25,500 official final encounters across M3/M4. All six official notebooks complete.
+- [x] A01–A04: preserved original online/offline checkpoints, data, configs, manifests, ledgers and restore receipts. Original scientific result/configuration freeze accepted; historical documentation checkboxes for M4 authorization/generation/fit/final/notebook are superseded.
+- [x] A05/A34: central Gate A source/evidence/literature audit, complete action/hypothesis disposition; recovered original independent PPO diagnostic ZIP (30,639,778 bytes, 37 hashed payloads plus inventory); all six official online ZIPs include endpoint optimizer evidence. Intermediate official checkpoints/replay arrays not found in inspected locations. Do not invent or repeat absent historical evidence.
+- [x] A06–A11 partial/completed diagnostic work: recovered first-trough SAC last-minibatch entropy and temperature arithmetic; historical PPO first-passage/retention evidence; replay terminal prevalence, reward pathologies, reference/actuator/observation audit. Historical causal mechanisms remain open.
+- [x] A07/A29–A30: B1 evaluated six offline endpoints on 9,245 training rows; IQL gradient rotations 34.2/76.5/42.5 degrees despite ESS/N near 99%; 274/275 minimum target-Q bound violations in flight; all 720 terminal targets equal reward. Endpoint findings accepted, no historical causal conclusion.
+- [x] A06–A10: B2 evaluated six online endpoints, same 7,990 pre-release rows; SAC 1 commanded +3.559 m/s toward ball vs −3.549/−1.291 peers; projection, reflection, entropy and value/critic diagnostics accepted. These are desired commands, not realized trajectory persistence.
+- [x] A20–A22 preparation: original C1 protocol/runner/reservation seal verified; C2/D1/D2 decision packets and presentation evidence index published; C2 design and reservation scan documented, D1 implementation plan written. Prepared is not executed.
+- [x] A15: Mohzak's Gate A theory/design delivery authenticated at 17306369 (not final scientific approval for implementation).
+- [x] A27 partial: meeting brief and evidence index published. Official result figures/notebooks available; editable deck and final figure selection still pending.
+
+## 3. Immediate active checklist — central research
+
+### P0 validity blocker: C1
+
+- [x] Registration for original two complete aim rules, eight keepers, diagnostic [950000000,950000064), fresh [950001000,950001128), approved prospective limits; five seal hashes verified.
+- [x] Owner released original 64-ID diagnostic only. 512 pairs, 1,024 resets/completions and 42,495 transitions in 49.0597 s; source/action/latent/pre-release/contact pairing checked during run. Published outcome arithmetic independently reconciled. **Execution attempted; empirical acceptance failed.** Final live learner-state hashes unverified because a standalone SAC log-temperature tensor required grad outside inference mode. On-disk hashes matched, not a substitute for lost live state. No final fresh estimate.
+- [x] Preserve stopped receipt, raw ledger and exact original seal; [revision request](https://github.com/assortedsphinx6/football-1v1-rl/blob/5fcd241b0b3129c506acc8f7733bfd6edf9f629b/results/m3_failure_modes/gate_c1/diagnostic/REVISION_REQUEST.md) published. Rush's ledger-only −35.9375 pp contrast is provisional; 23 common interceptions and 41 common releases, 33/10 saves. Do not present as accepted estimate.
+- [ ] P0 independently approve a versioned research-only verifier fix (detach all tensors before finite checks; explicit inference context at entry/exit; preserve full digest ordering including temperature; persist per-endpoint results).
+- [ ] P0 authorize and execute synthetic grad-enabled-scalar/changed-byte negative-control fixtures with zero real checkpoints/scenarios/learning; inspect exact diff, tests and new hashes.
+- [ ] P0 decide whether to retire C1 or separately authorize a revised diagnostic repeat; preserve consumed IDs/budget and original failure. No retrospective pass, substituted digest or automatic rerun. If same-ID repeat approved, label it a technical replay of the diagnostic, not fresh evidence.
+- [ ] P1 after passing revised diagnostic and independent review, separately release fresh assessment (128 IDs × 8 keepers × 2 arms = 2,048 encounters, ≤327,680 steps). Reconcile counters, hashes, pre-release pairing, survivor membership, prevention and conditional saves/misses, discordances, paired intervals; report all eight keepers, no pooling with diagnostic. Preserve original complete-rule estimand: continuous direct vs keeper-dependent five-target adaptive; target support changes too.
+- [ ] P1 accept/reject the fresh result, update H7/H10/A20 and presentation evidence only after review. Report nulls and failures.
+
+### P1 C2 fixed-policy deployment
+
+- [x] Original decision packet, C2 noise coupling, realized-motion/persistence metric, opponent-stratified pairing/bootstrap, stopping rules and namespace scan documented. Diagnostic [950010000,950010064), assessment [950011000,950011064), six endpoints, two modes, balanced direct/dribbling. No C2 scenarios or inference executed.
+- [ ] Unblock shared verifier with reviewed correction and fixtures. Prepare isolated C2 runner, exact registration/seal and synthetic native-sampling/RNG parity fixtures; verify pre-release actual displacement/elapsed duration, partial terminal intervals, zero separation, native action law, independent import origins, parameter immutability.
+- [ ] Separate release: 768 diagnostic encounters, ≤122,880 steps; validate actual pursuit duration, minimum gap/opportunity, phase/outcomes and pairing; report all seeds.
+- [ ] Separate release after accepted diagnostic: 768 fresh assessment encounters, ≤122,880 steps. Combined original allocation 1,536 encounters, ≤245,760 steps, one CPU/thread, ≤20 minutes. Stochastic minus deterministic per-PPO-seed median longest actual approach ≥1 m/s and equal-seed mean; secondary metrics, conditional paired uncertainty and one noise path per ID. No claim static variance equals temporal coherence or that deployment recovers historical learning.
+
+### P1/P2 D1 SAC initial-temperature intervention
+
+- [x] Decision and implementation-only readiness packet published. Original paired 3 controls + 3 variants, auto vs auto_0.01 only, target entropy −2, fresh seeds 101–103 and streams 39101–39103; six × 40,960 = 245,760 training steps. Candidate train [960000000,970000000), diagnostic [950020000,950020100), fresh [950021000,950021100). No implementation/training authorization.
+- [ ] Choose implementation-only release after review; version-pinned research-only harness with explicit IDs, no scientific source changes or official banks. Validate paired initial actor/critic/target identities and identical warm-up transition witnesses (512 each), RNG streams, actual replay index observer, actual native update order, terminal observations/masks, alpha/entropy/soft-Q/actor metrics, optimizer and target updates, immutable snapshots and RNG/replay/env isolation across evaluation.
+- [ ] Review fixtures, harness/config/seals and precise CPU/disk/time estimates; publish acceptance criteria and expected 40,448 updates per cell. No extra gradient/draw/update for instrumentation. Keep initial alpha versus target entropy separate.
+- [ ] Separately authorize training only if justified and compatible with presentation; 3,600 eval encounters, ≤576,000 eval steps, one CPU/thread ≤90 minutes. Primary early normalized AUC over 0/10,240/20,480: positive paired effect all three and mean ≥5 pp; report all seeds, actual trajectories/logs and fresh endpoints. No automatic parameter changes, substitution or retries.
+- [ ] Independent evidence review and H1 disposition. Initial-temperature effect is not retrospective proof of original collapse. Fixed alpha, altered target entropy or reward-scale tests remain distinct deferred alternatives.
+
+### P2 D2 PPO learning intervention
+
+- [x] Original candidate preserved and decision packet recommends deferral; 3 paired controls/variants ×102,400 = 614,400 steps, 4,200 evaluations ≤672,000 steps, one CPU ≤90 minutes; fresh policy seeds 111–113 / streams 39211–39213, train [970000000,980000000), diagnostic [950030000,950030100), fresh [950031000,950031100).
+- [ ] Choose one scientifically motivated intervention after C2: B3 clip .05→.10 only, or separately designed valid-likelihood coherent exploration. Do not run both automatically. For clipping measure active signed clipping by phase/advantage, true update/gradient/step norms and KL; for exploration preserve conditional history/latent likelihood, ratio, entropy and reset semantics. Do not filter sampled actions while scoring independent Gaussians.
+- [ ] If selected, separately register, validate and approve a new research harness. Original clip primary fresh interception difference positive all three and mean ≥3 pp with no mean prevention loss. Preserve first-passage censoring, retention and fixed endpoints. No generic lambda sweep or further B3 tuning without new rationale/approval.
+- [ ] Run/review only if separately released; record negative and null outcomes. Deferred, not cancelled.
+
+## 4. Mohzak — separate strategic workstream (A15/A16/A17)
+
+**Remote check:** [Gate A design at 17306369](https://github.com/assortedsphinx6/football-1v1-rl/blob/17306369d0039df66e982dbf9d2bd30f32ba7c8f/results/reactive_feint_v1/REACTIVE_FEINT_HANDOFF.md) is published; the branch is one commit/one Markdown file ahead of pinned M3. Sections 6–8 explicitly say NOT AUTHORIZED / NOT EXECUTED. The owner has requested a readiness handoff; no subsequent published implementation, pilot or fresh assessment is verified. Preserve the design; do not duplicate it. Move empirical stages back to deferred/gated inventory until readiness is reviewed. No automatic scope or main change.
+
+- [x] Theory, source review, analytical bounds, design and proposed registration published.
+- [ ] P1 independent design acceptance/readiness: review causal pre-step seam, A0 straight/A1 genuine/A2 timed/A3 unbaited/A4 commitment-conditioned rules, timing/expiry/pass, 0.65 s bait and 0.30 s reactive floors, turn-rate/heading feasibility and sufficient opposite movement before mandatory release/contact; distinguish induced commitment from existing momentum, changes in longitudinal progress/release timing, and whether cautious pursuit is informative rather than simply weakened.
+- [ ] P1 confirm candidate allocations against current historical/central reservations; fixture [940002000,940002012), diagnostic [940000000,940000200), fresh [940001000,940001400). Preserve published five attacker arms and six keeper comparators, fixed presampled aim, shared physics and activation/ITT analysis. Report private-namespace limitations.
+- [ ] P2 Section 6 separate implementation/mechanical release: minimal opt-in steering hook, reactive_feint module, config, tests; default path parity, seed/reflection/shared prefix, no future/current keeper action leakage, timing/commitment/pass/expiry, movement/wall/acceleration, partial-contact and release/event ordering, cautious command and unchanged flight. ≤24 fixture resets and ≤3,840 transitions, only allowed test nodes. Review receipts, no wholesale official test suite or new training.
+- [ ] P2 Section 7 separately authorized pilot: 200 matched starts × 5 × 6 = 6,000 encounters, ≤960,000 transitions. A4 bait ≥40/200 for each pursuit keeper, trigger ≥20/200 at least one, opposite segment ≥half pooled triggers, published additional activation/validity checks; report interruptions, no-trigger and negative findings, complete paired ledger. No threshold tuning or extra IDs on failure.
+- [ ] P2 Section 8 separately authorized fresh assessment if pilot accepted: 400 × 5 × 6 = 12,000 encounters, ≤1,920,000 transitions. Primary A4−A2 goal incidence vs rush; A4−A3, A1−A0 induction and rush/cautious interaction secondary. Paired 10,000-bootstrap, ITT denominators, conditional survivor and activation accounting; complete failure/negative evidence. Preserve raw trace hashes, compact results, preregistered figures and mechanical baseline isolation.
+- [ ] P2 independent scientific acceptance and presentation inclusion only if valid, interpretable and timely; otherwise defer as future work. No RL training or integration into frozen M0–M4.
+- [ ] P0 independent of feint: obtain Mohzak's calibration slides, editable plots and StatsBomb/Metrica source terms/logo/credit; empirical calibration already accepted, no duplicate data extraction.
+
+## 5. Presentation, team, repository and reproduction tasks (P0 unless noted)
+
+- [ ] Confirm all four speakers, shared deck, final figure and slide owners, transitions, integrated 10-minute budget and 5-minute Q&A. Proposed allocations in meeting brief are not confirmed assignments. Konark's actual original task is narrowed read-only QA, not a new training or slides mandate.
+- [ ] Konark A18 independent source/evidence/methodological QA handoff; confirm findings or disposition if unavailable. No independent execution authorized under narrowed task; separately escalate any material validity flaw. Optional clean-checkout setup/test run is deferred below.
+- [ ] Harley A27 presentation contribution, confirm offline/B1 or agreed alternative. Historical independent offline readiness assignment was superseded by completed M4, not a missing mandatory implementation. Historical introductory/reference visuals absorbed by coordinator/owner; do not wait for duplicate work. Verify actual material delivery.
+- [ ] Prepare editable reference-versus-enhanced geometry schematic, 14-field observation/2D action/reward, actuator and release/event rules, calibration funnel and reach sensitivity. Explicitly separate empirical estimates, typical motion proxies and assumptions; no fitted starts, acceleration/reach maxima or realistic-ground-shot claim.
+- [ ] Prepare official M3 all-seed learning curves, final IID/adaptive outcome and prevention comparisons, interception vs save composition, sample/compute fairness, historical PPO discovery/retention and SAC deterioration. B2 matched pursuit figure with command units and row weighting; B1 gradient angles, ESS and phase-specific critic errors; BC/IQL paired effects and mixture reference. Use existing official figures and [evidence index](https://github.com/assortedsphinx6/football-1v1-rl/blob/5fcd241b0b3129c506acc8f7733bfd6edf9f629b/results/m3_failure_modes/PRESENTATION_EVIDENCE.md), no fabricated data. Select main vs backup; keep any failed C1 evidence explicitly unaccepted or omit; extensions only after acceptance.
+- [ ] Verify every slide number/axis/denominator, training seed versus fixed-policy scenario uncertainty, times and compute counts, distinction between logged temperature and entropy, conditional save versus prevention and matched vs separate opponent banks. Cite official sources; no universal algorithm ranking, no claim rush always optimal, no unproven cause or equivalence.
+- [ ] Complete primary reference/literature citations (IITK attribution and license; PPO Schulman et al.; SAC Haarnoja et al.; IQL Kostrikov et al.; BC/course concepts; SB3/Gymnasium; StatsBomb and Metrica terms/logo/credit). Verify actual original papers rather than treating analogous settings as directly comparable. Preserve private course material, no unauthorized redistribution.
+- [ ] Prepare one short authentic illustrative trajectory/replay if useful; label source and historical versus official evidence. Any new trajectory generation requires independent nonreserved approval; no synthetic claim of recorded results.
+- [ ] Gate E: independently synthesize every H1–H15 and A01–A34, completed/negative/blocked/deferred/unresolved status, compare alternative explanations, evidence limitations and next scientific decisions. Report known M4 clean-checkout defect honestly.
+- [ ] Freeze accepted supplementary evidence and deck (target Dec 6, team/owner to confirm); presentation must not wait on optional experiments. Reconcile meeting brief/evidence index when accepted evidence changes; preserve one register and pinned links.
+- [ ] Sunday Dec 6 full timed rehearsal and Q&A, all four members; test presentation device, file/figure readability, backup materials and speaker handoffs.
+- [ ] Monday Dec 7 3 PM presentation and required slide submission per course guidance; confirm submission.
+- [ ] Synchronize stale ChatGPT Project Markdown uploads with approved GitHub docs; GitHub remains authoritative. Verify exact current README/AGENTS/PROJECT_SCOPE/TODO links/status when owner approves docs integration, without changing scope or data.
+- [ ] P2 final repository hygiene after core work: human-readable README, notebook sequence, reproducibility instructions, licenses, attribution, teammate contributions, ignored scratch cleanup (preserve failed runs/evidence and immutable backups), private data/course protection. No branch deletion/force push or public release without approval.
+- [ ] P2 independent clean-machine/clean-checkout setup and tests (Konark's narrowed QA is separate), optional independent Sandbox B reload and calibration reproduction; log platform/backend versions and outcomes. Existing teammate same-author rerun is not independent.
+- [ ] P2 M4 collection portability repair: unconditional historical action-sandbox ZIP in offline_collect.py not tracked in clean checkout. All 25 consumed members match existing archived evidence; accepted dataset/fits unaffected. Separately version a portable reconstruction with exact inventory/hash parity and tests, no re-collection or silent changes to frozen science. Preserve evidence of failure.
+- [ ] P2 reproducibility cleanup: retain owner archives and restore aliases (already authenticated), consider compact public-safe evidence/source archive, exact commands, checkpoint and RNG provenance, trace/figure inventory. Do not delete original backups or assume missing interim artifacts are recoverable. Empty historical training log limits independent elapsed wall-clock reconstruction.
+
+## 6. Complete A01–A34 current crosswalk (one row per existing action)
+
+| ID | Current disposition | Completed evidence / remaining decision |
+|---|---|---|
+| A01 | Complete; preserve | M3 checkpoint/ledger/manifests/notebooks/backup receipts; maintain integrity |
+| A02 | Complete; preserve | M4 frozen dataset, exclusions, split, provenance |
+| A03 | Complete | Six M4 fits, pairing, counters, endpoint set |
+| A04 | Complete | M4 evaluation, notebook, integration and backup |
+| A05 | Complete audit; defect open | Gate A accepted, clean-checkout portability repair deferred |
+| A06 | Partial; mechanism open | Historical alpha/last-batch entropy recovered, B2 endpoints; D1/fine logs needed for intervention |
+| A07 | Complete static probes | B1/B2 fixed-state and gradient results accepted; no optimizer or historical causal proof |
+| A08 | Partial | Historical PPO discovery/retention/capacity/symmetry/GAE evidence complete; C2/D2 remain |
+| A09 | Partial | Replay FIFO prevalence and SAC first-contact evidence recovered; actual old draws unavailable; primacy intervention deferred |
+| A10 | Partial | Observation/actuator/symmetry audit and B2 complete; hidden intent, features/history, alternative control causal costs open |
+| A11 | Historical work complete; extensions deferred | Sparse/discount audit, potential shaping mixed, adapted distance rejected; asymmetric reward/gamma untested |
+| A12 | Partial / blocked | Geometry analysis complete; C1 stopped diagnostic, fresh aim-rule estimate pending |
+| A13 | Empirical complete; presentation pending | Calibration limitations, reach/dt sensitivity; source terms/attribution and independent reproduction |
+| A14 | Deferred | Additional controlled physical sensitivity only if useful |
+| A15 | Design received; review pending | Mohzak Gate A authenticated, detailed independent acceptance before Section 6 |
+| A16 | Deferred/gated | Feint mechanical verification, pilot, fresh assessment and independent acceptance |
+| A17 | Deferred | Alternative reactive release/lateral evasion/state-dependent advance |
+| A18 | Pending | Konark narrowed read-only QA; independent clean-machine reproduction optional |
+| A19 | Partial | Reference fixtures and source comparison complete; citation/license/narrative and optional full original learning replication |
+| A20 | Active / blocked | C1 correction/review/repeat/fresh; C2 executable registration and stages |
+| A21 | Plan ready / gated | D1 implementation-only decision; validation, training/eval and causal interpretation pending |
+| A22 | Deferred | D2 choose valid-likelihood exploration OR clipping intervention; do not run both |
+| A23 | Deferred | Crossed initialization/streams, devices, more seeds, equal compute, longer training and replay/UTD |
+| A24 | Deferred | Targeted reward, critic, representation, action, feature/history and optimization/replay studies |
+| A25 | Deferred | Offline data coverage/composition/size/weighting and IQL/BC robustness |
+| A26 | Deferred / rejected as core | Added mechanics, opponents, alternative frameworks/algorithms and self-play; no scope expansion by default |
+| A27 | Partial; P0 | Meeting brief and figure index done; integrated editable deck, attribution, roles/notes outstanding |
+| A28 | Pending; P0 | Gate E synthesis, final verified claims, freeze, rehearsal, presentation/submission |
+| A29 | Complete endpoint diagnostic | IQL detached-weight versus unit-gradient test accepted; historical trajectory and rank accuracy unresolved |
+| A30 | Complete endpoint diagnostic | Phase-specific bound/target/critic audit accepted; approximation error cause and effect unresolved |
+| A31 | Partial | Offline interception/save tradeoff and phase error evidence; causal phase weighting/closed-loop study deferred |
+| A32 | Partial | Seed sensitivity documented; crossed init/row-stream/critic-seed and initial action probes deferred |
+| A33 | Partial | Mixture underperformance, shared-start label conflict and row weighting documented; causal coverage/distribution-shift tests deferred |
+| A34 | Complete | Archive authenticated, inventory and backup/restore copies reconciled; missing early official checkpoints/replay not assumed lost |
+
+## 7. Deferred backlog — explicit subactions (no new IDs; no implicit release)
+
+Retain all the following even when low priority. These elaborate existing A IDs rather than establish a parallel tracker. Some candidates are conditional or historically rejected as part of the core, not unfinished obligations. No broad sweep, additional data acquisition, retraining, or dependency/physics change without approved scientific question, version, fresh populations, primary estimand and caps.
+
+### Learning, reward and exploration (A06–A11, A21–A24)
+
+- [ ] H1: original-prefix reproduction only if justified by missing early snapshots/replay; fine logging at 512/2,048/4,096/8,192/12,288/16,384/20,480/30,720/40,960; step-zero and first-trough deterministic/stochastic distribution and actual replay-state evidence. Do not claim actual old history reproduced if unavailable.
+- [ ] Fixed alpha versus auto, altered target entropy, reward/soft-objective scale, entropy/critic contributions and latent logstd/saturation tests as separate one-factor candidates after D1, not bundled.
+- [ ] H2: physical action persistence/lag correlations, near misses, minimum distance, wall occupancy, time/depth at release, actual acceleration and direction; C2 first, then coherent exploration/gSDE/parameter noise or bounded sampled-command/heuristic feasibility if valid likelihood cannot be implemented cheaply.
+- [ ] H3: PPO active signed clipping, target KL, ratio/advantage normalization, minibatch diversity, rollout length, entropy and value coefficient, actual actor/critic gradient/update/Adam moments, shared gradient cap; one factor after evidence. Historical Sandbox B and frozen lambda comparisons are already done; higher-lambda training remains untested/closed unless reauthorized.
+- [ ] Critic width/architecture, activation/dead units, initialization, learning rate, output scales, precision/density stability, actor/critic balance, target critic lag/Polyak and twin-Q bias/calibration. No generic network-width/grid search: historical supervised greedy capacity evidence weakens simple capacity account.
+- [ ] H4: replay residence/age/outcome/phase composition, actual sample exposure, eviction, primacy intervention/partial resets preserving replay, buffer capacity, warm-up, UTD and batch size. Separate replay effects from critic approximation and seed effects.
+- [ ] H6: asymmetric concession penalty, gamma/time preference, time penalties, dense intermediate or separately justified policy-invariant shaping. Preserve mixed potential shaping and rejected distance reward; do not repeat without new objective-alignment question.
+- [ ] Compare longer budgets, more independent seeds, matched interactions versus matched optimizer-row/step/compute budgets; separate measured process time from wall clock and actual optimizer steps from epoch counters.
+- [ ] H13: scenario difficulty/release depth/speed/lateral geometry, reachability, opponent/phase and episode-duration stratification; paired first passage/censoring and leave-one-seed-out, clustered uncertainty, multiplicity and degenerate intervals. Use existing evidence first, register any new states.
+
+### Cross-device training and independent reproduction (A18/A23/A32)
+
+- [ ] Explicitly retain historical TODO instruction to run comparable timed PPO/SAC pilots including evaluation, learning stability, transition throughput and projected wall time across available machines; original per-device experiment/approval details not recovered. Current status: proposed/deferred, not silently satisfied by same-machine pilots.
+- [ ] Independent clean-machine install, dependency/source hashes, deterministic fixtures/checkpoint reload/evaluation parity and optional same-config same-seed training reproduction. Record OS/CPU/accelerator/backend, threads, versions, RNG and numeric precision, actual learning curves/strategy and wall time; identical seeds need not imply bitwise equality across hardware.
+- [ ] Hardware/backend benchmarking (CPU vs supported GPU/MPS/CUDA), same workload and explicit scope/pins, actual end-to-end throughput including eval. Distinguish measured hardware throughput from sample efficiency and optimizer work.
+- [ ] Parallel independent training across teammates' devices, only if explicitly approved and useful; pair each control/intervention on the same machine/backend, document schedules/seed assignments, aggregate manifests and avoid interference/duplicate runs. Current C1/C2/D1 single CPU/thread caps remain binding unless amended.
+- [ ] Crossed policy-initialization × scenario-stream design (online) and actor initialization × row-stream × critic seed (offline); matched initial action probes and learning/evaluation differences. Do not select favorable seed 1 retrospectively.
+- [ ] Optional independent calibration extraction with exact source pins and provider terms; compare repeatability/reproduction without changing approved defaults.
+
+### Offline data and objectives (A25/A29–A33)
+
+- [ ] Larger demonstration dataset (historical 300→1,500 conditional idea), multiple independently generated frozen datasets, second quality mixture, greedy-only vs mixed, alternative proportions, learned-policy demonstrations; freeze splits at start/episode level, same data for BC/IQL and independent fresh evaluations.
+- [ ] Uniform transition vs episode weighting, phase-balanced sampling/weights, coverage of rare pre-release contact and flight states, conflicting actions and closed-loop covariate shift. Distinguish row-weighted static diagnostic from deployment; phase-specific weighting and trajectory evaluation need separate approvals.
+- [ ] IQL expectile, advantage-temperature/beta and cap sensitivity, action-ranking accuracy under common continuation, critic target/value calibration and bounded-value parameterization if justified (do not simply clip errors), alternative bounded/censored-action likelihood; compare actual learning trajectories rather than infer historical Adam updates from endpoint gradients.
+- [ ] BC initialization of online learners, alternate actor/critic representation/history, dataset robustness and additional offline algorithms if separately justified. Preserve original 300-demo one-dataset result; no reselecting on revealed final outcomes.
+
+### Strategic interaction, observations and control (A10/A12/A17/A24/A26)
+
+- [ ] Matched discrete blind-aim comparator with same five target support; predeclare marginal probabilities and distinguish keeper dependence from changed target distribution. Not part of C1 two-arm registration.
+- [ ] Rush versus hold, time-indexed reachable sets (accel/speed/walls/current velocity), goal-angle and reaction time, compare static adaptive segment clearance with dynamic reachable shot forecasts; analytical bounds not universal optimality or empirical frequency.
+- [ ] Reactive Release v1: earlier/later shot timing, original proposed within-14 m eligibility, 0.5 s forecast and >0.07 m clearance advantage/threat trigger, separately review exact thresholds/ties; mandatory release and pre-step information preserved. State-dependent advance versus release and bounded lateral evasion separately isolated. Feint A15/A16 deferred as above; do not combine mechanisms uncritically.
+- [ ] Additional fixed/random attacker families, opponent difficulty and generalization; conditional observations/history/recurrent policy, relative geometry, phase features, richer causal opponent features without privileged hidden aim/release/identity, symmetry-aware architecture/augmentation; reset/masking and observation semantics.
+- [ ] Alternative effective actions: polar speed/direction, lateral-only or discrete actions, remove radial redundancy, action-hold/temporal commands, compare latent/submitted/projected/actual motion while respecting likelihood; no hidden replacement of frozen 2D action contract.
+- [ ] Learned attacker, self-play/adversarial co-training, game-theoretic equilibrium/multi-agent methods: nonstationarity/exploitability, population design and compute; not required and not approved.
+
+### Physical modeling, calibration and external validity (A13/A14/A26)
+
+- [ ] One-factor heuristic-first sensitivity: reset depth/lateral position/velocity, keeper initial position, release depth/timing, dribble/shot speed, reach, speed/acceleration ratio, movement bounds and dt. Use prior 2,600-run sensitivity first; dt changes decisions per physical second and discount/time, not merely numerical convergence. No tuning to force an RL win.
+- [ ] Additional event-aligned tracking datasets and SkillCorner fallback, verified ground-flight labels/speed, measured reach and acceleration, calibrated initial positions/velocities, inferred intended aim vs saved endpoint and off-target/miss process; nominal vs alternate coordinate mapping, orientation, units, timestamps, smoothing, missing height/blocked selection, real-data state/action labels. Current shot-conditioned evidence does not establish distributions or athlete maxima. No external-data RL authorization.
+- [ ] Separate tackle/contact vs shot-save reach; reaction delay/action history/observation latency; horizontal dive with commitment direction, duration, reach and recovery; catch/parry, rebound/follow-up shots, stamina; finite ball radius/deflection, friction/spin/gravity, finite shot height and vertical/3D physics; additional attackers/defenders/passing/fouls/full pitch/full match. All are future scope, not frozen-environment changes.
+
+### Reference, algorithms and non-core alternatives (A19/A26)
+
+- [ ] Full historical IITK PPO/SAC learning replication as separately versioned positive control; Smurve legacy repair, pregenerated trajectory bank or distinct late-reversal surrogate (never call surrogate original Smurve). Preserve exact mathematical fixture reproduction already accepted.
+- [ ] Additional algorithm candidates DQN, DDPG, TD3, HER, distributional critics, model-based RL/planning, random-search or other methods and additional offline algorithms; compare literature carefully, not implementation mandate.
+- [ ] Alternative GRF, VMAS (GPL considerations), RoboCup/sports frameworks or alternate sports were considered but not adopted. User chose 1v1 finishing; not an active replacement. Full alternatives conversation not recovered.
+- [ ] Extensive rendering, server/app, multiplayer, fantasy/full-match and flashy demos rejected as core requirements; retain only as historical non-goals/future possibilities, not pre-presentation tasks.
+
+## 8. H1–H15 disposition for Gate E
+
+| Hypothesis | Accepted evidence / unresolved boundary |
+|---|---|
+| H1 early SAC temperature/collapse | Real initial deterioration and recovery; last-trough entropy and endpoint entropy separate; historical cause unresolved; D1 candidate |
+| H2 coherent exploration | B2 SAC 1 matched desired pursuit; actual persistence/discovery causal mechanism unresolved; C2 and possibly D2 |
+| H3 critic/credit/PPO | Historical weak value prediction/mixed GAE evidence, B3 no contacts; no demonstrated optimization remedy |
+| H4 replay primacy | Terminal prevalence and first passage known; actual historical sampled batches missing, causal primacy open |
+| H5 action/representation/POMDP | Projection compression and reflection asymmetry observed; projection frequency insufficient; hidden information/capacity/representation causal effect open |
+| H6 reward/discount | Historical negative/mixed shaping; sparse objective and time preferences qualified; other rewards/gamma untested |
+| H7 generalization | Official separate-bank adaptive deterioration; C1 failed-acceptance ledger not accepted fresh estimate |
+| H8 budgets/seed/compute | Interaction-matched, not compute-matched; three seeds only; devices and crossed designs deferred |
+| H9 calibration | Bounded empirical checks and sensitivity complete; engineered assumptions/external validity and independent reproduction remain |
+| H10 strategic interaction | Reachability analysis; C1 matched targeting blocked; feint design published but empirical tests not verified |
+| H11 mechanics | Future proposals documented, no default expansion |
+| H12 replication/correctness | Mathematical reference and source audit accepted; historical learning not reproduced; independent clean-machine work and M4 ZIP portability repair deferred |
+| H13 confounds | Static matched-state effect and outcome arithmetic; visitation, deployment, initialization, replay and optimization not separated historically |
+| H14 offline | B1 gradient rotation/phase critic errors and BC/IQL heterogeneous performance; causal interventions and dataset robustness open |
+| H15 presentation | Evidence index/meeting brief ready; final deck, accurate claims, attribution, freeze, rehearsal/submission outstanding |
+
+## 9. Historical record preservation and reconciliation notes
+
+The December 4 record below is preserved exactly, including contemporaneous checkboxes and authorization statements. The active checklist above reconciles the older M4 items as complete, A34 ZIP recovery complete, calibration work complete with independent reproduction/attribution pending, official configuration freeze complete with deck freeze pending, and historical teammate assignments superseded or unconfirmed as stated. All original open setup/coordination/clean-checkout/attribution/reproduction/presentation/publication tasks are retained or dispositioned. Preserve old research source and documentation; do not treat rejected core alternatives as accepted new scope.
+
+Sources checked: integrated main TODO/README/AGENTS/PROJECT_SCOPE; latest central register and preparation/diagnostic/decision packets; published Mohzak branch; archived Coordinator 01 and 02 retirement records; original project TODO upload (cross-machine timed-pilot wording), research notes and earlier register. Exact unrecorded discussion of hardware allocation and oral/private team decisions cannot be independently recovered; the device-specific subactions above are explicit proposed clarifications under A18/A23, not claims of prior approval. This owner-directed update is prepared on a documentation-only review branch, with main/research/teammate branches untouched until owner-approved integration.
+
+<details>
+<summary>December 4 historical TODO — original text, not the live checklist</summary>
+
+# Project TODO — The Art of the Finish
+
 **Updated December 4, 2026 | Presentation December 7, 2026**
 
 Single shared task tracker for humans and coding agents. [PROJECT_SCOPE.md](PROJECT_SCOPE.md) remains the binding contract; [research notes](docs/RESEARCH_NOTES.md) explain decisions. This tracker does not authorize scope expansion. Owner (@assortedsphinx6) alone maintains this file; teammates/agents report proposed updates with evidence. Update checkboxes only when there is evidence (commit, test output, executed notebook, result table or documented decision); mark deferred work explicitly, never as completed. Assign owners with the group; do not invent assignments. Keep detailed technical findings in existing notebooks and source documentation, not new scratch documents.
@@ -606,3 +841,5 @@ Longer lambda closer to realized residual on raw advantages but no consistent st
 - [ ] Dec 6: rehearse 10-minute talk and 5-minute Q&A; all teammates participate.
 - [ ] Dec 7: present and send slides per course guidance.
 - [ ] After core work: clean repository for human readers, retain detailed reproducibility and agent instructions, remove scratch files; check teammate credit and licensing before making public.
+
+</details>
