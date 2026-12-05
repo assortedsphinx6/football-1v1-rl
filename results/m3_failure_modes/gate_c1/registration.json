@@ -1,0 +1,10 @@
+{
+  "status": "registered for review; neither stage released",
+  "sha256": {
+    "run.py": "5d8317635dcd3382f74e5fbcf502a62f9a261d4c881bfa7986dcebaf725b6f9c",
+    "PROTOCOL.md": "c6c6ea18c10f9dbf51720616d1a42092e2565da284471d1cf84684fa94f008d3",
+    "STATIC_REVIEW.md": "faf54236220ebc3d75d2e87ca01e17401ef83c0daa0ee351e60a64be3d5fdabf",
+    "audit_ranges.py": "bd2f81bdf785d78b8936dea606844d72f6282528a8ae0f461c6f6be8bd0f612d",
+    "ranges.json": "7a7086b01368d76fcae226a08f962a12cb6d022429c4339bd4512526c5347f3e"
+  }
+}

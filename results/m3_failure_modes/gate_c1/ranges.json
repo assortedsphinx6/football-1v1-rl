@@ -1,0 +1,98 @@
+{
+  "enumerated_id_collisions": 0,
+  "historical_records_by_location": {
+    "football-1v1-rl-m3/artifacts": 23,
+    "football-1v1-rl-m3/configs": 7,
+    "football-1v1-rl-m3/results": 61,
+    "football-1v1-rl-m3/src": 23,
+    "football-1v1-rl-m3/tests": 10,
+    "football-1v1-rl/artifacts": 263,
+    "football-1v1-rl/configs": 8,
+    "football-1v1-rl/results": 169,
+    "football-1v1-rl/src": 26,
+    "football-1v1-rl/tests": 12,
+    "preserved archives": 415
+  },
+  "historical_source_inventory_entries": 300,
+  "m4_dataset_starts": 120,
+  "m4_excluded": 20366,
+  "m4_inventory_sha256": "7cfe187885ef92feff4e0db0d2cc66febfd2b913aa65cb09696e60c15c84ea9d",
+  "m4_snapshot_sha256": "e30b3b5459326c7e612e939788783f870307c955a6c3962639fc18682bcc1553",
+  "mohzak_handoff_sha256": "d8306520d8c08a7defd7d04eba46da9a2a39a5cd06176708ecf5b9ff8c41bb82",
+  "mohzak_reservation_commit": "17306369d0039df66e982dbf9d2bd30f32ba7c8f",
+  "other_allocations": {
+    "C2 assessment": [
+      950011000,
+      950011064
+    ],
+    "C2 diagnostic": [
+      950010000,
+      950010064
+    ],
+    "D1 assessment": [
+      950021000,
+      950021100
+    ],
+    "D1 diagnostic": [
+      950020000,
+      950020100
+    ],
+    "D1 training": [
+      960000000,
+      970000000
+    ],
+    "D2 assessment": [
+      950031000,
+      950031100
+    ],
+    "D2 diagnostic": [
+      950030000,
+      950030100
+    ],
+    "D2 training": [
+      970000000,
+      980000000
+    ],
+    "Mohzak 940000000": [
+      940000000,
+      940000200
+    ],
+    "Mohzak 940001000": [
+      940001000,
+      940001400
+    ],
+    "Mohzak 940002000": [
+      940002000,
+      940002012
+    ],
+    "development": [
+      910000000,
+      910000100
+    ],
+    "final_id": [
+      920000000,
+      920001000
+    ],
+    "held_out": [
+      930000000,
+      930000500
+    ],
+    "train": [
+      1000000,
+      901000000
+    ]
+  },
+  "range_intersections": 0,
+  "ranges": {
+    "assessment": [
+      950001000,
+      950001128
+    ],
+    "diagnostic": [
+      950000000,
+      950000064
+    ]
+  },
+  "scanned_records": 1017,
+  "sorted_path_content_index_sha256": "04f878c043b00ff30157a7948bf08134f1d5f9ff4fa0caf1e305131f510d94cc"
+}
