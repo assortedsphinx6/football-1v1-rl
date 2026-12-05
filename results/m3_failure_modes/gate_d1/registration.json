@@ -1,0 +1,13 @@
+{
+  "version": "gate_d1",
+  "sha256": {
+    "run.py": "5042983672f61ecae854317774cb4c5710253dae8a21c3066a98b0e0941b306e",
+    "trace_d1.py": "9662d5ad2f450bfc2f0da4c1222e84fdacdb38370790cc9a5d0c955a14e7d044",
+    "analysis_d1.py": "5dcbfd4f240bdbb82a0d37299784df2623a25f869f599792cd3da92c6015f9b1",
+    "test_synthetic.py": "f89013509b138a54102a111f1bfe795a92c005d16bc4c26e3bc566b2177d0a94",
+    "runtime.json": "06297962dc501c2a0fcab8c4d2bb13ced540fd7de79b3e933209bc32adae6e6e",
+    "../../../configs/m3_official.json": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644",
+    "../gate_c1_v2/run.py": "0d10937c04aa3537d7d2574b8ce3e32e1976ea422a1c9a402fb314c12f1be457",
+    "../D1_IMPLEMENTATION_READINESS.md": "e2b63e2ecc11978d7ec59d1fd2d5240fc48c190274d6561be2939a984f659cee"
+  }
+}

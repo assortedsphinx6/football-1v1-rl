@@ -1,0 +1,22 @@
+{
+  "versions": {
+    "numpy": "2.2.6",
+    "torch": "2.9.1",
+    "stable-baselines3": "2.7.1",
+    "gymnasium": "1.2.2"
+  },
+  "modules": {
+    "stable_baselines3.sac.sac": "a8606c1c55404f3aa16a4346b2bf0b69321d59818f0018cc73426710de19e236",
+    "stable_baselines3.sac.policies": "6381c5d4b1a6d962bebdfafb884c485c2f9dda906d7b1d8cc1295553cb08e876",
+    "stable_baselines3.common.buffers": "eadb4950eff1722663cbe98e025b6b505f85a7d67a2382db8cb21c36f8cb028a",
+    "stable_baselines3.common.policies": "28a7b69ef3c3d7ebb5a3dad17980165c77ee7f0b6d30b9371d58b1499d670751",
+    "stable_baselines3.common.off_policy_algorithm": "6d295168a5f9607b7784470c24b3fff77a5b43dc10f507dabb88fb63b0a8f285",
+    "stable_baselines3.common.base_class": "7a118cb9fb49c15548f1793ab4883653ac83e379ca354de79d8b1b309238688d",
+    "stable_baselines3.common.vec_env.dummy_vec_env": "391ac9e447e9b9b2823b2edc3be2cfbfd54239036494ea2f0ff4e8e5585407b8",
+    "football_rl.config": "385042f5e9e081c0075dc0cb8a289bdf1c31d305eb0c77ebda7293d4c4d8d44b",
+    "football_rl.env": "6c67931a90ebb3215b9b36a4797f42f09e9ac25a28f048837fc4ce96e0a18b54",
+    "football_rl.opponents": "d458af7c8c3b0d1dd7732de69c6204de458defdbb6ae3680e23df10546665945",
+    "football_rl.geometry": "f1c02ef752aeeda3623c0490e4379da3c997ba66911f10121caf219a23c38eff",
+    "football_rl.official": "450dfabd4a01beca744b6eb433a8affa864c97d9819b67ae3a90f43888713fdb"
+  }
+}

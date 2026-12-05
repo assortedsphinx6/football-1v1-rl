@@ -1,0 +1,26 @@
+..E
+======================================================================
+ERROR: test_snapshot_and_isolation_witness (__main__.Fixture.test_snapshot_and_isolation_witness)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-failure-modes/results/m3_failure_modes/gate_d1/test_synthetic.py", line 73, in test_snapshot_and_isolation_witness
+    first=digest()
+          ^^^^^^^^
+  File "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-failure-modes/results/m3_failure_modes/gate_d1/test_synthetic.py", line 72, in digest
+    return hashlib.sha256(state_bytes(model,env)).hexdigest()
+                          ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-failure-modes/results/m3_failure_modes/gate_d1/run.py", line 104, in state_bytes
+    config_sha256=sha_file(CONFIG),registration_sha256=sha_file(HERE/"registration.json"))
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-failure-modes/results/m3_failure_modes/gate_d1/trace_d1.py", line 25, in sha_file
+    with Path(path).open("rb") as f:
+         ^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-failure-modes/results/m3_failure_modes/gate_d1/registration.json'
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.051s
+
+FAILED (errors=1)
