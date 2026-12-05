@@ -389,3 +389,17 @@ The interrupted scientific reassessment reached source inspection and literature
 Coordinator 03 accepted proposal `96cb187`. The single authorized scratch execution matched both reviewed source hashes and passed all six acceptance conditions on CPU with Torch 2.9.1. The fixture reproduced the original exit error on a synthetic inference tensor. The revised verifier matched the byte oracle at entry and exit, rejected one changed byte and infinity, retained earlier successful receipts, and left the reloaded temperature gradient empty. Post-run hashes verified the original seal, stopped receipt and ledger. C1 remains stopped and its fresh estimate unmeasured. H1–H15 and A01–A34 retain their dispositions. Pending independent Coordinator 03 review. [Execution receipt and command](../../results/m3_failure_modes/gate_c1/verifier_revision/fixture_result/receipt.json) · [Complete test output](../../results/m3_failure_modes/gate_c1/verifier_revision/fixture_result/output.txt)
 
 Coordinator 03 independently accepted the synthetic verifier at `d2e2ea327a9d8753539e18267df19225e7253628`. Acceptance applies to the synthetic fixture. The original C1 diagnostic remains stopped and all existing research dispositions carry forward.
+
+## 20. Coordinator 03 expanded research design queue
+
+All existing H1–H15 and A01–A34 dispositions carry forward. The owner added the following directions for Coordinator 03's scientific design review. These entries allocate no runs.
+
+| Direction | Implementation seam and dependency for later review |
+|---|---|
+| Distance-dependent shot accuracy | Frozen release decision in env.py and Scenario shot latents. Requires a separately supported distance-to-dispersion model and prospective calibration. |
+| Intended versus realized shot direction | Opponent target selection and release velocity construction. A future design would need separate intended aim and realized trajectory fields with a coupled draw. |
+| Natural misses versus keeper-induced prevention | Geometry crossing and first-contact ordering, plus the evaluation outcome ledger. Attribution needs an identified counterfactual for shots intercepted before the goal plane. |
+| Effective temporally coherent exploration | PPO action distribution and stored rollout preimages, SAC policy sampling and episode resets. Define the conditional sequence law and train/deployment likelihoods before choosing an intervention. D2 remains deferred. |
+| Larger multi-seed budgets | Training seed scheduler, paired reset streams, trace storage and fixed evaluation banks. Prespecify the seed population, estimand and compute ceiling. |
+| Independent cross-device reproduction | Runtime provenance, backend-specific RNG and determinism, numerical tolerances and immutable input hashes. Specify exact versus tolerance-based comparisons. |
+| Distributed execution on teammates’ devices | Assign complete cells with a balanced arm-by-device schedule, disjoint artifact ownership, common manifests and failure receipts. Paired inference depends on retaining device and seed identifiers. |
