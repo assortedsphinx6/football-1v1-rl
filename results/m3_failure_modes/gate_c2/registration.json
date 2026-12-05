@@ -1,0 +1,15 @@
+{
+  "version": "gate_c2",
+  "sha256": {
+    "run.py": "a482ceeea326ed8dd31ef3b3c92089dcd1c88a37c3707573f15e657153e17ca9",
+    "measures.py": "0dfe250f0d79911482242eca0652a9f77188ae56cac24ab99e632facd888f966",
+    "REGISTRATION_STATUS.md": "1723e026cfc19c938c051575f5ff9004e8486bf190748a01b3a0037cc43244e8",
+    "allocation_update.json": "845a78bacf3a2b626456fc244f90a922339c76c992ca8cd20ec44b3c0845c2c6",
+    "ranges.json": "1c66e3df3cc48eb9720265835ac1a88a477698b230c8f9a3e84433439b74641e",
+    "test_synthetic.py": "fab66a7efcd8f70762151ed1c1656b41644eecb18ac7d8188195d33d00b459e0",
+    "test_output.txt": "1a6cb6b1c6b49d67744119fdbd2ebf03dfc4e672246330957b7b4903a6659725",
+    "../gate_c1_v2/contract.py": "2b6396c1219a821ad46785a65213f4c62e481657aa8d6f7d44db9ee55f2f3d3b",
+    "../gate_c1_v2/test_contract.py": "0667d2042d679bda42541fef02f517d5d428e06e1b9d528cfb29bbd071922514",
+    "../gate_b2/outputs/provenance.json": "3569d736efcb095a477435068c20a2dfddad769b47f7ae6da2776de67d11f59e"
+  }
+}
