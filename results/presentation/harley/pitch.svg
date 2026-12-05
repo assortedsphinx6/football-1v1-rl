@@ -1,0 +1,58 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1340' height='760' viewBox='0 0 1340 760' font-family='Arial, Helvetica, sans-serif'>
+<title>Encounter geometry</title>
+<rect width='1340' height='760' fill='#FFFFFF'/>
+<defs><marker id='aw' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#FFFFFF'/></marker><marker id='ab' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#E8A317'/></marker><marker id='ak' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#17201B'/></marker><marker id='am' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#5B6B63'/></marker><marker id='ar' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#D9482B'/></marker></defs>
+<text x='70.0' y='44.0' font-size='26' fill='#1C4532' text-anchor='start' font-weight='bold'>Encounter geometry (top-down, metres)</text>
+<text x='70.0' y='72.0' font-size='15' fill='#5B6B63' text-anchor='start' font-weight='normal' font-style='italic'>Schematic of the owner-approved modeling settings. Illustrative paths, not recorded trajectories.</text>
+<g id='geom-pitch'><rect x='70' y='96' width='600.0' height='576.0' fill='#2F7A4D' stroke='#FFFFFF' stroke-width='2'/><line x1='670.0' y1='296.2' x2='670.0' y2='471.8' stroke='#FFFFFF' stroke-width='7'/><circle cx='670.0' cy='296.2' r='3.5' fill='#17201B'/><circle cx='670.0' cy='471.8' r='3.5' fill='#17201B'/></g>
+<rect id='keeper-region' x='382.0' y='96.0' width='276.0' height='576.0' fill='#2563A8' fill-opacity='0.16' stroke='#FFFFFF' stroke-dasharray='8 6' stroke-width='1.5'/>
+<rect id='release-depth' x='382.0' y='96.0' width='96.0' height='576.0' fill='#E8A317' fill-opacity='0.30' stroke='#E8A317' stroke-width='1.5'/>
+<rect id='attacker-reset' x='190.0' y='264.0' width='144.0' height='240.0' fill='#D9482B' fill-opacity='0.45' stroke='#FFFFFF' stroke-width='1.5'/>
+<path id='target-range' d='M684.0,302.4 h10 V465.6 h-10' fill='none' stroke='#17201B' stroke-width='2'/>
+<polyline id='schematic-dribble' points='262.0,432.0 442.0,432.0' fill='none' stroke='#FFFFFF' stroke-width='3' marker-end='url(#aw)' stroke-linejoin='round'/>
+<polyline id='schematic-shot' points='442.0,432.0 670.0,328.8' fill='none' stroke='#E8A317' stroke-width='3' stroke-dasharray='9 6' marker-end='url(#ab)' stroke-linejoin='round'/>
+<circle id='attacker' cx='262.0' cy='432.0' r='9' fill='#D9482B' stroke='#FFFFFF' stroke-width='1.5'/>
+<circle id='ball-at-release' cx='442.0' cy='432.0' r='6' fill='#E8A317' stroke='#17201B' stroke-width='1.5'/>
+<circle id='reach-0.7m' cx='634.0' cy='384.0' r='16.8' fill='#FFFFFF' fill-opacity='0.35' stroke='#FFFFFF' stroke-width='1.2'/>
+<circle id='keeper-start' cx='634.0' cy='384.0' r='7' fill='#2563A8' stroke='#FFFFFF' stroke-width='1.5'/>
+<text x='193.6' y='252.0' font-size='14' fill='#FFFFFF' text-anchor='start' font-weight='bold'>attacker reset</text>
+<text x='193.6' y='535.2' font-size='12' fill='#FFFFFF' text-anchor='start' font-weight='bold'>x = 25 − U(14, 20), |y| ≤ 5</text>
+<text x='385.6' y='609.6' font-size='13' fill='#FFFFFF' text-anchor='start' font-weight='bold'>release depth</text>
+<text x='385.6' y='633.6' font-size='12' fill='#FFFFFF' text-anchor='start' font-weight='bold'>8–12 m (x ∈ [13, 17])</text>
+<text x='487.6' y='115.2' font-size='13' fill='#FFFFFF' text-anchor='start' font-weight='bold'>keeper movement bounds</text>
+<text x='487.6' y='136.8' font-size='12' fill='#FFFFFF' text-anchor='start' font-weight='bold'>x ∈ [13, 24.5], |y| ≤ 12</text>
+<text x='619.6' y='415.2' font-size='12' fill='#FFFFFF' text-anchor='end' font-weight='bold'>keeper (23.5, 0), at rest</text>
+<text x='619.6' y='436.8' font-size='12' fill='#FFFFFF' text-anchor='end' font-weight='bold'>reach 0.7 m</text>
+<text x='702.0' y='380.0' font-size='13' fill='#17201B' text-anchor='start' font-weight='bold'>aim y ∈ [−3.4, 3.4]</text>
+<text x='702.0' y='398.0' font-size='13' fill='#17201B' text-anchor='start' font-weight='normal'>goal y ∈ (−3.66, 3.66)</text>
+<text x='702.0' y='416.0' font-size='13' fill='#17201B' text-anchor='start' font-weight='normal'>7.32 m, strict</text>
+<line x1='70.0' y1='672.0' x2='70.0' y2='678.0' stroke='#17201B'/><text x='70.0' y='694.0' font-size='13' fill='#5B6B63' text-anchor='middle' font-weight='normal'>0</text>
+<line x1='190.0' y1='672.0' x2='190.0' y2='678.0' stroke='#17201B'/><text x='190.0' y='694.0' font-size='13' fill='#5B6B63' text-anchor='middle' font-weight='normal'>5</text>
+<line x1='310.0' y1='672.0' x2='310.0' y2='678.0' stroke='#17201B'/><text x='310.0' y='694.0' font-size='13' fill='#5B6B63' text-anchor='middle' font-weight='normal'>10</text>
+<line x1='430.0' y1='672.0' x2='430.0' y2='678.0' stroke='#17201B'/><text x='430.0' y='694.0' font-size='13' fill='#5B6B63' text-anchor='middle' font-weight='normal'>15</text>
+<line x1='550.0' y1='672.0' x2='550.0' y2='678.0' stroke='#17201B'/><text x='550.0' y='694.0' font-size='13' fill='#5B6B63' text-anchor='middle' font-weight='normal'>20</text>
+<line x1='670.0' y1='672.0' x2='670.0' y2='678.0' stroke='#17201B'/><text x='670.0' y='694.0' font-size='13' fill='#5B6B63' text-anchor='middle' font-weight='normal'>25</text>
+<line x1='64.0' y1='672.0' x2='70.0' y2='672.0' stroke='#17201B'/><text x='60.0' y='677.0' font-size='13' fill='#5B6B63' text-anchor='end' font-weight='normal'>-12</text>
+<line x1='64.0' y1='576.0' x2='70.0' y2='576.0' stroke='#17201B'/><text x='60.0' y='581.0' font-size='13' fill='#5B6B63' text-anchor='end' font-weight='normal'>-8</text>
+<line x1='64.0' y1='480.0' x2='70.0' y2='480.0' stroke='#17201B'/><text x='60.0' y='485.0' font-size='13' fill='#5B6B63' text-anchor='end' font-weight='normal'>-4</text>
+<line x1='64.0' y1='384.0' x2='70.0' y2='384.0' stroke='#17201B'/><text x='60.0' y='389.0' font-size='13' fill='#5B6B63' text-anchor='end' font-weight='normal'>0</text>
+<line x1='64.0' y1='288.0' x2='70.0' y2='288.0' stroke='#17201B'/><text x='60.0' y='293.0' font-size='13' fill='#5B6B63' text-anchor='end' font-weight='normal'>4</text>
+<line x1='64.0' y1='192.0' x2='70.0' y2='192.0' stroke='#17201B'/><text x='60.0' y='197.0' font-size='13' fill='#5B6B63' text-anchor='end' font-weight='normal'>8</text>
+<line x1='64.0' y1='96.0' x2='70.0' y2='96.0' stroke='#17201B'/><text x='60.0' y='101.0' font-size='13' fill='#5B6B63' text-anchor='end' font-weight='normal'>12</text>
+<text x='370.0' y='716.0' font-size='14' fill='#5B6B63' text-anchor='middle' font-weight='normal'>x (m), attacking toward the goal plane x = 25</text>
+<text x='26.0' y='384.0' font-size='14' fill='#5B6B63' text-anchor='middle' transform='rotate(-90 26.0 384.0)'>y (m)</text>
+<g id='legend'><circle cx='870' cy='115' r='8' fill='#D9482B' stroke='#17201B' stroke-width='0.5'/><text x='894.0' y='120.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='normal'>attacker</text><circle cx='870' cy='141' r='8' fill='#2563A8' stroke='#17201B' stroke-width='0.5'/><text x='894.0' y='146.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='normal'>goalkeeper (circle: 0.7 m reach)</text><circle cx='870' cy='167' r='8' fill='#E8A317' stroke='#17201B' stroke-width='0.5'/><text x='894.0' y='172.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='normal'>ball</text><rect x='858' y='184' width='26' height='18' rx='3' fill='#2F7A4D'/><line x1='862' y1='193' x2='880' y2='193' stroke='#FFFFFF' stroke-width='3'/><text x='894.0' y='198.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='normal'>dribble: ball attached to attacker</text><rect x='858' y='210' width='26' height='18' rx='3' fill='#2F7A4D'/><line x1='862' y1='219' x2='880' y2='219' stroke='#E8A317' stroke-width='3' stroke-dasharray='6 4'/><text x='894.0' y='224.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='normal'>one ground shot, straight flight</text></g>
+<rect x='844' y='255' width='470' height='284' rx='10' fill='#EEF3EF'/>
+<text x='860.0' y='285.0' font-size='15' fill='#1C4532' text-anchor='start' font-weight='bold'>Time step</text><text x='1030.0' y='285.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='normal'>dt = 0.05 s</text>
+<text x='860.0' y='315.0' font-size='15' fill='#1C4532' text-anchor='start' font-weight='bold'>Dribble speed</text><text x='1030.0' y='315.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='normal'>3–6 m/s per episode</text>
+<text x='860.0' y='345.0' font-size='15' fill='#1C4532' text-anchor='start' font-weight='bold'>Shot</text><text x='1030.0' y='345.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='normal'>15–25 m/s; attacker then stops</text>
+<text x='860.0' y='375.0' font-size='15' fill='#1C4532' text-anchor='start' font-weight='bold'>Forced shot</text><text x='1030.0' y='375.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='normal'>at 5 s if still dribbling</text>
+<text x='860.0' y='405.0' font-size='15' fill='#1C4532' text-anchor='start' font-weight='bold'>Horizon</text><text x='1030.0' y='405.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='normal'>8 s = 160 steps; unresolved = truncation</text>
+<text x='860.0' y='435.0' font-size='15' fill='#1C4532' text-anchor='start' font-weight='bold'>Keeper</text><text x='1030.0' y='435.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='normal'>≤ 4.5 m/s, ≤ 8 m/s² (Δv ≤ 0.4 m/s per step)</text>
+<text x='860.0' y='465.0' font-size='15' fill='#1C4532' text-anchor='start' font-weight='bold'>Contact</text><text x='1030.0' y='465.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='normal'>swept test between step endpoints</text>
+<text x='860.0' y='495.0' font-size='15' fill='#1C4532' text-anchor='start' font-weight='bold'>Exact goal/contact tie</text><text x='1030.0' y='495.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='normal'>counted as a goal</text>
+<text x='844.0' y='559.0' font-size='13' fill='#5B6B63' text-anchor='start' font-weight='normal' font-style='italic'>Goal width 7.32 m is the official dimension. All other values are</text>
+<text x='844.0' y='578.0' font-size='13' fill='#5B6B63' text-anchor='start' font-weight='normal' font-style='italic'>owner-approved modeling settings (calibration checked plausibility),</text>
+<text x='844.0' y='597.0' font-size='13' fill='#5B6B63' text-anchor='start' font-weight='normal' font-style='italic'>not fitted athlete measurements. Reach 0.7 m is a consequential</text>
+<text x='844.0' y='616.0' font-size='13' fill='#5B6B63' text-anchor='start' font-weight='normal' font-style='italic'>assumption (PROJECT_SCOPE.md §4.1; TODO.md calibration).</text>
+</svg>

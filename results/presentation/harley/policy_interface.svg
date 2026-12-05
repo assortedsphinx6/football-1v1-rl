@@ -1,0 +1,58 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1240' height='670' viewBox='0 0 1240 670' font-family='Arial, Helvetica, sans-serif'>
+<title>Goalkeeper interface</title>
+<rect width='1240' height='670' fill='#FFFFFF'/>
+<defs><marker id='aw' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#FFFFFF'/></marker><marker id='ab' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#E8A317'/></marker><marker id='ak' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#17201B'/></marker><marker id='am' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#5B6B63'/></marker><marker id='ar' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#D9482B'/></marker></defs>
+<text x='60.0' y='44.0' font-size='26' fill='#1C4532' text-anchor='start' font-weight='bold'>Goalkeeper interface: observation, action, reward</text>
+<text x='60.0' y='72.0' font-size='15' fill='#5B6B63' text-anchor='start' font-weight='normal' font-style='italic'>Shared by PPO, SAC, BC, IQL and all five heuristic keepers (PROJECT_SCOPE.md §4.2–4.3).</text>
+<g id='observation'><rect x='60' y='100' width='420' height='300' rx='12' fill='#EEF3EF'/><text x='78.0' y='132.0' font-size='19' fill='#1C4532' text-anchor='start' font-weight='bold'>Observation  s ∈ ℝ¹⁴ (float32, normalized)</text></g>
+<text x='78.0' y='184.0' font-size='14' fill='#5B6B63' text-anchor='start' font-weight='normal'>attacker</text>
+<rect x='160' y='160' width='66' height='36' rx='6' fill='#D9482B'/><text x='193.0' y='184.0' font-size='14' fill='#FFFFFF' text-anchor='middle' font-weight='bold'>x</text>
+<rect x='234' y='160' width='66' height='36' rx='6' fill='#D9482B'/><text x='267.0' y='184.0' font-size='14' fill='#FFFFFF' text-anchor='middle' font-weight='bold'>y</text>
+<rect x='308' y='160' width='66' height='36' rx='6' fill='#D9482B'/><text x='341.0' y='184.0' font-size='14' fill='#FFFFFF' text-anchor='middle' font-weight='bold'>vx</text>
+<rect x='382' y='160' width='66' height='36' rx='6' fill='#D9482B'/><text x='415.0' y='184.0' font-size='14' fill='#FFFFFF' text-anchor='middle' font-weight='bold'>vy</text>
+<text x='78.0' y='234.0' font-size='14' fill='#5B6B63' text-anchor='start' font-weight='normal'>keeper</text>
+<rect x='160' y='210' width='66' height='36' rx='6' fill='#2563A8'/><text x='193.0' y='234.0' font-size='14' fill='#FFFFFF' text-anchor='middle' font-weight='bold'>x</text>
+<rect x='234' y='210' width='66' height='36' rx='6' fill='#2563A8'/><text x='267.0' y='234.0' font-size='14' fill='#FFFFFF' text-anchor='middle' font-weight='bold'>y</text>
+<rect x='308' y='210' width='66' height='36' rx='6' fill='#2563A8'/><text x='341.0' y='234.0' font-size='14' fill='#FFFFFF' text-anchor='middle' font-weight='bold'>vx</text>
+<rect x='382' y='210' width='66' height='36' rx='6' fill='#2563A8'/><text x='415.0' y='234.0' font-size='14' fill='#FFFFFF' text-anchor='middle' font-weight='bold'>vy</text>
+<text x='78.0' y='284.0' font-size='14' fill='#5B6B63' text-anchor='start' font-weight='normal'>ball</text>
+<rect x='160' y='260' width='66' height='36' rx='6' fill='#E8A317'/><text x='193.0' y='284.0' font-size='14' fill='#FFFFFF' text-anchor='middle' font-weight='bold'>x</text>
+<rect x='234' y='260' width='66' height='36' rx='6' fill='#E8A317'/><text x='267.0' y='284.0' font-size='14' fill='#FFFFFF' text-anchor='middle' font-weight='bold'>y</text>
+<rect x='308' y='260' width='66' height='36' rx='6' fill='#E8A317'/><text x='341.0' y='284.0' font-size='14' fill='#FFFFFF' text-anchor='middle' font-weight='bold'>vx</text>
+<rect x='382' y='260' width='66' height='36' rx='6' fill='#E8A317'/><text x='415.0' y='284.0' font-size='14' fill='#FFFFFF' text-anchor='middle' font-weight='bold'>vy</text>
+<rect x='160' y='310' width='214' height='36' rx='6' fill='#5B6B63'/><text x='267.0' y='334.0' font-size='13' fill='#FFFFFF' text-anchor='middle' font-weight='bold'>phase (0 dribble, 1 shot)</text>
+<rect x='382' y='310' width='140' height='36' rx='6' fill='#5B6B63'/><text x='452.0' y='334.0' font-size='13' fill='#FFFFFF' text-anchor='middle' font-weight='bold'>elapsed time</text>
+<text x='78.0' y='384.0' font-size='13' fill='#5B6B63' text-anchor='start' font-weight='normal'>Order fixed: 0–3 attacker, 4–7 keeper, 8–11 ball, 12 phase, 13 time</text>
+<rect id='hidden' x='60' y='420' width='420' height='110' rx='12' fill='#FFFFFF' stroke='#5B6B63' stroke-dasharray='6 5'/>
+<text x='78.0' y='450.0' font-size='15' fill='#1C4532' text-anchor='start' font-weight='bold'>Not observed (partial observability, intentional):</text>
+<text x='78.0' y='476.0' font-size='14' fill='#17201B' text-anchor='start' font-weight='normal'>shot speed, release depth, aim point, dribble steering</text>
+<text x='78.0' y='498.0' font-size='14' fill='#17201B' text-anchor='start' font-weight='normal'>parameters (A, f, φ), scenario ID, future keeper actions.</text>
+<text x='78.0' y='520.0' font-size='14' fill='#5B6B63' text-anchor='start' font-weight='normal' font-style='italic'>No recurrence is added.</text>
+<g id='policy'><rect x='560' y='150' width='200' height='120' rx='12' fill='#1C4532'/><text x='578.0' y='182.0' font-size='19' fill='#FFFFFF' text-anchor='start' font-weight='bold'>Policy</text></g>
+<text x='578.0' y='210.0' font-size='15' fill='#FFFFFF' text-anchor='start' font-weight='normal'>learned network</text><text x='578.0' y='236.0' font-size='15' fill='#FFFFFF' text-anchor='start' font-weight='normal'>or heuristic</text>
+<g id='actuator'><rect x='840' y='100' width='360' height='230' rx='12' fill='#EEF3EF'/><text x='858.0' y='132.0' font-size='19' fill='#1C4532' text-anchor='start' font-weight='bold'>Bounded actuator</text></g>
+<text x='858.0' y='160.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='normal'>action a ∈ [−1, 1]², desired velocity</text>
+<text x='858.0' y='187.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='normal'>reject non-finite; clip components</text>
+<text x='858.0' y='214.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='bold'>v_target = 4.5 · a / max(1, ‖a‖₂) m/s</text>
+<text x='858.0' y='241.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='normal'>‖v′ − v‖ ≤ 8 · dt = 0.4 m/s</text>
+<text x='858.0' y='268.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='normal'>then position; project into bounds,</text>
+<text x='858.0' y='295.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='normal'>zero outward velocity at a wall</text>
+<g id='environment'><rect x='840' y='370' width='360' height='160' rx='12' fill='#EEF3EF'/><text x='858.0' y='402.0' font-size='19' fill='#1C4532' text-anchor='start' font-weight='bold'>Environment step</text></g>
+<text x='858.0' y='430.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='normal'>scripted attacker: dribble or release</text>
+<text x='858.0' y='457.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='normal'>ball attached, or straight ground flight</text>
+<text x='858.0' y='484.0' font-size='15' fill='#17201B' text-anchor='start' font-weight='normal'>earliest of contact / goal plane / exit</text>
+<g id='reward'><rect x='560' y='400' width='230' height='175' rx='12' fill='#EEF3EF'/><text x='578.0' y='432.0' font-size='19' fill='#1C4532' text-anchor='start' font-weight='bold'>Reward r</text></g>
+<circle cx='596' cy='470' r='16' fill='#D9482B'/><text x='596.0' y='476.0' font-size='15' fill='#FFFFFF' text-anchor='middle' font-weight='bold'>−1</text><text x='622.0' y='475.0' font-size='14' fill='#17201B' text-anchor='start' font-weight='normal'>goal</text>
+<circle cx='596' cy='508' r='16' fill='#2F7A4D'/><text x='596.0' y='514.0' font-size='15' fill='#FFFFFF' text-anchor='middle' font-weight='bold'>+1</text><text x='622.0' y='513.0' font-size='14' fill='#17201B' text-anchor='start' font-weight='normal'>save · interception · miss</text>
+<circle cx='596' cy='546' r='16' fill='#5B6B63'/><text x='596.0' y='552.0' font-size='15' fill='#FFFFFF' text-anchor='middle' font-weight='bold'>0</text><text x='622.0' y='551.0' font-size='14' fill='#17201B' text-anchor='start' font-weight='normal'>ongoing; truncation*</text>
+<text x='60.0' y='632.0' font-size='13' fill='#5B6B63' text-anchor='start' font-weight='normal' font-style='italic'>* Technical truncation at 8 s has reward 0 and is reported separately; it is not counted as a save. No reward shaping in official runs; γ = 0.99.</text>
+<text x='60.0' y='655.0' font-size='13' fill='#5B6B63' text-anchor='start' font-weight='normal' font-style='italic'>Not every non-goal is a save: outcomes are labeled goal, save, interception, miss or truncated.</text>
+<path d='M480,210 H556' stroke='#17201B' stroke-width='2.5' fill='none' marker-end='url(#ak)'/>
+<text x='518.0' y='200.0' font-size='15' fill='#17201B' text-anchor='middle' font-weight='bold'>s</text>
+<path d='M760,210 H836' stroke='#17201B' stroke-width='2.5' fill='none' marker-end='url(#ak)'/>
+<text x='798.0' y='200.0' font-size='15' fill='#17201B' text-anchor='middle' font-weight='bold'>a</text>
+<path d='M1020,330 V366' stroke='#17201B' stroke-width='2.5' fill='none' marker-end='url(#ak)'/>
+<path d='M840,470 H794' stroke='#17201B' stroke-width='2.5' fill='none' marker-end='url(#ak)'/>
+<path d='M1020,530 V600 H30 V250 H56' stroke='#5B6B63' stroke-width='2.5' fill='none' stroke-dasharray='8 6' marker-end='url(#am)'/>
+<text x='900.0' y='594.0' font-size='14' fill='#5B6B63' text-anchor='middle' font-weight='normal' font-style='italic'>next observation s′</text>
+</svg>

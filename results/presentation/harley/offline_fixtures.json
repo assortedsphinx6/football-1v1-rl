@@ -1,0 +1,163 @@
+{
+  "_meta": {
+    "purpose": "Hand-computable mathematical fixtures for the M4 BC/IQL implementation (configs/m4_offline.json: tau=0.8, beta=3, cap=100, gamma=0.99, polyak=0.005). Not simulator results or training evidence.",
+    "tolerance": 1e-06,
+    "functions": "football_rl.offline_learning: expectile(q, v, tau), weights(q, v, cfg), bellman(r, terminated, next_v, gamma), polyak(target, online, tau), log_likelihood(loc, scale, action)"
+  },
+  "F1_expectile_positive": {
+    "q": 0.5,
+    "v": 0.0,
+    "tau": 0.8,
+    "expected": 0.2
+  },
+  "F2_expectile_negative": {
+    "q": -0.5,
+    "v": 0.0,
+    "tau": 0.8,
+    "expected": 0.05
+  },
+  "F3_expectile_minimizer": {
+    "values": [
+      1.0,
+      -1.0
+    ],
+    "tau": [
+      0.7,
+      0.8,
+      0.9
+    ],
+    "expected_v": [
+      0.4,
+      0.6,
+      0.8
+    ],
+    "tolerance": 0.0001,
+    "note": "fit scalar V by gradient descent on the expectile loss"
+  },
+  "F4_twin_min": {
+    "q1": 0.4,
+    "q2": 0.7,
+    "expected": 0.4
+  },
+  "F5_goal_terminal_target": {
+    "reward": -1.0,
+    "terminated": true,
+    "next_v": 0.5,
+    "gamma": 0.99,
+    "expected": -1.0
+  },
+  "F6_timeout_bootstrap": {
+    "reward": 0.0,
+    "terminated": false,
+    "truncated": true,
+    "next_v": 0.5,
+    "gamma": 0.99,
+    "expected": 0.495
+  },
+  "F7_advantage_weights": {
+    "beta": 3,
+    "cap": 100,
+    "advantage": [
+      0.0,
+      0.2,
+      -0.5,
+      2.0
+    ],
+    "expected": [
+      1.0,
+      1.822119,
+      0.22313,
+      100.0
+    ],
+    "saturation_threshold": 1.535057
+  },
+  "F8_censored_upper_atom": {
+    "loc": [
+      0.0
+    ],
+    "scale": [
+      1.0
+    ],
+    "action": [
+      1.0
+    ],
+    "expected": -1.841022
+  },
+  "F9_censored_mixed": {
+    "loc": [
+      0.5,
+      0.5
+    ],
+    "scale": [
+      0.3,
+      0.3
+    ],
+    "action": [
+      1.0,
+      0.2
+    ],
+    "expected": -3.255897
+  },
+  "F10_censored_lower_atom": {
+    "loc": [
+      0.5
+    ],
+    "scale": [
+      0.3
+    ],
+    "action": [
+      -1.0
+    ],
+    "expected": -15.064998
+  },
+  "F11_polyak": {
+    "target": 2.0,
+    "online": 4.0,
+    "tau": 0.005,
+    "expected": 2.01
+  },
+  "F12_group_leakage": {
+    "mutation": "set split of one episode of an existing scenario to the other partition",
+    "expected": "ValueError containing 'group split'"
+  },
+  "F13_offline_env_calls": {
+    "patch": [
+      "FootballEnv.__init__",
+      "FootballEnv.reset",
+      "FootballEnv.step",
+      "Scenario.from_id"
+    ],
+    "run": "offline_learning.fit(kind='synthetic', 100 updates)",
+    "expected_constructions": 0,
+    "expected_steps": 0
+  },
+  "F14_iql_vs_bc_toy": {
+    "actions": [
+      -0.5,
+      0.5
+    ],
+    "rewards": [
+      1.0,
+      -1.0
+    ],
+    "counts": [
+      1,
+      1
+    ],
+    "terminal": true,
+    "tau": 0.8,
+    "beta": 3,
+    "expected_v": 0.6,
+    "expected_advantages": [
+      0.4,
+      -1.6
+    ],
+    "expected_weights": [
+      3.320117,
+      0.00823
+    ],
+    "expected_bc_location": 0.0,
+    "expected_iql_location": -0.497527,
+    "tolerance": 0.02
+  }
+}
