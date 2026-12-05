@@ -1,0 +1,32 @@
+figure,category,keeper,count_or_prevention_pct
+release_depth,0 to 2 m,,3
+release_depth,2 to 4 m,,7
+release_depth,4 to 6 m,,14
+release_depth,6 to 8 m,,20
+release_depth,8 to 10 m,,22
+release_depth,10 to 12 m,,15
+release_depth,12 to 14 m,,4
+release_depth,14 to 16 m,,4
+release_depth,16 to 18 m,,1
+release_depth,18 to 20 m,,0
+release_depth,20 to 22 m,,0
+release_depth,22 to 24 m,,0
+release_depth,24 to 26 m,,0
+Timestep,0.025 s,Rush,77
+Timestep,0.025 s,Greedy,83
+Timestep,0.025 s,Angle-aware,58
+Timestep,0.05 s,Rush,75
+Timestep,0.05 s,Greedy,81
+Timestep,0.05 s,Angle-aware,56
+Timestep,0.10 s,Rush,78
+Timestep,0.10 s,Greedy,79
+Timestep,0.10 s,Angle-aware,54
+Effective reach,0.5 m,Rush,69
+Effective reach,0.5 m,Greedy,67
+Effective reach,0.5 m,Angle-aware,43
+Effective reach,0.7 m,Rush,75
+Effective reach,0.7 m,Greedy,81
+Effective reach,0.7 m,Angle-aware,56
+Effective reach,0.9 m,Rush,85
+Effective reach,0.9 m,Greedy,88
+Effective reach,0.9 m,Angle-aware,67
