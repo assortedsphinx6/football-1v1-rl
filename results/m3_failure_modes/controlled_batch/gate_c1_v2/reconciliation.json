@@ -1,0 +1,32 @@
+{
+  "byte_identical_ledgers": true,
+  "sha256": "85af5a4b02d31f9794352be5e8d5ab29fd5bdcb44014718d59f6db8636b1ec83",
+  "pairs": 512,
+  "identical_fields": [
+    "scenario_id",
+    "keeper",
+    "latents_sha256",
+    "prefix_sha256",
+    "release_step",
+    "release_observation_sha256",
+    "paired_interception",
+    "arms"
+  ],
+  "identical_arm_fields": [
+    "outcome",
+    "steps",
+    "shot",
+    "target_y",
+    "terminal_fraction"
+  ],
+  "release_witness": "Incoming release observation hash and step; no separate full release-state hash is stored.",
+  "v1_stopped_receipt": "ce2942e87f8b937555c09b85e6d7ae66569dd9ab5ad6badfb47ff72077dca6f8",
+  "v2_passing_receipt": "447433f42397bc7a5821fed23c4cd83612d2f8d2aaf422d4c86846ecff80fc19",
+  "paired_contrasts_checked": 8,
+  "prevention_decompositions_checked": 16,
+  "cumulative": {
+    "encounters": 2048,
+    "transitions": 84990,
+    "seconds": 68.4619179169822
+  }
+}
