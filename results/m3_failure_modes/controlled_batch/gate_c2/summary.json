@@ -1,0 +1,187 @@
+{
+  "ci": [
+    -0.6416666666666666,
+    -0.40833333333333327
+  ],
+  "median_paired_difference": [
+    -0.5,
+    -0.275,
+    -0.5499999999999998,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "outcomes": {
+    "ppo-s0/interception": {
+      "gains": 0,
+      "losses": 0,
+      "rates": [
+        0.0,
+        0.0
+      ]
+    },
+    "ppo-s0/prevention": {
+      "gains": 4,
+      "losses": 8,
+      "rates": [
+        0.390625,
+        0.328125
+      ]
+    },
+    "ppo-s0/save": {
+      "gains": 4,
+      "losses": 8,
+      "rates": [
+        0.390625,
+        0.328125
+      ]
+    },
+    "ppo-s1/interception": {
+      "gains": 0,
+      "losses": 0,
+      "rates": [
+        0.0,
+        0.0
+      ]
+    },
+    "ppo-s1/prevention": {
+      "gains": 8,
+      "losses": 7,
+      "rates": [
+        0.34375,
+        0.359375
+      ]
+    },
+    "ppo-s1/save": {
+      "gains": 8,
+      "losses": 7,
+      "rates": [
+        0.34375,
+        0.359375
+      ]
+    },
+    "ppo-s2/interception": {
+      "gains": 0,
+      "losses": 0,
+      "rates": [
+        0.0,
+        0.0
+      ]
+    },
+    "ppo-s2/prevention": {
+      "gains": 3,
+      "losses": 8,
+      "rates": [
+        0.34375,
+        0.265625
+      ]
+    },
+    "ppo-s2/save": {
+      "gains": 3,
+      "losses": 8,
+      "rates": [
+        0.34375,
+        0.265625
+      ]
+    },
+    "sac-s0/interception": {
+      "gains": 0,
+      "losses": 0,
+      "rates": [
+        0.0,
+        0.0
+      ]
+    },
+    "sac-s0/prevention": {
+      "gains": 2,
+      "losses": 0,
+      "rates": [
+        0.34375,
+        0.375
+      ]
+    },
+    "sac-s0/save": {
+      "gains": 2,
+      "losses": 0,
+      "rates": [
+        0.34375,
+        0.375
+      ]
+    },
+    "sac-s1/interception": {
+      "gains": 0,
+      "losses": 0,
+      "rates": [
+        0.125,
+        0.125
+      ]
+    },
+    "sac-s1/prevention": {
+      "gains": 4,
+      "losses": 4,
+      "rates": [
+        0.65625,
+        0.65625
+      ]
+    },
+    "sac-s1/save": {
+      "gains": 4,
+      "losses": 4,
+      "rates": [
+        0.53125,
+        0.53125
+      ]
+    },
+    "sac-s2/interception": {
+      "gains": 0,
+      "losses": 1,
+      "rates": [
+        0.0625,
+        0.046875
+      ]
+    },
+    "sac-s2/prevention": {
+      "gains": 1,
+      "losses": 0,
+      "rates": [
+        0.5,
+        0.515625
+      ]
+    },
+    "sac-s2/save": {
+      "gains": 2,
+      "losses": 0,
+      "rates": [
+        0.4375,
+        0.46875
+      ]
+    }
+  },
+  "per_endpoint": [
+    -0.6000000000000001,
+    -0.29999999999999993,
+    -0.6250000000000001,
+    0.0,
+    0.0,
+    -0.14999999999999986
+  ],
+  "per_endpoint_ci": [
+    [
+      -0.7999999999999998,
+      -0.44999999999999984,
+      -0.7500000000000001,
+      0.0,
+      -0.050000000000000044,
+      -0.2999999999999998
+    ],
+    [
+      -0.44999999999999984,
+      -0.1999999999999999,
+      -0.5,
+      0.0,
+      2.220446049250313e-16,
+      0.12500000000000006
+    ]
+  ],
+  "primary": -0.5083333333333334
+}
