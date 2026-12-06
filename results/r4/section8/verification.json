@@ -1,0 +1,99 @@
+{
+  "registration_commit": "49081778b553adb786d5af5bf709ccc4f770d46e",
+  "seal_sha256": "de7478d5581c06e410a7eaff5b36e5947d407a34aa2ec6d0a835222967cf4c6f",
+  "ordered_assignments_sha256": "33cda8b7725c3fdfe9c7998246ea9f3fba0a8666073cbc23099fc25c4c7a0474",
+  "archive_sha256": "3b765d1f9743d4925bdf3bcdf7f4f37660389f3444a85bd746bc3a1624ff1405",
+  "archive_bytes": 6453864,
+  "archive_members_verified": 6,
+  "completion": {
+    "elapsed_s": 259.8213002500015,
+    "file_sha256": {
+      "attempts.jsonl": "2a6bec2dcf186fc907594f756ad27e9816f08004631da69335e814bd514b7d76",
+      "episodes.jsonl": "86f7c9b4215cc8b3639404e1628a5d5c2ba339c56d516639fd1cb001ad799ea2",
+      "manifest.json": "32879cb24bb6c5805d023ef827375cb908c326f174b12794be942d67285ed33d",
+      "summary.json": "8e0cc25f347d77f29afde3f3ad004911f1525a53ea268f92a3cabf00c9973a88",
+      "transitions.bin": "db3373439d41dd2e3faf3e2a489be6a9bbb75e987d1cd8788fc6d5d7d2657f3d"
+    },
+    "reset_attempts": 12000,
+    "step_attempts": 473388
+  },
+  "readback": {
+    "stage": "section-8",
+    "seal_sha256": "de7478d5581c06e410a7eaff5b36e5947d407a34aa2ec6d0a835222967cf4c6f",
+    "assignments": 12000,
+    "verified_transitions": 473388,
+    "verified_summary": true
+  },
+  "wall_clock": {
+    "start_utc": "2026-12-06T20:50:03.840244+00:00",
+    "ceiling_s": 1800,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OMP_THREAD_LIMIT": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1",
+      "GOTO_NUM_THREADS": "1"
+    },
+    "python": "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl/.venv/bin/python",
+    "phases": [
+      {
+        "mode": "collect",
+        "argv": [
+          "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl/.venv/bin/python",
+          "-B",
+          "-m",
+          "football_rl.reactive_feint_section8",
+          "collect",
+          "--stage",
+          "section-8",
+          "--output",
+          "artifacts/reactive-feint-v1/section-8-fresh-1980100000",
+          "--approval",
+          "artifacts/reactive-feint-v1/owner-1980100000.json"
+        ],
+        "start_offset_s": 0.0005444999987957999,
+        "returncode": 0,
+        "end_offset_s": 261.403596958
+      },
+      {
+        "mode": "verify",
+        "argv": [
+          "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl/.venv/bin/python",
+          "-B",
+          "-m",
+          "football_rl.reactive_feint_section8",
+          "verify",
+          "--stage",
+          "section-8",
+          "--output",
+          "artifacts/reactive-feint-v1/section-8-fresh-1980100000"
+        ],
+        "start_offset_s": 261.4037388329998,
+        "returncode": 0,
+        "end_offset_s": 416.77147887499814
+      }
+    ],
+    "end_utc": "2026-12-06T20:57:00.597710+00:00",
+    "elapsed_s": 416.7716756250011
+  },
+  "learning_updates": 0,
+  "retries": 0,
+  "independent_accounting": {
+    "physical_ids": 400,
+    "assignments": 12000,
+    "cells": 30,
+    "journal_events": 24000,
+    "outcomes": {
+      "goal": 5131,
+      "save": 5218,
+      "interception": 1651
+    },
+    "trace_bytes": 113613120,
+    "bytes_per_transition": 240,
+    "maximum_episode_steps": 82,
+    "all_24_goal_contrasts_and_rush_minus_cautious_recomputed": true
+  }
+}
