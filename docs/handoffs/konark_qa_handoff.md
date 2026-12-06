@@ -1,5 +1,7 @@
 # Konark — Independent reproduction and QA
 
+> **Historical assignment, superseded December 6.** The M2 pin and authorization statements below describe the original assignment. Official M3/M4 work is complete and the original authorizations have been consumed. See the [completed Windows report](../qa/konark_reproduction.md), [portability corrections](../qa/portability.md) and [current master checklist](https://github.com/assortedsphinx6/football-1v1-rl/blob/ffa9888e371656729f96091089d5ba4acf1524e4/TODO.md).
+
 **Project:** The Art of the Finish: 1v1 Football DRL | FINM 33165, University of Chicago  
 **Assigned work:** Independent verification of the integrated development repository  
 **Target:** Return evidence by December 4, preferably early enough for the official experiment preflight. Presentation: December 7, 2026, 3 PM Chicago time (10 minutes + 5 minutes Q&A).

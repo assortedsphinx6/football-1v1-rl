@@ -1,0 +1,51 @@
+name: Windows portability QA
+on:
+  push:
+    branches: [qa-cross-platform-portability]
+    paths-ignore: ['docs/**', 'README.md']
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-2022
+    timeout-minutes: 25
+    env:
+      PYTHONUTF8: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - run: git config --global core.autocrlf true
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11.9'
+      - name: Install pinned runtime and local kernel
+        run: |
+          python -m venv .venv
+          .\.venv\Scripts\python.exe -m pip install setuptools==80.9.0 -e '.[demo]'
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          .\.venv\Scripts\python.exe -m pip check
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          .\.venv\Scripts\python.exe -m ipykernel install --sys-prefix --name football-m1
+      - name: Guarded regression suite and reference notebook
+        run: |
+          New-Item -ItemType Directory -Force artifacts/qa/notebooks | Out-Null
+          .\.venv\Scripts\python.exe tests/m3_preflight_guard.py pytest artifacts/qa/guard.json
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          Get-Content artifacts/qa/guard.json
+          .\.venv\Scripts\python.exe -m nbconvert --to notebook --execute --ExecutePreprocessor.kernel_name=football-m1 --ExecutePreprocessor.timeout=180 --output-dir=artifacts/qa/notebooks notebooks/00_reference.ipynb
+      - name: Read-only M3 and M4 verifiers
+        run: |
+          .\.venv\Scripts\python.exe -m pytest -q results/m4_final/test_static.py
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          .\.venv\Scripts\python.exe -m football_rl.qa.m4
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          .\.venv\Scripts\python.exe -m football_rl.qa.m4_inventory
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          foreach ($script in @('results/m3_official/verify.py', 'results/m3_final/verify.py', 'results/m4_dataset/verify.py', 'results/m4_final/verify.py')) {
+            .\.venv\Scripts\python.exe $script
+            if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          }
+          git diff --exit-code

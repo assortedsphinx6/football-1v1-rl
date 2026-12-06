@@ -1,5 +1,7 @@
 # Independent reproduction and QA (Konark)
 
+> **December 6 editorial update.** The Windows observations and commands below describe Konark’s original checkout. Section 4 and the final wording recommendation incorporate the accepted B1 endpoint evidence. [Original submission](https://github.com/assortedsphinx6/football-1v1-rl/blob/fc0a7a15ecc8e0a86e52678477d8de9df2644b9a/docs/qa/konark_reproduction.md) · [Correction and verification handoff](portability.md)
+
 **Base:** integrated main `1c82861d5062ea5e2f39d749b05f37de68e16413` (also spot-checked the handoff's pinned `a9b3bf94`). **Branch:** `qa-konark-reproduction`. **Dates:** December 4–5, 2026.
 **Machine:** Windows 11 Home (10.0.26300), x86-64, Intel Core Ultra 9 285H, 31.4 GB RAM, CPU only. Python 3.11.9 in a fresh `.venv`. The original evidence came from macOS on Apple Silicon (Python 3.11.4 and 3.11.14).
 **Installed versions** matched every pin in `pyproject.toml`: numpy 2.2.6, gymnasium 1.2.2, torch 2.9.1+cpu, stable-baselines3 2.7.1, matplotlib 3.10.7, pytest 8.4.2, ipykernel 7.1.0, nbconvert 7.16.6, pandas 2.3.3, pillow 12.0.0. setuptools was 65.5.0 at first and 80.9.0 after defect D2.
@@ -64,10 +66,10 @@ No defect changes a reported number, and no validity defect was found in the phy
 
 ## 4. Scientific observations (independently confirmed; most already in register A29–A33 and H7)
 
-1. **IQL ≈ BC in this setup.** Endpoint advantage weights have an interquartile range of about 0.92–1.04 across seeds, a cap fraction of 0, and ESS of 98–99% of rows. Actor NLL and RMSE are within about 0.03 of BC. The IQL–BC difference therefore mostly reflects different optimization paths of two near-BC fits, not value-guided improvement, and slides should say so. Target Q reaches −1.65 on training rows against a true bound of [−1, 1]. Already disclosed in notebook 04 and A29.
+1. **IQL weighting changed the endpoint actor gradients.** The Windows review found concentrated weight values and actor fit metrics close to BC. B1 held each final IQL actor and all 9,245 training rows fixed, comparing detached advantage weights with unit weights. ESS/N was 0.9880, 0.9885 and 0.9888, yet the gradient rotated 34.2°, 76.5° and 42.5° at seeds 0, 1 and 2. ESS measures weight concentration. Signed per-row gradients can cancel, so modest reweighting can materially change their sum. This endpoint comparison leaves the historical Adam updates and the cause of the paired prevention differences unresolved. The minimum target critic reached −1.65 against a true return bound of [−1, 1]. [Accepted B1 analysis](https://github.com/assortedsphinx6/football-1v1-rl/blob/a5a0eca886d70e7cf4ac2955f12b09e99036c721/results/m3_failure_modes/gate_b1/INTERPRETATION.md)
 2. **Offline learners trail their demonstrators.** The expected mixture reaches 62.68% IID. BC is below it in 2 of 3 seeds (−9.8 and −7.0 pp; +3.7 pp for s1) and IQL in 2 of 3 (−18.6 and −10.4 pp; +7.9 pp for s1). All six are 3–30 pp below greedy alone. Disclosed as A33.
 3. **The adaptive bank mostly measures interception.** Every keeper without pre-shot interceptions gets 0% adaptive prevention: stationary, random, all PPO seeds and SAC-s0. Angle gets 0.8%. At 8–12 m release and 15–25 m/s, flight time is about 0.3–0.8 s, while a keeper starting from rest covers roughly 0.4–2.3 m plus 0.7 m reach, and the aim maximizes clearance. "Generalization gap" therefore largely means "did the policy learn to intercept". Partly in H7; recommend saying this explicitly on the results slide.
-4. **PPO never intercepts** (0 in 3,000 IID and 1,500 adaptive encounters). Its 32–38% IID is 8–13 pp above stationary (24.6%). SAC seed spread is 41 / 72 / 47%; only s1 learned interception. Disclosed in H1–H3 and A32.
+4. **The three official PPO endpoints recorded zero interceptions** (0 in 3,000 IID and 1,500 adaptive encounters). Its 32–38% IID is 8–13 pp above stationary (24.6%). SAC seed spread is 41 / 72 / 47%; s1 showed the strongest interception behavior. SAC-s2 also intercepted in final evaluation. Disclosed in H1–H3 and A32.
 5. **"miss" (+1) is unreachable** with the current direct/adaptive aims (targets stay inside ±3.4 m and inside the posts) and never occurs in any official ledger. It is harmless, but prevention = (saves + interceptions)/encounters in practice.
 
 ## 5. Future observation/control readiness (design only)
@@ -127,4 +129,4 @@ Logs and executed notebook copies are in the ignored `artifacts/qa/`. Scratch pr
 - [ ] Portability fixes D1–D4: `.gitattributes`, setuptools step, Windows instructions, notebook 05 output location.
 - [ ] Verifier portability D5–D6: platform-tolerant init/prediction hashes; fall back to committed checkpoints.
 - [ ] Merge or supersede the stale handoffs on main (D8).
-- [ ] Presentation wording: "IQL weights were near-uniform (ESS about 98%), so IQL behaved like BC", and "adaptive prevention ≈ pre-shot interception".
+- [ ] Carry forward the B1 endpoint gradient rotations when describing near-uniform IQL weights.

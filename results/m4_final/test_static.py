@@ -4,6 +4,7 @@ import pandas as pd
 import pytest
 import evaluate as ev
 from verify import interval, outcomes
+from football_rl.qa.m4 import deployment_inputs
 
 
 def test_authorization_and_static_inference(monkeypatch):
@@ -11,7 +12,10 @@ def test_authorization_and_static_inference(monkeypatch):
     ev.main([])
     with pytest.raises(ValueError, match="authentication"):
         ev.main(["--authorize-final", "--set-sha256", "invalid"])
-    ev.inputs(ev.SET)
+    # The original one-time deployment requires private aliases. Authenticate all
+    # recorded input bytes (including any originals present) before static loads.
+    assert deployment_inputs(ev.ROOT) == 14
+    assert all(ev.BANKS[k] == v for k, v in ev.BANK.items())
     for name in ev.NAMES:
         first, second = ev.policy(name), ev.policy(name)
         for obs in (np.zeros(14, "f4"), np.linspace(-1, 1, 14, dtype="f4")):

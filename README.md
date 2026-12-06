@@ -21,12 +21,12 @@ All six official notebooks are available: [00 reference](notebooks/00_reference.
 
 Accepted checkpoints: [M3 615b96c](https://github.com/assortedsphinx6/football-1v1-rl/commit/615b96c9e4b75461eeb52b90728ebf2f0b1f9fe7) · [B e679ec1](https://github.com/assortedsphinx6/football-1v1-rl/commit/e679ec1d79f3d91527a050d6404062e0b5e4b212) · [C1 5d0e5f7](https://github.com/assortedsphinx6/football-1v1-rl/commit/5d0e5f786612f6cb0415519f08b353c343c64400) · [C2 16b66bc](https://github.com/assortedsphinx6/football-1v1-rl/commit/16b66bc8a970a22149a8255056f88816de7e8337) · [D1 e5032a1](https://github.com/assortedsphinx6/football-1v1-rl/commit/e5032a1f72f009c872b81c7a9899f1456fc6105e) · [D2 2752761](https://github.com/assortedsphinx6/football-1v1-rl/commit/27527610ce9f31cf62d5ba95ccd2f526e74a1114). [Preflight](results/m4_preflight/) · [Dataset](results/m4_dataset/) · [Fits](results/m4_fits/) · [Notebook receipt](results/m4_notebook/verification.json)
 
-Prepare and rehearse the December 7 presentation using the frozen evidence. Failure mechanisms remain open. Mohzak’s feinting and Konark’s independent audit remain separate workstreams. Proposed Gate A requires new owner approval, an isolated worktree on `research-m3-failure-modes-v1` and a new Codex conversation. [Reviewed research register · H1–H15 and A01–A33](https://github.com/assortedsphinx6/football-1v1-rl/blob/afcdc52669d4a47c05f938c8c381318adcbd15db/docs/handoffs/m3_failure_mode_investigation.md)
+Konark completed the independent Windows reproduction. Gate A and the B1/B2 endpoint diagnostics have since been accepted. The December 6 checklist records the current status across branches. [Windows report](docs/qa/konark_reproduction.md) · [Portability handoff](docs/qa/portability.md) · [Master checklist](https://github.com/assortedsphinx6/football-1v1-rl/blob/ffa9888e371656729f96091089d5ba4acf1524e4/TODO.md) · [Research register H1–H15 and A01–A34](https://github.com/assortedsphinx6/football-1v1-rl/blob/df31ccc4d6bff0669652bf01dd9db9497edebdf6/docs/handoffs/m3_failure_mode_investigation.md)
 
 ## Start here
 
 - [Project scope](PROJECT_SCOPE.md) — authoritative v3.1 contract (v3.0 scientific scope unchanged), milestones and tests.
-- [Project TODO](TODO.md) — shared milestone and parameter-calibration checklist.
+- [December 6 master checklist](https://github.com/assortedsphinx6/football-1v1-rl/blob/ffa9888e371656729f96091089d5ba4acf1524e4/TODO.md) — current coordination. [Integrated historical checklist](TODO.md).
 - [Development instructions](AGENTS.md) — required for teammates and coding agents.
 - [Research notes](docs/RESEARCH_NOTES.md) — detailed shared rationale, literature, alternatives, data sources and decisions.
 - [Reference audit](docs/REPLICATION_AUDIT.md) — historical source analysis and exact terminal probes.
@@ -47,22 +47,48 @@ The commands in this and the M2 section document earlier experiments. Current M3
 
 The executed [reference walkthrough](notebooks/00_reference.ipynb) verifies the step-88/90 fixtures. The [end-to-end notebook](notebooks/01_football_end_to_end.ipynb) walks through one transition, runs the physics tests, compares goalkeepers on common scenarios and replays the final CPU PPO smoke checkpoint. Open either notebook to see the saved outputs.
 
-From the repository root on macOS or Linux, create the project environment and register its local Jupyter kernel. The tested system used Python 3.11.4 on an Apple M1 with macOS 26.3.
+## Reproduction environment
+
+Use Python 3.11 from the repository root. The runtime provenance check includes setuptools. Install 80.9.0 explicitly in the virtual environment as well as the pinned demo dependencies. Git attributes protect checkout bytes on all platforms, including the two accepted CRLF CSVs.
+
+**macOS or Linux**
 
 ```sh
 python3.11 -m venv .venv
 source .venv/bin/activate
-python -m pip install -e '.[demo]'
+python -m pip install setuptools==80.9.0 -e '.[demo]'
 python -m pip check
 python -m ipykernel install --sys-prefix --name football-m1 --display-name "Football M1 (Python 3.11)"
+mkdir -p artifacts/qa/notebooks
+python -m nbconvert --to notebook --execute --ExecutePreprocessor.kernel_name=football-m1 --ExecutePreprocessor.timeout=180 --output-dir=artifacts/qa/notebooks notebooks/00_reference.ipynb
 ```
 
-The historical workflow ran the suite and executed both M1-era notebooks in fresh kernels. Executed copies stay under `artifacts/`. The integrated M1 notebook reads its historical pitch from the manifest and writes new checkpoint, timing and replay files into a unique `artifacts/m1-reproduction-*/` directory. Execute notebook copies into artifacts, not in place.
+**Windows PowerShell** (works without activation)
+
+```powershell
+py -3.11 -m venv .venv
+$py = ".\.venv\Scripts\python.exe"
+$env:PYTHONUTF8 = "1"
+& $py -m pip install setuptools==80.9.0 -e '.[demo]'
+& $py -m pip check
+& $py -m ipykernel install --sys-prefix --name football-m1 --display-name "Football M1 (Python 3.11)"
+New-Item -ItemType Directory -Force artifacts/qa/notebooks | Out-Null
+& $py -m nbconvert --to notebook --execute --ExecutePreprocessor.kernel_name=football-m1 --ExecutePreprocessor.timeout=180 --output-dir=artifacts/qa/notebooks notebooks/00_reference.ipynb
+```
+
+Use the same kernel override for all seven notebooks. It takes precedence over the historical kernelspec stored in each accepted notebook. For GUI use, select the registered Football M1 kernel. PowerShell users who activate `.\.venv\Scripts\Activate.ps1` can use `python -m` for the remaining commands.
+
+Notebook 01 displays the test count, pitch representation and checkpoint information from its historical kernel. A new execution runs the current suite and writes its 4,096-step smoke checkpoint under a unique `artifacts/m1-reproduction-*/`. Notebook 05 needs about 525 MB of public data and network access on first use. Its fresh output and exact comparison live under `artifacts/calibration/`. Use a 600-second cell timeout for calibration.
+
+From the project environment, these checks read saved evidence and run static inference. The strict M4 fit verifier is available separately for original-platform byte replay. [Commands, evidence levels and limitations](docs/qa/portability.md)
 
 ```sh
 python -m pytest -q
-mkdir -p artifacts
-jupyter nbconvert --to notebook --execute --output-dir=artifacts --ExecutePreprocessor.timeout=180 notebooks/00_reference.ipynb notebooks/01_football_end_to_end.ipynb
+python -m pytest -q results/m4_final/test_static.py
+python -m football_rl.qa.m4
+python -m football_rl.qa.m4_inventory
+python results/m3_official/verify.py
+python results/m3_final/verify.py
 ```
 
 The [dependency pins](pyproject.toml), [experiment settings](configs/ppo_smoke.json) and [frozen pitch in the M1 manifest](results/m1_smoke.json) define the run. The [run manifest](results/m1_smoke.json) records tested versions, seeds, actual steps, timings, checkpoint hash and counts. The [episode CSV](results/m1_episodes.csv) supports paired comparisons. The checkpoint is local at `artifacts/m1_ppo.zip`. The [animated replay](results/m1_ppo_replay.gif) and [terminal trajectory](results/m1_ppo_encounter.png) show the first independent evaluation encounter.
@@ -75,7 +101,7 @@ The historical workflow below used a separate checkout. Executing the archived n
 
 ```sh
 mkdir -p artifacts
-jupyter nbconvert --to notebook --execute --output-dir=artifacts --ExecutePreprocessor.timeout=180 notebooks/02_m2_readiness_archive.ipynb
+python -m nbconvert --to notebook --execute --ExecutePreprocessor.kernel_name=football-m1 --output-dir=artifacts --ExecutePreprocessor.timeout=180 notebooks/02_m2_readiness_archive.ipynb
 python -m football_rl.training --pilots
 ```
 
