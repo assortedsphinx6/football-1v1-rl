@@ -1,0 +1,13 @@
+keeper,mode,encounters_with_eligible_steps,mean_within_encounter_sum_component_variance
+ppo-s0,deterministic,64,0.016194498658915972
+ppo-s0,stochastic,64,0.6809969917104659
+ppo-s1,deterministic,64,0.013560340182635182
+ppo-s1,stochastic,64,0.6880996756204731
+ppo-s2,deterministic,64,0.016912421476216306
+ppo-s2,stochastic,64,0.6836588511520388
+sac-s0,deterministic,64,0.134876988545328
+sac-s0,stochastic,64,0.31808115275661064
+sac-s1,deterministic,64,0.19211004511278157
+sac-s1,stochastic,64,0.34825368732649653
+sac-s2,deterministic,64,0.25499114678543305
+sac-s2,stochastic,64,0.4045335420046693

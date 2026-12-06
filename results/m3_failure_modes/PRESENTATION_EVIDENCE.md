@@ -35,3 +35,5 @@ Keep the registered targeting question on the main slide. If asked what happened
 ## December 5 preparation update
 
 C1 v2 and C2 have sealed runners and synthetic checks. The C1 ledger remains a stopped diagnostic and the primary fresh contrast remains unmeasured. C2 provides no measured pursuit-duration effect. D1 has instrumentation and a preserved snapshot-fixture error. No temperature-intervention effect has been measured. The presentation can cite these as implementation and validation status. The accepted M0–M4 results remain the scientific baseline. [Preparation evidence and output links](SEQUENTIAL_HANDOFF.md)
+
+The C1 v2 technical reproduction exactly matched the old ledger. On 64 separate C2 diagnostic IDs, stochastic native PPO actions had greater command variance and shorter sustained physical approach for all three seeds. The paired equal-seed effect was −0.5083 s (95% interval −0.6417 to −0.4083). Neither C1 nor C2 has a fresh assessment result. D1 has synthetic snapshot evidence only. [Controlled diagnostic results and interpretation limits](controlled_batch/HANDOFF.md)
