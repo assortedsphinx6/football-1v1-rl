@@ -1,6 +1,6 @@
 # Project TODO — The Art of the Finish
 
-**Current coordination checkpoint: December 6, 2026 · Gate E scientific synthesis complete; owner-approved PR #3 merged and verified at 4e209ff; PR #2 included and marked merged by GitHub. Main is the authoritative documentation entry point. All empirical studies closed; presentation held.**
+**Current coordination checkpoint: December 6, 2026 · Gate E scientific synthesis complete; owner-approved PR #3 merged and verified at 4e209ff; PR #2 included and marked merged by GitHub. Main is the authoritative documentation entry point. All empirical studies closed; owner released presentation production in parallel.**
 
 **Presentation: Monday, December 7, 2026, 3 PM Chicago time · 10 minutes + 5 minutes Q&A · all four teammates participate.**
 
@@ -29,11 +29,11 @@ This is the maintained action list, not a new research specification. PROJECT_SC
 
 **Current reality:** original M0–M4 complete. Gate A, B1/B2 accepted. C1 v2 technical reproduction and fresh assessment, C2 diagnostic and fresh assessment, D1 synthetic and live mechanical smoke all have passing published receipts. R1-A has delivered a read-only reachability census and candidate R1-B allocation. D1 original invocation interrupted; separate seed 103 recovery passed, all six training cells and all 3,000 diagnostics completed, early rescue criterion failed (+2.50 pp); five fresh ledgers authenticated and analyzed read-only, sixth unresolved. C3 completed its full registered census, proximity and wall safeguards failed, zero interceptions, E1 held. R1-B remains unexecuted/unreleased. Shot accuracy v1 isolated pilot completed; primary −12.50 pp adaptive Rush-minus-Angle interaction. Demo-initialized SAC completed at 98ef930, registered fresh screen passed (+9.33 pp interception, +9.67 pp prevention); early loss of imitation behavior and partial recovery. Shot accuracy linked into central research register as separate strategic extension, no baseline change. Konark QA report reviewed; portability corrections at 32caee2 passed Mac/hosted Windows regression, PR #2 included in merged PR #3. Original C1 v1 stays stopped. Mohzak Section 6 accepted mechanically; owner Section 7 completed and accepted after namespace-only replacement, activation passed and scoring inconclusive. QA CI logs and PR changes reviewed; full corrected Windows 11 notebooks not rerun, future M4 archive dependency remains. Original scientific baseline unchanged; main integrated via PR #3 at 4e209ff. No final integrated deck or rehearsal confirmed. Coordinator checked remote inventory, compact receipts, summary and C2 encounter CSV; independently recomputed grouped medians/outcome counts and inspected D1 smoke source. No independent local checkpoint/ledger execution, full manifest rehash, bootstrap rerun or teammate-machine reproduction. Treat local raw-ledger byte equality and detailed test results as published execution evidence. Recheck heads, seals, imports, private reservations and consumed budgets at each release.
 
-### 1.1 Next-action dispatch (owner holds presentation preparation until explicit request)
+### 1.1 Next-action dispatch (presentation released by owner December 6)
 
 | Order | Owner/workstream (proposed unless already assigned) | Concrete next deliverable | Gate |
 |---|---|---|---|
-| Held | All four / Utsav coordinates | Presentation preparation | Owner explicitly instructed not to start until requested; deadline remains Dec 7 |
+| Active | Utsav coordinates; parallel Codex production | Integrated 10-minute presentation, all four speakers, evidence-derived visuals and Q&A | Owner released presentation only; no additional science or main edits by workers |
 | Closed | Central 02 Codex | D1 primary negative and five-ledger fresh read-only closeout complete | No new D1 interaction or retry; seed102 low missing, full contrast only partially identified |
 | Closed | Final Repository Integration | PR #3 merged at 4e209ff, exact reviewed tree and QA ancestry verified | Main TODO authoritative; all research refs retained; no new science |
 | Closed | Owner Reactive Feint Codex | Section 7 completed at eb14022 on replacement allocation; activation passed, primary +3 pp inconclusive | Allocation consumed; original interval quarantined, Section 8 held, no repeat |
@@ -353,6 +353,9 @@ Owner decision, December 6: approved the governance synchronization and ancestry
 
 
 **Owner-approved integration receipt (December 6):** PR #3 merged via merge commit 4e209ff7dc1effd2826191eadac29fba34146224; exact parent tree a22e4e1a01a8a2bfd1286ac3136e11f0115ace03, prior main 1c82861, QA ancestor32caee2. GitHub independently confirmed PRs #2/#3 merged/closed. All ten inspected branch heads retained exactly; repository private and automatic branch deletion disabled. The four final premerge edits were PROJECT_SCOPE, AGENTS, README, TODO only. This postmerge TODO-only commit records the verified disposition; old docs-todo-dec5-review is a preserved premerge snapshot and main TODO is now authoritative. Codex's local verification receipts are referenced, not claimed as coordinator reruns. No new experiments, training, presentation or external publication. Remaining practical owner action is safely synchronize local checkout and optionally refresh Project uploads from main. Next substantive work is presentation only upon explicit owner release.
+
+
+**Presentation release:** owner explicitly requests parallel Codex production. Use pinned main 14687e880a8e8c2c1d670eda75bd2b582efcced9 and docs/EVIDENCE.md; preserve all research outputs. Reuse existing Codex workstreams with isolated presentation branches: Central 02 learning evidence, Stochastic Shot strategic evidence, Cross-Platform QA independent claims/citations and Final Repository Integration deck assembly. Owner coordinates all four speakers; no unconfirmed role treated as assigned. Main remains scientific evidence entry point; no new simulation/training/evaluation or changes to governance by workers. Draft assets can be developed concurrently; final deck review/rehearsal before submission. Historical holds in prior checkpoints are superseded by this explicit release.
 
 <details>
 <summary>December 4 historical TODO — original text, not the live checklist</summary>
