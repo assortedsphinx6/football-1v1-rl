@@ -41,3 +41,9 @@ The C1 v2 technical reproduction exactly matched the old ledger. On 64 separate 
 ## Fresh results for the presentation
 
 On 128 fresh starts, Rush prevention fell from 105/128 under continuous direct aim to 58/128 under the adaptive five-target rule (−36.72 pp, paired 95% interval −45.31 to −28.13). On 64 fresh C2 starts the mean of the three PPO median pursuit contrasts was −0.525 s (−0.667 to −0.400) under native stochastic deployment. Pre-release interception was physically attainable on 19 of those starts. PPO intercepted on none. D1 has a passing mechanical pair and no scientific treatment estimate. [Fresh-batch evidence and interpretation limits](fresh_batch/HANDOFF.md)
+
+## D1 interrupted temperature intervention
+
+**Slide wording:** Lower initial SAC temperature reduced the early prevention decline in two observed seed pairs. Early AUC gains were +8.75 and +2.75 percentage points. At 40,960 transitions both arms tied within each pair on the diagnostic starts. The run stopped before seed 103, leaving the registered three-pair rescue test unresolved. Use the diagnostic trajectory panel with its missing-seed caption. Three terminal fresh ledgers remain sealed. [Presentation figure](d1_scientific/diagnostic_prevention.png) · [Counts and paired discordances](d1_scientific/HANDOFF.md)
+
+For mechanism Q&A, the control entropy term exceeded the illustrative duration reference throughout the first 9,728 updates in both observed pairs. Pursuit responses varied by seed. One interception was discovered, sampled repeatedly, observed once in scheduled deterministic evaluation and subsequently lost. This is descriptive evidence about discovery, exposure and retention. [Entropy and pursuit figure](d1_scientific/entropy_pursuit.png) · [Replay exposure](d1_scientific/replay_exposure.csv)
