@@ -1,0 +1,21 @@
+{
+  "free_bytes": 44492496896,
+  "available_memory": 3241951232,
+  "versions": [
+    "3.11.4",
+    "2.2.6",
+    "2.9.1",
+    "1.2.2",
+    "2.7.1"
+  ],
+  "seal": "9cfabeaddd3cf4b40b6e4c9a63751d1b3436ed07ecd8fb958dbe5f56f880cb1e",
+  "weights": {
+    "1843001101/control": "82a405073f40ea7a1cd35b70238a8367e5e82deb735d19898ee7a9fcaebf87f6",
+    "1843001101/demo": "dc9e249d877edabe6e1d558bb48c951c924228ced2938241f0a9e6ae66097668",
+    "1843001102/control": "401b926a60231daad8a8bb74e5a4aee7350ddf83f42b8649fc2578e7971fe3a8",
+    "1843001102/demo": "77997eee25dec9ed1ddf43e85f0b6af41444135cb5cfa6a467ad32f2f1ce2e6b",
+    "1843001103/control": "cbe8f9511f3c82f1101fb3a691ad0eee0b174a4f6d65b5b183da5d29c19f1e84",
+    "1843001103/demo": "50f1484064a1f318269ad9969f2f3a42cf12575e3640400ed4961067bbd8a665"
+  },
+  "pid": 3418
+}

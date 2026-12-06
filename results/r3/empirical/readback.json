@@ -1,0 +1,51 @@
+[
+  {
+    "study": "a",
+    "source": "d59ae2b7c81f7f409adac72fc4e825405665911b",
+    "seal": "9cfabeaddd3cf4b40b6e4c9a63751d1b3436ed07ecd8fb958dbe5f56f880cb1e",
+    "primary": {
+      "pp": -6.25,
+      "ci": [
+        -9.375,
+        -3.515625
+      ],
+      "n": 256,
+      "positive": 0,
+      "negative": 16,
+      "equal": 240
+    },
+    "bytes": 29317294,
+    "steps": 379697,
+    "completed": 9216,
+    "elapsed_external": 128.53722687499976,
+    "complete_sha256": "d95666a7f5053240c050e62d95991ef5352f150049bbe617d397872d486d06ba",
+    "compressed_sha256": {
+      "assessment.jsonl.gz": "cb96d76324ff154d6b113ee5907b69c7dd5cf915708890b7319cfecfe45254a0",
+      "calibration.jsonl.gz": "284764eb56737696048efd0ca5a545ae48e779995ba75109cc81976c46444f9d"
+    }
+  },
+  {
+    "study": "b",
+    "source": "d59ae2b7c81f7f409adac72fc4e825405665911b",
+    "seal": "9cfabeaddd3cf4b40b6e4c9a63751d1b3436ed07ecd8fb958dbe5f56f880cb1e",
+    "primary": {
+      "pp": -7.291666666666666,
+      "ci": [
+        -11.458333333333332,
+        -3.125
+      ],
+      "n": 128,
+      "positive": 10,
+      "negative": 32,
+      "equal": 86
+    },
+    "bytes": 15116799,
+    "steps": 193267,
+    "completed": 4608,
+    "elapsed_external": 64.12648670799899,
+    "complete_sha256": "4dd9a7bd02c99bbed489ddeec2c8e82817941f0cf99cc2b692304109f302a167",
+    "compressed_sha256": {
+      "assessment.jsonl.gz": "9d6aea3d10a729ca1521b0021b54a0394f6bec0bab3695800baeee1eb1ce6316"
+    }
+  }
+]

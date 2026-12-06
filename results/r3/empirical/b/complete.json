@@ -1,0 +1,27 @@
+{
+  "resets": 4608,
+  "steps": 193267,
+  "completed": 4608,
+  "bytes": 15116799,
+  "current": [
+    "assessment",
+    1970110127,
+    "no_contact",
+    "reactive",
+    4
+  ],
+  "elapsed": 59.15652087499984,
+  "weights_after": {
+    "1843001101/control": "82a405073f40ea7a1cd35b70238a8367e5e82deb735d19898ee7a9fcaebf87f6",
+    "1843001101/demo": "dc9e249d877edabe6e1d558bb48c951c924228ced2938241f0a9e6ae66097668",
+    "1843001102/control": "401b926a60231daad8a8bb74e5a4aee7350ddf83f42b8649fc2578e7971fe3a8",
+    "1843001102/demo": "77997eee25dec9ed1ddf43e85f0b6af41444135cb5cfa6a467ad32f2f1ce2e6b",
+    "1843001103/control": "cbe8f9511f3c82f1101fb3a691ad0eee0b174a4f6d65b5b183da5d29c19f1e84",
+    "1843001103/demo": "50f1484064a1f318269ad9969f2f3a42cf12575e3640400ed4961067bbd8a665"
+  },
+  "files": {
+    "assessment.jsonl": "9de7c9ffe8dadef06c58a48e01a294be49505b32605c17b874d520a4560505f1",
+    "entry.json": "1b549a377daf8b0bb5769f15dec69c436b76262b1c3c670b4bb04e46c8c4110f",
+    "summary.json": "ac6d7fe23a297873e986a19e4b0e41512e69c17f9f0cf6c4b0b3720bac8746a9"
+  }
+}

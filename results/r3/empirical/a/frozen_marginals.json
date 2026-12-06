@@ -1,0 +1,154 @@
+{
+  "greedy": {
+    "counts": [
+      59,
+      0,
+      0,
+      0,
+      42
+    ],
+    "releases": 101,
+    "assigned": 128,
+    "uniform_fallback": false,
+    "probabilities": [
+      0.5841584158415841,
+      0.0,
+      0.0,
+      0.0,
+      0.4158415841584158
+    ]
+  },
+  "rush": {
+    "counts": [
+      45,
+      0,
+      0,
+      0,
+      54
+    ],
+    "releases": 99,
+    "assigned": 128,
+    "uniform_fallback": false,
+    "probabilities": [
+      0.45454545454545453,
+      0.0,
+      0.0,
+      0.0,
+      0.5454545454545454
+    ]
+  },
+  "ppo-s0": {
+    "counts": [
+      87,
+      0,
+      0,
+      0,
+      41
+    ],
+    "releases": 128,
+    "assigned": 128,
+    "uniform_fallback": false,
+    "probabilities": [
+      0.6796875,
+      0.0,
+      0.0,
+      0.0,
+      0.3203125
+    ]
+  },
+  "ppo-s1": {
+    "counts": [
+      90,
+      0,
+      0,
+      0,
+      38
+    ],
+    "releases": 128,
+    "assigned": 128,
+    "uniform_fallback": false,
+    "probabilities": [
+      0.703125,
+      0.0,
+      0.0,
+      0.0,
+      0.296875
+    ]
+  },
+  "ppo-s2": {
+    "counts": [
+      95,
+      0,
+      0,
+      0,
+      33
+    ],
+    "releases": 128,
+    "assigned": 128,
+    "uniform_fallback": false,
+    "probabilities": [
+      0.7421875,
+      0.0,
+      0.0,
+      0.0,
+      0.2578125
+    ]
+  },
+  "sac-s0": {
+    "counts": [
+      117,
+      0,
+      0,
+      0,
+      11
+    ],
+    "releases": 128,
+    "assigned": 128,
+    "uniform_fallback": false,
+    "probabilities": [
+      0.9140625,
+      0.0,
+      0.0,
+      0.0,
+      0.0859375
+    ]
+  },
+  "sac-s1": {
+    "counts": [
+      67,
+      0,
+      1,
+      0,
+      38
+    ],
+    "releases": 106,
+    "assigned": 128,
+    "uniform_fallback": false,
+    "probabilities": [
+      0.6320754716981132,
+      0.0,
+      0.009433962264150943,
+      0.0,
+      0.3584905660377358
+    ]
+  },
+  "sac-s2": {
+    "counts": [
+      93,
+      0,
+      0,
+      0,
+      32
+    ],
+    "releases": 125,
+    "assigned": 128,
+    "uniform_fallback": false,
+    "probabilities": [
+      0.744,
+      0.0,
+      0.0,
+      0.0,
+      0.256
+    ]
+  }
+}
