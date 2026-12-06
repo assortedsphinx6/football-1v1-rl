@@ -1,6 +1,6 @@
 # Project TODO — The Art of the Finish
 
-**Current coordination checkpoint: December 6, 2026 · R4a/b/c accepted; both retired coordinator critiques received and reconciled. R2–R7 first-wave handoffs still being reconciled; R5 coverage concern checked retrospectively. No second-wave release, no presentation.**
+**Current coordination checkpoint: December 6, 2026 · R2–R7 first-wave accepted; PRs #4 and #5 merged; local evidence custody verified by producer. See the latest Coordinator 04 acceptance and active closure queue at the end of this document for current status. Earlier readiness rows are preserved as history. No second-wave release, no presentation.**
 
 **Presentation: Monday, December 7, 2026, 3 PM Chicago time · 10 minutes + 5 minutes Q&A · all four teammates participate.**
 
@@ -1081,3 +1081,60 @@ Longer lambda closer to realized residual on raw advantages but no consistent st
 - [ ] After core work: clean repository for human readers, retain detailed reproducibility and agent instructions, remove scratch files; check teammate credit and licensing before making public.
 
 </details>
+
+## Coordinator 04 acceptance and local custody — December 6
+
+This dated entry supersedes the first-wave status column in §1.1–1.2. M0–M4 and Gate E remain frozen. R2–R7 have been accepted at the following evidence levels. Owner authorized both merges. PR #4 merged first at `94bb6bdaa2d7e0c41c5e397a543a2ee9dd505ccc`; PR #5 merged second at `941b3c0f5ef0e857f09116161ead518314b613b5`. Both reviewed source heads are ancestors of main; both source branches and all owner documents were retained. The post-merge local verifier has not yet been run.
+
+| Study | Accepted result commit | What closed and what remains open |
+|---|---|---|
+| R2 | `8b92ab7b4efd2e0abec0f353cd9fbce07a224f86` | R2a completed six cells, 614,400 training transitions and 4,200 assessments. The process stopped serializing its final NumPy Boolean. The authenticated offline readback finds +4.33 pp interception versus the +5 pp registered threshold. Prevention improved by +14.33 pp across three heterogeneous fit pairs. R2b remains a static diagnostic. D2 has no signed-gradient discriminator. R2c has a design and a cost estimate only. |
+| R3a/b | `4c8f21500926b98dcab0f3796c65e5d0d8025ea0` | Matched-support blind aim and frozen-policy timing deployments completed. Rush adaptive minus fitted-blind prevention was −6.25 pp, conditional on the registered starts and realized marginal imbalance. Reactive release reduced the three-pair zero-error active-defense gap by 7.29 pp. The active-defense timing-by-noise interaction includes zero. R3c remains a separate prospective question. |
+| R4a | `84c8f5b08bfc99b9e96968917ba9ba8c83c54434` | Mohzak’s owner-executed Section 8 confirmation completed. A4 minus A2 against Rush was −1 pp [−3,+1], compared with the separately reported Section 7 +3 pp [−1,+7]. Preserve both namespaces, the older quarantine and distinct attribution. |
+| R4b | `08cc25868d7647b07d2e5673c0d95daab03f7678` | R1-B completed 448 assignments on its 64 starts. The allocation is consumed. Further controller comparisons require new starts. |
+| R4c | `1c62b1d2985939f602aab39192d718995a67e3f4` | Saved-state refinement classified 152 of 210 first-flight cases as impossible, 50 feasible and eight unresolved. The 50 constructive certificates were verified. Pursuit, positioning and general policy value remain open. |
+| R5a | `fe0be03d14a0b0831a2f8ad8d194cfcfdde5a600` | Portable collector, nested 300/1,500 datasets, 12 BC/IQL fits and 3,600 assessments completed. The method-by-size IID interaction was +3.17 pp [−0.83,+7.33], conditional on one dataset draw and three fit pairs. The historical official coverage gate was disabled prospectively. Both saved datasets clear its numerical minima retrospectively. Quality, weighting, crossed seeds and critic mechanisms remain open in R5b. |
+| R6 | `5ab07ed7010577276c51a5401fb209e67b022bfc` | The initial launch stopped before simulation and charged 35.33 seconds. Its separately registered replacement succeeded. Cumulative accounting was 215.849 seconds. Clean-clone QA, saved-output checks, local CPU/MPS mechanical and throughput evidence are accepted at their stated levels. Physical Windows 11, CUDA and full independent learning reproduction remain unverified. |
+| R7 | `39f762654a785669a1d0065afc13ddebe93f3b69` | Coordinator 04 accepted the opt-in framework, accounted snapshots, observed phase switching, receipt hardening and manufactured hook parity. R7 had 55 passing tests. The main + #4 + #5 overlay had 60, with no failures or skips. Combined scientific execution remains gated. |
+
+### Dependencies and next decisions
+
+1. Prioritize the §1.6 crossed possession/flight test and stochastic step-zero prefit discriminator. R7’s observed-phase and prefix fixtures meet the infrastructure dependency. R4 owns the proposed 1,216-encounter controller study; it needs an exact prospective registration, fresh allocation and owner release. R2’s prefit test needs authenticated actor identities and distinct action-stream accounting.
+2. For same-state SAC/IQL action ranking, use R7’s registered branch debits and pair on physical start. For demonstration-initialized PPO and R5 quality/phase-weighting controls, separately register supervised exposure, row draws, optimizer work, seed pairing and fixed endpoints. Consider existing saved-data discount, uncertainty and cautious-keeper readbacks before new executions. Retain every RC01/RC02 and RC01/00 alternative in §1.6, including hypotheses that remain inconclusive.
+3. R3 owns any future joint factorial after R4 Section 8 and R7 mechanical acceptance. Register aim, release, steering and any extra uncertainty factor explicitly. Historical runs, R1-B, first-wave assessments and quarantined blocks cannot be reused as fresh draws.
+4. R2c remains unexecuted. The verified local M1 CPU is preferred. The 1.5× planning estimate is 3.17 hours with a slower instrumented-SAC sensitivity of approximately 4.15 hours. Before launch require an owner choice of scientific contrast, a separate sealed protocol, matched-pair assignment, fresh seed/ID collision review, an available AC-powered CPU window, memory/disk checks and a cumulative watchdog within the approved ceiling. A projection does not reserve the machine. Preserve the original failed E1 gate, held D2/E2, missing D1 seed-102 intervention fresh ledger and final-isolation limitation.
+
+### Remaining-item reconciliation
+
+The original A01–A34, H1–H15, 53-item routing and reviewer crosswalks remain intact. The locations below refer to this update’s parent TODO. Every open checkbox in its active section is retained. Historical checklists under the collapsed record retain their original wording and historical status.
+
+| Existing lines | Current disposition |
+|---|---|
+| 217–219, 224–225 | Unchanged E1 gate and eight-pair design held. R6 measured local device readiness only. D2/E2 need their respective causal and likelihood tests. |
+| 236, 352–354 | Matched blind aim, registered reactive deployment and the bounded reachability refinement closed. Risk-aware aim, thresholds, policy pursuit, combined mechanisms and learning under changed opponents stay prospective. |
+| 254, 258, 263–266, 268, 270–273 | All presentation/owner coordination, rehearsal, submission, attribution and upload synchronization remain held or owner-controlled. Local evidence preservation is complete at its stated level. |
+| 275–276, 336–341 | The new portable inventory/collector and local CPU/MPS comparison closed. Original M4 keeps its ZIP dependency. Full platform-specific reproduction, independent learning, other hardware, paired multi-device work, crossed streams and any additional empirical calibration remain conditional. |
+| 324–332 | Retain original-prefix, temperature/entropy, persistence, signed PPO clipping, critic architecture, replay/primacy, discount/reward, longer/matched compute and difficulty-stratified analyses. R2a/b constrain the explanations; their acceptance does not close the mechanism questions. |
+| 345–348 | Nested dataset-size study closed. Independent datasets, quality, mixture, phase/episode weighting, critic ranking/objectives, alternative imitation and representation remain open. |
+| 355–357, 361–363 | Additional attackers, observations/history, alternate actions, self-play, physical sensitivity, tracking evidence, reach model and richer dynamics retain their prior scope/approval status. |
+| 367–370 | Legacy IITK learning/Smurve feasibility, other algorithms, alternate frameworks/sports and non-core rendering/app ideas retain their historical dispositions. |
+
+### Preservation and repository integration
+
+The December 6 private local backup retained the working trees, ignored scientific evidence, existing packages and all seven Git databases including refs/reflogs and the two locally held commits. Per-member SHA-256 and modes were verified against a separate scratch restoration. The seven-store integrity and saved-evidence readbacks passed. The workspace archive SHA-256 is `fbf6695b65cc798e53f832953e1e63299c81a15212e21a80e9734045c7dc6dda`; the separate owner-Desktop supplement is `e5836e54643dd3b1e072d7b0556b7970a8544f10fb7a24ddb068036e25f7ddf9`. The private handoff is in `backups/20261206T164515-0600-first-wave/`. Off-device redundancy is unverified. The owner prefers not to require another off-device backup now. The local archive and scratch restore share the primary disk; this residual risk is disclosed. Reversible relocation of eligible inactive checkouts into a retained holding directory may be separately authorized; destructive removal is not authorized. Retain the primary path and six R2–R7 active paths; preserve runtime dependencies and original evidence. PR #4 and #5 integration is complete, with local fast-forward and post-merge readback outstanding. Presentation remains held.
+
+### Active closure queue (supersedes earlier first-wave readiness statuses)
+
+- [x] Accept R2–R6 first-wave results and hardened R7 at their stated evidence levels.
+- [x] Local evidence archive, independent scratch restoration and Git custody: complete at reported verification level; same-disk limitation remains.
+- [x] Integrate R6 then R7 using merge commits; verify both reviewed heads and unchanged owner documents.
+- [ ] Fast-forward local primary, run historical and continuation saved-evidence verification, preserve required runtimes, and consolidate inactive checkouts reversibly after owner release.
+- [ ] R4: crossed possession/flight controller study (candidate 1,216 encounters), saved pursuit/cautious trace audit, then bounded information-versus-control discriminator.
+- [ ] R2: step-zero stochastic competence (candidate 1,344 encounters), saved discount/replay audit, demonstration-initialized PPO (candidate 245,760 online transitions), joint critic ranking with R5, and separately registered retention intervention/longer R2c training.
+- [ ] R5: static critic and action-conflict diagnostics; prospectively gated matched composition, actor-only phase/episode weighting and crossed random streams. Coordinate shared ranking states with R2/R4/R7.
+- [ ] R3: analytical uncertainty, geometry-only aim, bounded risk-aware aim and separately registered simplified steering-by-timing study. Preserve the negative standalone feint outcome.
+- [ ] R6: resource coordination, independent verification, final platform/readback evidence. Do not repeat the completed local MPS/CPU smoke.
+- [ ] R7: maintain evidence/namespace registry and validate concrete driver requirements; no further general framework expansion.
+- [ ] Final scope dispositions, scientific synthesis and presentation/attribution/rehearsal/submission (presentation requires explicit owner release).
+
+The queue identifies priorities and candidate budgets, not empirical authorization. The original A01–A34, H1–H15 and reviewer alternatives remain the full backlog; the historical checkboxes are not extra live obligations. Close the unchanged E1 run proposal following the failed predecessor gate and retain the exploration hypothesis; do not launch D2 without signed-gradient evidence. Further algorithms, self-play, richer physics and alternate platforms require an explicit scope decision, not automatic implementation.
