@@ -88,7 +88,11 @@ for name, run_hash in idx["runs"].items():
     ledger = ((folder / "episodes.csv").read_bytes() if private else
               gzip.decompress((folder / "episodes.csv.gz").read_bytes()))
     assert sha256(ledger).hexdigest() == run["ledger_sha256"]
-    frame = pd.read_csv(BytesIO(ledger))
+    # Preserve the recorded decimal tokens in the numerical-mode example table.
+    # Windows and macOS pandas parsers can render the same archived input differently.
+    event_fields = ("time", "event_fraction", "ball_x", "ball_y", "keeper_distance")
+    types = dict.fromkeys(event_fields, str) if options.numerical else None
+    frame = pd.read_csv(BytesIO(ledger), dtype=types)
     assert frame.run_id.eq(run["run_id"]).all() and set(frame.bank) == {
         "development",
         "train",
@@ -266,7 +270,7 @@ with TemporaryDirectory() as scratch:
     inter = end_sac[1].query("outcome=='interception'").copy()
     for seed in (0, 2):
         inter[f"sac_s{seed}_outcome"] = end_sac[seed].outcome
-    inter.to_csv(OUT / "sac_s1_interceptions.csv")
+    inter.to_csv(OUT / "sac_s1_interceptions.csv", lineterminator="\n")
     colors = {"ppo": "#27668c", "sac": "#bf551f"}
     fig, ax = plt.subplots(figsize=(7, 4.2), layout="constrained")
     for algo, color in colors.items():
