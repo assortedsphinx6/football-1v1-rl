@@ -1,6 +1,6 @@
 # Independent reproduction and QA (Konark)
 
-> **December 6 editorial update.** The Windows observations and commands below describe Konark’s original checkout. Section 4 and the final wording recommendation incorporate the accepted B1 endpoint evidence. [Original submission](https://github.com/assortedsphinx6/football-1v1-rl/blob/fc0a7a15ecc8e0a86e52678477d8de9df2644b9a/docs/qa/konark_reproduction.md) · [Correction and verification handoff](portability.md)
+> **December 6 editorial update.** The Windows observations and commands below describe Konark’s original checkout. Section 4 and the final wording recommendation incorporate the accepted B1 endpoint evidence. The D7 dataset row clarifies what the committed script checks. [Original submission](https://github.com/assortedsphinx6/football-1v1-rl/blob/fc0a7a15ecc8e0a86e52678477d8de9df2644b9a/docs/qa/konark_reproduction.md) · [Correction and verification handoff](portability.md)
 
 **Base:** integrated main `1c82861d5062ea5e2f39d749b05f37de68e16413` (also spot-checked the handoff's pinned `a9b3bf94`). **Branch:** `qa-konark-reproduction`. **Dates:** December 4–5, 2026.
 **Machine:** Windows 11 Home (10.0.26300), x86-64, Intel Core Ultra 9 285H, 31.4 GB RAM, CPU only. Python 3.11.9 in a fresh `.venv`. The original evidence came from macOS on Apple Silicon (Python 3.11.4 and 3.11.14).
@@ -31,7 +31,7 @@
 | D4 | M2 development baselines on 100 shared IDs | 35 / 29 / 81 / 75 / 56% | Archived JSON matches. **Re-simulated** with `baseline_development(pitch, 3901)`: all five summaries identical, with 0 misses and 0 truncations | Pass |
 | D5 | Bank isolation over all 37 committed ledgers | Reserved IDs only in final evaluation | final_id and held_out appear only in `m3_final` and `m4_final`. Every bank label agrees with its ID range (the M1 ledger predates the ranges) | Pass |
 | D6 | M4 demonstration leakage | Demo starts disjoint from earlier IDs | 120 starts, all in the train bank, 0 overlap with any committed ledger ID; all 19,594 committed train-bank IDs are in the 20,366-ID exclusion inventory | Pass |
-| D7 | `results/m4_dataset/verify.py` (re-simulates 300 demos) | Byte-identical witness | Exit 0, 5.7 s, identical across macOS and Windows | Pass |
+| D7 | `results/m4_dataset/verify.py` (checks 300 saved demos and reconstructs keeper actions from stored observations) | Byte-identical witness | Exit 0, 5.7 s, identical across macOS and Windows | Pass |
 | D8 | `results/m4_fits/verify.py` | Pass | **AssertionError** on `initial_actor_sha256` | **Fail** (D5) |
 | D9 | `results/m4_final/verify.py` (read-only) | Tables reproduce | Exit 0 | Pass |
 | D10 | `results/m4_final/test_static.py` | Pass | 1 passed, **1 failed** (`FileNotFoundError` on `artifacts/m4-mixed-paired-v1/official-fits-01/bc-s0/checkpoint.pt`) | **Fail** (D6) |
@@ -66,7 +66,7 @@ No defect changes a reported number, and no validity defect was found in the phy
 
 ## 4. Scientific observations (independently confirmed; most already in register A29–A33 and H7)
 
-1. **IQL weighting changed the endpoint actor gradients.** The Windows review found concentrated weight values and actor fit metrics close to BC. B1 held each final IQL actor and all 9,245 training rows fixed, comparing detached advantage weights with unit weights. ESS/N was 0.9880, 0.9885 and 0.9888, yet the gradient rotated 34.2°, 76.5° and 42.5° at seeds 0, 1 and 2. ESS measures weight concentration. Signed per-row gradients can cancel, so modest reweighting can materially change their sum. This endpoint comparison leaves the historical Adam updates and the cause of the paired prevention differences unresolved. The minimum target critic reached −1.65 against a true return bound of [−1, 1]. [Accepted B1 analysis](https://github.com/assortedsphinx6/football-1v1-rl/blob/a5a0eca886d70e7cf4ac2955f12b09e99036c721/results/m3_failure_modes/gate_b1/INTERPRETATION.md)
+1. **IQL weighting changed the endpoint actor gradients.** The Windows review found endpoint weights clustered near one and actor fit metrics close to BC. B1 held each final IQL actor and all 9,245 training rows fixed, comparing detached advantage weights with unit weights. ESS/N was 0.9880, 0.9885 and 0.9888, yet the gradient rotated 34.2°, 76.5° and 42.5° at seeds 0, 1 and 2. ESS measures weight concentration. Signed per-row gradients can cancel, so modest reweighting can materially change their sum. This endpoint comparison leaves the historical Adam updates and the cause of the paired prevention differences unresolved. The minimum target critic reached −1.65 against a true return bound of [−1, 1]. [Accepted B1 analysis](https://github.com/assortedsphinx6/football-1v1-rl/blob/a5a0eca886d70e7cf4ac2955f12b09e99036c721/results/m3_failure_modes/gate_b1/INTERPRETATION.md)
 2. **Offline learners trail their demonstrators.** The expected mixture reaches 62.68% IID. BC is below it in 2 of 3 seeds (−9.8 and −7.0 pp; +3.7 pp for s1) and IQL in 2 of 3 (−18.6 and −10.4 pp; +7.9 pp for s1). All six are 3–30 pp below greedy alone. Disclosed as A33.
 3. **The adaptive bank mostly measures interception.** Every keeper without pre-shot interceptions gets 0% adaptive prevention: stationary, random, all PPO seeds and SAC-s0. Angle gets 0.8%. At 8–12 m release and 15–25 m/s, flight time is about 0.3–0.8 s, while a keeper starting from rest covers roughly 0.4–2.3 m plus 0.7 m reach, and the aim maximizes clearance. "Generalization gap" therefore largely means "did the policy learn to intercept". Partly in H7; recommend saying this explicitly on the results slide.
 4. **The three official PPO endpoints recorded zero interceptions** (0 in 3,000 IID and 1,500 adaptive encounters). Its 32–38% IID is 8–13 pp above stationary (24.6%). SAC seed spread is 41 / 72 / 47%; s1 showed the strongest interception behavior. SAC-s2 also intercepted in final evaluation. Disclosed in H1–H3 and A32.
@@ -123,7 +123,7 @@ git checkout -- results/m2_data_calibration.json                               #
 
 Logs and executed notebook copies are in the ignored `artifacts/qa/`. Scratch probe scripts (ledger audit, M2 baseline re-simulation, M4 fit hash probe) are kept locally and not committed.
 
-## 7. Suggested TODO updates (for the owner; TODO.md not edited)
+## 7. Historical TODO suggestions (see the linked December 6 handoff for current status)
 
 - [x] Independent clean-checkout reproduction: install, 144 tests, 7 notebooks, M1/M2 fixtures, bank isolation and M4 dataset replay reproduced cross-platform. No validity defect.
 - [ ] Portability fixes D1–D4: `.gitattributes`, setuptools step, Windows instructions, notebook 05 output location.

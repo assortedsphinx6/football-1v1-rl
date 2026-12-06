@@ -49,7 +49,7 @@ The executed [reference walkthrough](notebooks/00_reference.ipynb) verifies the 
 
 ## Reproduction environment
 
-Use Python 3.11 from the repository root. The runtime provenance check includes setuptools. Install 80.9.0 explicitly in the virtual environment as well as the pinned demo dependencies. Git attributes protect checkout bytes on all platforms, including the two accepted CRLF CSVs.
+Use Python 3.11 from the repository root. The runtime provenance check includes setuptools. Install 80.9.0 explicitly in the virtual environment as well as the pinned demo dependencies. Git attributes protect checkout bytes on all platforms, including the two accepted CRLF CSVs. For an existing Windows checkout with local edits, use a fresh clone or worktree of this branch to pick up the attributes.
 
 **macOS or Linux**
 
