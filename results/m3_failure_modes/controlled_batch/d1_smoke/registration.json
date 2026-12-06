@@ -1,0 +1,10 @@
+{
+  "status": "registered for review; unexecuted",
+  "sha256": {
+    "smoke.py": "161937858d9db3e1f8d8f7f13910350163a8dfab37a39a599fa68de1cf460b62",
+    "PROTOCOL.md": "1b9b1e80429ce01410e9b8a32fdeb6a8c3c207edf0b6966a1dcc1cb8d9b8e0bf",
+    "allocations.json": "b82e08582c5ba6ac2e2067fe2d47c3622cc0b4b321aa4d9c01a2a5eb89f14b64",
+    "../d1_snapshot/receipt.json": "89e3fdcf8737c1dd442cc61090ba0918bbf071d7b4a3c695ab69b2c78fec5f6b",
+    "../../gate_d1/registration.json": "1827824593021abfd1ea7c1cb87d7aa96897207869308a961a7a43e85794db85"
+  }
+}
