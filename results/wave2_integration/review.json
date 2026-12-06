@@ -1,0 +1,94 @@
+{
+  "scope": "Scientific registrations and mechanical acceptance only; consult R6 releases and native result receipts for execution.",
+  "base": "73c4455399a949ce6bada0c50b1c430b59c55baa",
+  "registry": {
+    "joint-ranking": {
+      "issued_sha256": "e05d99aeb7edb31dd3cfbc5ba23879e0b9a05e478c307bda8418aab3c05847ae",
+      "source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+      "checkout": "football-1v1-rl-r2-wave2",
+      "registration": "results/r2_wave2/MECHANICS.md",
+      "runner": "results/r2_wave2/execute.py",
+      "cells": 8,
+      "cap_s": 760,
+      "receipt_path": "artifacts/wave2-joint-ranking/receipt.json"
+    },
+    "r2-ppo": {
+      "issued_sha256": "cc550b22f14e352d83b0394818544672974e1717067d233e03cba87e729a0bbc",
+      "source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+      "checkout": "football-1v1-rl-r2-wave2",
+      "registration": "results/r2_wave2/MECHANICS.md",
+      "runner": "results/r2_wave2/execute.py",
+      "cells": 6,
+      "cap_s": 1100,
+      "receipt_path": "artifacts/wave2-r2-ppo/receipt.json"
+    },
+    "r2-prefit": {
+      "issued_sha256": "defd2c77d66a40b074fe28006bf0858ed7f38c6041227a1639790671e8142c1d",
+      "source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+      "checkout": "football-1v1-rl-r2-wave2",
+      "registration": "results/r2_wave2/MECHANICS.md",
+      "runner": "results/r2_wave2/execute.py",
+      "cells": 3,
+      "cap_s": 420,
+      "receipt_path": "artifacts/wave2-r2-prefit/receipt.json"
+    },
+    "r3-strategy": {
+      "issued_sha256": "04e42a917bc5637b53d7ae22213a9ec0789f4a82bba3b7e39a7f4d54434c0378",
+      "source": "7b9f01436d455f8b40e245c001a6b55d31a02447",
+      "checkout": "football-1v1-rl-r3",
+      "registration": "results/r3_wave2/PROTOCOL.md",
+      "runner": "results/r3_wave2/worker.py",
+      "cells": 32,
+      "cap_s": 600,
+      "receipt_path": "artifacts/r3-wave2-strategy/complete.json"
+    },
+    "r4-cross": {
+      "issued_sha256": "a6477ddb177a8d266b928213994017bbb54fa2e49c7e5dd59d0a69422b1fbf20",
+      "source": "7a10757f97eea0ad47b2dde93466cae9414f1723",
+      "checkout": "football-1v1-rl-r4-wave2",
+      "registration": "results/r4/wave2/registration.json",
+      "runner": "results/r4/wave2/driver.py",
+      "cells": 22,
+      "cap_s": 900,
+      "receipt_path": "artifacts/r4-wave2-2104000000"
+    },
+    "r5-offline": {
+      "issued_sha256": "11a4b2f0c07b200c2b7f027ffcb6d6d59ffe2a1be1b45b19ef59ed80ff9c726e",
+      "source": "7dd51616ff0f0a28a88e8bea99fb391cd29d4f96",
+      "checkout": "football-1v1-rl-r5-wave2",
+      "registration": "results/r5b/registration.json",
+      "runner": "scripts/r5b/worker.py",
+      "cells": 48,
+      "cap_s": 3000,
+      "receipt_path": "artifacts/r5b-v1/receipt.json"
+    }
+  },
+  "native_parity": {
+    "r3_driver_tests": 26,
+    "r4_saved_frame_receipt_sha256": "dbd95bb7943f178bb0b2e75f9c998c98b7f56de9691bc35f739b1c9578322dd0",
+    "r2_native_tests": 9,
+    "r5_mechanical": "Native, actor-only, phase, episode and failed-coverage fixtures passed",
+    "r7_protocol_variants_wave2_tests": 56
+  },
+  "protected": {
+    "r2-sac-long.prepared.json": "6e79832146dbb279ad7f6dd6f2a1cedd55ea1b4bc653a9c8b3ab9ce10fb30141",
+    "r2c.prepared.json": "9cf380ee3a09fc1e228f09d9470b1e7b6b4080cea7e891a46f67737788f1b0ae"
+  },
+  "restored_audit": {
+    "counts": {
+      "texts": 2831,
+      "archive_members": 1117,
+      "git_blobs": 963
+    },
+    "git_stores": 7,
+    "hits": []
+  },
+  "saved_evidence": {
+    "original_files_checked": 209,
+    "original_actor_files_matched": 12,
+    "prior_records": 10,
+    "prior_hashes": 365,
+    "indexed_records": 14,
+    "indexed_hashes": 410
+  }
+}

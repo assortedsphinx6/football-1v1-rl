@@ -29,6 +29,7 @@ COSTS = (
     "critic_updates",
     "value_updates",
     "temperature_updates",
+    "supervised_updates",
     "supervised_rows",
     "offline_rows",
     "replay_rows",
@@ -72,6 +73,8 @@ def read_panel(plan, plan_sha256, rows, actor_bytes, originals):
         or digest(canonical(plan)) != plan_sha256
     ):
         raise ValueError("Unsealed benchmark plan")
+    if digest(canonical(rows)) != sha(plan["rows_sha256"]):
+        raise ValueError("Assessment ledger digest mismatch")
     fields(plan["populations"], ("train", "diagnostic", *BANKS))
     used = set()
     for ids in plan["populations"].values():
@@ -102,6 +105,24 @@ def read_panel(plan, plan_sha256, rows, actor_bytes, originals):
     if not actors:
         raise ValueError("Missing benchmark actors")
     budgets, control_pairs, cells, expected = {}, {}, {}, set()
+    for seal, contract in plan["controls"].items():
+        fields(
+            contract,
+            (
+                "initialization",
+                "physical_pairing",
+                "policy_noise",
+                "update_budget",
+                "data_split",
+                "endpoint_rule",
+                "assessment_rule",
+            ),
+        )
+        if (
+            any(not isinstance(v, str) or not v.strip() for v in contract.values())
+            or digest(canonical(contract)) != seal
+        ):
+            raise ValueError("Incomplete or altered matched-control contract")
     for name, actor in actors.items():
         if digest(actor_bytes(name)) != sha(actor["checkpoint"]):
             raise ValueError("Checkpoint differs from registration")
@@ -125,6 +146,8 @@ def read_panel(plan, plan_sha256, rows, actor_bytes, originals):
         cells[key] = name
         controls = sha(actor["matched_controls"])
         if role == "fresh":
+            if controls not in plan["controls"]:
+                raise ValueError("Missing matched-control contract")
             pair = (algo, seed, actor["endpoint"])
             if control_pairs.setdefault(pair, controls) != controls:
                 raise ValueError("Unmatched fresh control specification")
@@ -141,7 +164,7 @@ def read_panel(plan, plan_sha256, rows, actor_bytes, originals):
                     raise ValueError("Invalid runtime")
             else:
                 integer(value)
-        budgets[name] = actor["cost"]
+        budgets[name] = dict(actor["cost"], assessment_resets=0, assessment_steps=0)
         tests = actor["evaluation"]
         fields(tests, plan["environments"])
         if tests[env] != "compatible":
@@ -170,12 +193,15 @@ def read_panel(plan, plan_sha256, rows, actor_bytes, originals):
                 raise ValueError("Missing fresh environment-by-recipe control")
     result = {}
     for row in rows:
+        integer(row["scenario_id"])
         key = (row["actor"], row["eval_env"], row["bank"], row["scenario_id"])
         if key not in expected or key in result or row["outcome"] not in OUTCOMES:
             raise ValueError("Unexpected, duplicate or invalid terminal row")
         if row["conditions"] != plan["conditions"]:
             raise ValueError("Mismatched comparison conditions")
         integer(row["steps"], 1)
+        budgets[row["actor"]]["assessment_steps"] += row["steps"]
+        budgets[row["actor"]]["assessment_resets"] += 1
         result[key] = row["outcome"]
     if set(result) != expected:
         raise ValueError("Incomplete assessment")
@@ -198,7 +224,16 @@ def rates(outcomes):
 
 
 def paired_effect(
-    panel, pairs, scenario_ids, bank, seed, resamples=2000, *, event=ACTIVE
+    panel,
+    pairs,
+    scenario_ids,
+    bank,
+    seed,
+    resamples=2000,
+    *,
+    actors,
+    event=ACTIVE,
+    strata=None,
 ):
     """pairs contains (left actor,eval env),(right actor,eval env) per matched seed.
     Each bootstrap draw shares physical IDs across all fixed checkpoints. Units: fractions.
@@ -210,6 +245,20 @@ def paired_effect(
         set(right for _, right in pairs)
     ) != len(pairs):
         raise ValueError("Duplicate seed pairs")
+    training_pairs = [
+        (actors[left[0]]["seed"], actors[right[0]]["seed"]) for left, right in pairs
+    ]
+    if any(left != right for left, right in training_pairs) or len(
+        set(training_pairs)
+    ) != len(pairs):
+        raise ValueError("Independent registered training-seed pairs required")
+    if not event or not set(event) <= set(OUTCOMES):
+        raise ValueError("Unknown outcome contrast")
+    groups = {}
+    if strata is not None and set(strata) != set(scenario_ids):
+        raise ValueError("Incomplete registered strata")
+    for index, sid in enumerate(scenario_ids):
+        groups.setdefault(strata[sid] if strata is not None else None, []).append(index)
     effects = np.array(
         [
             [
@@ -223,8 +272,10 @@ def paired_effect(
     per_seed = effects.mean(axis=1)
     per_id = effects.mean(axis=0)
     rng = np.random.default_rng(seed)
+    panels = [per_id[indices] for indices in groups.values()]
     boot = [
-        rng.choice(per_id, size=len(per_id), replace=True).mean()
+        sum(rng.choice(v, size=len(v), replace=True).sum() for v in panels)
+        / len(per_id)
         for _ in range(resamples)
     ]
     return dict(

@@ -39,10 +39,7 @@ def validate(record, root, custody, hold):
         or not hold["cap_s"]
     ):
         raise ValueError("Unexpected job, window or status")
-    if root.resolve() != root or Path(record["checkout"]) not in (
-        Path(root.name),
-        root,
-    ):
+    if root.resolve() != root or record["checkout"] != root.name:
         raise ValueError("Checkout mismatch")
     git = lambda *args: subprocess.check_output(["git", *args], cwd=root)
     if (
@@ -87,7 +84,9 @@ def validate(record, root, custody, hold):
         for name, (lo, hi) in record[field].items():
             integer(lo)
             integer(hi, lo + 1)
-            if not any(a <= lo < hi <= b for a, b in hold[field].values()):
+            if name not in hold[field] or not (
+                hold[field][name][0] <= lo < hi <= hold[field][name][1]
+            ):
                 raise ValueError(f"{name} outside reviewed {field}")
 
 
@@ -97,13 +96,33 @@ def verify_replay(record, root, registry, producer_job):
     binding = record["prefix_replay"]
     if (
         binding["reservation_sha256"] != file_digest(parent_path)
-        or binding["manifest_sha256"] != record["files"].get(binding["manifest"])
+        or binding["manifest_sha256"]
+        not in (
+            record["files"].get(binding["manifest"]),
+            record["checkpoints"].get(binding["manifest"]),
+        )
         or not re.fullmatch("[0-9a-f]{64}", binding["manifest_sha256"])
         or binding["physical_ids"] != parent["physical_ids"]["prefix"]
         or record["physical_ids"]
     ):
         raise ValueError("Unauthenticated dependent prefix replay")
-    manifest = read(safe_path(root, binding["manifest"]))
+    # Validate the actual producer's completed inventory, even if a consumer
+    # mirrored the file in a different checkout. The producer digest is conveyed
+    # independently by its reviewer before R7 issues this dependent reservation.
+    producer_root = safe_path(root.parent, parent["checkout"])
+    receipt_path = safe_path(producer_root, parent["receipt_path"])
+    receipt = read(receipt_path)
+    native_name = "raw/shared-prefix-manifest.json"
+    native_path = safe_path(receipt_path.parent, native_name)
+    if (
+        file_digest(receipt_path) != binding["producer_receipt_sha256"]
+        or receipt["job"] != producer_job
+        or (receipt_path.parent / "failure.json").exists()
+        or receipt["files"][native_name] != binding["manifest_sha256"]
+        or file_digest(native_path) != binding["manifest_sha256"]
+    ):
+        raise ValueError("Prefix manifest does not match completed producer custody")
+    manifest = read(native_path)
     starts = range(*binding["physical_ids"])
     rows = manifest["prefixes"]
     if (

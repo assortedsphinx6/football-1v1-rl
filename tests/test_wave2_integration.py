@@ -157,6 +157,17 @@ def panel_fixture():
         conditions="e" * 64,
         actors={},
     )
+    contract = dict(
+        initialization="paired initial tensors",
+        physical_pairing="same physical split",
+        policy_noise="paired deterministic",
+        update_budget="matched within recipe",
+        data_split="same assignment rule",
+        endpoint_rule="fixed final",
+        assessment_rule="paired whole IDs",
+    )
+    seal = digest(canonical(contract))
+    p["controls"] = {seal: contract}
     rows, originals = [], {}
     for algo in ("ppo", "sac", "bc", "iql"):
         for seed in (0, 1):
@@ -174,7 +185,7 @@ def panel_fixture():
                     recipe=recipe,
                     endpoint="final",
                     checkpoint=digest(name.encode()),
-                    matched_controls="f" * 64,
+                    matched_controls=seal,
                     evaluation=dict.fromkeys(("v1", "v2"), "compatible"),
                     cost=dict.fromkeys(b.COSTS, 0),
                 )
@@ -194,6 +205,7 @@ def panel_fixture():
                                 outcome="goal" if version == "v1" else "interception",
                             )
                         )
+    p["rows_sha256"] = digest(canonical(rows))
     return p, rows, originals
 
 
@@ -207,17 +219,22 @@ def test_benchmark_contract():
 
     panel, costs = read(plan, rows)
     assert len(costs) == 40 and len(panel) == 240
+    assert all(
+        c["assessment_resets"] == c["assessment_steps"] == 6 for c in costs.values()
+    )
     actors = ["ppo-" + str(i) + "-fresh-v1-original" for i in (0, 1)]
     pairs = [((name, "v1"), (name, "v2")) for name in actors]
-    effect = b.paired_effect(panel, pairs, [3, 4], "iid", 8, resamples=8)
+    effect = b.paired_effect(
+        panel, pairs, [3, 4], "iid", 8, resamples=8, actors=plan["actors"]
+    )
     assert (
         effect["conditional_scenario_interval"] == [1, 1]
         and effect["training_seed_sd"] == 0
     )
     assert (
-        b.paired_effect(panel, pairs[:1], [3, 4], "iid", 8, resamples=8)[
-            "training_seed_sd"
-        ]
+        b.paired_effect(
+            panel, pairs[:1], [3, 4], "iid", 8, resamples=8, actors=plan["actors"]
+        )["training_seed_sd"]
         is None
     )
     assert b.rates(b.OUTCOMES)["active_defense"] == 2 / 6
@@ -235,3 +252,115 @@ def test_benchmark_contract():
         mutate(changed)
         with pytest.raises(ValueError):
             read(changed, rows)
+
+
+@pytest.mark.parametrize(
+    "phase,opponent", [("flight", "dribbling"), ("possession", "direct")]
+)
+def test_pinned_r2_producer_record(checkout, tmp_path, monkeypatch, phase, opponent):
+    """Feed native producer bytes, including flight commands, to the independent reader."""
+    import importlib.util
+    import sys
+    from football_rl.env import Scenario
+    from football_rl.research.evidence import blob
+
+    producer_pin = "a109dde447affe57011562c3dc05c3c6fe88ed00"
+    monkeypatch.setattr(sys, "path", sys.path.copy())
+    for name in ("policies", "ranking"):
+        path = tmp_path / (name + ".py")
+        path.write_bytes(blob(ROOT, producer_pin, "results/r2_wave2/" + name + ".py"))
+        module_spec = importlib.util.spec_from_file_location(name, path)
+        module = importlib.util.module_from_spec(module_spec)
+        monkeypatch.setitem(sys.modules, name, module)
+        module_spec.loader.exec_module(module)
+    native = sys.modules["ranking"]
+    monkeypatch.setattr(
+        Scenario,
+        "from_id",
+        classmethod(lambda cls, sid, cfg: cls(12.0, 0.0, 4.0, 16.0, 8.0, 1.0)),
+    )
+    raw = spec(checkout)
+    for c in raw["cells"].values():
+        c["variant"].update(name="baseline-v1", opponent=opponent)
+        c["limits"].update(fixture_steps=160, fixture_resets=1, branch_restores=1)
+    raw["limits"].update(fixture_steps=320, fixture_resets=2, branch_restores=2)
+    plan = Plan.from_dict(raw)
+    auth, sig = release(plan)
+    with execute(plan, auth, sig, checkout, tmp_path / "producer") as generation:
+        live = generation.environment("a", "examples")
+        _, obs, record = native.prefix(live, 29, 0, 100, phase)
+        record["record_sha256"] = digest(canonical(record))
+    with execute(plan, auth, sig, checkout, tmp_path / "consumer") as replay:
+        dest = replay.environment("b", "examples")
+        token = reconstruct(
+            dest, json.loads(canonical(record)), record["record_sha256"]
+        )
+        restored, _ = dest.restore(token)
+        np.testing.assert_array_equal(obs, restored)
+        assert (
+            generation.actual["fixture_steps"]
+            == replay.actual["fixture_steps"]
+            == len(record["commands"])
+        )
+        assert (
+            generation.actual["fixture_resets"] == replay.actual["fixture_resets"] == 1
+        )
+
+
+def test_dependent_replay_requires_native_completion(tmp_path):
+    root = tmp_path / "consumer"
+    root.mkdir()
+    registry = tmp_path / "reservations"
+    registry.mkdir()
+    producer = tmp_path / "producer"
+    raw = producer / "run/raw"
+    raw.mkdir(parents=True)
+    parent = dict(
+        checkout="producer",
+        receipt_path="run/receipt.json",
+        source_commit="a" * 40,
+        physical_ids={"prefix": [100, 228]},
+    )
+    parent_path = registry / "joint-ranking.registered.json"
+    parent_path.write_bytes(canonical(parent))
+    rows = []
+    for i in range(64):
+        row = {"sid": 100 + i, "state": {"fixture": i}}
+        row["state_sha256"] = digest(canonical(row["state"]))
+        row["record_sha256"] = digest(canonical(row))
+        rows.append(row)
+    manifest = dict(
+        source_commit=parent["source_commit"],
+        reservation_sha256=file_digest(parent_path),
+        prefixes=rows,
+    )
+    native = raw / "shared-prefix-manifest.json"
+    native.write_bytes(canonical(manifest))
+    native_sha = file_digest(native)
+    receipt = producer / "run/receipt.json"
+    receipt.write_bytes(
+        canonical(
+            dict(
+                job="joint-ranking",
+                files={"raw/shared-prefix-manifest.json": native_sha},
+            )
+        )
+    )
+    binding = dict(
+        manifest="private-prefixes",
+        manifest_sha256=native_sha,
+        producer_receipt_sha256=file_digest(receipt),
+        reservation_sha256=file_digest(parent_path),
+        physical_ids=[100, 228],
+    )
+    record = dict(
+        prefix_replay=binding,
+        files={},
+        checkpoints={"private-prefixes": native_sha},
+        physical_ids={},
+    )
+    verify = register["verify_replay"]
+    verify(record, root, registry, "joint-ranking")
+    (producer / "run/failure.json").write_text("{}")
+    with pytest.raises(ValueError, match="completed"):
+        verify(record, root, registry, "joint-ranking")

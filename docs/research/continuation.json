@@ -246,5 +246,82 @@
       "sha256"
     ],
     "checkout": "5ab07ed7010577276c51a5401fb209e67b022bfc"
+  },
+  {
+    "study": "r2-wave2-registration",
+    "status": "R7 authenticated prospective registration and mechanical verification; empirical evidence has a separate intake",
+    "source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+    "checkout": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+    "files": {
+      "results/r2_wave2/DISPOSITION.md": "5b5d20610b8937dbab3d86bcc70f92e09efe64d5a0fa0a0adc02aeb88177dcd7",
+      "results/r2_wave2/MECHANICS.md": "54c189a0a4c8e0d3ee022610d816344c853b49bfd8cd7e20e3136fc369f0590e",
+      "results/r2_wave2/PPO.md": "8aa7f24d10d7100eefcebc4dca02381102b2e5ab136ef93e66942113873d0604",
+      "results/r2_wave2/SAVED.md": "70037e6beb808552401b715c77f8c2f2fe6b3ff9e4f03596d7712022373b0604",
+      "results/r2_wave2/auxiliary/registration.json": "16e87e03db5c3d819a83f275432ee41cf9a1948bc70310084361de918ff83128",
+      "results/r2_wave2/execute.py": "0547db9d7b648e374f5a55b14cdbf2faccb2075b4bea93760e180860e4f345cd",
+      "results/r2_wave2/joint-ranking.allowlist.json": "1bb10b36f26d590294dd732166ea871dd8259f4f66d95e2c96d32d2b5e27132b",
+      "results/r2_wave2/joint-ranking.json": "b942777fef6d9906e0db1477a825c39de59ce64ebdbc19effce8922dbf0e1186",
+      "results/r2_wave2/long/registration.json": "58733c24eafb3422c1997698680d9691dd8ef633682ea12b332da971e7a7b33a",
+      "results/r2_wave2/panel_mechanical.json": "432d74e0af78ac705964e64fa9382dfb333345079c09dc65c9e855149bcb9869",
+      "results/r2_wave2/ppo_mechanical.json": "979d20c720e6efbdb77010f81d21ad5b8eb323118454d5b4e13320755e423c6c",
+      "results/r2_wave2/ppo_plan.json": "bb9a004a97e6334b57b3a7c9bf6da3d105cc8a68e237b7edcc803ccf1466d92f",
+      "results/r2_wave2/r2-ppo.allowlist.json": "88d38b4db753e6c84d1f7166082f298ef74eb3f02ecc6eeab97e2f12b2dd413d",
+      "results/r2_wave2/r2-prefit.allowlist.json": "8f2f82740d08bbc27ec34624d0b31f522d48157a35c6a68b1ef8f0778a149bd0",
+      "results/r2_wave2/r2-prefit.json": "a1427b35f906776c2462c082da7c547aa1c6f287b12a73e1e48dddc47379b9f5",
+      "results/r2_wave2/ranking.py": "de51ee6df467dd5f7fb88968241e22f71df0f08c28a15835ead34a2ab0890d9d",
+      "results/r2_wave2/test_rank_readback.py": "4bd3085f9c814fbd3d62ed2cf96e4e196712190e013d12da4d516cd17d867c31"
+    }
+  },
+  {
+    "study": "r3-wave2-parity",
+    "status": "R7 authenticated prospective registration and mechanical verification; empirical evidence has a separate intake",
+    "source": "7b9f01436d455f8b40e245c001a6b55d31a02447",
+    "checkout": "7b9f01436d455f8b40e245c001a6b55d31a02447",
+    "files": {
+      "configs/r3_wave2.json": "1e0f71ff331dca91505dd336780ba1f7ee695c4e3661bbed27ebb8ba08d6395d",
+      "results/r3_wave2/PROTOCOL.md": "c754a9e9414bb31f28a1ed292b81f5aadc5fb5235a96baa01e427bbe3bffc527",
+      "results/r3_wave2/UNCERTAINTY.md": "06aca770285f8fd2f91c3b5e2785e9f5c9d6293c53d400186a95dd1c1eaf9bf6",
+      "results/r3_wave2/allowlist.json": "0daa8b5c0c8a93d328492c099f9e5791086ef838b4e8113d103d14ec54822318",
+      "results/r3_wave2/analytical.json": "200211b909f9f95416acf34b92da7339436f02481ed58d8dc98ac45cd58a3af3",
+      "results/r3_wave2/plan.py": "e76da47ec9351f79f3a41d99c341de0903d5e3fcaf2d861d2468a37e30b41a7f",
+      "results/r3_wave2/test_driver.py": "08297bb86f82de2c62804e04739e28fbc303e6ad4a1a6cc879491dedaec9d9f3",
+      "results/r3_wave2/validation.json": "9b8eea6663b2c3539494cd1131af946114f513b96eb4c5935bea455a1b06fc79",
+      "results/r3_wave2/worker.py": "5f702fa7c263d0fe72153dcbbdd402d86ebc70a64d48215ac0112a3072963b0b",
+      "src/football_rl/research/strategic.py": "b1bfb12a572a3fd226d8bc661438cf894161f9a669fe9ade24bce5e89a6e40c7",
+      "src/football_rl/research/strategic_forecast.py": "e373c55d6e02a2ff07485db3244fa2bca3f0dbc1d7fe769640ff68fd7faaab2d"
+    }
+  },
+  {
+    "study": "r4-wave2-parity",
+    "status": "R7 authenticated prospective registration and mechanical verification; empirical evidence has a separate intake",
+    "source": "7a10757f97eea0ad47b2dde93466cae9414f1723",
+    "checkout": "7a10757f97eea0ad47b2dde93466cae9414f1723",
+    "files": {
+      "configs/m3_official.json": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644",
+      "results/r4/wave2/PROTOCOL.md": "95eaeeab28347867a9e9eb883a4d93ffc3d03fd5aad34e7de0b3ae5656e52bab",
+      "results/r4/wave2/allowlist.json": "566ff204baf225d794a28a14a1889cb15ea22d278422cda77f5e2332b5e246aa",
+      "results/r4/wave2/analysis.py": "426df77ab76078aa54859b621121c620a2e4451400fce750a28e3a1033cd82e5",
+      "results/r4/wave2/cross.registration.json": "c364ca3e3364c77a1eb86201ed14cb8cb9f14efd4f3fea99e48f1f1a02ba3e8c",
+      "results/r4/wave2/driver.py": "7d1b577e3b977e383fb093ea5068200e66277cb03fcce17125dfef71a25551c8",
+      "results/r4/wave2/information.registration.json": "bc6e3855d5083fc644375012f4233a717622b19af4a61931c9e82c33d0476f92",
+      "results/r4/wave2/parity.json": "dbd95bb7943f178bb0b2e75f9c998c98b7f56de9691bc35f739b1c9578322dd0",
+      "results/r4/wave2/parity.py": "6019e7ba3dc7dd9b919dbdbb718b04a9cb190b1e2a2f94ae6d10da022e3e59a9",
+      "results/r4/wave2/registration.json": "531964a2099ab1460f2e3b6607fcf2bd464c94b28e49960ceee89af107d0fc5c"
+    }
+  },
+  {
+    "study": "r5-wave2-registration",
+    "status": "R7 authenticated prospective registration and mechanical verification; empirical evidence has a separate intake",
+    "source": "7dd51616ff0f0a28a88e8bea99fb391cd29d4f96",
+    "checkout": "7dd51616ff0f0a28a88e8bea99fb391cd29d4f96",
+    "files": {
+      "results/r5b/PROTOCOL.md": "b707b4f966b44c458ade53ba794b48606a775a99732d6120648614670a360aad",
+      "results/r5b/allowlist.json": "cb695aa8628cec421add8fc6dfd9aaac9fa6a76d27c7fcf3f94a3a9a7297c3f4",
+      "results/r5b/config.json": "63162e92e48e2bb1fc3e3003c0586e19f8451fa18f70a681514f99efd3c66c97",
+      "results/r5b/registration.json": "0d41081db58601cc9edae259b986303493e0d08b983c71fed1cb2eb8c532e9c3",
+      "scripts/r5b/fit.py": "a8f9ef90f965f0d416fff309e002bde95c8048b4c970573bcc17477068116b81",
+      "scripts/r5b/mechanics.py": "f251c5e268a4afd3d2e6ad159945cdf9eddfdad86cddc11d138158a3544bfa9a",
+      "scripts/r5b/worker.py": "06c9b79a2c9da35b49ef91bc8db6ee891683e9634fb999a246d0ab4580c8f855"
+    }
   }
 ]
