@@ -1,0 +1,84 @@
+{
+  "owner_plan": "080a1bbc53901015c1ee873c387ecdcf7fd38f9e",
+  "source_parent": "98ef9303d850f331d132d80269579497581eab3b",
+  "parent_seal": "653b427a978fdc2e84eb73bfd4d6c32f652055d6b53d3a2e3330346a17758e58",
+  "files": {
+    "results/r2/PROTOCOL.md": "e075a9291ddb2c0722f98cdff5e8cd6fe49ec60920ae68c8ff50e96b7b80748a",
+    "results/r2/experiment.py": "aa71b4101a3ec2e1b4cfbba02b5af9d395b65988178065dd1fbe1d47f610b256",
+    "results/r2/mechanical.json": "7be83d7842e049a06af1c733e3576ef1aa17fb46e4f8a8943eb9822e12a1444f",
+    "results/r2/namespace.json": "b7f816b6afbd8e0a911d710d549a7672bb9ab8bdff75caade241f07dd747931c",
+    "results/r2/native.py": "0aa681cac2c984948071ce8bc5a42b60bcbacede6974a17e697282a1c98d8493",
+    "results/r2/readback.py": "dac79c8175fff11078007b2fa6b038b06c11bb9dcb3fea8c513aff049e822f18",
+    "results/r2/release.py": "e5d7c21a77221c8ec64a506201edef4227e22f36248fba4067e64fa355ada460",
+    "results/r2/supervise.py": "7e46681196e6b62b165c742a6124dc490d9f2b80dcb70035c6dfdc94c8409410",
+    "results/r2/test_native.py": "f325079cc344244f6db96fc099ae1f4237ea217cdbd663c9e144f79826817055"
+  },
+  "banks": {
+    "train": [
+      1960000000,
+      1961000000
+    ],
+    "diagnostic": [
+      1962000000,
+      1962000100
+    ],
+    "fresh": [
+      1962001000,
+      1962001100
+    ],
+    "adaptive": [
+      1962002000,
+      1962002100
+    ],
+    "fixture": [
+      1962100000,
+      1962100016
+    ]
+  },
+  "pairs": [
+    {
+      "seed": 1963001101,
+      "reset": 1963001201,
+      "fit": 1963001301,
+      "online": 1963001401
+    },
+    {
+      "seed": 1963001102,
+      "reset": 1963001202,
+      "fit": 1963001302,
+      "online": 1963001402
+    },
+    {
+      "seed": 1963001103,
+      "reset": 1963001203,
+      "fit": 1963001303,
+      "online": 1963001403
+    }
+  ],
+  "bootstrap_seed": 1963001501,
+  "limits": {
+    "steps_per_cell": 102400,
+    "encounters": 4200,
+    "eval_steps": 672000,
+    "online_steps": 614400,
+    "supervised_updates": 12000,
+    "critic_updates": 611328,
+    "alpha_updates": 611328,
+    "actor_updates": 582144,
+    "threads": 1,
+    "external_seconds": 10800,
+    "retries": 0
+  },
+  "screen": {
+    "fresh_interception_mean_pp": 5,
+    "minimum_positive_pairs": 2,
+    "prevention_floor_pp": -2
+  },
+  "checkpoint": [
+    0,
+    10240,
+    25600,
+    51200,
+    102400
+  ]
+}
