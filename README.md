@@ -34,7 +34,7 @@ Engineered shot error narrowed Rush’s advantage over Angle. The learned-policy
 ## Start here
 
 - [Project scope](PROJECT_SCOPE.md) — authoritative v3.1 contract (v3.0 scientific scope unchanged), milestones and tests.
-- [December 6 master checklist](https://github.com/assortedsphinx6/football-1v1-rl/blob/a5e112a70bb341442afcb67667c76d63d247f090/TODO.md) — current coordination. [Integrated historical checklist](TODO.md).
+- [Master checklist](TODO.md) — current coordination, completed studies, limitations and deferred work. The evidence index retains a pinned historical snapshot.
 - [Development instructions](AGENTS.md) — required for teammates and coding agents.
 - [Research notes](docs/RESEARCH_NOTES.md) — detailed shared rationale, literature, alternatives, data sources and decisions.
 - [Reference audit](docs/REPLICATION_AUDIT.md) — historical source analysis and exact terminal probes.
