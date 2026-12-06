@@ -1,0 +1,63 @@
+{
+  "tests": 8,
+  "passed": true,
+  "seconds": 0.5204962079999405,
+  "empirical_encounters": 0,
+  "learning_updates": 0,
+  "measurements": {
+    "native_submitted_actions_byte_equal": 12,
+    "scripted_pipeline": {
+      "encounters": 18,
+      "steps": 24,
+      "trace_bytes": 27029
+    },
+    "gaussian_math": {
+      "white_lag1": 1.3338267290094074e-05,
+      "white_lag4": 0.00016632691162002204,
+      "white_lag8": -0.00020581281050557497,
+      "white_fixed_time_variance_range": [
+        0.9760448336601257,
+        1.0196471214294434
+      ],
+      "ar1_lag1": 0.9002001110683332,
+      "ar1_lag4": 0.656371736896019,
+      "ar1_lag8": 0.4301022741290775,
+      "ar1_fixed_time_variance_range": [
+        0.984586238861084,
+        1.0136560201644897
+      ]
+    }
+  },
+  "command": "../football-1v1-rl/.venv/bin/python -IB results/m3_failure_modes/gate_c3/test_synthetic.py",
+  "test_cases": [
+    "test_detect_mutation",
+    "test_native_sampling",
+    "test_partial_terminal_and_release",
+    "test_pipeline_and_failures",
+    "test_release_interval_and_wall",
+    "test_reset_streams",
+    "test_stationarity_and_coupling",
+    "test_terminal_crossing"
+  ],
+  "output_sha256": "ba942d16bb30af67bd5e628317dcb037faed9bca2caade86208e84653fdf74a9",
+  "verification": {
+    "registration_sha256": "fe10b8b817a4aa823b0273f6b24e08276e494fbc49a74c948529d8917ef5d3e1",
+    "verified_files": 13,
+    "verified_modules": 6,
+    "encounters": 0,
+    "updates": 0
+  },
+  "earlier_fixture_failure": {
+    "tests": 6,
+    "errors": 2,
+    "log_sha256": "fd387451a66aa59c06a56e37b12162cd84dc4d700fe8d128bf5bc4b04b056e92",
+    "reason": "JSON decoded the tuple encounter key as a list. An equal saved key failed the in-memory header comparison.",
+    "correction": "Construct the header with a list. The strict readback comparison is retained."
+  },
+  "sampling_guards": [
+    "FootballEnv.reset",
+    "Scenario.from_id",
+    "Steering.sample"
+  ],
+  "scientific_artifact_directory_absent": true
+}

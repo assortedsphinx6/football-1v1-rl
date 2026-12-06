@@ -1,0 +1,67 @@
+{
+  "experiment": "C3 correlation-matched physical exploration v1",
+  "checkpoint": "117944037def58215fe229d0b724fb2c1f6037dc",
+  "scientific_baseline": "27527610ce9f31cf62d5ba95ccd2f526e74a1114",
+  "owner_checklist": "0577771008a970ec0e970610995d9425756d457b",
+  "physical_ids": [
+    950050000,
+    950050032
+  ],
+  "fixture_seeds": [
+    1003001001,
+    1003001002,
+    1003001003,
+    1003001004
+  ],
+  "replicates": 4,
+  "rho": 0.9,
+  "noise_master": 33165031,
+  "bootstrap_seed": 33165032,
+  "bootstrap_draws": 20000,
+  "screen": {
+    "min_gap_reduction_m": 0.5,
+    "max_added_retreat_s": 0.1,
+    "max_added_wall_fraction": 0.02,
+    "max_prevention_loss": 0.02
+  },
+  "limits": {
+    "policy_encounters": 1024,
+    "rush_encounters": 32,
+    "encounters": 1056,
+    "transitions": 168960,
+    "updates": 0,
+    "seconds": 1800,
+    "trace_bytes": 536870912,
+    "free_bytes": 1073741824
+  },
+  "python": "3.11.4",
+  "versions": {
+    "numpy": "2.2.6",
+    "torch": "2.9.1",
+    "gymnasium": "1.2.2",
+    "stable-baselines3": "2.7.1"
+  },
+  "files": {
+    "results/m3_failure_modes/gate_c3/PROTOCOL.md": "b5cc7dc0b9d3ac778d1a021aa8acda7767c4f99c252cfaa327780041718202db",
+    "results/m3_failure_modes/gate_c3/allocations.json": "4bff18974fc9ef816463f04040dc5755ff0b0cf0d155465eaa644e1c0e1dcd09",
+    "results/m3_failure_modes/gate_c3/run.py": "b987f5c33310203e73f145ac4928000cd724b4e869c48794b74eea408d2dc90e",
+    "results/m3_failure_modes/gate_c3/test_synthetic.py": "ecb03e2db75b2e5e20ed83e248baab84c55126a45a1b0a6c451f4124ea399f08",
+    "results/m3_failure_modes/gate_c3/analyze.py": "c8906a14fe51c307fdb8654950d296e1e13109150fa933afa8ea6af54ba1c07f",
+    "results/m3_failure_modes/fresh_batch/r1a/bounds.py": "015bf85058589ba7275cd0ecc4dee9e74ec1082738c8d86de1d7ad95b94f7b44",
+    "configs/m3_official.json": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644",
+    "src/football_rl/__init__.py": "2489858f72a6aa479b5444c639a85b857721e8335a027cc2937607446028960a",
+    "src/football_rl/env.py": "6c67931a90ebb3215b9b36a4797f42f09e9ac25a28f048837fc4ce96e0a18b54",
+    "src/football_rl/config.py": "385042f5e9e081c0075dc0cb8a289bdf1c31d305eb0c77ebda7293d4c4d8d44b",
+    "src/football_rl/geometry.py": "f1c02ef752aeeda3623c0490e4379da3c997ba66911f10121caf219a23c38eff",
+    "src/football_rl/opponents.py": "d458af7c8c3b0d1dd7732de69c6204de458defdbb6ae3680e23df10546665945",
+    "src/football_rl/evaluation.py": "fdbd2e79eabf117b85d95490f150c79cb8f71cc91606646312f31df5dd17e7fc"
+  },
+  "installed_modules": {
+    "stable_baselines3.sac.policies": "6381c5d4b1a6d962bebdfafb884c485c2f9dda906d7b1d8cc1295553cb08e876",
+    "stable_baselines3.common.distributions": "18b1101b5f0687f2a7e12983315c0ab0c89a195afe664283b453351cd000cfa8",
+    "stable_baselines3.common.policies": "28a7b69ef3c3d7ebb5a3dad17980165c77ee7f0b6d30b9371d58b1499d670751",
+    "stable_baselines3.common.preprocessing": "cbd260d0164be15e6f1f691c1f13877b9141550bebd94da9c3fd74f1ee59153f",
+    "stable_baselines3.common.torch_layers": "b5a9fdf013ea55e0119715932cc7f82f5d3f20850199d2e0114062777126dce9",
+    "stable_baselines3.common.utils": "092289daf310c114b55a1bc59d9be53cf8bdd685396d398220556946d55c1c7d"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "baseline": "27527610ce9f31cf62d5ba95ccd2f526e74a1114",
+  "checkpoint": "117944037def58215fe229d0b724fb2c1f6037dc",
+  "owner_checklist": "0577771008a970ec0e970610995d9425756d457b",
+  "remote_heads": {
+    "origin": "1c82861d5062ea5e2f39d749b05f37de68e16413",
+    "origin/docs-dec4-handoff-refresh": "99bf46d87b6146e164f84b695f88890fbfa66346",
+    "origin/docs-final-presentation-brief": "6da76d2a7ba45b3c435f86f75a1c213cdd62e3c1",
+    "origin/docs-todo-dec5-review": "0577771008a970ec0e970610995d9425756d457b",
+    "origin/main": "1c82861d5062ea5e2f39d749b05f37de68e16413",
+    "origin/phase-m1-end-to-end": "022de55736b101ca8ee176f08d1efd90bc8e7fd7",
+    "origin/phase-m2-data-calibration": "89367a9bedb4168ff569aceae57e87646e943779",
+    "origin/phase-m2-training-readiness": "61d81bd2d1df50a67ec59097177f9e754e3cbd29",
+    "origin/phase-m3-final-evaluation": "0e999d2a32dafa14711877ac003fccd63ddfaa60",
+    "origin/phase-m3-official-experiments": "24d091c351859e7309b30624e0f3a243a1e277d2",
+    "origin/phase-m3-official-notebooks": "dba3a26d2de9ffe69678946cc087b7ded5d97e35",
+    "origin/phase-m3-official-results": "0b313d936c8e4bb6752ef1d50a9a0fbfec022e84",
+    "origin/phase-m4-official-dataset": "5d0e5f786612f6cb0415519f08b353c343c64400",
+    "origin/phase-m4-official-evaluation": "e5032a1f72f009c872b81c7a9899f1456fc6105e",
+    "origin/phase-m4-official-fitting": "16b66bc8a970a22149a8255056f88816de7e8337",
+    "origin/phase-m4-official-notebook": "27527610ce9f31cf62d5ba95ccd2f526e74a1114",
+    "origin/phase-m4-offline-preflight": "e679ec1d79f3d91527a050d6404062e0b5e4b212",
+    "origin/presentation-harley-assets": "2b7e1cdad04d686b2961511f9795678714348ce5",
+    "origin/presentation-mohzak-calibration": "92b973a7182371c6cea29e20764a6aa5f7f1c75d",
+    "origin/research-m3-failure-modes-v1": "117944037def58215fe229d0b724fb2c1f6037dc",
+    "origin/research-mohzak-reactive-feint-v1": "08e4280a5cf782e66bd45d0d0e6045d63b7922d4"
+  },
+  "tracked_text_blobs": 378,
+  "local_metadata_files": 558,
+  "local_path_hash_index_sha256": "b12c2f2fa15d8dd13b22dad3a5f3247179fdf742ab348bbfefbba8b5aecb38e8",
+  "previous_namespace_audit_sha256": "3b017bb80c093e1fb5bff40dc7d56a3212865fcb03ff3673444125ea780472b3",
+  "known_prior_ranges": {
+    "train": [
+      1000000,
+      901000000
+    ],
+    "development": [
+      910000000,
+      910000100
+    ],
+    "final_id": [
+      920000000,
+      920001000
+    ],
+    "held_out": [
+      930000000,
+      930000500
+    ],
+    "C2 diagnostic": [
+      950010000,
+      950010064
+    ],
+    "C2 assessment": [
+      950011000,
+      950011064
+    ],
+    "D1 diagnostic": [
+      950020000,
+      950020100
+    ],
+    "D1 assessment": [
+      950021000,
+      950021100
+    ],
+    "D1 training": [
+      960000000,
+      970000000
+    ],
+    "D2 diagnostic": [
+      950030000,
+      950030100
+    ],
+    "D2 assessment": [
+      950031000,
+      950031100
+    ],
+    "D2 training": [
+      970000000,
+      980000000
+    ],
+    "C1 diagnostic": [
+      950000000,
+      950000064
+    ],
+    "C1 assessment": [
+      950001000,
+      950001128
+    ],
+    "D1 smoke train": [
+      950040000,
+      950041024
+    ],
+    "D1 smoke evaluation": [
+      950041024,
+      950041025
+    ],
+    "Mohzak 940000000": [
+      940000000,
+      940000200
+    ],
+    "Mohzak 940001000": [
+      940001000,
+      940001400
+    ],
+    "Mohzak 940002000": [
+      940002000,
+      940002012
+    ],
+    "R1-B proposed only": [
+      950042000,
+      950042064
+    ]
+  },
+  "physical_ids": [
+    950050000,
+    950050032
+  ],
+  "fixture_seeds": [
+    1003001001,
+    1003001002,
+    1003001003,
+    1003001004
+  ],
+  "scope": "Published source, text, ledgers and registries at listed heads; local worktree metadata and prior historical/archive census; sealed D1 raw tree excluded. Check newly published or private reservations at release."
+}
