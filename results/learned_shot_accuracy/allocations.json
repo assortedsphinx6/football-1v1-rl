@@ -1,0 +1,219 @@
+{
+  "known_prior_intervals": {
+    "train": [
+      1000000,
+      901000000
+    ],
+    "development": [
+      910000000,
+      910000100
+    ],
+    "final_id": [
+      920000000,
+      920001000
+    ],
+    "held_out": [
+      930000000,
+      930000500
+    ],
+    "C2 diagnostic": [
+      950010000,
+      950010064
+    ],
+    "C2 assessment": [
+      950011000,
+      950011064
+    ],
+    "D1 diagnostic": [
+      950020000,
+      950020100
+    ],
+    "D1 assessment": [
+      950021000,
+      950021100
+    ],
+    "D1 training": [
+      960000000,
+      970000000
+    ],
+    "D2 diagnostic": [
+      950030000,
+      950030100
+    ],
+    "D2 assessment": [
+      950031000,
+      950031100
+    ],
+    "D2 training": [
+      970000000,
+      980000000
+    ],
+    "C1 diagnostic": [
+      950000000,
+      950000064
+    ],
+    "C1 assessment": [
+      950001000,
+      950001128
+    ],
+    "D1 smoke train": [
+      950040000,
+      950041024
+    ],
+    "D1 smoke evaluation": [
+      950041024,
+      950041025
+    ],
+    "Mohzak 940000000": [
+      940000000,
+      940000200
+    ],
+    "Mohzak 940001000": [
+      940001000,
+      940001400
+    ],
+    "Mohzak 940002000": [
+      940002000,
+      940002012
+    ],
+    "R1-B proposed only": [
+      950042000,
+      950042064
+    ],
+    "C3": [
+      950050000,
+      950050032
+    ],
+    "SAC train": [
+      1840000000,
+      1841000000
+    ],
+    "SAC diagnostic": [
+      1842000000,
+      1842000100
+    ],
+    "SAC fresh": [
+      1842001000,
+      1842001100
+    ],
+    "SAC adaptive": [
+      1842002000,
+      1842002100
+    ],
+    "pilot adaptive": [
+      1890100000,
+      1890100512
+    ],
+    "pilot direct": [
+      1890101000,
+      1890101064
+    ],
+    "pilot dribbling": [
+      1890102000,
+      1890102064
+    ],
+    "pilot_fixture": [
+      1890000000,
+      1890004096
+    ],
+    "reactive_adaptive": [
+      1900100000,
+      1900100256
+    ],
+    "reactive_synthetic": [
+      1900000000,
+      1900000016
+    ]
+  },
+  "known_seeds": [
+    1003001001,
+    1003001002,
+    1003001003,
+    1003001004,
+    1843001101,
+    1843001201,
+    1843001301,
+    1843001401,
+    1843001501,
+    1843001102,
+    1843001202,
+    1843001302,
+    1843001402,
+    1843001502,
+    1843001103,
+    1843001203,
+    1843001303,
+    1843001403,
+    1843001503,
+    1890200001,
+    1900200001
+  ],
+  "heads_at_check": {
+    "main": "1c82861d5062ea5e2f39d749b05f37de68e16413",
+    "phase-a1-reference-audit": "e223553b61aec05ed1e3979ee202efe73789c903",
+    "phase-m1-end-to-end": "210347fc6393a9a9e3b2c975d54969dddf7f8a45",
+    "phase-m2-training-readiness": "61d81bd2d1df50a67ec59097177f9e754e3cbd29",
+    "phase-m3-final-evaluation": "0e999d2a32dafa14711877ac003fccd63ddfaa60",
+    "phase-m3-official-notebooks": "dba3a26d2de9ffe69678946cc087b7ded5d97e35",
+    "phase-m3-official-results": "0b313d936c8e4bb6752ef1d50a9a0fbfec022e84",
+    "phase-m4-official-dataset": "5d0e5f786612f6cb0415519f08b353c343c64400",
+    "phase-m4-official-evaluation": "e5032a1f72f009c872b81c7a9899f1456fc6105e",
+    "phase-m4-official-fitting": "16b66bc8a970a22149a8255056f88816de7e8337",
+    "phase-m4-official-notebook": "27527610ce9f31cf62d5ba95ccd2f526e74a1114",
+    "phase-m4-offline-preflight": "e679ec1d79f3d91527a050d6404062e0b5e4b212",
+    "qa-cross-platform-portability": "fc0a7a15ecc8e0a86e52678477d8de9df2644b9a",
+    "research-c3-correlated-exploration-v1": "ec688b5ebbd12372eac84a74211d97c53e51c2f5",
+    "research-demo-init-sac-v1": "98ef9303d850f331d132d80269579497581eab3b",
+    "research-learned-shot-accuracy-v1": "9104693520d1662bfd62630b3cb2f2f41f8e37a3",
+    "research-m3-failure-modes-v1": "760b4d9541552240d82015a7f7b4bd7655482747",
+    "research-reactive-release-v1": "6276ee0c954f88e7d13d76df6950c4bcafe8b1e7",
+    "research-shot-accuracy-v1": "9104693520d1662bfd62630b3cb2f2f41f8e37a3",
+    "origin": "1c82861d5062ea5e2f39d749b05f37de68e16413",
+    "origin/docs-dec4-handoff-refresh": "99bf46d87b6146e164f84b695f88890fbfa66346",
+    "origin/docs-final-presentation-brief": "6da76d2a7ba45b3c435f86f75a1c213cdd62e3c1",
+    "origin/docs-todo-dec5-review": "dbccf3ff9d153fd872d5d2422cd214f310588f46",
+    "origin/main": "1c82861d5062ea5e2f39d749b05f37de68e16413",
+    "origin/phase-m1-end-to-end": "022de55736b101ca8ee176f08d1efd90bc8e7fd7",
+    "origin/phase-m2-data-calibration": "89367a9bedb4168ff569aceae57e87646e943779",
+    "origin/phase-m2-training-readiness": "61d81bd2d1df50a67ec59097177f9e754e3cbd29",
+    "origin/phase-m3-final-evaluation": "0e999d2a32dafa14711877ac003fccd63ddfaa60",
+    "origin/phase-m3-official-experiments": "24d091c351859e7309b30624e0f3a243a1e277d2",
+    "origin/phase-m3-official-notebooks": "dba3a26d2de9ffe69678946cc087b7ded5d97e35",
+    "origin/phase-m3-official-results": "0b313d936c8e4bb6752ef1d50a9a0fbfec022e84",
+    "origin/phase-m4-official-dataset": "5d0e5f786612f6cb0415519f08b353c343c64400",
+    "origin/phase-m4-official-evaluation": "e5032a1f72f009c872b81c7a9899f1456fc6105e",
+    "origin/phase-m4-official-fitting": "16b66bc8a970a22149a8255056f88816de7e8337",
+    "origin/phase-m4-official-notebook": "27527610ce9f31cf62d5ba95ccd2f526e74a1114",
+    "origin/phase-m4-offline-preflight": "e679ec1d79f3d91527a050d6404062e0b5e4b212",
+    "origin/presentation-harley-assets": "2b7e1cdad04d686b2961511f9795678714348ce5",
+    "origin/presentation-mohzak-calibration": "92b973a7182371c6cea29e20764a6aa5f7f1c75d",
+    "origin/qa-konark-reproduction": "fc0a7a15ecc8e0a86e52678477d8de9df2644b9a",
+    "origin/research-c3-correlated-exploration-v1": "ec688b5ebbd12372eac84a74211d97c53e51c2f5",
+    "origin/research-demo-init-sac-v1": "98ef9303d850f331d132d80269579497581eab3b",
+    "origin/research-m3-failure-modes-v1": "df31ccc4d6bff0669652bf01dd9db9497edebdf6",
+    "origin/research-mohzak-reactive-feint-v1": "08e4280a5cf782e66bd45d0d0e6045d63b7922d4",
+    "origin/research-shot-accuracy-v1": "9104693520d1662bfd62630b3cb2f2f41f8e37a3"
+  },
+  "pull_request_heads": {
+    "1": "022de55736b101ca8ee176f08d1efd90bc8e7fd7"
+  },
+  "unique_git_text_blobs": 400,
+  "local_text_files": 2119,
+  "candidate_neighborhood_hits": 0,
+  "proposed_intervals": {
+    "adaptive": [
+      1931100000,
+      1931100128
+    ],
+    "direct": [
+      1931101000,
+      1931101064
+    ],
+    "dribbling": [
+      1931102000,
+      1931102064
+    ]
+  },
+  "bootstrap_seed": 1931200001,
+  "coverage": "Published branch and PR heads plus local code, configuration and handoff text including artifact metadata and backups. Historical interval census includes Mohzak, R1-B, D1, C3, demo SAC and shot accuracy. Local reactive-release config separately checked including fixture and bootstrap reservations. Private unreported reservations cannot be observed. Recheck at release."
+}

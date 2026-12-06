@@ -1,0 +1,17 @@
+{
+  "scope": "Preparation using synthetic observations, hand-set states and fabricated ledgers",
+  "seal_sha256": "db37b3b5d7e6ea00f49e1114c6d1f97e71fc04a8d75267d144a20cbcf9be74f6",
+  "commands_from_worktree_with_registered_thread_environment": [
+    "../football-1v1-rl/.venv/bin/python -IB -m pytest -q results/learned_shot_accuracy/test_synthetic.py",
+    "../football-1v1-rl/.venv/bin/python -IB results/learned_shot_accuracy/run.py"
+  ],
+  "pytest_stdout": "........ [100%]\n8 passed in 4.83s",
+  "read_only_preflight_exit": 0,
+  "authenticated": ["1843001101/control","1843001101/demo","1843001102/control","1843001102/demo","1843001103/control","1843001103/demo"],
+  "action_parity": {"distinct_synthetic_observations_per_actor":35,"native_single_observation_comparisons":210,"submitted_action_mismatches":0,"radially_projected_action_mismatches":0},
+  "mechanical_checks": ["strict loading and rejection of a corrupted archive","unchanged actor tensors","exact assignment set","equal possession prefixes for a hand-set interception and a release with differing shot rays","known-answer paired interaction","incomplete and duplicate ledgers rejected","mismatched pre-release history rejected","one-shot completion, partial failure and reuse rejection in temporary fixture directories"],
+  "scientific_encounters": 0,
+  "training_updates": 0,
+  "registered_output_directory_exists": false,
+  "concurrent_namespace_recheck": "The local reactive-release reservation was published during preparation at 259e7a204a23d8c37f4309661058f18488974e8e with the same 1900-series ranges. Konark's concurrent 8419442 QA portability change adds read-only reproduction checks. Neither introduced a conflict."
+}
