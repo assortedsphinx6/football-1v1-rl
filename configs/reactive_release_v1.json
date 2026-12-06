@@ -1,0 +1,17 @@
+{
+  "version": "reactive-release-v1",
+  "parent": "6276ee0c954f88e7d13d76df6950c4bcafe8b1e7",
+  "pitch_source": "configs/m3_official.json",
+  "adaptive_ids_half_open": [1900100000, 1900100256],
+  "synthetic_ids_half_open": [1900000000, 1900000016],
+  "timing": ["fixed", "reactive"],
+  "sigma_degrees": [0, 4],
+  "keeper": ["rush", "angle", "no_contact"],
+  "max_depth_m": 14.0,
+  "lookahead_s": 0.5,
+  "primary": "(gap(reactive,4)-gap(reactive,0))-(gap(fixed,4)-gap(fixed,0)), gap=Rush-Angle confirmed all-assigned prevention",
+  "materiality_pp": 5,
+  "bootstrap_seed": 1900200001,
+  "bootstrap_draws": 20000,
+  "limits": {"encounters": 3072, "steps_per_start": 160, "total_steps": 491520, "seconds": 1800, "trace_bytes": 33554432, "threads": 1, "retries": 0, "learning_updates": 0}
+}

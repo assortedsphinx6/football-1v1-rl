@@ -91,6 +91,7 @@ class FootballEnv(gym.Env):
     metadata = {"render_modes": ["rgb_array"], "render_fps": 20}
     # Research variants may map the selected aim to a different point on the plane.
     _execution_target = None
+    _early_release = None
 
     def __init__(
         self,
@@ -226,6 +227,8 @@ class FootballEnv(gym.Env):
             keeper_end, keeper_v = keeper_motion(s, action, c, dt)
             ready = c.length - s.ball[0] <= self.scenario.release_distance
             shot = bool(s.shot or ready or s.time >= c.dribble_deadline)
+            if not shot and self._early_release is not None:
+                shot = self._early_release(s)
             target_y = s.target_y
             attacker_v = np.zeros(2) if shot else s.attacker_v
             ball_v = s.ball_v
