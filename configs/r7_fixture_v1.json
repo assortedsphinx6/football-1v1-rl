@@ -1,0 +1,76 @@
+{
+  "schema": "football-research/v1",
+  "kind": "fixture",
+  "study": "r7-mechanical-example",
+  "protocol": "tests/test_research_protocol.py",
+  "source_commit": "451ff38aa7dd6de90a6b9b985f1e2fb3eef5aa87",
+  "inputs": {
+    "tests/test_research_protocol.py": "979f252fd9ba85517e9f422afa5b942d802d3a47b11fba595ae5a585cf90e858",
+    "pyproject.toml": "0373f640ff62670bb9377fb1bd219a4736a53c710494e21a8aaae52ef857ab10",
+    "configs/r7_fixture_allocation.json": "62cfeef6714ba860bbc1e505382674faded9b92155cf7f0e83034aeafbc1f246"
+  },
+  "allocations": {
+    "manufactured": {
+      "phase": "fixture",
+      "start": 29,
+      "stop": 30
+    }
+  },
+  "streams": {
+    "paired": 100
+  },
+  "cells": {
+    "fixture": {
+      "variant": {
+        "name": "shot-v1",
+        "opponent": "direct",
+        "sigma_degrees": 0,
+        "arm": "A0"
+      },
+      "allocations": [
+        "manufactured"
+      ],
+      "streams": [
+        "paired"
+      ],
+      "limits": {
+        "fixture_resets": 1,
+        "fixture_steps": 1,
+        "train_resets": 0,
+        "train_steps": 0,
+        "eval_resets": 0,
+        "eval_steps": 0,
+        "collection_resets": 0,
+        "collection_steps": 0,
+        "actor_updates": 0,
+        "critic_updates": 0,
+        "temperature_updates": 0,
+        "value_updates": 0,
+        "supervised_updates": 0,
+        "supervised_rows": 0,
+        "replay_rows": 0,
+        "offline_rows": 0
+      }
+    }
+  },
+  "limits": {
+    "fixture_resets": 1,
+    "fixture_steps": 1,
+    "train_resets": 0,
+    "train_steps": 0,
+    "eval_resets": 0,
+    "eval_steps": 0,
+    "collection_resets": 0,
+    "collection_steps": 0,
+    "actor_updates": 0,
+    "critic_updates": 0,
+    "temperature_updates": 0,
+    "value_updates": 0,
+    "supervised_updates": 0,
+    "supervised_rows": 0,
+    "replay_rows": 0,
+    "offline_rows": 0
+  },
+  "wall_seconds": 60,
+  "min_free_bytes": 0
+}
