@@ -1,0 +1,4624 @@
+{
+  "cells": [
+    {
+      "opponent": "adaptive",
+      "keeper": "1843001101/control",
+      "degrees": 0,
+      "assigned": 128,
+      "pre_release_interception": 0,
+      "on_target_save": 0,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 128,
+      "truncated": 0,
+      "releases": 128,
+      "on_target_releases": 128,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.0,
+      "prevention_resolved": 0.0,
+      "active_defense_per_assigned": 0.0,
+      "on_target_save_rate": 0.0,
+      "on_target_saves_per_resolved_shot": 0.0,
+      "contact_per_resolved_shot": 0.0,
+      "shot_fixed_goals_saved": 0,
+      "mean_base_reward": -1.0
+    },
+    {
+      "opponent": "adaptive",
+      "keeper": "1843001101/control",
+      "degrees": 4,
+      "assigned": 128,
+      "pre_release_interception": 0,
+      "on_target_save": 0,
+      "off_target_contact": 0,
+      "natural_miss": 43,
+      "goal": 85,
+      "truncated": 0,
+      "releases": 128,
+      "on_target_releases": 85,
+      "on_target_per_release": 0.6640625,
+      "prevention_all_assigned": 0.3359375,
+      "prevention_resolved": 0.3359375,
+      "active_defense_per_assigned": 0.0,
+      "on_target_save_rate": 0.0,
+      "on_target_saves_per_resolved_shot": 0.0,
+      "contact_per_resolved_shot": 0.0,
+      "shot_fixed_goals_saved": 0,
+      "mean_base_reward": -0.328125
+    },
+    {
+      "opponent": "adaptive",
+      "keeper": "1843001101/demo",
+      "degrees": 0,
+      "assigned": 128,
+      "pre_release_interception": 26,
+      "on_target_save": 4,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 98,
+      "truncated": 0,
+      "releases": 102,
+      "on_target_releases": 102,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.234375,
+      "prevention_resolved": 0.234375,
+      "active_defense_per_assigned": 0.234375,
+      "on_target_save_rate": 0.0392156862745098,
+      "on_target_saves_per_resolved_shot": 0.0392156862745098,
+      "contact_per_resolved_shot": 0.0392156862745098,
+      "shot_fixed_goals_saved": 4,
+      "mean_base_reward": -0.53125
+    },
+    {
+      "opponent": "adaptive",
+      "keeper": "1843001101/demo",
+      "degrees": 4,
+      "assigned": 128,
+      "pre_release_interception": 26,
+      "on_target_save": 8,
+      "off_target_contact": 0,
+      "natural_miss": 35,
+      "goal": 59,
+      "truncated": 0,
+      "releases": 102,
+      "on_target_releases": 67,
+      "on_target_per_release": 0.6568627450980392,
+      "prevention_all_assigned": 0.5390625,
+      "prevention_resolved": 0.5390625,
+      "active_defense_per_assigned": 0.265625,
+      "on_target_save_rate": 0.11940298507462686,
+      "on_target_saves_per_resolved_shot": 0.0784313725490196,
+      "contact_per_resolved_shot": 0.0784313725490196,
+      "shot_fixed_goals_saved": 8,
+      "mean_base_reward": 0.078125
+    },
+    {
+      "opponent": "adaptive",
+      "keeper": "1843001102/control",
+      "degrees": 0,
+      "assigned": 128,
+      "pre_release_interception": 26,
+      "on_target_save": 13,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 89,
+      "truncated": 0,
+      "releases": 102,
+      "on_target_releases": 102,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.3046875,
+      "prevention_resolved": 0.3046875,
+      "active_defense_per_assigned": 0.3046875,
+      "on_target_save_rate": 0.12745098039215685,
+      "on_target_saves_per_resolved_shot": 0.12745098039215685,
+      "contact_per_resolved_shot": 0.12745098039215685,
+      "shot_fixed_goals_saved": 13,
+      "mean_base_reward": -0.390625
+    },
+    {
+      "opponent": "adaptive",
+      "keeper": "1843001102/control",
+      "degrees": 4,
+      "assigned": 128,
+      "pre_release_interception": 26,
+      "on_target_save": 12,
+      "off_target_contact": 1,
+      "natural_miss": 28,
+      "goal": 61,
+      "truncated": 0,
+      "releases": 102,
+      "on_target_releases": 73,
+      "on_target_per_release": 0.7156862745098039,
+      "prevention_all_assigned": 0.5234375,
+      "prevention_resolved": 0.5234375,
+      "active_defense_per_assigned": 0.296875,
+      "on_target_save_rate": 0.1643835616438356,
+      "on_target_saves_per_resolved_shot": 0.11764705882352941,
+      "contact_per_resolved_shot": 0.12745098039215685,
+      "shot_fixed_goals_saved": 12,
+      "mean_base_reward": 0.046875
+    },
+    {
+      "opponent": "adaptive",
+      "keeper": "1843001102/demo",
+      "degrees": 0,
+      "assigned": 128,
+      "pre_release_interception": 23,
+      "on_target_save": 10,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 95,
+      "truncated": 0,
+      "releases": 105,
+      "on_target_releases": 105,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.2578125,
+      "prevention_resolved": 0.2578125,
+      "active_defense_per_assigned": 0.2578125,
+      "on_target_save_rate": 0.09523809523809523,
+      "on_target_saves_per_resolved_shot": 0.09523809523809523,
+      "contact_per_resolved_shot": 0.09523809523809523,
+      "shot_fixed_goals_saved": 10,
+      "mean_base_reward": -0.484375
+    },
+    {
+      "opponent": "adaptive",
+      "keeper": "1843001102/demo",
+      "degrees": 4,
+      "assigned": 128,
+      "pre_release_interception": 23,
+      "on_target_save": 7,
+      "off_target_contact": 2,
+      "natural_miss": 40,
+      "goal": 56,
+      "truncated": 0,
+      "releases": 105,
+      "on_target_releases": 63,
+      "on_target_per_release": 0.6,
+      "prevention_all_assigned": 0.5625,
+      "prevention_resolved": 0.5625,
+      "active_defense_per_assigned": 0.234375,
+      "on_target_save_rate": 0.1111111111111111,
+      "on_target_saves_per_resolved_shot": 0.06666666666666667,
+      "contact_per_resolved_shot": 0.08571428571428572,
+      "shot_fixed_goals_saved": 7,
+      "mean_base_reward": 0.125
+    },
+    {
+      "opponent": "adaptive",
+      "keeper": "1843001103/control",
+      "degrees": 0,
+      "assigned": 128,
+      "pre_release_interception": 28,
+      "on_target_save": 14,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 86,
+      "truncated": 0,
+      "releases": 100,
+      "on_target_releases": 100,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.328125,
+      "prevention_resolved": 0.328125,
+      "active_defense_per_assigned": 0.328125,
+      "on_target_save_rate": 0.14,
+      "on_target_saves_per_resolved_shot": 0.14,
+      "contact_per_resolved_shot": 0.14,
+      "shot_fixed_goals_saved": 14,
+      "mean_base_reward": -0.34375
+    },
+    {
+      "opponent": "adaptive",
+      "keeper": "1843001103/control",
+      "degrees": 4,
+      "assigned": 128,
+      "pre_release_interception": 28,
+      "on_target_save": 14,
+      "off_target_contact": 2,
+      "natural_miss": 33,
+      "goal": 51,
+      "truncated": 0,
+      "releases": 100,
+      "on_target_releases": 65,
+      "on_target_per_release": 0.65,
+      "prevention_all_assigned": 0.6015625,
+      "prevention_resolved": 0.6015625,
+      "active_defense_per_assigned": 0.328125,
+      "on_target_save_rate": 0.2153846153846154,
+      "on_target_saves_per_resolved_shot": 0.14,
+      "contact_per_resolved_shot": 0.16,
+      "shot_fixed_goals_saved": 14,
+      "mean_base_reward": 0.203125
+    },
+    {
+      "opponent": "adaptive",
+      "keeper": "1843001103/demo",
+      "degrees": 0,
+      "assigned": 128,
+      "pre_release_interception": 22,
+      "on_target_save": 10,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 96,
+      "truncated": 0,
+      "releases": 106,
+      "on_target_releases": 106,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.25,
+      "prevention_resolved": 0.25,
+      "active_defense_per_assigned": 0.25,
+      "on_target_save_rate": 0.09433962264150944,
+      "on_target_saves_per_resolved_shot": 0.09433962264150944,
+      "contact_per_resolved_shot": 0.09433962264150944,
+      "shot_fixed_goals_saved": 10,
+      "mean_base_reward": -0.5
+    },
+    {
+      "opponent": "adaptive",
+      "keeper": "1843001103/demo",
+      "degrees": 4,
+      "assigned": 128,
+      "pre_release_interception": 22,
+      "on_target_save": 6,
+      "off_target_contact": 4,
+      "natural_miss": 36,
+      "goal": 60,
+      "truncated": 0,
+      "releases": 106,
+      "on_target_releases": 66,
+      "on_target_per_release": 0.6226415094339622,
+      "prevention_all_assigned": 0.53125,
+      "prevention_resolved": 0.53125,
+      "active_defense_per_assigned": 0.21875,
+      "on_target_save_rate": 0.09090909090909091,
+      "on_target_saves_per_resolved_shot": 0.05660377358490566,
+      "contact_per_resolved_shot": 0.09433962264150944,
+      "shot_fixed_goals_saved": 6,
+      "mean_base_reward": 0.0625
+    },
+    {
+      "opponent": "adaptive",
+      "keeper": "rush",
+      "degrees": 0,
+      "assigned": 128,
+      "pre_release_interception": 31,
+      "on_target_save": 22,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 75,
+      "truncated": 0,
+      "releases": 97,
+      "on_target_releases": 97,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.4140625,
+      "prevention_resolved": 0.4140625,
+      "active_defense_per_assigned": 0.4140625,
+      "on_target_save_rate": 0.2268041237113402,
+      "on_target_saves_per_resolved_shot": 0.2268041237113402,
+      "contact_per_resolved_shot": 0.2268041237113402,
+      "shot_fixed_goals_saved": 22,
+      "mean_base_reward": -0.171875
+    },
+    {
+      "opponent": "adaptive",
+      "keeper": "rush",
+      "degrees": 4,
+      "assigned": 128,
+      "pre_release_interception": 31,
+      "on_target_save": 16,
+      "off_target_contact": 11,
+      "natural_miss": 29,
+      "goal": 41,
+      "truncated": 0,
+      "releases": 97,
+      "on_target_releases": 57,
+      "on_target_per_release": 0.5876288659793815,
+      "prevention_all_assigned": 0.6796875,
+      "prevention_resolved": 0.6796875,
+      "active_defense_per_assigned": 0.3671875,
+      "on_target_save_rate": 0.2807017543859649,
+      "on_target_saves_per_resolved_shot": 0.16494845360824742,
+      "contact_per_resolved_shot": 0.27835051546391754,
+      "shot_fixed_goals_saved": 16,
+      "mean_base_reward": 0.359375
+    },
+    {
+      "opponent": "adaptive",
+      "keeper": "angle",
+      "degrees": 0,
+      "assigned": 128,
+      "pre_release_interception": 0,
+      "on_target_save": 0,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 128,
+      "truncated": 0,
+      "releases": 128,
+      "on_target_releases": 128,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.0,
+      "prevention_resolved": 0.0,
+      "active_defense_per_assigned": 0.0,
+      "on_target_save_rate": 0.0,
+      "on_target_saves_per_resolved_shot": 0.0,
+      "contact_per_resolved_shot": 0.0,
+      "shot_fixed_goals_saved": 0,
+      "mean_base_reward": -1.0
+    },
+    {
+      "opponent": "adaptive",
+      "keeper": "angle",
+      "degrees": 4,
+      "assigned": 128,
+      "pre_release_interception": 0,
+      "on_target_save": 10,
+      "off_target_contact": 0,
+      "natural_miss": 49,
+      "goal": 69,
+      "truncated": 0,
+      "releases": 128,
+      "on_target_releases": 79,
+      "on_target_per_release": 0.6171875,
+      "prevention_all_assigned": 0.4609375,
+      "prevention_resolved": 0.4609375,
+      "active_defense_per_assigned": 0.078125,
+      "on_target_save_rate": 0.12658227848101267,
+      "on_target_saves_per_resolved_shot": 0.078125,
+      "contact_per_resolved_shot": 0.078125,
+      "shot_fixed_goals_saved": 10,
+      "mean_base_reward": -0.078125
+    },
+    {
+      "opponent": "adaptive",
+      "keeper": "no_contact",
+      "degrees": 0,
+      "assigned": 128,
+      "pre_release_interception": 0,
+      "on_target_save": 0,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 128,
+      "truncated": 0,
+      "releases": 128,
+      "on_target_releases": 128,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.0,
+      "prevention_resolved": 0.0,
+      "active_defense_per_assigned": 0.0,
+      "on_target_save_rate": 0.0,
+      "on_target_saves_per_resolved_shot": 0.0,
+      "contact_per_resolved_shot": 0.0,
+      "shot_fixed_goals_saved": 0,
+      "mean_base_reward": -1.0
+    },
+    {
+      "opponent": "adaptive",
+      "keeper": "no_contact",
+      "degrees": 4,
+      "assigned": 128,
+      "pre_release_interception": 0,
+      "on_target_save": 0,
+      "off_target_contact": 0,
+      "natural_miss": 42,
+      "goal": 86,
+      "truncated": 0,
+      "releases": 128,
+      "on_target_releases": 86,
+      "on_target_per_release": 0.671875,
+      "prevention_all_assigned": 0.328125,
+      "prevention_resolved": 0.328125,
+      "active_defense_per_assigned": 0.0,
+      "on_target_save_rate": 0.0,
+      "on_target_saves_per_resolved_shot": 0.0,
+      "contact_per_resolved_shot": 0.0,
+      "shot_fixed_goals_saved": 0,
+      "mean_base_reward": -0.34375
+    },
+    {
+      "opponent": "direct",
+      "keeper": "1843001101/control",
+      "degrees": 0,
+      "assigned": 64,
+      "pre_release_interception": 0,
+      "on_target_save": 28,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 36,
+      "truncated": 0,
+      "releases": 64,
+      "on_target_releases": 64,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.4375,
+      "prevention_resolved": 0.4375,
+      "active_defense_per_assigned": 0.4375,
+      "on_target_save_rate": 0.4375,
+      "on_target_saves_per_resolved_shot": 0.4375,
+      "contact_per_resolved_shot": 0.4375,
+      "shot_fixed_goals_saved": 28,
+      "mean_base_reward": -0.125
+    },
+    {
+      "opponent": "direct",
+      "keeper": "1843001101/control",
+      "degrees": 4,
+      "assigned": 64,
+      "pre_release_interception": 0,
+      "on_target_save": 29,
+      "off_target_contact": 0,
+      "natural_miss": 4,
+      "goal": 31,
+      "truncated": 0,
+      "releases": 64,
+      "on_target_releases": 60,
+      "on_target_per_release": 0.9375,
+      "prevention_all_assigned": 0.515625,
+      "prevention_resolved": 0.515625,
+      "active_defense_per_assigned": 0.453125,
+      "on_target_save_rate": 0.48333333333333334,
+      "on_target_saves_per_resolved_shot": 0.453125,
+      "contact_per_resolved_shot": 0.453125,
+      "shot_fixed_goals_saved": 29,
+      "mean_base_reward": 0.03125
+    },
+    {
+      "opponent": "direct",
+      "keeper": "1843001101/demo",
+      "degrees": 0,
+      "assigned": 64,
+      "pre_release_interception": 14,
+      "on_target_save": 19,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 31,
+      "truncated": 0,
+      "releases": 50,
+      "on_target_releases": 50,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.515625,
+      "prevention_resolved": 0.515625,
+      "active_defense_per_assigned": 0.515625,
+      "on_target_save_rate": 0.38,
+      "on_target_saves_per_resolved_shot": 0.38,
+      "contact_per_resolved_shot": 0.38,
+      "shot_fixed_goals_saved": 19,
+      "mean_base_reward": 0.03125
+    },
+    {
+      "opponent": "direct",
+      "keeper": "1843001101/demo",
+      "degrees": 4,
+      "assigned": 64,
+      "pre_release_interception": 14,
+      "on_target_save": 18,
+      "off_target_contact": 0,
+      "natural_miss": 3,
+      "goal": 29,
+      "truncated": 0,
+      "releases": 50,
+      "on_target_releases": 47,
+      "on_target_per_release": 0.94,
+      "prevention_all_assigned": 0.546875,
+      "prevention_resolved": 0.546875,
+      "active_defense_per_assigned": 0.5,
+      "on_target_save_rate": 0.3829787234042553,
+      "on_target_saves_per_resolved_shot": 0.36,
+      "contact_per_resolved_shot": 0.36,
+      "shot_fixed_goals_saved": 18,
+      "mean_base_reward": 0.09375
+    },
+    {
+      "opponent": "direct",
+      "keeper": "1843001102/control",
+      "degrees": 0,
+      "assigned": 64,
+      "pre_release_interception": 12,
+      "on_target_save": 20,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 32,
+      "truncated": 0,
+      "releases": 52,
+      "on_target_releases": 52,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.5,
+      "prevention_resolved": 0.5,
+      "active_defense_per_assigned": 0.5,
+      "on_target_save_rate": 0.38461538461538464,
+      "on_target_saves_per_resolved_shot": 0.38461538461538464,
+      "contact_per_resolved_shot": 0.38461538461538464,
+      "shot_fixed_goals_saved": 20,
+      "mean_base_reward": 0.0
+    },
+    {
+      "opponent": "direct",
+      "keeper": "1843001102/control",
+      "degrees": 4,
+      "assigned": 64,
+      "pre_release_interception": 12,
+      "on_target_save": 20,
+      "off_target_contact": 1,
+      "natural_miss": 3,
+      "goal": 28,
+      "truncated": 0,
+      "releases": 52,
+      "on_target_releases": 48,
+      "on_target_per_release": 0.9230769230769231,
+      "prevention_all_assigned": 0.5625,
+      "prevention_resolved": 0.5625,
+      "active_defense_per_assigned": 0.5,
+      "on_target_save_rate": 0.4166666666666667,
+      "on_target_saves_per_resolved_shot": 0.38461538461538464,
+      "contact_per_resolved_shot": 0.40384615384615385,
+      "shot_fixed_goals_saved": 20,
+      "mean_base_reward": 0.125
+    },
+    {
+      "opponent": "direct",
+      "keeper": "1843001102/demo",
+      "degrees": 0,
+      "assigned": 64,
+      "pre_release_interception": 13,
+      "on_target_save": 31,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 20,
+      "truncated": 0,
+      "releases": 51,
+      "on_target_releases": 51,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.6875,
+      "prevention_resolved": 0.6875,
+      "active_defense_per_assigned": 0.6875,
+      "on_target_save_rate": 0.6078431372549019,
+      "on_target_saves_per_resolved_shot": 0.6078431372549019,
+      "contact_per_resolved_shot": 0.6078431372549019,
+      "shot_fixed_goals_saved": 31,
+      "mean_base_reward": 0.375
+    },
+    {
+      "opponent": "direct",
+      "keeper": "1843001102/demo",
+      "degrees": 4,
+      "assigned": 64,
+      "pre_release_interception": 13,
+      "on_target_save": 32,
+      "off_target_contact": 2,
+      "natural_miss": 1,
+      "goal": 16,
+      "truncated": 0,
+      "releases": 51,
+      "on_target_releases": 48,
+      "on_target_per_release": 0.9411764705882353,
+      "prevention_all_assigned": 0.75,
+      "prevention_resolved": 0.75,
+      "active_defense_per_assigned": 0.703125,
+      "on_target_save_rate": 0.6666666666666666,
+      "on_target_saves_per_resolved_shot": 0.6274509803921569,
+      "contact_per_resolved_shot": 0.6666666666666666,
+      "shot_fixed_goals_saved": 32,
+      "mean_base_reward": 0.5
+    },
+    {
+      "opponent": "direct",
+      "keeper": "1843001103/control",
+      "degrees": 0,
+      "assigned": 64,
+      "pre_release_interception": 13,
+      "on_target_save": 23,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 28,
+      "truncated": 0,
+      "releases": 51,
+      "on_target_releases": 51,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.5625,
+      "prevention_resolved": 0.5625,
+      "active_defense_per_assigned": 0.5625,
+      "on_target_save_rate": 0.45098039215686275,
+      "on_target_saves_per_resolved_shot": 0.45098039215686275,
+      "contact_per_resolved_shot": 0.45098039215686275,
+      "shot_fixed_goals_saved": 23,
+      "mean_base_reward": 0.125
+    },
+    {
+      "opponent": "direct",
+      "keeper": "1843001103/control",
+      "degrees": 4,
+      "assigned": 64,
+      "pre_release_interception": 13,
+      "on_target_save": 27,
+      "off_target_contact": 0,
+      "natural_miss": 3,
+      "goal": 21,
+      "truncated": 0,
+      "releases": 51,
+      "on_target_releases": 48,
+      "on_target_per_release": 0.9411764705882353,
+      "prevention_all_assigned": 0.671875,
+      "prevention_resolved": 0.671875,
+      "active_defense_per_assigned": 0.625,
+      "on_target_save_rate": 0.5625,
+      "on_target_saves_per_resolved_shot": 0.5294117647058824,
+      "contact_per_resolved_shot": 0.5294117647058824,
+      "shot_fixed_goals_saved": 27,
+      "mean_base_reward": 0.34375
+    },
+    {
+      "opponent": "direct",
+      "keeper": "1843001103/demo",
+      "degrees": 0,
+      "assigned": 64,
+      "pre_release_interception": 11,
+      "on_target_save": 21,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 32,
+      "truncated": 0,
+      "releases": 53,
+      "on_target_releases": 53,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.5,
+      "prevention_resolved": 0.5,
+      "active_defense_per_assigned": 0.5,
+      "on_target_save_rate": 0.39622641509433965,
+      "on_target_saves_per_resolved_shot": 0.39622641509433965,
+      "contact_per_resolved_shot": 0.39622641509433965,
+      "shot_fixed_goals_saved": 21,
+      "mean_base_reward": 0.0
+    },
+    {
+      "opponent": "direct",
+      "keeper": "1843001103/demo",
+      "degrees": 4,
+      "assigned": 64,
+      "pre_release_interception": 11,
+      "on_target_save": 21,
+      "off_target_contact": 1,
+      "natural_miss": 3,
+      "goal": 28,
+      "truncated": 0,
+      "releases": 53,
+      "on_target_releases": 49,
+      "on_target_per_release": 0.9245283018867925,
+      "prevention_all_assigned": 0.5625,
+      "prevention_resolved": 0.5625,
+      "active_defense_per_assigned": 0.5,
+      "on_target_save_rate": 0.42857142857142855,
+      "on_target_saves_per_resolved_shot": 0.39622641509433965,
+      "contact_per_resolved_shot": 0.41509433962264153,
+      "shot_fixed_goals_saved": 21,
+      "mean_base_reward": 0.125
+    },
+    {
+      "opponent": "direct",
+      "keeper": "rush",
+      "degrees": 0,
+      "assigned": 64,
+      "pre_release_interception": 19,
+      "on_target_save": 32,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 13,
+      "truncated": 0,
+      "releases": 45,
+      "on_target_releases": 45,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.796875,
+      "prevention_resolved": 0.796875,
+      "active_defense_per_assigned": 0.796875,
+      "on_target_save_rate": 0.7111111111111111,
+      "on_target_saves_per_resolved_shot": 0.7111111111111111,
+      "contact_per_resolved_shot": 0.7111111111111111,
+      "shot_fixed_goals_saved": 32,
+      "mean_base_reward": 0.59375
+    },
+    {
+      "opponent": "direct",
+      "keeper": "rush",
+      "degrees": 4,
+      "assigned": 64,
+      "pre_release_interception": 19,
+      "on_target_save": 31,
+      "off_target_contact": 1,
+      "natural_miss": 1,
+      "goal": 12,
+      "truncated": 0,
+      "releases": 45,
+      "on_target_releases": 43,
+      "on_target_per_release": 0.9555555555555556,
+      "prevention_all_assigned": 0.8125,
+      "prevention_resolved": 0.8125,
+      "active_defense_per_assigned": 0.78125,
+      "on_target_save_rate": 0.7209302325581395,
+      "on_target_saves_per_resolved_shot": 0.6888888888888889,
+      "contact_per_resolved_shot": 0.7111111111111111,
+      "shot_fixed_goals_saved": 31,
+      "mean_base_reward": 0.625
+    },
+    {
+      "opponent": "direct",
+      "keeper": "angle",
+      "degrees": 0,
+      "assigned": 64,
+      "pre_release_interception": 0,
+      "on_target_save": 36,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 28,
+      "truncated": 0,
+      "releases": 64,
+      "on_target_releases": 64,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.5625,
+      "prevention_resolved": 0.5625,
+      "active_defense_per_assigned": 0.5625,
+      "on_target_save_rate": 0.5625,
+      "on_target_saves_per_resolved_shot": 0.5625,
+      "contact_per_resolved_shot": 0.5625,
+      "shot_fixed_goals_saved": 36,
+      "mean_base_reward": 0.125
+    },
+    {
+      "opponent": "direct",
+      "keeper": "angle",
+      "degrees": 4,
+      "assigned": 64,
+      "pre_release_interception": 0,
+      "on_target_save": 34,
+      "off_target_contact": 0,
+      "natural_miss": 4,
+      "goal": 26,
+      "truncated": 0,
+      "releases": 64,
+      "on_target_releases": 60,
+      "on_target_per_release": 0.9375,
+      "prevention_all_assigned": 0.59375,
+      "prevention_resolved": 0.59375,
+      "active_defense_per_assigned": 0.53125,
+      "on_target_save_rate": 0.5666666666666667,
+      "on_target_saves_per_resolved_shot": 0.53125,
+      "contact_per_resolved_shot": 0.53125,
+      "shot_fixed_goals_saved": 34,
+      "mean_base_reward": 0.1875
+    },
+    {
+      "opponent": "direct",
+      "keeper": "no_contact",
+      "degrees": 0,
+      "assigned": 64,
+      "pre_release_interception": 0,
+      "on_target_save": 0,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 64,
+      "truncated": 0,
+      "releases": 64,
+      "on_target_releases": 64,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.0,
+      "prevention_resolved": 0.0,
+      "active_defense_per_assigned": 0.0,
+      "on_target_save_rate": 0.0,
+      "on_target_saves_per_resolved_shot": 0.0,
+      "contact_per_resolved_shot": 0.0,
+      "shot_fixed_goals_saved": 0,
+      "mean_base_reward": -1.0
+    },
+    {
+      "opponent": "direct",
+      "keeper": "no_contact",
+      "degrees": 4,
+      "assigned": 64,
+      "pre_release_interception": 0,
+      "on_target_save": 0,
+      "off_target_contact": 0,
+      "natural_miss": 4,
+      "goal": 60,
+      "truncated": 0,
+      "releases": 64,
+      "on_target_releases": 60,
+      "on_target_per_release": 0.9375,
+      "prevention_all_assigned": 0.0625,
+      "prevention_resolved": 0.0625,
+      "active_defense_per_assigned": 0.0,
+      "on_target_save_rate": 0.0,
+      "on_target_saves_per_resolved_shot": 0.0,
+      "contact_per_resolved_shot": 0.0,
+      "shot_fixed_goals_saved": 0,
+      "mean_base_reward": -0.875
+    },
+    {
+      "opponent": "dribbling",
+      "keeper": "1843001101/control",
+      "degrees": 0,
+      "assigned": 64,
+      "pre_release_interception": 0,
+      "on_target_save": 27,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 37,
+      "truncated": 0,
+      "releases": 64,
+      "on_target_releases": 64,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.421875,
+      "prevention_resolved": 0.421875,
+      "active_defense_per_assigned": 0.421875,
+      "on_target_save_rate": 0.421875,
+      "on_target_saves_per_resolved_shot": 0.421875,
+      "contact_per_resolved_shot": 0.421875,
+      "shot_fixed_goals_saved": 27,
+      "mean_base_reward": -0.15625
+    },
+    {
+      "opponent": "dribbling",
+      "keeper": "1843001101/control",
+      "degrees": 4,
+      "assigned": 64,
+      "pre_release_interception": 0,
+      "on_target_save": 24,
+      "off_target_contact": 0,
+      "natural_miss": 1,
+      "goal": 39,
+      "truncated": 0,
+      "releases": 64,
+      "on_target_releases": 63,
+      "on_target_per_release": 0.984375,
+      "prevention_all_assigned": 0.390625,
+      "prevention_resolved": 0.390625,
+      "active_defense_per_assigned": 0.375,
+      "on_target_save_rate": 0.38095238095238093,
+      "on_target_saves_per_resolved_shot": 0.375,
+      "contact_per_resolved_shot": 0.375,
+      "shot_fixed_goals_saved": 24,
+      "mean_base_reward": -0.21875
+    },
+    {
+      "opponent": "dribbling",
+      "keeper": "1843001101/demo",
+      "degrees": 0,
+      "assigned": 64,
+      "pre_release_interception": 12,
+      "on_target_save": 30,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 22,
+      "truncated": 0,
+      "releases": 52,
+      "on_target_releases": 52,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.65625,
+      "prevention_resolved": 0.65625,
+      "active_defense_per_assigned": 0.65625,
+      "on_target_save_rate": 0.5769230769230769,
+      "on_target_saves_per_resolved_shot": 0.5769230769230769,
+      "contact_per_resolved_shot": 0.5769230769230769,
+      "shot_fixed_goals_saved": 30,
+      "mean_base_reward": 0.3125
+    },
+    {
+      "opponent": "dribbling",
+      "keeper": "1843001101/demo",
+      "degrees": 4,
+      "assigned": 64,
+      "pre_release_interception": 12,
+      "on_target_save": 30,
+      "off_target_contact": 1,
+      "natural_miss": 0,
+      "goal": 21,
+      "truncated": 0,
+      "releases": 52,
+      "on_target_releases": 51,
+      "on_target_per_release": 0.9807692307692307,
+      "prevention_all_assigned": 0.671875,
+      "prevention_resolved": 0.671875,
+      "active_defense_per_assigned": 0.65625,
+      "on_target_save_rate": 0.5882352941176471,
+      "on_target_saves_per_resolved_shot": 0.5769230769230769,
+      "contact_per_resolved_shot": 0.5961538461538461,
+      "shot_fixed_goals_saved": 30,
+      "mean_base_reward": 0.34375
+    },
+    {
+      "opponent": "dribbling",
+      "keeper": "1843001102/control",
+      "degrees": 0,
+      "assigned": 64,
+      "pre_release_interception": 9,
+      "on_target_save": 33,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 22,
+      "truncated": 0,
+      "releases": 55,
+      "on_target_releases": 55,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.65625,
+      "prevention_resolved": 0.65625,
+      "active_defense_per_assigned": 0.65625,
+      "on_target_save_rate": 0.6,
+      "on_target_saves_per_resolved_shot": 0.6,
+      "contact_per_resolved_shot": 0.6,
+      "shot_fixed_goals_saved": 33,
+      "mean_base_reward": 0.3125
+    },
+    {
+      "opponent": "dribbling",
+      "keeper": "1843001102/control",
+      "degrees": 4,
+      "assigned": 64,
+      "pre_release_interception": 9,
+      "on_target_save": 29,
+      "off_target_contact": 1,
+      "natural_miss": 0,
+      "goal": 25,
+      "truncated": 0,
+      "releases": 55,
+      "on_target_releases": 54,
+      "on_target_per_release": 0.9818181818181818,
+      "prevention_all_assigned": 0.609375,
+      "prevention_resolved": 0.609375,
+      "active_defense_per_assigned": 0.59375,
+      "on_target_save_rate": 0.5370370370370371,
+      "on_target_saves_per_resolved_shot": 0.5272727272727272,
+      "contact_per_resolved_shot": 0.5454545454545454,
+      "shot_fixed_goals_saved": 29,
+      "mean_base_reward": 0.21875
+    },
+    {
+      "opponent": "dribbling",
+      "keeper": "1843001102/demo",
+      "degrees": 0,
+      "assigned": 64,
+      "pre_release_interception": 11,
+      "on_target_save": 31,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 22,
+      "truncated": 0,
+      "releases": 53,
+      "on_target_releases": 53,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.65625,
+      "prevention_resolved": 0.65625,
+      "active_defense_per_assigned": 0.65625,
+      "on_target_save_rate": 0.5849056603773585,
+      "on_target_saves_per_resolved_shot": 0.5849056603773585,
+      "contact_per_resolved_shot": 0.5849056603773585,
+      "shot_fixed_goals_saved": 31,
+      "mean_base_reward": 0.3125
+    },
+    {
+      "opponent": "dribbling",
+      "keeper": "1843001102/demo",
+      "degrees": 4,
+      "assigned": 64,
+      "pre_release_interception": 11,
+      "on_target_save": 29,
+      "off_target_contact": 0,
+      "natural_miss": 1,
+      "goal": 23,
+      "truncated": 0,
+      "releases": 53,
+      "on_target_releases": 52,
+      "on_target_per_release": 0.9811320754716981,
+      "prevention_all_assigned": 0.640625,
+      "prevention_resolved": 0.640625,
+      "active_defense_per_assigned": 0.625,
+      "on_target_save_rate": 0.5576923076923077,
+      "on_target_saves_per_resolved_shot": 0.5471698113207547,
+      "contact_per_resolved_shot": 0.5471698113207547,
+      "shot_fixed_goals_saved": 29,
+      "mean_base_reward": 0.28125
+    },
+    {
+      "opponent": "dribbling",
+      "keeper": "1843001103/control",
+      "degrees": 0,
+      "assigned": 64,
+      "pre_release_interception": 10,
+      "on_target_save": 25,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 29,
+      "truncated": 0,
+      "releases": 54,
+      "on_target_releases": 54,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.546875,
+      "prevention_resolved": 0.546875,
+      "active_defense_per_assigned": 0.546875,
+      "on_target_save_rate": 0.46296296296296297,
+      "on_target_saves_per_resolved_shot": 0.46296296296296297,
+      "contact_per_resolved_shot": 0.46296296296296297,
+      "shot_fixed_goals_saved": 25,
+      "mean_base_reward": 0.09375
+    },
+    {
+      "opponent": "dribbling",
+      "keeper": "1843001103/control",
+      "degrees": 4,
+      "assigned": 64,
+      "pre_release_interception": 10,
+      "on_target_save": 28,
+      "off_target_contact": 1,
+      "natural_miss": 0,
+      "goal": 25,
+      "truncated": 0,
+      "releases": 54,
+      "on_target_releases": 53,
+      "on_target_per_release": 0.9814814814814815,
+      "prevention_all_assigned": 0.609375,
+      "prevention_resolved": 0.609375,
+      "active_defense_per_assigned": 0.59375,
+      "on_target_save_rate": 0.5283018867924528,
+      "on_target_saves_per_resolved_shot": 0.5185185185185185,
+      "contact_per_resolved_shot": 0.5370370370370371,
+      "shot_fixed_goals_saved": 28,
+      "mean_base_reward": 0.21875
+    },
+    {
+      "opponent": "dribbling",
+      "keeper": "1843001103/demo",
+      "degrees": 0,
+      "assigned": 64,
+      "pre_release_interception": 8,
+      "on_target_save": 33,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 23,
+      "truncated": 0,
+      "releases": 56,
+      "on_target_releases": 56,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.640625,
+      "prevention_resolved": 0.640625,
+      "active_defense_per_assigned": 0.640625,
+      "on_target_save_rate": 0.5892857142857143,
+      "on_target_saves_per_resolved_shot": 0.5892857142857143,
+      "contact_per_resolved_shot": 0.5892857142857143,
+      "shot_fixed_goals_saved": 33,
+      "mean_base_reward": 0.28125
+    },
+    {
+      "opponent": "dribbling",
+      "keeper": "1843001103/demo",
+      "degrees": 4,
+      "assigned": 64,
+      "pre_release_interception": 8,
+      "on_target_save": 30,
+      "off_target_contact": 1,
+      "natural_miss": 0,
+      "goal": 25,
+      "truncated": 0,
+      "releases": 56,
+      "on_target_releases": 55,
+      "on_target_per_release": 0.9821428571428571,
+      "prevention_all_assigned": 0.609375,
+      "prevention_resolved": 0.609375,
+      "active_defense_per_assigned": 0.59375,
+      "on_target_save_rate": 0.5454545454545454,
+      "on_target_saves_per_resolved_shot": 0.5357142857142857,
+      "contact_per_resolved_shot": 0.5535714285714286,
+      "shot_fixed_goals_saved": 30,
+      "mean_base_reward": 0.21875
+    },
+    {
+      "opponent": "dribbling",
+      "keeper": "rush",
+      "degrees": 0,
+      "assigned": 64,
+      "pre_release_interception": 14,
+      "on_target_save": 38,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 12,
+      "truncated": 0,
+      "releases": 50,
+      "on_target_releases": 50,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.8125,
+      "prevention_resolved": 0.8125,
+      "active_defense_per_assigned": 0.8125,
+      "on_target_save_rate": 0.76,
+      "on_target_saves_per_resolved_shot": 0.76,
+      "contact_per_resolved_shot": 0.76,
+      "shot_fixed_goals_saved": 38,
+      "mean_base_reward": 0.625
+    },
+    {
+      "opponent": "dribbling",
+      "keeper": "rush",
+      "degrees": 4,
+      "assigned": 64,
+      "pre_release_interception": 14,
+      "on_target_save": 36,
+      "off_target_contact": 1,
+      "natural_miss": 0,
+      "goal": 13,
+      "truncated": 0,
+      "releases": 50,
+      "on_target_releases": 49,
+      "on_target_per_release": 0.98,
+      "prevention_all_assigned": 0.796875,
+      "prevention_resolved": 0.796875,
+      "active_defense_per_assigned": 0.78125,
+      "on_target_save_rate": 0.7346938775510204,
+      "on_target_saves_per_resolved_shot": 0.72,
+      "contact_per_resolved_shot": 0.74,
+      "shot_fixed_goals_saved": 36,
+      "mean_base_reward": 0.59375
+    },
+    {
+      "opponent": "dribbling",
+      "keeper": "angle",
+      "degrees": 0,
+      "assigned": 64,
+      "pre_release_interception": 0,
+      "on_target_save": 36,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 28,
+      "truncated": 0,
+      "releases": 64,
+      "on_target_releases": 64,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.5625,
+      "prevention_resolved": 0.5625,
+      "active_defense_per_assigned": 0.5625,
+      "on_target_save_rate": 0.5625,
+      "on_target_saves_per_resolved_shot": 0.5625,
+      "contact_per_resolved_shot": 0.5625,
+      "shot_fixed_goals_saved": 36,
+      "mean_base_reward": 0.125
+    },
+    {
+      "opponent": "dribbling",
+      "keeper": "angle",
+      "degrees": 4,
+      "assigned": 64,
+      "pre_release_interception": 0,
+      "on_target_save": 36,
+      "off_target_contact": 0,
+      "natural_miss": 1,
+      "goal": 27,
+      "truncated": 0,
+      "releases": 64,
+      "on_target_releases": 63,
+      "on_target_per_release": 0.984375,
+      "prevention_all_assigned": 0.578125,
+      "prevention_resolved": 0.578125,
+      "active_defense_per_assigned": 0.5625,
+      "on_target_save_rate": 0.5714285714285714,
+      "on_target_saves_per_resolved_shot": 0.5625,
+      "contact_per_resolved_shot": 0.5625,
+      "shot_fixed_goals_saved": 36,
+      "mean_base_reward": 0.15625
+    },
+    {
+      "opponent": "dribbling",
+      "keeper": "no_contact",
+      "degrees": 0,
+      "assigned": 64,
+      "pre_release_interception": 0,
+      "on_target_save": 0,
+      "off_target_contact": 0,
+      "natural_miss": 0,
+      "goal": 64,
+      "truncated": 0,
+      "releases": 64,
+      "on_target_releases": 64,
+      "on_target_per_release": 1.0,
+      "prevention_all_assigned": 0.0,
+      "prevention_resolved": 0.0,
+      "active_defense_per_assigned": 0.0,
+      "on_target_save_rate": 0.0,
+      "on_target_saves_per_resolved_shot": 0.0,
+      "contact_per_resolved_shot": 0.0,
+      "shot_fixed_goals_saved": 0,
+      "mean_base_reward": -1.0
+    },
+    {
+      "opponent": "dribbling",
+      "keeper": "no_contact",
+      "degrees": 4,
+      "assigned": 64,
+      "pre_release_interception": 0,
+      "on_target_save": 0,
+      "off_target_contact": 0,
+      "natural_miss": 1,
+      "goal": 63,
+      "truncated": 0,
+      "releases": 64,
+      "on_target_releases": 63,
+      "on_target_per_release": 0.984375,
+      "prevention_all_assigned": 0.015625,
+      "prevention_resolved": 0.015625,
+      "active_defense_per_assigned": 0.0,
+      "on_target_save_rate": 0.0,
+      "on_target_saves_per_resolved_shot": 0.0,
+      "contact_per_resolved_shot": 0.0,
+      "shot_fixed_goals_saved": 0,
+      "mean_base_reward": -0.96875
+    }
+  ],
+  "contrasts": {
+    "adaptive/1843001101": {
+      "gain_0": {
+        "prevention": {
+          "estimate_pp": 23.4375,
+          "ci95_pp": [
+            16.40625,
+            31.25
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 23.4375,
+          "ci95_pp": [
+            16.40625,
+            31.25
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 20.3125,
+          "ci95_pp": [
+            13.28125,
+            27.34375
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": 3.125,
+          "ci95_pp": [
+            0.78125,
+            6.25
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "goal": {
+          "estimate_pp": -23.4375,
+          "ci95_pp": [
+            -31.25,
+            -16.40625
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": 3.125,
+          "ci95_pp": [
+            0.78125,
+            6.25
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "gain_4": {
+        "prevention": {
+          "estimate_pp": 20.3125,
+          "ci95_pp": [
+            10.15625,
+            30.46875
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 26.5625,
+          "ci95_pp": [
+            18.75,
+            34.375
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 20.3125,
+          "ci95_pp": [
+            13.28125,
+            27.34375
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": 6.25,
+          "ci95_pp": [
+            2.34375,
+            10.9375
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": -6.25,
+          "ci95_pp": [
+            -14.84375,
+            2.34375
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": -20.3125,
+          "ci95_pp": [
+            -30.46875,
+            -10.15625
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": 6.25,
+          "ci95_pp": [
+            2.34375,
+            10.9375
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "difference_in_differences": {
+        "prevention": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -11.71875,
+            5.46875
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 3.125,
+          "ci95_pp": [
+            0.78125,
+            6.25
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "on_target_save": {
+          "estimate_pp": 3.125,
+          "ci95_pp": [
+            0.78125,
+            6.25
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": -6.25,
+          "ci95_pp": [
+            -14.84375,
+            2.34375
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": 3.125,
+          "ci95_pp": [
+            -5.46875,
+            11.71875
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": 3.125,
+          "ci95_pp": [
+            0.78125,
+            6.25
+          ],
+          "constant_across_starts": false
+        }
+      }
+    },
+    "adaptive/1843001102": {
+      "gain_0": {
+        "prevention": {
+          "estimate_pp": -4.6875,
+          "ci95_pp": [
+            -11.71875,
+            2.34375
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": -4.6875,
+          "ci95_pp": [
+            -11.71875,
+            2.34375
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": -2.34375,
+          "ci95_pp": [
+            -7.03125,
+            2.34375
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": -2.34375,
+          "ci95_pp": [
+            -8.59375,
+            3.90625
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "goal": {
+          "estimate_pp": 4.6875,
+          "ci95_pp": [
+            -2.34375,
+            11.71875
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -2.34375,
+          "ci95_pp": [
+            -8.59375,
+            3.90625
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "gain_4": {
+        "prevention": {
+          "estimate_pp": 3.90625,
+          "ci95_pp": [
+            -7.03125,
+            14.84375
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": -6.25,
+          "ci95_pp": [
+            -14.0625,
+            1.5625
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": -2.34375,
+          "ci95_pp": [
+            -7.03125,
+            2.34375
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": -3.90625,
+          "ci95_pp": [
+            -10.15625,
+            2.34375
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.78125,
+          "ci95_pp": [
+            -1.5625,
+            3.125
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": 9.375,
+          "ci95_pp": [
+            -0.78125,
+            19.53125
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": -3.90625,
+          "ci95_pp": [
+            -14.84375,
+            7.03125
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -3.90625,
+          "ci95_pp": [
+            -10.15625,
+            2.34375
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "difference_in_differences": {
+        "prevention": {
+          "estimate_pp": 8.59375,
+          "ci95_pp": [
+            -1.5625,
+            18.75
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": -1.5625,
+          "ci95_pp": [
+            -7.03125,
+            3.90625
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "on_target_save": {
+          "estimate_pp": -1.5625,
+          "ci95_pp": [
+            -7.03125,
+            3.90625
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.78125,
+          "ci95_pp": [
+            -1.5625,
+            3.125
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": 9.375,
+          "ci95_pp": [
+            -0.78125,
+            19.53125
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": -8.59375,
+          "ci95_pp": [
+            -18.75,
+            1.5625
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -1.5625,
+          "ci95_pp": [
+            -7.03125,
+            3.90625
+          ],
+          "constant_across_starts": false
+        }
+      }
+    },
+    "adaptive/1843001103": {
+      "gain_0": {
+        "prevention": {
+          "estimate_pp": -7.8125,
+          "ci95_pp": [
+            -13.28125,
+            -2.34375
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": -7.8125,
+          "ci95_pp": [
+            -13.28125,
+            -2.34375
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": -4.6875,
+          "ci95_pp": [
+            -8.59375,
+            -1.5625
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -7.8125,
+            1.5625
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "goal": {
+          "estimate_pp": 7.8125,
+          "ci95_pp": [
+            2.34375,
+            13.28125
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -7.8125,
+            1.5625
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "gain_4": {
+        "prevention": {
+          "estimate_pp": -7.03125,
+          "ci95_pp": [
+            -15.625,
+            0.78125
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": -10.9375,
+          "ci95_pp": [
+            -17.96875,
+            -3.90625
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": -4.6875,
+          "ci95_pp": [
+            -8.59375,
+            -1.5625
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": -6.25,
+          "ci95_pp": [
+            -12.5,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            -2.34375,
+            5.46875
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": 2.34375,
+          "ci95_pp": [
+            -4.6875,
+            9.375
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": 7.03125,
+          "ci95_pp": [
+            -0.78125,
+            15.625
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -6.25,
+          "ci95_pp": [
+            -12.5,
+            0.0
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "difference_in_differences": {
+        "prevention": {
+          "estimate_pp": 0.78125,
+          "ci95_pp": [
+            -7.03125,
+            8.59375
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -8.59375,
+            2.34375
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "on_target_save": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -8.59375,
+            2.34375
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            -2.34375,
+            5.46875
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": 2.34375,
+          "ci95_pp": [
+            -4.6875,
+            9.375
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": -0.78125,
+          "ci95_pp": [
+            -8.59375,
+            7.03125
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -8.59375,
+            2.34375
+          ],
+          "constant_across_starts": false
+        }
+      }
+    },
+    "adaptive/rush_minus_angle": {
+      "gain_0": {
+        "prevention": {
+          "estimate_pp": 41.40625,
+          "ci95_pp": [
+            32.8125,
+            50.0
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 41.40625,
+          "ci95_pp": [
+            32.8125,
+            50.0
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 24.21875,
+          "ci95_pp": [
+            17.1875,
+            32.03125
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": 17.1875,
+          "ci95_pp": [
+            10.9375,
+            24.21875
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "goal": {
+          "estimate_pp": -41.40625,
+          "ci95_pp": [
+            -50.0,
+            -32.8125
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": 17.1875,
+          "ci95_pp": [
+            10.9375,
+            24.21875
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "gain_4": {
+        "prevention": {
+          "estimate_pp": 21.875,
+          "ci95_pp": [
+            11.71875,
+            32.03125
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 28.90625,
+          "ci95_pp": [
+            19.53125,
+            38.28125
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 24.21875,
+          "ci95_pp": [
+            17.1875,
+            32.03125
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": 4.6875,
+          "ci95_pp": [
+            -2.34375,
+            11.71875
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 8.59375,
+          "ci95_pp": [
+            3.90625,
+            14.0625
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": -15.625,
+          "ci95_pp": [
+            -25.78125,
+            -5.46875
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": -21.875,
+          "ci95_pp": [
+            -32.03125,
+            -11.71875
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": 4.6875,
+          "ci95_pp": [
+            -2.34375,
+            11.71875
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "difference_in_differences": {
+        "prevention": {
+          "estimate_pp": -19.53125,
+          "ci95_pp": [
+            -28.90625,
+            -10.15625
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": -12.5,
+          "ci95_pp": [
+            -20.3125,
+            -5.46875
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "on_target_save": {
+          "estimate_pp": -12.5,
+          "ci95_pp": [
+            -20.3125,
+            -5.46875
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 8.59375,
+          "ci95_pp": [
+            3.90625,
+            14.0625
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": -15.625,
+          "ci95_pp": [
+            -25.78125,
+            -5.46875
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": 19.53125,
+          "ci95_pp": [
+            10.15625,
+            28.90625
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -12.5,
+          "ci95_pp": [
+            -20.3125,
+            -5.46875
+          ],
+          "constant_across_starts": false
+        }
+      }
+    },
+    "adaptive/equal_pair": {
+      "gain_0": {
+        "prevention": {
+          "estimate_pp": 3.645833333333333,
+          "ci95_pp": [
+            0.2604166666666664,
+            7.031250000000002
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 3.645833333333333,
+          "ci95_pp": [
+            0.2604166666666664,
+            7.031250000000002
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 4.427083333333333,
+          "ci95_pp": [
+            2.083333333333333,
+            6.770833333333334
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": -0.78125,
+          "ci95_pp": [
+            -3.645833333333333,
+            2.083333333333333
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "goal": {
+          "estimate_pp": -3.645833333333333,
+          "ci95_pp": [
+            -7.031250000000002,
+            -0.2604166666666664
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -0.78125,
+          "ci95_pp": [
+            -3.645833333333333,
+            2.083333333333333
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "gain_4": {
+        "prevention": {
+          "estimate_pp": 5.729166666666666,
+          "ci95_pp": [
+            -0.78125,
+            11.979166666666668
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 3.1249999999999996,
+          "ci95_pp": [
+            -0.7812499999999998,
+            7.031249999999998
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 4.427083333333333,
+          "ci95_pp": [
+            2.083333333333333,
+            6.770833333333334
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": -1.3020833333333333,
+          "ci95_pp": [
+            -4.166666666666667,
+            1.5625
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.78125,
+          "ci95_pp": [
+            -0.5208333333333334,
+            2.083333333333333
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": 1.8229166666666665,
+          "ci95_pp": [
+            -4.433593749999998,
+            8.072916666666668
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": -5.729166666666666,
+          "ci95_pp": [
+            -11.979166666666668,
+            0.78125
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -1.3020833333333333,
+          "ci95_pp": [
+            -4.166666666666667,
+            1.5625
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "difference_in_differences": {
+        "prevention": {
+          "estimate_pp": 2.083333333333333,
+          "ci95_pp": [
+            -4.427083333333332,
+            8.333333333333332
+          ],
+          "constant_across_starts": false,
+          "unknown_truncation_bounds_pp": [
+            2.083333333333333,
+            2.083333333333333
+          ]
+        },
+        "active_defense": {
+          "estimate_pp": -0.5208333333333333,
+          "ci95_pp": [
+            -2.6041666666666674,
+            1.8229166666666665
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "on_target_save": {
+          "estimate_pp": -0.5208333333333333,
+          "ci95_pp": [
+            -2.6041666666666674,
+            1.8229166666666665
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.78125,
+          "ci95_pp": [
+            -0.5208333333333334,
+            2.083333333333333
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": 1.8229166666666665,
+          "ci95_pp": [
+            -4.433593749999998,
+            8.072916666666668
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": -2.083333333333333,
+          "ci95_pp": [
+            -8.333333333333332,
+            4.427083333333332
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -0.5208333333333333,
+          "ci95_pp": [
+            -2.6041666666666674,
+            1.8229166666666665
+          ],
+          "constant_across_starts": false
+        }
+      }
+    },
+    "direct/1843001101": {
+      "gain_0": {
+        "prevention": {
+          "estimate_pp": 7.8125,
+          "ci95_pp": [
+            -7.8125,
+            23.4375
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 7.8125,
+          "ci95_pp": [
+            -7.8125,
+            23.4375
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 21.875,
+          "ci95_pp": [
+            12.5,
+            32.8125
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": -14.0625,
+          "ci95_pp": [
+            -28.125,
+            1.5625
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "goal": {
+          "estimate_pp": -7.8125,
+          "ci95_pp": [
+            -23.4375,
+            7.8125
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -14.0625,
+          "ci95_pp": [
+            -28.125,
+            1.5625
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "gain_4": {
+        "prevention": {
+          "estimate_pp": 3.125,
+          "ci95_pp": [
+            -12.5,
+            18.75
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 4.6875,
+          "ci95_pp": [
+            -10.9375,
+            20.3125
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 21.875,
+          "ci95_pp": [
+            12.5,
+            32.8125
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": -17.1875,
+          "ci95_pp": [
+            -32.8125,
+            -1.5625
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": -1.5625,
+          "ci95_pp": [
+            -4.6875,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -18.75,
+            12.5
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -17.1875,
+          "ci95_pp": [
+            -32.8125,
+            -1.5625
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "difference_in_differences": {
+        "prevention": {
+          "estimate_pp": -4.6875,
+          "ci95_pp": [
+            -15.625,
+            4.6875
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -12.5,
+            6.25
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "on_target_save": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -12.5,
+            6.25
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": -1.5625,
+          "ci95_pp": [
+            -4.6875,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": 4.6875,
+          "ci95_pp": [
+            -4.6875,
+            15.625
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -12.5,
+            6.25
+          ],
+          "constant_across_starts": false
+        }
+      }
+    },
+    "direct/1843001102": {
+      "gain_0": {
+        "prevention": {
+          "estimate_pp": 18.75,
+          "ci95_pp": [
+            0.0,
+            35.9375
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 18.75,
+          "ci95_pp": [
+            0.0,
+            35.9375
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            -7.8125,
+            10.9375
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": 17.1875,
+          "ci95_pp": [
+            0.0,
+            34.375
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "goal": {
+          "estimate_pp": -18.75,
+          "ci95_pp": [
+            -35.9375,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": 17.1875,
+          "ci95_pp": [
+            0.0,
+            34.375
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "gain_4": {
+        "prevention": {
+          "estimate_pp": 18.75,
+          "ci95_pp": [
+            3.125,
+            34.375
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 20.3125,
+          "ci95_pp": [
+            4.6875,
+            35.9375
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            -7.8125,
+            10.9375
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": 18.75,
+          "ci95_pp": [
+            3.125,
+            32.8125
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            0.0,
+            4.6875
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -7.8125,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": -18.75,
+          "ci95_pp": [
+            -34.375,
+            -3.125
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": 18.75,
+          "ci95_pp": [
+            3.125,
+            32.8125
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "difference_in_differences": {
+        "prevention": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            -9.375,
+            9.375
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            -7.8125,
+            10.9375
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "on_target_save": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            -7.8125,
+            10.9375
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            0.0,
+            4.6875
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -7.8125,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            -9.375,
+            9.375
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            -7.8125,
+            10.9375
+          ],
+          "constant_across_starts": false
+        }
+      }
+    },
+    "direct/1843001103": {
+      "gain_0": {
+        "prevention": {
+          "estimate_pp": -6.25,
+          "ci95_pp": [
+            -17.1875,
+            4.6875
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": -6.25,
+          "ci95_pp": [
+            -17.1875,
+            4.6875
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -9.375,
+            3.125
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -14.0625,
+            7.8125
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "goal": {
+          "estimate_pp": 6.25,
+          "ci95_pp": [
+            -4.6875,
+            17.1875
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -14.0625,
+            7.8125
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "gain_4": {
+        "prevention": {
+          "estimate_pp": -10.9375,
+          "ci95_pp": [
+            -21.875,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": -12.5,
+          "ci95_pp": [
+            -25.0,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -9.375,
+            3.125
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": -9.375,
+          "ci95_pp": [
+            -20.3125,
+            1.5625
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            0.0,
+            4.6875
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "goal": {
+          "estimate_pp": 10.9375,
+          "ci95_pp": [
+            0.0,
+            21.875
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -9.375,
+          "ci95_pp": [
+            -20.3125,
+            1.5625
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "difference_in_differences": {
+        "prevention": {
+          "estimate_pp": -4.6875,
+          "ci95_pp": [
+            -12.5,
+            3.125
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": -6.25,
+          "ci95_pp": [
+            -15.625,
+            1.5625
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "on_target_save": {
+          "estimate_pp": -6.25,
+          "ci95_pp": [
+            -15.625,
+            1.5625
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            0.0,
+            4.6875
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "goal": {
+          "estimate_pp": 4.6875,
+          "ci95_pp": [
+            -3.125,
+            12.5
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -6.25,
+          "ci95_pp": [
+            -15.625,
+            1.5625
+          ],
+          "constant_across_starts": false
+        }
+      }
+    },
+    "direct/rush_minus_angle": {
+      "gain_0": {
+        "prevention": {
+          "estimate_pp": 23.4375,
+          "ci95_pp": [
+            14.0625,
+            34.375
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 23.4375,
+          "ci95_pp": [
+            14.0625,
+            34.375
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 29.6875,
+          "ci95_pp": [
+            18.75,
+            40.625
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": -6.25,
+          "ci95_pp": [
+            -20.3125,
+            7.8125
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "goal": {
+          "estimate_pp": -23.4375,
+          "ci95_pp": [
+            -34.375,
+            -14.0625
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -6.25,
+          "ci95_pp": [
+            -20.3125,
+            7.8125
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "gain_4": {
+        "prevention": {
+          "estimate_pp": 21.875,
+          "ci95_pp": [
+            12.5,
+            32.8125
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 25.0,
+          "ci95_pp": [
+            14.0625,
+            35.9375
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 29.6875,
+          "ci95_pp": [
+            18.75,
+            40.625
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": -4.6875,
+          "ci95_pp": [
+            -17.1875,
+            7.8125
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            0.0,
+            4.6875
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": -4.6875,
+          "ci95_pp": [
+            -10.9375,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": -21.875,
+          "ci95_pp": [
+            -32.8125,
+            -12.5
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -4.6875,
+          "ci95_pp": [
+            -17.1875,
+            7.8125
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "difference_in_differences": {
+        "prevention": {
+          "estimate_pp": -1.5625,
+          "ci95_pp": [
+            -10.9375,
+            7.8125
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            -6.25,
+            9.375
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "on_target_save": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            -6.25,
+            9.375
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            0.0,
+            4.6875
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": -4.6875,
+          "ci95_pp": [
+            -10.9375,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            -7.8125,
+            10.9375
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            -6.25,
+            9.375
+          ],
+          "constant_across_starts": false
+        }
+      }
+    },
+    "direct/equal_pair": {
+      "gain_0": {
+        "prevention": {
+          "estimate_pp": 6.770833333333333,
+          "ci95_pp": [
+            -2.604166666666665,
+            15.625000000000004
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 6.770833333333333,
+          "ci95_pp": [
+            -2.604166666666665,
+            15.625000000000004
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 6.770833333333333,
+          "ci95_pp": [
+            1.5625,
+            11.979166666666668
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": 2.6020852139652106e-16,
+          "ci95_pp": [
+            -8.85416666666667,
+            8.854166666666668
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "goal": {
+          "estimate_pp": -6.770833333333333,
+          "ci95_pp": [
+            -15.625000000000004,
+            2.604166666666665
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": 2.6020852139652106e-16,
+          "ci95_pp": [
+            -8.85416666666667,
+            8.854166666666668
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "gain_4": {
+        "prevention": {
+          "estimate_pp": 3.645833333333333,
+          "ci95_pp": [
+            -4.687499999999998,
+            11.458333333333334
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 4.166666666666666,
+          "ci95_pp": [
+            -4.166666666666667,
+            12.5
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 6.770833333333333,
+          "ci95_pp": [
+            1.5625,
+            11.979166666666668
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": -2.604166666666667,
+          "ci95_pp": [
+            -10.937499999999998,
+            5.729166666666666
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 1.0416666666666665,
+          "ci95_pp": [
+            0.0,
+            2.6041666666666665
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": -1.5625,
+          "ci95_pp": [
+            -4.166666666666666,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": -3.645833333333333,
+          "ci95_pp": [
+            -11.458333333333334,
+            4.687499999999998
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -2.604166666666667,
+          "ci95_pp": [
+            -10.937499999999998,
+            5.729166666666666
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "difference_in_differences": {
+        "prevention": {
+          "estimate_pp": -3.1249999999999996,
+          "ci95_pp": [
+            -8.854166666666668,
+            2.604166666666667
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": -2.604166666666666,
+          "ci95_pp": [
+            -8.333333333333332,
+            3.1249999999999996
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "on_target_save": {
+          "estimate_pp": -2.604166666666666,
+          "ci95_pp": [
+            -8.333333333333332,
+            3.1249999999999996
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 1.0416666666666665,
+          "ci95_pp": [
+            0.0,
+            2.6041666666666665
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": -1.5625,
+          "ci95_pp": [
+            -4.166666666666666,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": 3.1249999999999996,
+          "ci95_pp": [
+            -2.604166666666667,
+            8.854166666666668
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -2.604166666666666,
+          "ci95_pp": [
+            -8.333333333333332,
+            3.1249999999999996
+          ],
+          "constant_across_starts": false
+        }
+      }
+    },
+    "dribbling/1843001101": {
+      "gain_0": {
+        "prevention": {
+          "estimate_pp": 23.4375,
+          "ci95_pp": [
+            7.8125,
+            39.0625
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 23.4375,
+          "ci95_pp": [
+            7.8125,
+            39.0625
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 18.75,
+          "ci95_pp": [
+            9.375,
+            28.125
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": 4.6875,
+          "ci95_pp": [
+            -10.9375,
+            20.3125
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "goal": {
+          "estimate_pp": -23.4375,
+          "ci95_pp": [
+            -39.0625,
+            -7.8125
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": 4.6875,
+          "ci95_pp": [
+            -10.9375,
+            20.3125
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "gain_4": {
+        "prevention": {
+          "estimate_pp": 28.125,
+          "ci95_pp": [
+            17.1875,
+            40.625
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 28.125,
+          "ci95_pp": [
+            17.1875,
+            40.625
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 18.75,
+          "ci95_pp": [
+            9.375,
+            28.125
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": 9.375,
+          "ci95_pp": [
+            -3.125,
+            21.875
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            0.0,
+            4.6875
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": -1.5625,
+          "ci95_pp": [
+            -4.6875,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": -28.125,
+          "ci95_pp": [
+            -40.625,
+            -17.1875
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": 9.375,
+          "ci95_pp": [
+            -3.125,
+            21.875
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "difference_in_differences": {
+        "prevention": {
+          "estimate_pp": 4.6875,
+          "ci95_pp": [
+            -7.8125,
+            17.1875
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 4.6875,
+          "ci95_pp": [
+            -7.8125,
+            17.1875
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "on_target_save": {
+          "estimate_pp": 4.6875,
+          "ci95_pp": [
+            -7.8125,
+            17.1875
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            0.0,
+            4.6875
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": -1.5625,
+          "ci95_pp": [
+            -4.6875,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": -4.6875,
+          "ci95_pp": [
+            -17.1875,
+            7.8125
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": 4.6875,
+          "ci95_pp": [
+            -7.8125,
+            17.1875
+          ],
+          "constant_across_starts": false
+        }
+      }
+    },
+    "dribbling/1843001102": {
+      "gain_0": {
+        "prevention": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            -15.625,
+            15.625
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            -15.625,
+            15.625
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 3.125,
+          "ci95_pp": [
+            -4.6875,
+            10.9375
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -18.75,
+            12.5
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "goal": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            -15.625,
+            15.625
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -18.75,
+            12.5
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "gain_4": {
+        "prevention": {
+          "estimate_pp": 3.125,
+          "ci95_pp": [
+            -10.9375,
+            17.1875
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 3.125,
+          "ci95_pp": [
+            -10.9375,
+            17.1875
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 3.125,
+          "ci95_pp": [
+            -4.6875,
+            10.9375
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            -12.5,
+            12.5
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": -1.5625,
+          "ci95_pp": [
+            -4.6875,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            0.0,
+            4.6875
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -17.1875,
+            10.9375
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            -12.5,
+            12.5
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "difference_in_differences": {
+        "prevention": {
+          "estimate_pp": 3.125,
+          "ci95_pp": [
+            -7.8125,
+            14.0625
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 3.125,
+          "ci95_pp": [
+            -7.8125,
+            14.0625
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "on_target_save": {
+          "estimate_pp": 3.125,
+          "ci95_pp": [
+            -7.8125,
+            14.0625
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": -1.5625,
+          "ci95_pp": [
+            -4.6875,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            0.0,
+            4.6875
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -14.0625,
+            7.8125
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": 3.125,
+          "ci95_pp": [
+            -7.8125,
+            14.0625
+          ],
+          "constant_across_starts": false
+        }
+      }
+    },
+    "dribbling/1843001103": {
+      "gain_0": {
+        "prevention": {
+          "estimate_pp": 9.375,
+          "ci95_pp": [
+            -3.125,
+            21.875
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 9.375,
+          "ci95_pp": [
+            -3.125,
+            21.875
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -7.8125,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": 12.5,
+          "ci95_pp": [
+            1.5625,
+            25.0
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "goal": {
+          "estimate_pp": -9.375,
+          "ci95_pp": [
+            -21.875,
+            3.125
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": 12.5,
+          "ci95_pp": [
+            1.5625,
+            25.0
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "gain_4": {
+        "prevention": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            -9.375,
+            9.375
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            -9.375,
+            9.375
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -7.8125,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": 3.125,
+          "ci95_pp": [
+            -4.6875,
+            12.5
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "goal": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            -9.375,
+            9.375
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": 3.125,
+          "ci95_pp": [
+            -4.6875,
+            12.5
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "difference_in_differences": {
+        "prevention": {
+          "estimate_pp": -9.375,
+          "ci95_pp": [
+            -18.75,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": -9.375,
+          "ci95_pp": [
+            -18.75,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "on_target_save": {
+          "estimate_pp": -9.375,
+          "ci95_pp": [
+            -18.75,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "goal": {
+          "estimate_pp": 9.375,
+          "ci95_pp": [
+            0.0,
+            18.75
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -9.375,
+          "ci95_pp": [
+            -18.75,
+            0.0
+          ],
+          "constant_across_starts": false
+        }
+      }
+    },
+    "dribbling/rush_minus_angle": {
+      "gain_0": {
+        "prevention": {
+          "estimate_pp": 25.0,
+          "ci95_pp": [
+            10.9375,
+            39.0625
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 25.0,
+          "ci95_pp": [
+            10.9375,
+            39.0625
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 21.875,
+          "ci95_pp": [
+            12.5,
+            32.8125
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": 3.125,
+          "ci95_pp": [
+            -12.5,
+            18.75
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "goal": {
+          "estimate_pp": -25.0,
+          "ci95_pp": [
+            -39.0625,
+            -10.9375
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": 3.125,
+          "ci95_pp": [
+            -12.5,
+            18.75
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "gain_4": {
+        "prevention": {
+          "estimate_pp": 21.875,
+          "ci95_pp": [
+            9.375,
+            34.375
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 21.875,
+          "ci95_pp": [
+            9.375,
+            34.375
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 21.875,
+          "ci95_pp": [
+            12.5,
+            32.8125
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            -14.0625,
+            14.0625
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            0.0,
+            4.6875
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": -1.5625,
+          "ci95_pp": [
+            -4.6875,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": -21.875,
+          "ci95_pp": [
+            -34.375,
+            -9.375
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            -14.0625,
+            14.0625
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "difference_in_differences": {
+        "prevention": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -14.0625,
+            7.8125
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -14.0625,
+            7.8125
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "on_target_save": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -14.0625,
+            7.8125
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 1.5625,
+          "ci95_pp": [
+            0.0,
+            4.6875
+          ],
+          "constant_across_starts": false
+        },
+        "natural_miss": {
+          "estimate_pp": -1.5625,
+          "ci95_pp": [
+            -4.6875,
+            0.0
+          ],
+          "constant_across_starts": false
+        },
+        "goal": {
+          "estimate_pp": 3.125,
+          "ci95_pp": [
+            -7.8125,
+            14.0625
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -3.125,
+          "ci95_pp": [
+            -14.0625,
+            7.8125
+          ],
+          "constant_across_starts": false
+        }
+      }
+    },
+    "dribbling/equal_pair": {
+      "gain_0": {
+        "prevention": {
+          "estimate_pp": 10.937499999999996,
+          "ci95_pp": [
+            2.604166666666666,
+            19.270833333333336
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 10.937499999999996,
+          "ci95_pp": [
+            2.604166666666666,
+            19.270833333333336
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 6.25,
+          "ci95_pp": [
+            2.6041666666666665,
+            10.416666666666668
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": 4.687499999999999,
+          "ci95_pp": [
+            -3.645833333333333,
+            13.020833333333332
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "goal": {
+          "estimate_pp": -10.937499999999996,
+          "ci95_pp": [
+            -19.270833333333336,
+            -2.604166666666666
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": 4.687499999999999,
+          "ci95_pp": [
+            -3.645833333333333,
+            13.020833333333332
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "gain_4": {
+        "prevention": {
+          "estimate_pp": 10.416666666666666,
+          "ci95_pp": [
+            3.125,
+            17.708333333333332
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": 10.416666666666666,
+          "ci95_pp": [
+            3.125,
+            17.708333333333332
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 6.25,
+          "ci95_pp": [
+            2.6041666666666665,
+            10.416666666666668
+          ],
+          "constant_across_starts": false
+        },
+        "on_target_save": {
+          "estimate_pp": 4.166666666666666,
+          "ci95_pp": [
+            -2.6041666666666665,
+            10.9375
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "goal": {
+          "estimate_pp": -10.416666666666666,
+          "ci95_pp": [
+            -17.708333333333332,
+            -3.125
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": 4.166666666666666,
+          "ci95_pp": [
+            -2.6041666666666665,
+            10.9375
+          ],
+          "constant_across_starts": false
+        }
+      },
+      "difference_in_differences": {
+        "prevention": {
+          "estimate_pp": -0.5208333333333331,
+          "ci95_pp": [
+            -7.291666666666666,
+            6.249999999999999
+          ],
+          "constant_across_starts": false
+        },
+        "active_defense": {
+          "estimate_pp": -0.5208333333333331,
+          "ci95_pp": [
+            -7.291666666666666,
+            6.249999999999999
+          ],
+          "constant_across_starts": false
+        },
+        "pre_release_interception": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "on_target_save": {
+          "estimate_pp": -0.5208333333333331,
+          "ci95_pp": [
+            -7.291666666666666,
+            6.249999999999999
+          ],
+          "constant_across_starts": false
+        },
+        "off_target_contact": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "natural_miss": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "goal": {
+          "estimate_pp": 0.5208333333333331,
+          "ci95_pp": [
+            -6.249999999999999,
+            7.291666666666666
+          ],
+          "constant_across_starts": false
+        },
+        "truncated": {
+          "estimate_pp": 0.0,
+          "ci95_pp": [
+            0.0,
+            0.0
+          ],
+          "constant_across_starts": true
+        },
+        "shot_fixed_goals_saved": {
+          "estimate_pp": -0.5208333333333331,
+          "ci95_pp": [
+            -7.291666666666666,
+            6.249999999999999
+          ],
+          "constant_across_starts": false
+        }
+      }
+    }
+  },
+  "primary": {
+    "estimate_pp": 2.083333333333333,
+    "ci95_pp": [
+      -4.427083333333332,
+      8.333333333333332
+    ],
+    "constant_across_starts": false,
+    "unknown_truncation_bounds_pp": [
+      2.083333333333333,
+      2.083333333333333
+    ]
+  }
+}

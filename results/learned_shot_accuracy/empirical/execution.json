@@ -1,0 +1,62 @@
+{
+  "source": "ec03ac4487e5694f3b4a39140eff1476d6d5b13c",
+  "seal": "db37b3b5d7e6ea00f49e1114c6d1f97e71fc04a8d75267d144a20cbcf9be74f6",
+  "registered_files_authenticated": 34,
+  "runtime": {
+    "python": "3.11.4",
+    "architecture": "arm64",
+    "system": "Darwin",
+    "numpy": "2.2.6",
+    "torch": "2.9.1",
+    "gymnasium": "1.2.2",
+    "stable-baselines3": "2.7.1",
+    "matplotlib": "3.10.7"
+  },
+  "independent_read_only_preflight": {
+    "exit_code": 0,
+    "authenticated_actors": [
+      "1843001101/control",
+      "1843001101/demo",
+      "1843001102/control",
+      "1843001102/demo",
+      "1843001103/control",
+      "1843001103/demo"
+    ],
+    "encounters": 0,
+    "updates": 0
+  },
+  "namespace_check": {
+    "checklist": "bd3b89874838b485d78804fc8f36e5cee1a05bae",
+    "qa_pr_2": "32caee24565ff5152eae47e64d6c7dada22cabde",
+    "reactive": "259e7a204a23d8c37f4309661058f18488974e8e",
+    "known_conflicts": 0,
+    "scope": "Compared current published heads and PR tips, checklist, and local worktree allocation metadata to the sealed inventory. Unreported private reservations cannot be observed."
+  },
+  "host_check_utc": "2026-12-06T19:29:41Z",
+  "free_storage_bytes_before_launch": 47224856576,
+  "host_ram_bytes": 17179869184,
+  "competing_empirical_workers_observed": 0,
+  "exclusive_directory_unused_at_launch": true,
+  "executions": 1,
+  "retries": 0,
+  "exit_code": 0,
+  "pid": 72258,
+  "elapsed_external_seconds": 35.83,
+  "user_cpu_seconds": 34.11,
+  "system_cpu_seconds": 0.69,
+  "worker_threads": 1,
+  "learning_updates": 0,
+  "raw_ledger_bytes": 3778186,
+  "registered_output_sha256": {
+    "complete.json": "0314fd0b43e2019d48c8c41367fbd6a37efb9413053601cc12f6a697610a0ebe",
+    "encounters.jsonl": "06a33f1e9fe2507cf06b5bc94253c199e3fd7a4a994c09cb753295972cb4a431",
+    "entry.json": "7bbd230bda846cef86ced9dd218c85d6295b450d3ce6f3ca6bc4db44cef72639",
+    "results.json": "dea4c9e59512e62f7a111495f9507b522188acd5d1b86b4567458f50c6afd883"
+  },
+  "steps_by_opponent": {
+    "adaptive": 94918,
+    "direct": 47077,
+    "dribbling": 46381
+  },
+  "offline_verification": "All registered effects and intervals exactly reproduced from the archived ledger. Primary verified separately from native rewards and physical-start resampling. All actor weights, paired state/action digests, per-ID shared angular draws, and terminal classifications reconciled."
+}
