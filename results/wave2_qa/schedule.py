@@ -185,7 +185,17 @@ def safe_file(root, name):
 
 def validate(g):
     job = g["job"]
-    root = WORKSPACE / f"football-1v1-rl-r{JOBS[job]}"
+    base_name = f"football-1v1-rl-r{JOBS[job]}"
+    checkout = g["reviewed_reservation"]["checkout"]
+    require(
+        checkout in {base_name, base_name + "-wave2"}, "unexpected package worktree"
+    )
+    root = WORKSPACE / checkout
+    require(
+        root.resolve() == root
+        and git(root, "rev-parse", "--show-toplevel") == str(root),
+        "worktree root mismatch",
+    )
     require(
         git(root, "rev-parse", "HEAD") == g["commit"]
         and not git(root, "status", "--porcelain", "--untracked-files=no"),
