@@ -1,0 +1,144 @@
+{
+  "scientific_base": "27527610ce9f31cf62d5ba95ccd2f526e74a1114",
+  "research_head": "ea9313fe829ff8072929d6ed91bd032354653ea1",
+  "remote_heads_checked_via": "git ls-remote --heads origin",
+  "checklist_commit": "978a013cb26c45bee55a9c22bb989fc0a61fec29",
+  "checklist_sha256": "335c196d3490e9b34773bc06f096259524aa4e0547b8097ba0bc1c9761f58941",
+  "reactive_head": "08e4280a5cf782e66bd45d0d0e6045d63b7922d4",
+  "driver_seal": "1827824593021abfd1ea7c1cb87d7aa96897207869308a961a7a43e85794db85",
+  "members": {
+    "run.py": "5042983672f61ecae854317774cb4c5710253dae8a21c3066a98b0e0941b306e",
+    "trace_d1.py": "9662d5ad2f450bfc2f0da4c1222e84fdacdb38370790cc9a5d0c955a14e7d044",
+    "analysis_d1.py": "5dcbfd4f240bdbb82a0d37299784df2623a25f869f599792cd3da92c6015f9b1",
+    "test_synthetic.py": "f89013509b138a54102a111f1bfe795a92c005d16bc4c26e3bc566b2177d0a94",
+    "runtime.json": "06297962dc501c2a0fcab8c4d2bb13ced540fd7de79b3e933209bc32adae6e6e",
+    "../../../configs/m3_official.json": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644",
+    "../gate_c1_v2/run.py": "0d10937c04aa3537d7d2574b8ce3e32e1976ea422a1c9a402fb314c12f1be457",
+    "../D1_IMPLEMENTATION_READINESS.md": "e2b63e2ecc11978d7ec59d1fd2d5240fc48c190274d6561be2939a984f659cee"
+  },
+  "runtime": {
+    "versions": {
+      "numpy": "2.2.6",
+      "torch": "2.9.1",
+      "stable-baselines3": "2.7.1",
+      "gymnasium": "1.2.2"
+    },
+    "modules": {
+      "stable_baselines3.sac.sac": "a8606c1c55404f3aa16a4346b2bf0b69321d59818f0018cc73426710de19e236",
+      "stable_baselines3.sac.policies": "6381c5d4b1a6d962bebdfafb884c485c2f9dda906d7b1d8cc1295553cb08e876",
+      "stable_baselines3.common.buffers": "eadb4950eff1722663cbe98e025b6b505f85a7d67a2382db8cb21c36f8cb028a",
+      "stable_baselines3.common.policies": "28a7b69ef3c3d7ebb5a3dad17980165c77ee7f0b6d30b9371d58b1499d670751",
+      "stable_baselines3.common.off_policy_algorithm": "6d295168a5f9607b7784470c24b3fff77a5b43dc10f507dabb88fb63b0a8f285",
+      "stable_baselines3.common.base_class": "7a118cb9fb49c15548f1793ab4883653ac83e379ca354de79d8b1b309238688d",
+      "stable_baselines3.common.vec_env.dummy_vec_env": "391ac9e447e9b9b2823b2edc3be2cfbfd54239036494ea2f0ff4e8e5585407b8",
+      "football_rl.config": "385042f5e9e081c0075dc0cb8a289bdf1c31d305eb0c77ebda7293d4c4d8d44b",
+      "football_rl.env": "6c67931a90ebb3215b9b36a4797f42f09e9ac25a28f048837fc4ce96e0a18b54",
+      "football_rl.opponents": "d458af7c8c3b0d1dd7732de69c6204de458defdbb6ae3680e23df10546665945",
+      "football_rl.geometry": "f1c02ef752aeeda3623c0490e4379da3c997ba66911f10121caf219a23c38eff",
+      "football_rl.official": "450dfabd4a01beca744b6eb433a8affa864c97d9819b67ae3a90f43888713fdb"
+    }
+  },
+  "interpreter": "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl/.venv/bin/python",
+  "python": "3.11.4 (v3.11.4:d2340ef257, Jun  6 2023, 19:15:51) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "verified_inputs": 105,
+  "reference_checkpoints": {
+    "official-01/ppo-s0/m3-official-v1-ppo-official-s0.zip": "b72d03fdcf6066eca4c7b2fd97f1282bb3b760177593c21574f2ad2fa91c2156",
+    "official-01/ppo-s1/m3-official-v1-ppo-official-s1.zip": "a795d4384e094c215736795e687d357a6d929ebf1ea8ef44be3ec14e28dc5384",
+    "official-01/ppo-s2/m3-official-v1-ppo-official-s2.zip": "b23b867b94f6eeb78f2d8e3561e7bf1f348c53e98466eb893c7d43f5481a2404",
+    "official-01/sac-s0/m3-official-v1-sac-official-s0.zip": "c263552e6868cab2f4bda3da2ad698154898d999631e95436c6d19b00dd7cf9c",
+    "official-01/sac-s1/m3-official-v1-sac-official-s1.zip": "87c63f4cd3e84ec9bb08a26e164458e2b32079d001f691e645bbdf3da09911f7",
+    "official-01/sac-s2/m3-official-v1-sac-official-s2.zip": "5b9d611a73c5f60d5f1b21fb2db0793c6719cca6cf707e007787ceb0d0c1c635"
+  },
+  "mechanical_receipt_sha256": "ee4560ac30200f9167b9de1f1c66bf6472f1e916c025349f167cd172d916094f",
+  "verified_mechanical_payloads": 18,
+  "artifact_path_absent": true,
+  "free_bytes": 33294573568,
+  "storage_budget_reserved_bytes": 2147483648,
+  "owned_ranges": [
+    [
+      950020000,
+      950020100
+    ],
+    [
+      950021000,
+      950021100
+    ],
+    [
+      960000000,
+      970000000
+    ]
+  ],
+  "other_known_ranges": [
+    [
+      1000000,
+      901000000
+    ],
+    [
+      910000000,
+      910000100
+    ],
+    [
+      920000000,
+      920001000
+    ],
+    [
+      930000000,
+      930000500
+    ],
+    [
+      940000000,
+      940000200
+    ],
+    [
+      940001000,
+      940001400
+    ],
+    [
+      940002000,
+      940002012
+    ],
+    [
+      950000000,
+      950000064
+    ],
+    [
+      950001000,
+      950001128
+    ],
+    [
+      950010000,
+      950010064
+    ],
+    [
+      950011000,
+      950011064
+    ],
+    [
+      950030000,
+      950030100
+    ],
+    [
+      950031000,
+      950031100
+    ],
+    [
+      950040000,
+      950041024
+    ],
+    [
+      950041024,
+      950041025
+    ],
+    [
+      950042000,
+      950042064
+    ],
+    [
+      970000000,
+      980000000
+    ]
+  ],
+  "process_check": "pgrep -fl showed only VS Code tooling",
+  "worker_schedule": "registered paired barriers, one active CPU worker",
+  "fresh_sealed_until": "successful driver exit"
+}
