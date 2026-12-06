@@ -22,15 +22,27 @@ BASE = WORKSPACE / "coordination/wave2"
 STATE = BASE / "scheduler"
 JOBS = {
     "r4-cross": 4,
-    "r4-oracle": 4,
     "r2-prefit": 2,
     "r2-ppo": 2,
     "r5-offline": 5,
     "r3-strategy": 3,
     "joint-ranking": 2,
+    "r5-ranking": 5,
     "r2c": 2,
+    "r2-sac-long": 2,
 }
 PRIORITY = list(JOBS)
+SHORT_CAPS = {
+    "r4-cross": 900,
+    "r2-prefit": 420,
+    "r2-ppo": 1100,
+    "r5-offline": 3000,
+    "r3-strategy": 600,
+    "joint-ranking": 760,
+    "r5-ranking": 600,
+}
+DEPENDENCIES = {"r5-ranking": {"r5-offline", "joint-ranking"}}
+
 HISTORICAL = {
     "org.footballrl.d1-seed103-recovery-v1",
     "org.footballrl.c3-scientific-v1",
@@ -163,16 +175,20 @@ def inventory(exempt=()):
     )
 
 
+class CapacityUnavailable(ValueError):
+    """Pre-claim capacity is temporary. A consumed claim can never be retried."""
+
+
 def host_ok(h, record):
-    require(
+    if not (
         h["cpu"] == "Apple M1"
         and h["ac"]
         and h["available_ram"] >= max(2**31, record["min_ram_bytes"])
         and h["disk_free"] >= max(2**31, record["min_disk_bytes"])
         and all(pid == "-" for pid in h["loaded"].values())
-        and not h["other_python"],
-        "host busy or resource floor",
-    )
+        and not h["other_python"]
+    ):
+        raise CapacityUnavailable("host busy or resource floor")
 
 
 def safe_file(root, name):
@@ -185,6 +201,7 @@ def safe_file(root, name):
 
 def validate(g):
     job = g["job"]
+    require(job in SHORT_CAPS or job == "r2c", "no owner-authorized resource envelope")
     base_name = f"football-1v1-rl-r{JOBS[job]}"
     checkout = g["reviewed_reservation"]["checkout"]
     require(
@@ -278,7 +295,7 @@ def validate(g):
     )
     require(
         type(g["cap_s"]) is int
-        and 5 <= g["cap_s"] <= (21600 if job == "r2c" else 10800),
+        and 5 <= g["cap_s"] <= (21600 if job == "r2c" else SHORT_CAPS[job]),
         "invalid cap",
     )
     return root
@@ -291,8 +308,15 @@ def active(rows):
 
 def ready(rows):
     consumed = {e["job"] for e in rows if e["kind"] == "acquire"}
+    accepted = {e["job"] for e in rows if e["kind"] == "verified"}
     return sorted(
-        (e for e in rows if e["kind"] == "grant" and e["job"] not in consumed),
+        (
+            e
+            for e in rows
+            if e["kind"] == "grant"
+            and e["job"] not in consumed
+            and DEPENDENCIES.get(e["job"], set()) <= accepted
+        ),
         key=lambda e: PRIORITY.index(e["job"]),
     )
 
@@ -414,6 +438,14 @@ def run(job):
             break
         time.sleep(0.25)
     rc = child.wait()
+    if rc == 0 and status == "finished":
+        receipt = (
+            WORKSPACE
+            / g["reviewed_reservation"]["checkout"]
+            / g["reviewed_reservation"]["receipt_path"]
+        )
+        if not receipt.exists():
+            status = "missing-receipt"
     try:
         os.killpg(child.pid, 0)
     except ProcessLookupError:
@@ -432,7 +464,7 @@ def run(job):
             status=status if not rc or status != "finished" else "failed",
             exit_code=rc,
         )
-    return rc
+    return rc or int(status != "finished")
 
 
 def main():
@@ -445,6 +477,22 @@ def main():
         grant(read(Path(a[1])))
     elif a[0] == "run":
         return run(a[1])
+    elif a[0] == "wait-run":
+        # Recheck only a pre-claim resource block. All other outcomes end this invocation.
+        while True:
+            try:
+                return run(a[1])
+            except CapacityUnavailable:
+                rows = events()
+                require(
+                    not any(e["kind"] == "acquire" and e["job"] == a[1] for e in rows),
+                    "spent attempt",
+                )
+                require(
+                    any(e["kind"] == "window" and e["end"] > time.time() for e in rows),
+                    "window closed",
+                )
+                time.sleep(5)
     elif a[0] == "enter":
         enter(a[1])
     elif a[0] == "window":

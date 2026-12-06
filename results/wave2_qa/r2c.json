@@ -105,5 +105,11 @@
   "threads": 1,
   "cap_s": 21600,
   "planning_s": 11414.564951541426,
-  "instrumented_sensitivity_s": 14940
+  "instrumented_sensitivity_s": 14940,
+  "checkout": "football-1v1-rl-r2-wave2",
+  "runner": "results/r2_wave2/long/runner.py",
+  "args": [
+    "--protected-window"
+  ],
+  "native_registration": "results/r2_wave2/long/registration.json"
 }

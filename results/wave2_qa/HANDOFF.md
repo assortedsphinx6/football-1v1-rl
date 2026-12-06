@@ -37,3 +37,21 @@ At pinned integrated main `73c4455` the continuation index verified 365 hash ref
 From pinned R5a `fe0be03` the independent [reader](baseline.py) matched 49 private artifact hashes locally, verified native optimizer counters in 12 checkpoints, checked both dataset manifest identities, and reconciled 3,600 paired encounters with 151,498 steps. All four historical fitting interaction guards reported zero. Recomputed prevention interactions by seed were −0.5, −3, +13 pp IID and −1, −1, +7 pp adaptive. Seed SDs matched the publication. These are checks on the completed first wave. [Compact receipt](baseline.json)
 
 R7's immutable record binds the active workspace-relative checkout (including its dedicated wave-two worktree), full source commit, config/allowlist/runner/registration digests, named checkpoints, role-indexed physical and RNG domains, pairing, action and shot stream assignments, per-cell counter maxima, thread/RAM/disk/seconds limits and a fresh receipt destination. R6 compares the complete reviewed record at grant and worker entry. A separate real foreground-process fixture verified native Torch thread counts, successful exit accounting and double-launch rejection in an isolated temporary Git repository. Zero scientific work was performed in this fixture.
+
+## Allocations after R7 coordination
+
+| Foreground job | Seconds | Checkout | Release dependency |
+| --- | ---: | --- | --- |
+| r4-cross (includes oracle) | 900 | R4 wave2 | mechanical parity and R7 seal |
+| r2-prefit | 420 | R2 wave2 | native release and R7 seal |
+| r2-ppo | 1,100 | R2 wave2 | registered demonstration initialization |
+| r5-offline | 3,000 | R5 wave2 | authenticated R5a data and native parity |
+| r3-strategy | 600 | canonical R3 | three stages under one claim |
+| joint-ranking | 760 | R2 wave2 | shared prefix interface |
+| r5-ranking | 600 | R5 wave2 | independently verified offline and shared-prefix evidence |
+
+The seven requested caps sum to 7,380 s, leaving 3,420 s unassigned. R5's two grants share its original 3,600-second ceiling. The separate ranking cell can spend at most 64 prefix replays, 20,480 prefix steps, 512 restores and 81,920 suffix steps. Its reservation must bind the exact 64-prefix manifest and parent reservation. An unsealed hold supplies no permission to replay a prefix.
+
+R6's operator uses `admit.py` to bind the independently received R7 SHA-256, pinned commit, native runner, exact native arguments, owner release and cap. Named checkpoint digests require local custody verification. The scheduler records a missing native receipt as an unsuccessful exit even when the process returns zero. A process release alone does not certify a scientific result.
+
+R2's long-lane checkout is `football-1v1-rl-r2-wave2`. The R2c driver is `results/r2_wave2/long/runner.py` with argv `["--protected-window"]`. It validates its own input seal and requires the same process identity in the R6 long-lane journal before any empirical work. The longer SAC intervention has a distinct planning-only entry with no numerical budget or launch window.
