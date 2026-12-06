@@ -74,3 +74,22 @@ def test_private_checkpoint_cannot_mask_corruption(tmp_path):
     archived.write_bytes(b"corrupt")
     with pytest.raises(ValueError, match="SHA-256 mismatch"):
         check_alias(tmp_path, name, expected)
+
+
+def test_m3_numerical_comparison_preserves_exact_mode_and_identifiers(tmp_path):
+    from football_rl.qa.m3_tables import compare_csv
+
+    path = tmp_path / "paired_scenarios.csv"
+    archived = tmp_path / "original.csv"
+    header = "policy,reference,opponent,delta_pp,lower95_pp,upper95_pp\n"
+    archived.write_text(header + "bc,ppo,iid,1.0,-1.0,3.0\n")
+    path.write_text(header + "bc,ppo,iid,1.0000000000000002,-1.0,3.0\n")
+    assert compare_csv(path, archived, True)[0] == 1
+    with pytest.raises(ValueError, match="column 4"):
+        compare_csv(path, archived, False)
+    path.write_text(header + "bc,ppo,iid,1.1,-1.0,3.0\n")
+    with pytest.raises(ValueError, match="column 4"):
+        compare_csv(path, archived, True)
+    path.write_text(header + "bc,sac,iid,1.0,-1.0,3.0\n")
+    with pytest.raises(ValueError, match="column 2"):
+        compare_csv(path, archived, True)

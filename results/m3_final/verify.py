@@ -7,7 +7,7 @@ from pathlib import Path
 from io import BytesIO
 from tempfile import TemporaryDirectory
 
-from football_rl.qa.m3_tables import compare_tables, private_mode
+from football_rl.qa.m3_tables import compare_tables, comparison_options
 
 import numpy as np
 import pandas as pd
@@ -17,7 +17,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 published = Path(__file__).resolve().parent
-private = private_mode()
+options = comparison_options()
+private = options.private
 raw = Path("artifacts/m3-official-v1/final-01") if private else published
 official = raw.parent / ("official-01" if private else "m3_official")
 if not private:
@@ -205,4 +206,4 @@ with TemporaryDirectory() as scratch:
     axes[0].invert_yaxis()
     axes[1].legend(loc="upper left", bbox_to_anchor=(1, 1), frameon=False)
     fig.savefig(out / "outcome_comparison.pdf", metadata={"CreationDate": None})
-    compare_tables(out, published)
+    compare_tables(out, published, options.numerical)

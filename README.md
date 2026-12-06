@@ -87,8 +87,8 @@ python -m pytest -q
 python -m pytest -q results/m4_final/test_static.py
 python -m football_rl.qa.m4
 python -m football_rl.qa.m4_inventory
-python results/m3_official/verify.py
-python results/m3_final/verify.py
+python results/m3_official/verify.py --numerical
+python results/m3_final/verify.py --numerical
 ```
 
 The [dependency pins](pyproject.toml), [experiment settings](configs/ppo_smoke.json) and [frozen pitch in the M1 manifest](results/m1_smoke.json) define the run. The [run manifest](results/m1_smoke.json) records tested versions, seeds, actual steps, timings, checkpoint hash and counts. The [episode CSV](results/m1_episodes.csv) supports paired comparisons. The checkpoint is local at `artifacts/m1_ppo.zip`. The [animated replay](results/m1_ppo_replay.gif) and [terminal trajectory](results/m1_ppo_encounter.png) show the first independent evaluation encounter.

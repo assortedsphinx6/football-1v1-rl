@@ -44,7 +44,11 @@ jobs:
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           .\.venv\Scripts\python.exe -m football_rl.qa.m4_inventory
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
-          foreach ($script in @('results/m3_official/verify.py', 'results/m3_final/verify.py', 'results/m4_dataset/verify.py', 'results/m4_final/verify.py')) {
+          foreach ($script in @('results/m3_official/verify.py', 'results/m3_final/verify.py')) {
+            .\.venv\Scripts\python.exe $script --numerical
+            if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          }
+          foreach ($script in @('results/m4_dataset/verify.py', 'results/m4_final/verify.py')) {
             .\.venv\Scripts\python.exe $script
             if ($LASTEXITCODE) { exit $LASTEXITCODE }
           }

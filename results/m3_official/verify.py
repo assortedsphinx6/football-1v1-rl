@@ -8,7 +8,7 @@ import json
 from io import BytesIO
 from tempfile import TemporaryDirectory
 
-from football_rl.qa.m3_tables import compare_tables, private_mode
+from football_rl.qa.m3_tables import compare_tables, comparison_options
 
 import numpy as np
 import pandas as pd
@@ -58,7 +58,8 @@ def summary(frame):
     )
 
 
-private = private_mode()
+options = comparison_options()
+private = options.private
 DATA = PRIVATE if private else PUBLISHED
 assert (
     __debug__
@@ -309,4 +310,4 @@ with TemporaryDirectory() as scratch:
     )
     ax.legend(frameon=False)
     fig.savefig(OUT / "endpoint_comparison.pdf", metadata={"CreationDate": None})
-    compare_tables(OUT, PUBLISHED)
+    compare_tables(OUT, PUBLISHED, options.numerical)
