@@ -1,5 +1,7 @@
 # M3 preflight handoff · December 3, 2026
 
+> **Historical handoff.** The owner subsequently accepted M3 and M4. The six training runs and the single reserved evaluation described below are complete. [Accepted baseline](../../README.md#scientific-baseline--december-4) · [December 6 master checklist](https://github.com/assortedsphinx6/football-1v1-rl/blob/ffa9888e371656729f96091089d5ba4acf1524e4/TODO.md)
+
 **Coordinator decision requested.** Review proposed configuration `m3-official-v1` and the two bounded smoke runs. The freeze decision, six official runs and subsequent frozen-policy evaluation await separate owner authorization.
 
 ## Checkout and change inventory

@@ -1,5 +1,7 @@
 # Mohzak — Calibration communication and future reactive-opponent design
 
+> **Historical handoff.** This brief describes the earlier M2 checkpoint. Its gate and assignments are historical. [Accepted baseline](../../README.md#scientific-baseline--december-4) · [December 6 master checklist](https://github.com/assortedsphinx6/football-1v1-rl/blob/ffa9888e371656729f96091089d5ba4acf1524e4/TODO.md)
+
 **Project:** The Art of the Finish | FINM 33165 | University of Chicago  
 **Integrated implementation base:** `a9b3bf94dad40ea7fea345ebc8e663fa54670b0c`  
 **Branch:** `presentation-mohzak-calibration`  

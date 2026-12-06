@@ -1,5 +1,7 @@
 # Harley — Presentation visuals and reference evidence
 
+> **Historical handoff.** This December 4 brief describes the earlier M2 checkpoint and assignments. Its proposed gates have since been superseded. [Accepted baseline](../../README.md#scientific-baseline--december-4) · [December 6 master checklist](https://github.com/assortedsphinx6/football-1v1-rl/blob/ffa9888e371656729f96091089d5ba4acf1524e4/TODO.md)
+
 **Project:** The Art of the Finish: 1v1 Football DRL | FINM 33165, University of Chicago  
 **Assigned work:** Editable presentation assets and reference comparison (not final research conclusions)  
 **Target:** Return a first usable package by December 4. Presentation December 7, 2026, 3 PM Chicago time, 10 minutes + 5 minutes Q&A. Every teammate participates.
