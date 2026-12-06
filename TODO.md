@@ -1,6 +1,6 @@
 # Project TODO — The Art of the Finish
 
-**Current coordination checkpoint: December 6, 2026 · Gate E scientific synthesis complete; all dispatched empirical studies closed. Recommend repository closeout, no additional empirical work required. QA PR #2 unmerged; presentation held by owner.**
+**Current coordination checkpoint: December 6, 2026 · Gate E complete; consolidated integration PR #3 reviewed at ec68b5d, owner approval and governance synchronization pending. All empirical studies closed; presentation held.**
 
 **Presentation: Monday, December 7, 2026, 3 PM Chicago time · 10 minutes + 5 minutes Q&A · all four teammates participate.**
 
@@ -35,7 +35,7 @@ This is the maintained action list, not a new research specification. PROJECT_SC
 |---|---|---|---|
 | Held | All four / Utsav coordinates | Presentation preparation | Owner explicitly instructed not to start until requested; deadline remains Dec 7 |
 | Closed | Central 02 Codex | D1 primary negative and five-ledger fresh read-only closeout complete | No new D1 interaction or retry; seed102 low missing, full contrast only partially identified |
-| 1 (proposed) | Owner / new repository integration workstream | Prepare one consolidated integration PR: accepted QA, exact research evidence index, current README/governance links and read-only integrity checks | No main merge or new runs without owner approval; preserve all variant branches and frozen science |
+| Review complete | Final Repository Integration Codex | Draft PR #3 at ec68b5d, includes QA ancestry and evidence index/read-only audit | Owner governance updates and explicit merge decision pending; no new science |
 | Closed | Owner Reactive Feint Codex | Section 7 completed at eb14022 on replacement allocation; activation passed, primary +3 pp inconclusive | Allocation consumed; original interval quarantined, Section 8 held, no repeat |
 | Review complete | Konark / dedicated QA Codex | QA corrections implemented at 32caee2; Windows CI passed at 0ca7290 | Draft PR #2 remains unmerged; owner approval required; full corrected Windows 11 notebook run and future M4 collection not verified |
 | Closed | Central 02 Codex | Demonstration-initialized SAC complete and accepted; registered terminal screen passed | 614,400 online steps, 6,000 supervised updates, 4,200 eval encounters; no repeat/extension |
@@ -344,6 +344,9 @@ Feint acceptance: central register Section 32 at 9f74c52. Coordinator inspected 
 
 
 **December 6 Gate E backlog review:** inspected all 60 previously unchecked lines. Three stale items now completed (C3 preregistration, feint interpretation, Gate E synthesis). Remaining 57 lines: five repository/evidence closeout actions (QA integration decision, citations, Project documentation sync, repository hygiene and archive custody), ten presentation/team items held by explicit owner instruction, and 42 conditional/future or overlapping research/verification ideas. No claim that 42 future tasks were empirically completed. Keep their text and historical scope; these are not mandatory deliverables. Raw checklist now 72 checked / 57 unchecked; not a percent of research validity or readiness. Original scope M0–M4 completed, currently assigned empirical studies closed. Next recommended action is a separate, read-only-focused integration PR preparation, not an immediate main merge. Gate E accepted evidence synthesis at 1dc8913a413fbc203ad5f72c272fde21a6582b2a. No new empirical work, no presentation or branch integration initiated.
+
+
+Integration review: [PR #3](https://github.com/assortedsphinx6/football-1v1-rl/pull/3) head ec68b5d26a83161dfca0784308b09b93bf83e5e0, base 1c82861, open draft, mergeable; PR #2 head32caee2 is direct parent (five QA commits preserved), one integration-only commit changing README, docs/EVIDENCE.md, docs/handoffs/final_integration.md and docs/qa/verify_evidence.py. Independently inspected untruncated Git trees: 209 baseline paths, 204 unchanged, five exact accepted QA blobs/modes, zero main files removed, PROJECT_SCOPE/AGENTS/TODO unchanged from main. Repository private; merge commits allowed. Codex reports all 12 pins and paths, archive hashes, 13 M3 CSVs, six private M3 model identities, 68,598 predictions exact on Mac, six bounded tests and four strategic saved-ledger readbacks passed; coordinator reviewed source and handoff, did not independently run these checks. Additional remote sweep of all indexed path targets not completed due connector call limit. Missing D1 ledger and future M4 ZIP dependency preserved. Prior QA Windows CI limits remain. [Integration handoff](https://github.com/assortedsphinx6/football-1v1-rl/blob/ec68b5d26a83161dfca0784308b09b93bf83e5e0/docs/handoffs/final_integration.md). Recommend owner-approved synchronization of governance docs with this tracker and pinned evidence index, ancestry-preserving PR #3 merge after exact-head recheck, verify QA ancestry, then reconcile #2. No merge, new experiment or presentation preparation initiated.
 
 <details>
 <summary>December 4 historical TODO — original text, not the live checklist</summary>
