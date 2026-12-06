@@ -1,0 +1,110 @@
+{
+  "ranges": {
+    "R1-B proposed only": [
+      950042000,
+      950042064
+    ]
+  },
+  "other_allocations": {
+    "train": [
+      1000000,
+      901000000
+    ],
+    "development": [
+      910000000,
+      910000100
+    ],
+    "final_id": [
+      920000000,
+      920001000
+    ],
+    "held_out": [
+      930000000,
+      930000500
+    ],
+    "C2 diagnostic": [
+      950010000,
+      950010064
+    ],
+    "C2 assessment": [
+      950011000,
+      950011064
+    ],
+    "D1 diagnostic": [
+      950020000,
+      950020100
+    ],
+    "D1 assessment": [
+      950021000,
+      950021100
+    ],
+    "D1 training": [
+      960000000,
+      970000000
+    ],
+    "D2 diagnostic": [
+      950030000,
+      950030100
+    ],
+    "D2 assessment": [
+      950031000,
+      950031100
+    ],
+    "D2 training": [
+      970000000,
+      980000000
+    ],
+    "C1 diagnostic": [
+      950000000,
+      950000064
+    ],
+    "C1 assessment": [
+      950001000,
+      950001128
+    ],
+    "D1 smoke train": [
+      950040000,
+      950041024
+    ],
+    "D1 smoke evaluation": [
+      950041024,
+      950041025
+    ],
+    "Mohzak 940000000": [
+      940000000,
+      940000200
+    ],
+    "Mohzak 940001000": [
+      940001000,
+      940001400
+    ],
+    "Mohzak 940002000": [
+      940002000,
+      940002012
+    ]
+  },
+  "historical_records_by_location": {
+    "football-1v1-rl/results": 169,
+    "football-1v1-rl/artifacts": 263,
+    "football-1v1-rl/configs": 8,
+    "football-1v1-rl/src": 26,
+    "football-1v1-rl/tests": 12,
+    "football-1v1-rl-m3/results": 61,
+    "football-1v1-rl-m3/artifacts": 23,
+    "football-1v1-rl-m3/configs": 7,
+    "football-1v1-rl-m3/src": 23,
+    "football-1v1-rl-m3/tests": 10,
+    "preserved archives": 415
+  },
+  "scanned_records": 1017,
+  "sorted_path_content_index_sha256": "04f878c043b00ff30157a7948bf08134f1d5f9ff4fa0caf1e305131f510d94cc",
+  "historical_source_inventory_entries": 300,
+  "m4_excluded": 20366,
+  "m4_dataset_starts": 120,
+  "m4_inventory_sha256": "7cfe187885ef92feff4e0db0d2cc66febfd2b913aa65cb09696e60c15c84ea9d",
+  "m4_snapshot_sha256": "e30b3b5459326c7e612e939788783f870307c955a6c3962639fc18682bcc1553",
+  "mohzak_reservation_commit": "08e4280a5cf782e66bd45d0d0e6045d63b7922d4",
+  "mohzak_handoff_sha256": "dbecf889d7e8d9232e6b5ebe87b37fefc945f5abf416577ac18046e26416627c",
+  "range_intersections": 0,
+  "enumerated_id_collisions": 0
+}

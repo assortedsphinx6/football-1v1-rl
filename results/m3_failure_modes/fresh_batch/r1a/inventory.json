@@ -1,0 +1,199 @@
+{
+  "m4": {
+    "hashes": {
+      "episodes.json": "89c2ec0d3f9b54060e3c22208ef1b0f5f79f4bd3cb84e7fc7877b63ff9a5469a",
+      "transitions.npz": "9cc8b63ce4f3c3d18c28657a900903686f75482de556b328b7c732816217eae2",
+      "partition.json": "2583b255789e6616453c95086108a550788e6f465d609abff469b33fc80b81a8"
+    },
+    "rows": 9245,
+    "episodes": 240,
+    "unique_ids": 96,
+    "incoming_possession": 7990,
+    "release": 208,
+    "nonterminal_release": 192,
+    "terminal_release": 16,
+    "outcomes": {
+      "goal": 86,
+      "save": 122,
+      "interception": 32
+    },
+    "by_behavior_opponent": {
+      "('greedy', 'direct')": 48,
+      "('rush', 'direct')": 24,
+      "('angle', 'direct')": 24,
+      "('random', 'direct')": 24,
+      "('greedy', 'dribbling')": 48,
+      "('rush', 'dribbling')": 24,
+      "('angle', 'dribbling')": 24,
+      "('random', 'dribbling')": 24
+    },
+    "fields": {
+      "obs": [
+        "float32",
+        [
+          11433,
+          14
+        ]
+      ],
+      "action": [
+        "float32",
+        [
+          11433,
+          2
+        ]
+      ],
+      "next_obs": [
+        "float32",
+        [
+          11433,
+          14
+        ]
+      ],
+      "reward": [
+        "float32",
+        [
+          11433
+        ]
+      ],
+      "terminated": [
+        "bool",
+        [
+          11433
+        ]
+      ],
+      "truncated": [
+        "bool",
+        [
+          11433
+        ]
+      ],
+      "episode": [
+        "int32",
+        [
+          11433
+        ]
+      ],
+      "step": [
+        "int32",
+        [
+          11433
+        ]
+      ],
+      "scenario_id": [
+        "int64",
+        [
+          11433
+        ]
+      ],
+      "behavior": [
+        "uint8",
+        [
+          11433
+        ]
+      ],
+      "opponent": [
+        "uint8",
+        [
+          11433
+        ]
+      ],
+      "split": [
+        "uint8",
+        [
+          11433
+        ]
+      ],
+      "outcome": [
+        "uint8",
+        [
+          11433
+        ]
+      ]
+    }
+  },
+  "archives": {
+    "results/m2_diagnostic_behavior.json": {
+      "sha256": "7dfca1b73c6bec6acaf5d2e8b704c0193297ecb0ce61dee43628e4219e1ed8b2",
+      "traces": 12,
+      "frames": 731,
+      "ids": [
+        "910000000",
+        "910000001"
+      ],
+      "modes": [
+        "deterministic",
+        "greedy",
+        "stationary"
+      ],
+      "phase_counts": {
+        "0": 634,
+        "1": 97
+      },
+      "outcomes": {
+        "goal": 8,
+        "interception": 3,
+        "save": 1
+      }
+    },
+    "results/m2_action_sandbox/profiles.json.gz": {
+      "sha256": "edf89c44346f6762bbcc379c86a4c0d057710ca615363d450b9714a2674afb44",
+      "traces": 32,
+      "frames": 2019,
+      "ids": [
+        "910000000",
+        "910000001"
+      ],
+      "modes": [
+        "deterministic"
+      ],
+      "phase_counts": {
+        "0": 1722,
+        "1": 297
+      },
+      "outcomes": {
+        "goal": 21,
+        "interception": 4,
+        "save": 7
+      }
+    },
+    "results/m2_optimization_sandbox/profiles.json.gz": {
+      "sha256": "1d02afe0b74b71fb466ffce819fb42a09a214ebb943694a99c6d78de5b472ff9",
+      "traces": 16,
+      "frames": 1029,
+      "ids": [
+        "910000000",
+        "910000001"
+      ],
+      "modes": [
+        "deterministic"
+      ],
+      "phase_counts": {
+        "0": 868,
+        "1": 161
+      },
+      "outcomes": {
+        "goal": 14,
+        "interception": 1,
+        "save": 1
+      }
+    }
+  },
+  "diagnostic": {
+    "sha256": "e1ea0fe500248e59b8b9357b40561e3df113c48dfc74897bd35ad7572c708d7a",
+    "encounters": 768,
+    "intervals": 35162,
+    "first_observed_flight": 732,
+    "release_transition_terminal": 13,
+    "pre_release_terminal": 23,
+    "fractional_terminals": 768
+  },
+  "assessment": {
+    "sha256": "98441cce6ee60a681060c4d874101bab1b269e902bf4bc876216a2209ddf547d",
+    "encounters": 768,
+    "intervals": 33135,
+    "first_observed_flight": 733,
+    "release_transition_terminal": 18,
+    "pre_release_terminal": 17,
+    "fractional_terminals": 768
+  }
+}
