@@ -1,0 +1,214 @@
+{
+  "calls": {
+    "FootballEnv.__init__": 0,
+    "FootballEnv.reset": 0,
+    "FootballEnv.step": 0,
+    "Scenario.from_id": 0
+  },
+  "fits": [
+    {
+      "adam": {
+        "actor": 5000
+      },
+      "checkpoint": "b83fcbddbc284fac1b9748bb298c9250591a5c52cf2d920c969b07fed209e2d4",
+      "dataset_manifest": "625a3ff6b250f17a7a236236ea14750d5275780860fc367be0afa081e1bcea3e",
+      "initial_actor": "bb58e59773d9edf0da463cf38c53a646b7b85fa6182fad1b185f606ce5496fa2",
+      "method": "bc",
+      "model": "de9a368593ea1615fd987e912f2c1cc91407a8b9265c970080e54c94744830da",
+      "row_sha256": "70d62b0733ed64b5645af57c647616c1fec4ed5d1409da9b048d0acd815037c0",
+      "rows_per_update": 128,
+      "seconds": 14.670200749998912,
+      "seed": 1990300000,
+      "size": 300,
+      "updates": 5000
+    },
+    {
+      "adam": {
+        "actor": 5000,
+        "joint_critics": 5000,
+        "value": 5000
+      },
+      "checkpoint": "f4aaa76b3c9b50e088f785ac12ed97a03f9f202daf99ea31e4b4c2d1a5e088a0",
+      "dataset_manifest": "625a3ff6b250f17a7a236236ea14750d5275780860fc367be0afa081e1bcea3e",
+      "initial_actor": "bb58e59773d9edf0da463cf38c53a646b7b85fa6182fad1b185f606ce5496fa2",
+      "method": "iql",
+      "model": "56003472baa87f9d027e6da7bd78c784ed44bcbed57c5145e28e94be0cc3a230",
+      "row_sha256": "70d62b0733ed64b5645af57c647616c1fec4ed5d1409da9b048d0acd815037c0",
+      "rows_per_update": 128,
+      "seconds": 42.8318282500004,
+      "seed": 1990300000,
+      "size": 300,
+      "updates": 5000
+    },
+    {
+      "adam": {
+        "actor": 5000
+      },
+      "checkpoint": "88304541fb8b754c7c64e0fe625914a5aa25ca1d80fefd952fb9fa9c1aad3cd9",
+      "dataset_manifest": "a0a5601357e3d5ee5db6bc4c95d374c97c1749511ff6051972ba6371551fc30a",
+      "initial_actor": "bb58e59773d9edf0da463cf38c53a646b7b85fa6182fad1b185f606ce5496fa2",
+      "method": "bc",
+      "model": "e7725e6af3fdb308f731ffd69deabc7ec21df5c50eef7774c333561072e94668",
+      "row_sha256": "3538fde6867f9e946104b899561eb46c949265ac06ab2d97f1e6501f942aecc6",
+      "rows_per_update": 128,
+      "seconds": 13.695800667002914,
+      "seed": 1990300000,
+      "size": 1500,
+      "updates": 5000
+    },
+    {
+      "adam": {
+        "actor": 5000,
+        "joint_critics": 5000,
+        "value": 5000
+      },
+      "checkpoint": "ff465711d8fd7ad36a0a78139aa2e0ce7f567ff193dcc96623bd6f6fd4704a8f",
+      "dataset_manifest": "a0a5601357e3d5ee5db6bc4c95d374c97c1749511ff6051972ba6371551fc30a",
+      "initial_actor": "bb58e59773d9edf0da463cf38c53a646b7b85fa6182fad1b185f606ce5496fa2",
+      "method": "iql",
+      "model": "a1bf866090eba57963aea54d5eff2e40f6507ffc42db76bd183a2043ec8ac702",
+      "row_sha256": "3538fde6867f9e946104b899561eb46c949265ac06ab2d97f1e6501f942aecc6",
+      "rows_per_update": 128,
+      "seconds": 34.39153737500237,
+      "seed": 1990300000,
+      "size": 1500,
+      "updates": 5000
+    },
+    {
+      "adam": {
+        "actor": 5000
+      },
+      "checkpoint": "a73096d7368a5846bad5578ed56c67f8c0cd328bed0ab9dd4643f95f3a47a62c",
+      "dataset_manifest": "625a3ff6b250f17a7a236236ea14750d5275780860fc367be0afa081e1bcea3e",
+      "initial_actor": "2c6d120238b082676191984fec8aac59f452a5e0b4fd9a2eb7fc87ee5f4ce9dd",
+      "method": "bc",
+      "model": "ef7230c23227b3476ca8ae51a8573bb4a13364ff257712534fe18af5d7a49769",
+      "row_sha256": "922165077cac26d4a590d7f5190f8b9951b30c3d5b896a30add1730d8f14fae5",
+      "rows_per_update": 128,
+      "seconds": 13.368000499998743,
+      "seed": 1990300001,
+      "size": 300,
+      "updates": 5000
+    },
+    {
+      "adam": {
+        "actor": 5000,
+        "joint_critics": 5000,
+        "value": 5000
+      },
+      "checkpoint": "81d3d9f228c5f16223104f3d8bdd7072a18dcb5112b616e9b003ac964b73db0a",
+      "dataset_manifest": "625a3ff6b250f17a7a236236ea14750d5275780860fc367be0afa081e1bcea3e",
+      "initial_actor": "2c6d120238b082676191984fec8aac59f452a5e0b4fd9a2eb7fc87ee5f4ce9dd",
+      "method": "iql",
+      "model": "3646cd17060743d337f625523ccbaea0af378e12d53d27b09b3189f60ed1a900",
+      "row_sha256": "922165077cac26d4a590d7f5190f8b9951b30c3d5b896a30add1730d8f14fae5",
+      "rows_per_update": 128,
+      "seconds": 33.223327083000186,
+      "seed": 1990300001,
+      "size": 300,
+      "updates": 5000
+    },
+    {
+      "adam": {
+        "actor": 5000
+      },
+      "checkpoint": "6bee3d3c4e8a4ccf4494ba7ab86bc04659741faf72a3ffd1a5629b713066ba6c",
+      "dataset_manifest": "a0a5601357e3d5ee5db6bc4c95d374c97c1749511ff6051972ba6371551fc30a",
+      "initial_actor": "2c6d120238b082676191984fec8aac59f452a5e0b4fd9a2eb7fc87ee5f4ce9dd",
+      "method": "bc",
+      "model": "453fa8c5d651d5a5c1d23ae29527902f85c1d9e4debeac4cfbbe9c021978158d",
+      "row_sha256": "4f211dd15abf5a0296b55c511d7aa269d0971437308260e155301ac2be289034",
+      "rows_per_update": 128,
+      "seconds": 16.33453187499981,
+      "seed": 1990300001,
+      "size": 1500,
+      "updates": 5000
+    },
+    {
+      "adam": {
+        "actor": 5000,
+        "joint_critics": 5000,
+        "value": 5000
+      },
+      "checkpoint": "f5e8b9c4ae05d9db1e9eb87e029d0843c5e93f4825553298547c5e49a654675a",
+      "dataset_manifest": "a0a5601357e3d5ee5db6bc4c95d374c97c1749511ff6051972ba6371551fc30a",
+      "initial_actor": "2c6d120238b082676191984fec8aac59f452a5e0b4fd9a2eb7fc87ee5f4ce9dd",
+      "method": "iql",
+      "model": "3f10c97dea59600d78d10a92af2b853a33f6386a6a3dcc55189d1afb5825b977",
+      "row_sha256": "4f211dd15abf5a0296b55c511d7aa269d0971437308260e155301ac2be289034",
+      "rows_per_update": 128,
+      "seconds": 40.32312079199983,
+      "seed": 1990300001,
+      "size": 1500,
+      "updates": 5000
+    },
+    {
+      "adam": {
+        "actor": 5000
+      },
+      "checkpoint": "ee2b35bbed3b89671bb599d69d981ccd7cfeff360e8280fcd28dec3880f4f54b",
+      "dataset_manifest": "625a3ff6b250f17a7a236236ea14750d5275780860fc367be0afa081e1bcea3e",
+      "initial_actor": "6a2d4610a2694bf32d17732cd508c801d04e52ffab47b1da8a310f94f3299fc0",
+      "method": "bc",
+      "model": "dd44da3501cda71e0ff5760acc431de4c16670c3c85fb89c0966322d925cd5fc",
+      "row_sha256": "7bb1ef9bb5a5dd24cbe17d8334cdd03c0b73328c63f3b8eae2cef73455afcc21",
+      "rows_per_update": 128,
+      "seconds": 14.170594833001815,
+      "seed": 1990300002,
+      "size": 300,
+      "updates": 5000
+    },
+    {
+      "adam": {
+        "actor": 5000,
+        "joint_critics": 5000,
+        "value": 5000
+      },
+      "checkpoint": "be8d6813517b871f4af8302f8fb7353e695488fd16fcd397b0fad8a1e92a53ab",
+      "dataset_manifest": "625a3ff6b250f17a7a236236ea14750d5275780860fc367be0afa081e1bcea3e",
+      "initial_actor": "6a2d4610a2694bf32d17732cd508c801d04e52ffab47b1da8a310f94f3299fc0",
+      "method": "iql",
+      "model": "5dd7b7ee86ebea43d5700cd6d16b9e751ef9900cb05804fd1e7ccf2bdaac4b19",
+      "row_sha256": "7bb1ef9bb5a5dd24cbe17d8334cdd03c0b73328c63f3b8eae2cef73455afcc21",
+      "rows_per_update": 128,
+      "seconds": 34.455363291999674,
+      "seed": 1990300002,
+      "size": 300,
+      "updates": 5000
+    },
+    {
+      "adam": {
+        "actor": 5000
+      },
+      "checkpoint": "b290bc6fed056046002d2558296a3e22f020fa161bcec74654df68a7ea76d47f",
+      "dataset_manifest": "a0a5601357e3d5ee5db6bc4c95d374c97c1749511ff6051972ba6371551fc30a",
+      "initial_actor": "6a2d4610a2694bf32d17732cd508c801d04e52ffab47b1da8a310f94f3299fc0",
+      "method": "bc",
+      "model": "3f9ec35766f483a4c38067bd03bbc017af021d63971a00f4f1966a2e2380a66f",
+      "row_sha256": "dfd7d6c744771675fbbe848532a528ea2e7b938f9f48274ab4af4650b189513d",
+      "rows_per_update": 128,
+      "seconds": 15.784783084000082,
+      "seed": 1990300002,
+      "size": 1500,
+      "updates": 5000
+    },
+    {
+      "adam": {
+        "actor": 5000,
+        "joint_critics": 5000,
+        "value": 5000
+      },
+      "checkpoint": "d8d425d670a16978b5e82c51f66e3112beb6118895ccde7ab0419e5181e8e64d",
+      "dataset_manifest": "a0a5601357e3d5ee5db6bc4c95d374c97c1749511ff6051972ba6371551fc30a",
+      "initial_actor": "6a2d4610a2694bf32d17732cd508c801d04e52ffab47b1da8a310f94f3299fc0",
+      "method": "iql",
+      "model": "cfdde8f5699f508aeb06ffdf6155c33662099f2f79c8f33ba9663771c168e996",
+      "row_sha256": "dfd7d6c744771675fbbe848532a528ea2e7b938f9f48274ab4af4650b189513d",
+      "rows_per_update": 128,
+      "seconds": 31.98751375000211,
+      "seed": 1990300002,
+      "size": 1500,
+      "updates": 5000
+    }
+  ]
+}
