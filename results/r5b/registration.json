@@ -1,0 +1,26 @@
+{
+  "files": {
+    "configs/m3_official.json": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644",
+    "configs/m4_offline.json": "6d2b9ac15ff98226d3d4d685ab5e4d7e7e7b4ec34986575d8111093fd7a55e9a",
+    "configs/r5a_assignments.json": "7e8ba4b48b36579b52d3ac92a42394a1ac465e5e35599624072e3c1cff906745",
+    "results/r5a/manifest-1500.json": "a0a5601357e3d5ee5db6bc4c95d374c97c1749511ff6051972ba6371551fc30a",
+    "results/r5b/PROTOCOL.md": "b707b4f966b44c458ade53ba794b48606a775a99732d6120648614670a360aad",
+    "results/r5b/allowlist.json": "cb695aa8628cec421add8fc6dfd9aaac9fa6a76d27c7fcf3f94a3a9a7297c3f4",
+    "results/r5b/config.json": "63162e92e48e2bb1fc3e3003c0586e19f8451fa18f70a681514f99efd3c66c97",
+    "scripts/r5b/core.py": "ca47af79dabf9543b43eb3e13122cf38bdc6139b27154f171a584942d15af3a0",
+    "scripts/r5b/fit.py": "a8f9ef90f965f0d416fff309e002bde95c8048b4c970573bcc17477068116b81",
+    "scripts/r5b/mechanics.py": "f251c5e268a4afd3d2e6ad159945cdf9eddfdad86cddc11d138158a3544bfa9a",
+    "scripts/r5b/readback.py": "5899a70d5aa4a137c4ff79ad9d5121af85551fc17b5c3adff2e3b063cb1397b2",
+    "scripts/r5b/worker.py": "06c9b79a2c9da35b49ef91bc8db6ee891683e9634fb999a246d0ab4580c8f855",
+    "src/football_rl/config.py": "385042f5e9e081c0075dc0cb8a289bdf1c31d305eb0c77ebda7293d4c4d8d44b",
+    "src/football_rl/env.py": "6c67931a90ebb3215b9b36a4797f42f09e9ac25a28f048837fc4ce96e0a18b54",
+    "src/football_rl/offline_collect_r5.py": "6b2b5661af724495ce2c8bb96985faf2d9193a4564eecf8f1d9926eb0260c912",
+    "src/football_rl/offline_data.py": "af56f1c17c9485a9064414a1ecd0ca45af91fea12ebba40da3ed2c67504cd035",
+    "src/football_rl/offline_learning.py": "ee8e6bf55cd7730e31c692b62433b6765e2943ae12fa6fd4cf8caf045e148523",
+    "src/football_rl/opponents.py": "d458af7c8c3b0d1dd7732de69c6204de458defdbb6ae3680e23df10546665945"
+  },
+  "owner": "Master Coordinator 04 R5 Second-Wave Offline Learning Closure",
+  "previous_commit": "fe0be03d14a0b0831a2f8ad8d194cfcfdde5a600",
+  "r5a_pair": "95b0c9e56322e1d2b2cb9cb814090a06e18af62b12769c4bde5166bd01c1a164",
+  "tests": "scripts/r5b/mechanics.py passed; zero simulator calls"
+}
