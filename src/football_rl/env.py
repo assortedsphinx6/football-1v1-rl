@@ -89,6 +89,8 @@ def project_motion(position, velocity, action, cfg, dt):
 
 class FootballEnv(gym.Env):
     metadata = {"render_modes": ["rgb_array"], "render_fps": 20}
+    # Research variants may map the selected aim to a different point on the plane.
+    _execution_target = None
 
     def __init__(
         self,
@@ -236,6 +238,8 @@ class FootballEnv(gym.Env):
                 target_y = self.scenario.target_y
                 if self.opponent_id == "adaptive":
                     target_y = adaptive_target(s.ball, s.keeper, c, target_y)
+                if self._execution_target is not None:
+                    target_y = self._execution_target(s, target_y)
                 direction = np.array([c.length, target_y]) - s.ball
                 ball_v = (
                     self.scenario.shot_speed * direction / np.linalg.norm(direction)

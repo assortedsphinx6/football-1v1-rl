@@ -1,0 +1,23 @@
+{
+  "version": "shot-accuracy-v1",
+  "baseline": "27527610ce9f31cf62d5ba95ccd2f526e74a1114",
+  "checklist": "dd9e35a762ef46f5f6aaa48a1088b165de3ec6e7",
+  "pitch_source": "configs/m3_official.json",
+  "mechanical_fixture_interval": [1890000000, 1890004096],
+  "pilot_intervals": {
+    "adaptive": [1890100000, 1890100512],
+    "direct": [1890101000, 1890101064],
+    "dribbling": [1890102000, 1890102064]
+  },
+  "central_degrees": [0, 4],
+  "adaptive_sensitivity_first_ids": 128,
+  "sensitivity_degrees": [2, 8],
+  "keepers": ["rush", "angle", "no_contact"],
+  "primary": "adaptive (rush4 - angle4) - (rush0 - angle0), confirmed prevention per assigned start",
+  "materiality_pp": 5,
+  "bootstrap": {"seed": 1890200001, "draws": 20000, "percentiles": [2.5, 97.5]},
+  "limits": {
+    "encounters": 4608, "steps_per_encounter": 160, "simulator_steps": 737280,
+    "seconds": 1800, "threads": 1, "trace_bytes": 33554432, "retries": 0
+  }
+}
