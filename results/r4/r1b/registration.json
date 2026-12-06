@@ -1,0 +1,86 @@
+{
+  "ids": [
+    950042000,
+    950042064
+  ],
+  "arms": [
+    "rush",
+    "ppo-s0",
+    "ppo-s1",
+    "ppo-s2",
+    "sac-s0",
+    "sac-s1",
+    "sac-s2"
+  ],
+  "bootstrap_seed": 1980190001,
+  "resamples": 20000,
+  "seed_role": "bootstrap only",
+  "max_resets": 448,
+  "max_transitions": 71680,
+  "max_seconds": 1800,
+  "models": {
+    "ppo-s1": {
+      "checkpoint_sha256": "a795d4384e094c215736795e687d357a6d929ebf1ea8ef44be3ec14e28dc5384",
+      "reloaded_parameters_sha256": "55711a20718926d6b4f56254282ac3e2009b3699f4da50684d5955375cfe2182"
+    },
+    "ppo-s0": {
+      "checkpoint_sha256": "b72d03fdcf6066eca4c7b2fd97f1282bb3b760177593c21574f2ad2fa91c2156",
+      "reloaded_parameters_sha256": "5d78cfbd4a30f26beaff81fdba13cec40a3fd08530bcd880a40f508423684ec7"
+    },
+    "sac-s0": {
+      "checkpoint_sha256": "c263552e6868cab2f4bda3da2ad698154898d999631e95436c6d19b00dd7cf9c",
+      "reloaded_parameters_sha256": "3ac60c46b3cd3c853a5706c8fd4f71fd38dcd7adb1882f0f0500fb994bdb4151"
+    },
+    "sac-s1": {
+      "checkpoint_sha256": "87c63f4cd3e84ec9bb08a26e164458e2b32079d001f691e645bbdf3da09911f7",
+      "reloaded_parameters_sha256": "bf8a1c68a8a6d2061ab92df0f43107cdc33eb4bdc0a28be08427842af9e3b081"
+    },
+    "ppo-s2": {
+      "checkpoint_sha256": "b23b867b94f6eeb78f2d8e3561e7bf1f348c53e98466eb893c7d43f5481a2404",
+      "reloaded_parameters_sha256": "bfdf386b143c49fc65022dec5633ecd01736856db38309c0fb3ca14278585dd5"
+    },
+    "sac-s2": {
+      "checkpoint_sha256": "5b9d611a73c5f60d5f1b21fb2db0793c6719cca6cf707e007787ceb0d0c1c635",
+      "reloaded_parameters_sha256": "9c5cb10ffa9f56760e02f50ff677eb6ac050cb83b695606e135b4a14875ae238"
+    }
+  },
+  "sha256": {
+    "results/r4/r1b/run.py": "ac86ae74f1d8cbdf0c9fb7b22a5a633d781210f0e0e8fb98ce46bfe3f5b52571",
+    "results/r4/r1b/watchdog.py": "5a17b2be5f6d99cfb1b7e750f20b8f06e9cf4f01d281f30cadf884199bb99c73",
+    "results/r4/r1b/test_bounds.py": "73764599dbef5f1af5ee1da7f09da8ee39848579ce841bb6baa38f17816e7b36",
+    "results/r4/r1b/test_trace.py": "e6b1cf52ba123b24a003e6aa4db9903ff63db3b18622288636f4059603bc439b",
+    "results/r4/r1b/endpoints.py": "c44abd65f1fe7813b2263fb793fc3507429bd5b00ec47c9f2df6ee96e06dffe0",
+    "results/r4/r1b/bounds.py": "015bf85058589ba7275cd0ecc4dee9e74ec1082738c8d86de1d7ad95b94f7b44",
+    "results/r4/r1b/PROTOCOL.md": "b0a7b33fee4c7aa9f141d4aa9e1ae308f26bb85b7c0f232b487d352b8c2ed085",
+    "configs/m3_official.json": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644",
+    "src/football_rl/action_sandbox.py": "37a02e93bd5c4b8857e3eacb2d4e61a4d0bc7c3a6d8ca7ca5c45d6c80b27c44c",
+    "src/football_rl/behavior_diagnostics.py": "6af0c5609df84bf2fbe146d9a1f982fbb67070c589d217be5e0a5df862c6d960",
+    "src/football_rl/shaping.py": "55ddb188ecec119a0d6a1da2225734a758cc315af05959b0aaffc3e91ad9c3cb",
+    "src/football_rl/ppo_actions.py": "268ecb8c286327225267d2c0a24cff3ddd74dd9848826ba4b7945394a8cc022a",
+    "src/football_rl/config.py": "385042f5e9e081c0075dc0cb8a289bdf1c31d305eb0c77ebda7293d4c4d8d44b",
+    "src/football_rl/env.py": "01572eb67ca53a37c6abb498177367224a93c975f99b48e232ecb20bb9513e34",
+    "src/football_rl/optimization_sandbox.py": "35d6650580df9561fc03f5ba47d3968570bd52f2a78f2a030b0da9ed7a6c1004",
+    "src/football_rl/render.py": "fef67b8b2026ba3a55140c2866a5a219d7a23ed0bef48f0cc288bc3c2a10a136",
+    "src/football_rl/diagnostic_runs.py": "a1691b9edf0042158334828f76c5a47d3b87fc6de99b4eb603114da4cfea8e4d",
+    "src/football_rl/evaluation.py": "fdbd2e79eabf117b85d95490f150c79cb8f71cc91606646312f31df5dd17e7fc",
+    "src/football_rl/reactive_feint.py": "bff7a7d52f50201c92ab4f351bd88f892f3f5499c599a668bbc14ed0127113d2",
+    "src/football_rl/__init__.py": "2489858f72a6aa479b5444c639a85b857721e8335a027cc2937607446028960a",
+    "src/football_rl/reward_sandbox.py": "44a88f3434eb9e41e7834f3e6f9f4971f9becdf844a8305a55ace4e01e24432e",
+    "src/football_rl/action_profiles.py": "43c148485dc180514ceea152ee10c289dc5fc681eaaa555031ef4117fe19b8fc",
+    "src/football_rl/geometry.py": "f1c02ef752aeeda3623c0490e4379da3c997ba66911f10121caf219a23c38eff",
+    "src/football_rl/official.py": "450dfabd4a01beca744b6eb433a8affa864c97d9819b67ae3a90f43888713fdb",
+    "src/football_rl/opponents.py": "d458af7c8c3b0d1dd7732de69c6204de458defdbb6ae3680e23df10546665945",
+    "src/football_rl/reference.py": "a618b389b83b1b3297bfaacc359b1a70b87e027f52b109fb570a5ca87d74dc92",
+    "src/football_rl/reactive_feint_summary.py": "7da8f5336d1b1d8b932b63e8bf452601d5107044a9363f7a41d085970d405b75",
+    "src/football_rl/reactive_feint_trace.py": "23c8463cf2cd90b27e5f555049f920237f760d77c3983b41f2259428974d8097",
+    "src/football_rl/terminal_reward.py": "ce2df7e8fb855c360c8308dd0103732326af8b57026a913c15ed3982ca70424f",
+    "src/football_rl/training.py": "9ccedc1bcf8917cffcb59188bbdf06c2df0cf7de400b79d0c33472785de04f18",
+    "src/football_rl/reactive_feint_diagnostic.py": "0967b1673372d494bdca848febd919f1f56ccbb0ef0a7a17e79e3bc21875db69",
+    "results/m3_official/ppo-s1/run.json": "c974cb20e3ccc4b3c9d38c9c64165295edee84f378b6ae64da27a76c65e519c2",
+    "results/m3_official/ppo-s0/run.json": "40016cbde8dea5df6d50d41c830f289df187e2f9b01dd4c6b533b4ff3c47dcc1",
+    "results/m3_official/sac-s0/run.json": "53b8110d0cb34109bcb2c6dee9f66cecdae11dbf52a27084eab87f3af29bd96a",
+    "results/m3_official/sac-s1/run.json": "c332afa2bc4960d9dd87855337468567ec74fed331c05ba021b42b2360dafd30",
+    "results/m3_official/ppo-s2/run.json": "57a929c1c6571cc44082a31d73ea9632d4b6df09f8b6176dc073cb384758c255",
+    "results/m3_official/sac-s2/run.json": "c507591f4315f827c8a94e37db17021e2520df2f59b378a59736c24fc3ae261e"
+  }
+}
