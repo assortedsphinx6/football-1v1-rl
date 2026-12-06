@@ -13,7 +13,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[2]
 # Same physical training stream on each device; disjoint balanced evaluation panels.
-RANGES = [(2000000000, 2000025000), (2000200000, 2000200096), (2000306101, 2000306103)]
+RANGES = [(2000025000, 2000050000), (2000200064, 2000200128), (2000306111, 2000306113)]
 EXT = {
     ".csv",
     ".json",

@@ -369,7 +369,7 @@ if __name__ == "__main__":
     label, seal, dest = sys.argv[1:]
     out = Path(dest)
     require(
-        out.resolve() == ROOT / "artifacts/r6-v1" / label
+        out.resolve() == ROOT / "artifacts/r6-v2" / label
         and (out / "entry.json").is_file()
         and not (out / "hardware.json").exists(),
         "one-shot custody",

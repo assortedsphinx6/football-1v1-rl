@@ -14,7 +14,7 @@ import psutil
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-ART = ROOT / "artifacts/r6-v1"
+ART = ROOT / "artifacts/r6-v2"
 THREADS = [
     "OMP_NUM_THREADS",
     "MKL_NUM_THREADS",
@@ -213,11 +213,31 @@ def main():
                     folder / "exit.json",
                     dict(elapsed_s=time.monotonic() - t, exit_code=child.returncode),
                 )
+        # A separate reader reconciles native checkpoint tensors, counters and reset journals.
+        with (
+            (ART / "independent.json").open("x") as output,
+            (ART / "audit.log").open("x") as errors,
+        ):
+            child = subprocess.Popen(
+                [sys.executable, str(HERE / "readback.py"), str(ROOT)],
+                env=env,
+                cwd=ROOT,
+                stdout=output,
+                stderr=errors,
+                start_new_session=True,
+            )
+            if child.wait() != 0:
+                raise RuntimeError("independent checkpoint or ledger readback failed")
+        previous = json.loads((HERE / "launch_v1/readback.json").read_bytes())[
+            "external_s"
+        ]
         write(
             ART / "complete.json",
             dict(
                 wall_s=time.time() - wall,
                 monotonic_s=time.monotonic() - t,
+                v1_s=previous,
+                cumulative_s=previous + (time.monotonic() - t),
                 seal=opt.seal,
                 commit=head,
                 slots=list(spec["devices"]),

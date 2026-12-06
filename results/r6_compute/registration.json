@@ -1,14 +1,14 @@
 {
-  "version": "r6-local-v1",
+  "version": "r6-local-v2",
   "base": "d52115ef8ea5f57d29f14c58648bddca849f5d88",
   "steps": 4096,
   "train": [
-    2000000000,
-    2000025000
+    2000025000,
+    2000050000
   ],
-  "stream_seed": 2000306102,
-  "policy_seed": 2000306101,
-  "wall_s": 1800,
+  "stream_seed": 2000306112,
+  "policy_seed": 2000306111,
+  "wall_s": 1764,
   "ram_min": 2147483648,
   "ram_floor": 1073741824,
   "disk_min": 2147483648,
@@ -24,8 +24,8 @@
         "sac"
       ],
       "eval": [
-        2000200000,
-        2000200032
+        2000200064,
+        2000200096
       ]
     },
     "m1-mps": {
@@ -39,8 +39,8 @@
         "ppo"
       ],
       "eval": [
-        2000200032,
-        2000200064
+        2000200096,
+        2000200128
       ]
     }
   },
@@ -81,12 +81,19 @@
     "configs/m4_offline.json": "6d2b9ac15ff98226d3d4d685ab5e4d7e7e7b4ec34986575d8111093fd7a55e9a",
     "configs/ppo_smoke.json": "8b20dd2a7aff9fa8e39204f0f729a16937bec45f1004270231050d233ade8bfc",
     "pyproject.toml": "0373f640ff62670bb9377fb1bd219a4736a53c710494e21a8aaae52ef857ab10",
-    "results/r6_compute/PROTOCOL.md": "cb38d1d332afbc1aad44078a4760b144e2d284a08f2a1fb17c2f76717d8a7ff5",
-    "results/r6_compute/namespace.py": "0b38f5dfe1046dd4711e2f1cd78f98dea1dee0cbba8fcffae65c6390d5a2d470",
-    "results/r6_compute/namespace.json": "ea853b7d003a97400c8c605b92a78aeaba1c94990ec792b3bcfebe5687a74058",
-    "results/r6_compute/pilot.py": "6a99cab02c6378641bc4d1035556f4a05f30cc76940a6b4abb2501b1f92373f1",
+    "results/r6_compute/PROTOCOL.md": "288e9f80512121d18961a7e5ca29382cb59908d2d3e2d46b7384c14e3faafdc0",
+    "results/r6_compute/namespace.py": "1a2db16ec916596b8cb7171f6b8532914e1c430b8dc674f1246f8750e3b23cd9",
+    "results/r6_compute/namespace.json": "3cbdd8912d2d1c386b4efb88139a28caafe0928c0af1a610c180ed2c2d88f257",
+    "results/r6_compute/pilot.py": "90b85ce70a31bac8d42d5c38921e8024850893c3e70ec9d0e5f6827714aa8993",
     "results/r6_compute/mechanical.py": "551b78259cfc6bfe7c538d19d00a7572cfac3f4b3bf41f4df25cff21fa95becf",
     "results/r6_compute/mechanical.json": "805fa7c869fbc72c3ae05834d6b9f98c0d5a45a8bd9bc67b1701507c20806979",
-    "results/r6_compute/supervise.py": "ba01fd6b6c37c151d6d8d3428f50f86eabe3d401390bbb5f1bf37e2a8c4ca556"
-  }
+    "results/r6_compute/supervise.py": "a112801ecf740eac6d330896b8492ebd3ce0e3c6524b41a5daae856dacf790a5",
+    "results/r6_compute/launch_v1/registration.json": "1e83334989c4cacd630be642859bf21a134f9e1f1ea9bfff67022cfdc1c2c9a4",
+    "results/r6_compute/launch_v1/readback.json": "933d955674db3daa4431e7239d223bd59062d48964c811a7155e149c97a312d8",
+    "results/r6_compute/readback.py": "ce7a45c69d4ae0471bbf3798abf1c754a001eccecab2e86497b897807ff15391",
+    "results/r6_compute/test_cell_entry.py": "9640a74ca9d08a7abf074599c25be0f26445a98ed7f959c29492d703d3e6a0e3"
+  },
+  "cumulative_wall_s": 1800,
+  "previous_seal": "1e83334989c4cacd630be642859bf21a134f9e1f1ea9bfff67022cfdc1c2c9a4",
+  "previous_external_s": 35.32985470800122
 }
