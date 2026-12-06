@@ -1,0 +1,101 @@
+{
+  "accepted": "2e3c5d0349ab81906feaa1fda568a040ac6e428e",
+  "cells": {
+    "101-auto": {
+      "steps": 4141,
+      "prevention_pp": 43,
+      "outcomes": {
+        "goal": 57,
+        "save": 43,
+        "miss": 0,
+        "interception": 0
+      },
+      "ledger_sha256": "d98706d148a3959689c6768c456d834b093da32403d1fcad770e966939473c2f",
+      "snapshot_sha256": "bf228e407a0506a7186cf8c1466eb1b324c3bf46583be9d81bcf5211d773ebd7",
+      "learner_sha256": "9efa14e3d64a4893e0a80b1aa265b36c77985b5de9c82ca2b25334514bf78117"
+    },
+    "101-auto_0.01": {
+      "steps": 4140,
+      "prevention_pp": 45,
+      "outcomes": {
+        "goal": 55,
+        "save": 44,
+        "miss": 0,
+        "interception": 1
+      },
+      "ledger_sha256": "b6ecbc178fb482bc1568997a81156a49b43fa402922baccd3864a9f82978b3ae",
+      "snapshot_sha256": "1c3bd73f97d65a38d89253c3bea9d22baa86b09bafe56f143cad01a184017f3e",
+      "learner_sha256": "a77a9d55d1f55b9c7c37626ec3e0e4b8617a32bac5981192f7b3c3cdd6a9f438"
+    },
+    "102-auto": {
+      "steps": 4204,
+      "prevention_pp": 41,
+      "outcomes": {
+        "goal": 59,
+        "save": 41,
+        "miss": 0,
+        "interception": 0
+      },
+      "ledger_sha256": "c988217d540b4fa04f9bf36ec3205a6e7c07b72c4218aa8b20128c1ed3484874",
+      "snapshot_sha256": "996dbfab40f4cad4f8e6297bfe9606e251f59f9241cafda848a0a55bd79ef320",
+      "learner_sha256": "fd6a9667eb0b00f58235cbae8923a62777f4ecedd09ef0df1b6ae230b95fecac"
+    },
+    "103-auto": {
+      "steps": 4210,
+      "prevention_pp": 30,
+      "outcomes": {
+        "goal": 70,
+        "save": 30,
+        "miss": 0,
+        "interception": 0
+      },
+      "ledger_sha256": "eb61314f847dbcd88038b14cfa094d718aa98987b6abc53614ee1b21e4b7c443",
+      "snapshot_sha256": "ea09ebefeecdb32bf79944e0db99aff5cf88617d692b2b0fa751f135c887f5b9",
+      "learner_sha256": "d72328d998d018a3013c6787c8cc547a2ce028e4e5813aefe0b4a6273c95a1e3"
+    },
+    "103-auto_0.01": {
+      "steps": 4273,
+      "prevention_pp": 34,
+      "outcomes": {
+        "goal": 66,
+        "save": 34,
+        "miss": 0,
+        "interception": 0
+      },
+      "ledger_sha256": "7482249afc41675cc87eb9e1a57fd0c7538f2bf36055f010c0df3bb835f6b0d3",
+      "snapshot_sha256": "59d10c9b4ba863c798f2a1d499f5002e2f5d1d60bd490f44048cdf731da27111",
+      "learner_sha256": "eb21decf1165094fe95ee99151e58e922cf02fa10b3b244756dc1d8e14985ebc"
+    }
+  },
+  "pairs": {
+    "101": {
+      "gains": 28,
+      "losses": 26,
+      "delta_pp": 2.0,
+      "ci95_pp": [
+        -12.0,
+        16.0
+      ]
+    },
+    "103": {
+      "gains": 30,
+      "losses": 26,
+      "delta_pp": 4.0,
+      "ci95_pp": [
+        -11.0,
+        18.0
+      ]
+    }
+  },
+  "complete_pair_mean_pp": 3.0,
+  "complete_pair_mean_ci95_pp": [
+    -7.000000000000001,
+    13.0
+  ],
+  "three_pair_identification_interval_pp": [
+    -11.666666666666666,
+    21.666666666666668
+  ],
+  "missing": "102-auto_0.01 fresh ledger and terminal live-state isolation unresolved",
+  "new_interactions": 0
+}
