@@ -1,0 +1,10 @@
+{
+  "python": "3.11.4",
+  "runtime": "R6 clean-main CPU environment",
+  "command": "PYTHONPATH=src python -B -m pytest -q -p no:cacheprovider results/r3_wave2/test_driver.py tests/test_research_variants.py",
+  "passed": 54,
+  "failed": 0,
+  "seconds": 13.08,
+  "fixture_evidence": "Includes 26 actual-driver checks using manufactured states and the first allocated fixture ID, inherited native parity for accepted timing, steering and shot mechanics, overlap/mandatory/pressure precedence, both current actions, native deterministic actor identities, projected keeper motion and contact/goal tie fixtures, exact R6 [pid, creation time] identity guard and the full assignment census without scientific resets.",
+  "calibration": "All registered 64-by-16 versus 256-by-64 synthetic forecast comparisons passed the prospective 0.025 maximum discrepancy; independent scalar event computations matched the coarse-grid vectorized calculation."
+}

@@ -1,0 +1,141 @@
+{
+  "identity": "r3-strategic-environment-v2",
+  "physical_ids": {
+    "risk": [
+      2103001000,
+      2103001064
+    ],
+    "steering": [
+      2103002000,
+      2103002128
+    ],
+    "mechanical_fixture": [
+      2103003000,
+      2103003016
+    ],
+    "actual_candidates": [
+      2103005000,
+      2103006024
+    ]
+  },
+  "rng_domains": {
+    "nested_noise": [
+      2103500000,
+      2103500008
+    ],
+    "bootstrap": [
+      2103501000,
+      2103501003
+    ]
+  },
+  "studies": {
+    "geometry": {
+      "keepers": [
+        "greedy",
+        "rush",
+        "ppo-s0",
+        "ppo-s1",
+        "ppo-s2",
+        "sac-s0",
+        "sac-s1",
+        "sac-s2"
+      ],
+      "aims": [
+        "actual",
+        "nominal"
+      ],
+      "steering": [
+        "A0"
+      ],
+      "timings": [
+        "fixed"
+      ],
+      "draws": 1
+    },
+    "risk": {
+      "keepers": [
+        "rush",
+        "angle"
+      ],
+      "aims": [
+        "actual",
+        "risk"
+      ],
+      "steering": [
+        "A0"
+      ],
+      "timings": [
+        "fixed"
+      ],
+      "draws": 8
+    },
+    "steering": {
+      "keepers": [
+        "rush",
+        "angle",
+        "sac-s1"
+      ],
+      "aims": [
+        "actual"
+      ],
+      "steering": [
+        "A2",
+        "A4"
+      ],
+      "timings": [
+        "fixed",
+        "reactive"
+      ],
+      "draws": 1
+    }
+  },
+  "actors": {
+    "ppo-s0": {
+      "checkpoint": "m3-official-v1-ppo-official-s0.zip",
+      "checkpoint_sha256": "b72d03fdcf6066eca4c7b2fd97f1282bb3b760177593c21574f2ad2fa91c2156",
+      "reloaded_parameters_sha256": "5d78cfbd4a30f26beaff81fdba13cec40a3fd08530bcd880a40f508423684ec7"
+    },
+    "ppo-s1": {
+      "checkpoint": "m3-official-v1-ppo-official-s1.zip",
+      "checkpoint_sha256": "a795d4384e094c215736795e687d357a6d929ebf1ea8ef44be3ec14e28dc5384",
+      "reloaded_parameters_sha256": "55711a20718926d6b4f56254282ac3e2009b3699f4da50684d5955375cfe2182"
+    },
+    "ppo-s2": {
+      "checkpoint": "m3-official-v1-ppo-official-s2.zip",
+      "checkpoint_sha256": "b23b867b94f6eeb78f2d8e3561e7bf1f348c53e98466eb893c7d43f5481a2404",
+      "reloaded_parameters_sha256": "bfdf386b143c49fc65022dec5633ecd01736856db38309c0fb3ca14278585dd5"
+    },
+    "sac-s0": {
+      "checkpoint": "m3-official-v1-sac-official-s0.zip",
+      "checkpoint_sha256": "c263552e6868cab2f4bda3da2ad698154898d999631e95436c6d19b00dd7cf9c",
+      "reloaded_parameters_sha256": "3ac60c46b3cd3c853a5706c8fd4f71fd38dcd7adb1882f0f0500fb994bdb4151"
+    },
+    "sac-s1": {
+      "checkpoint": "m3-official-v1-sac-official-s1.zip",
+      "checkpoint_sha256": "87c63f4cd3e84ec9bb08a26e164458e2b32079d001f691e645bbdf3da09911f7",
+      "reloaded_parameters_sha256": "bf8a1c68a8a6d2061ab92df0f43107cdc33eb4bdc0a28be08427842af9e3b081"
+    },
+    "sac-s2": {
+      "checkpoint": "m3-official-v1-sac-official-s2.zip",
+      "checkpoint_sha256": "5b9d611a73c5f60d5f1b21fb2db0793c6719cca6cf707e007787ceb0d0c1c635",
+      "reloaded_parameters_sha256": "9c5cb10ffa9f56760e02f50ff677eb6ac050cb83b695606e135b4a14875ae238"
+    }
+  },
+  "max_steps": 1228800,
+  "max_resets": 7680,
+  "steps_per_reset": 160,
+  "cap_s": 600,
+  "bootstrap_draws": 20000,
+  "threads": 1,
+  "retries": 0,
+  "fits": 0,
+  "forecast_nodes": [
+    64,
+    16
+  ],
+  "validation_nodes": [
+    256,
+    64
+  ],
+  "fixture_max_probability_error": 0.025
+}

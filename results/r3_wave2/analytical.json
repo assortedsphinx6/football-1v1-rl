@@ -1,0 +1,92 @@
+{
+  "source": "4c8f21500926b98dcab0f3796c65e5d0d8025ea0",
+  "quadrature_nodes": 16384,
+  "known_intention_fixtures": [
+    {
+      "depth": 8,
+      "bearing_deg": 0.0,
+      "p_mouth": 1.0,
+      "sd_endpoint_m": 0.5534973704506162,
+      "central95_width_m": 2.1786182905357987,
+      "abs_numerical_error": 0.0
+    },
+    {
+      "depth": 8,
+      "bearing_deg": 25.000000000000004,
+      "p_mouth": 1.0,
+      "sd_endpoint_m": 0.6765209430171293,
+      "central95_width_m": 2.663079445096898,
+      "abs_numerical_error": 0.0
+    },
+    {
+      "depth": 12,
+      "bearing_deg": 0.0,
+      "p_mouth": 1.0,
+      "sd_endpoint_m": 0.8302460556759242,
+      "central95_width_m": 3.2679274358036983,
+      "abs_numerical_error": 0.0
+    },
+    {
+      "depth": 12,
+      "bearing_deg": 25.000000000000004,
+      "p_mouth": 1.0,
+      "sd_endpoint_m": 1.0147814145256937,
+      "central95_width_m": 3.9946191676453475,
+      "abs_numerical_error": 0.0
+    },
+    {
+      "depth": 14,
+      "bearing_deg": 0.0,
+      "p_mouth": 1.0,
+      "sd_endpoint_m": 0.9686203982885783,
+      "central95_width_m": 3.812582008437648,
+      "abs_numerical_error": 0.0
+    },
+    {
+      "depth": 14,
+      "bearing_deg": 25.000000000000004,
+      "p_mouth": 0.9984661527971321,
+      "sd_endpoint_m": 1.1839116502799762,
+      "central95_width_m": 4.660389028919572,
+      "abs_numerical_error": 7.968296617866244e-06
+    },
+    {
+      "depth": 10.0,
+      "bearing_deg": 18.77803322244554,
+      "p_mouth": 0.630084907798935,
+      "sd_endpoint_m": 0.7734732329175741,
+      "central95_width_m": 3.0446086737859925,
+      "abs_numerical_error": 1.898983018500111e-05
+    },
+    {
+      "depth": 10.0,
+      "bearing_deg": -18.77803322244554,
+      "p_mouth": 0.630084907798935,
+      "sd_endpoint_m": 0.7734732329175741,
+      "central95_width_m": 3.0446086737859925,
+      "abs_numerical_error": 1.898983018500111e-05
+    }
+  ],
+  "archived_release_groups": {
+    "fixed": {
+      "releases": 1020,
+      "mean_analytical": 0.6304148563586269,
+      "observed_on_target": 0.6725490196078432,
+      "max_quadrature_error": 3.0335779809043117e-05,
+      "mean_endpoint_sd_m": 0.8107118089830536,
+      "natural_misses": 323,
+      "off_target_contact": 11,
+      "on_target_saves": 79
+    },
+    "reactive": {
+      "releases": 1152,
+      "mean_analytical": 0.624692348452935,
+      "observed_on_target": 0.6605902777777778,
+      "max_quadrature_error": 3.040846770574479e-05,
+      "mean_endpoint_sd_m": 0.8474092262908248,
+      "natural_misses": 391,
+      "off_target_contact": 0,
+      "on_target_saves": 26
+    }
+  }
+}

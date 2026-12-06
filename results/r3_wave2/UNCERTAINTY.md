@@ -1,0 +1,17 @@
+# What the angular-error law implies
+
+Let b=(x,y) be the release position, d=L−x>0, a the intended goal-plane ordinate and θ=atan2(a−y,d). Let σ be in radians. Write Φ and φ for the standard-normal CDF and density and H=Φ(3)−Φ(−3). The innovation Z has density φ(z)/H for −3≤z≤3. The accepted shot has endpoint Y=y+d tan(θ+σZ). Forward flight over the entire support requires |θ|+3σ<π/2. This holds on the registered straight approach and target support at 4°. The goal mouth is open at both posts.
+
+For σ>0, let T(z)=[Φ(clip(z,−3,3))−Φ(−3)]/H. By monotonicity of tan on the forward branch,
+
+    P(Y ≤ u) = T((atan2(u−y,d)−θ)/σ)
+    P(on target) = P(Y ≤ w) − P(Y ≤ −w),  w = 3.66 m
+    Q_Y(p) = y + d tan(θ + σ Φ⁻¹(Φ(−3) + p H)).
+
+The continuous law assigns zero post-equality mass. At σ=0 use the point mass at a and the strict test |a|<w. These are geometric goal-mouth probabilities, before keeper contact. For an unimpeded forward ray to a point inside this mouth the segment remains within the field, by convexity. Flight must also reach the goal before the clock expires to score. The forecast handles horizon and sideline exits separately.
+
+The exact mean and second moment follow by integrating Y and Y² against φ(z)/H on [−3,3]. The linearized endpoint standard deviation is d sec²(θ) σ √(1−6φ(3)/H). The local mean has the second-order shift d sec²(θ)tan(θ) σ² Var(Z). Even with a fixed σ, dispersion grows with depth and with absolute bearing. For 4° at 8/12/14 m, the numerical central 95% endpoint widths at 0° bearing are 2.179/3.268/3.813 m. At 25° they are 2.663/3.995/4.660 m. At 10 m, y=0 and intended aim ±3.4 m the exact on-target probability is 0.630085. These are constructed known-intention examples.
+
+The offline check integrated 16,384 deterministic probability midpoints at every known intended target on the accepted R3b 4° release ledger. Maximum absolute discrepancy from the closed form was 0.000031. Mean modeled/observed on-target fractions were 0.6304/0.6725 on 1,020 fixed releases and 0.6247/0.6606 on 1,152 reactive releases. The 128 physical IDs reuse their noise across actors and timing. Those counts are descriptive checks on a shared-draw sample. Fixed timing recorded 323 natural misses, 11 off-target contacts and 79 on-target saves. Reactive timing recorded 391, zero and 26 respectively. Endpoint SD averaged 0.811 and 0.847 m over the respective released geometries. [Numerical witnesses](analytical.json) · [Read-only computation](analytical.py)
+
+An endpoint distribution combines intended target choice, release geometry, execution error, and event selection. Unknown intent confounds mean bias and dispersion, even with plentiful endpoint records. Deflections, keeper contact, vertical trajectories and shots prevented before release further change what can be observed. The project's 90 eligible StatsBomb shots include 59 provider-defined on-target attempts. Its endpoints and limited tracking lack an independent intended angular target. Real-world intended angular error is **data-limited** for the available evidence. A known-target drill or a dataset with independently annotated intention and uncensored trajectories could identify an error model conditional on release covariates. The selected 4° scale remains an engineered sensitivity. [Owner's calibration disposition](https://github.com/assortedsphinx6/football-1v1-rl/blob/73c4455399a949ce6bada0c50b1c430b59c55baa/TODO.md)
