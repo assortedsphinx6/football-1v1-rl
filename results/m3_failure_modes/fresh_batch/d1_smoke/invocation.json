@@ -1,0 +1,12 @@
+{
+  "command": [
+    "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl/.venv/bin/python",
+    "-IB",
+    "results/m3_failure_modes/controlled_batch/d1_smoke/smoke.py",
+    "--released-mechanical-only"
+  ],
+  "seal": "dd8ce1264d46c302e6bd8779167f3bf029c0ed3a38bb720d306e18dc8ee68950",
+  "seconds": 19.550319333007792,
+  "exit_code": 0,
+  "available_disk_bytes": 35069444096
+}
