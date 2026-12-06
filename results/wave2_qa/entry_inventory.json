@@ -1,0 +1,13 @@
+{
+  "ac": true,
+  "available_ram": 3940712448,
+  "disk_free": 36829818880,
+  "loaded": {
+    "org.footballrl.c3-scientific-v1": "-",
+    "org.footballrl.d1-seed103-recovery-v1": "-",
+    "org.footballrl.r2a-retention-v1": "-",
+    "org.footballrl.demo-init-sac-v1": "-"
+  },
+  "other_python": [],
+  "cpu": "Apple M1"
+}

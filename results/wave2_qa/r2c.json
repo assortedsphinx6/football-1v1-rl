@@ -1,0 +1,109 @@
+{
+  "job": "r2c",
+  "lane": "long",
+  "state": "held",
+  "dispatch": [
+    "schedule.py",
+    "run",
+    "r2c"
+  ],
+  "source": "9cb45ccf014461bbc6a4d60634a280b154c5f4aa",
+  "pairs": [
+    {
+      "pair": 1,
+      "init": 2031300001,
+      "resets": 2031300101,
+      "online": 2031300201,
+      "order": [
+        "ppo",
+        "sac"
+      ],
+      "nominal_offset_s": 0.0,
+      "nominal_end_s": 2853.64
+    },
+    {
+      "pair": 2,
+      "init": 2031300002,
+      "resets": 2031300102,
+      "online": 2031300202,
+      "order": [
+        "sac",
+        "ppo"
+      ],
+      "nominal_offset_s": 2853.64,
+      "nominal_end_s": 5707.28
+    },
+    {
+      "pair": 3,
+      "init": 2031300001,
+      "resets": 2031300102,
+      "online": 2031300203,
+      "order": [
+        "sac",
+        "ppo"
+      ],
+      "nominal_offset_s": 5707.28,
+      "nominal_end_s": 8560.92
+    },
+    {
+      "pair": 4,
+      "init": 2031300002,
+      "resets": 2031300101,
+      "online": 2031300204,
+      "order": [
+        "ppo",
+        "sac"
+      ],
+      "nominal_offset_s": 8560.92,
+      "nominal_end_s": 11414.56
+    }
+  ],
+  "budget": {
+    "cells": 8,
+    "training_steps_per_cell": 409600,
+    "training_steps_total": 3276800,
+    "checkpoint_steps": [
+      0,
+      102400,
+      204800,
+      307200,
+      409600
+    ],
+    "diagnostic_encounters": 4000,
+    "fresh_iid_encounters": 3200,
+    "adaptive_encounters": 1600,
+    "max_evaluation_steps": 1408000,
+    "sac_updates_per_optimizer": 1636352,
+    "sac_shared_replay_draws": 104726528,
+    "ppo_max_adam_steps": 64000,
+    "ppo_max_optimized_rows": 16384000
+  },
+  "banks": {
+    "train": [
+      2031000000,
+      2031100000
+    ],
+    "diagnostic": [
+      2031200000,
+      2031200100
+    ],
+    "fresh_iid": [
+      2031210000,
+      2031210200
+    ],
+    "fresh_adaptive": [
+      2031220000,
+      2031220100
+    ],
+    "synthetic_only": [
+      2031230000,
+      2031230016
+    ]
+  },
+  "bootstrap_seed": 2031300301,
+  "cpu_workers": 1,
+  "threads": 1,
+  "cap_s": 21600,
+  "planning_s": 11414.564951541426,
+  "instrumented_sensitivity_s": 14940
+}

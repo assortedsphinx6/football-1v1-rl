@@ -1,0 +1,14 @@
+{
+  "job": "r4-cross",
+  "commit": "FULL_REGISTERED_COMMIT",
+  "registration": "PATH_FROM_R7",
+  "runner": "PATH_FROM_R7",
+  "args": [],
+  "files": {},
+  "reservation": "r4-cross.registered.json",
+  "reservation_sha256": "INDEPENDENT_DIGEST_FROM_R7",
+  "reviewed_reservation": {},
+  "cap_s": 900,
+  "foreground_cpu_only": true,
+  "owner_release": "REFERENCE_TO_OWNER_SCIENTIFIC_RELEASE"
+}
