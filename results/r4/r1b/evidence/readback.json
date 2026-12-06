@@ -1,0 +1,171 @@
+{
+  "transitions": 18488,
+  "verified": true,
+  "summary": {
+    "rush": {
+      "assigned": 64,
+      "interceptions": 19,
+      "feasible": 20,
+      "unresolved": 0,
+      "rush_minus_policy_pp": 0.0,
+      "paired_95_pp": [
+        0.0,
+        0.0
+      ],
+      "valid_replicates": 20000,
+      "outcomes": {
+        "save": 35,
+        "interception": 19,
+        "goal": 10
+      },
+      "conceded_first_flight": {
+        "impossible": 8,
+        "unresolved": 2
+      },
+      "releases": 45,
+      "mean_gap_at_release_m": 3.20007429525072
+    },
+    "ppo-s0": {
+      "assigned": 64,
+      "interceptions": 0,
+      "feasible": 20,
+      "unresolved": 0,
+      "rush_minus_policy_pp": 95.0,
+      "paired_95_pp": [
+        83.33333333333333,
+        100.0
+      ],
+      "valid_replicates": 20000,
+      "outcomes": {
+        "goal": 33,
+        "save": 31
+      },
+      "conceded_first_flight": {
+        "impossible": 21,
+        "feasible": 7,
+        "unresolved": 5
+      },
+      "releases": 64,
+      "mean_gap_at_release_m": 5.826392943544452
+    },
+    "ppo-s1": {
+      "assigned": 64,
+      "interceptions": 0,
+      "feasible": 20,
+      "unresolved": 0,
+      "rush_minus_policy_pp": 95.0,
+      "paired_95_pp": [
+        83.33333333333333,
+        100.0
+      ],
+      "valid_replicates": 20000,
+      "outcomes": {
+        "goal": 39,
+        "save": 25
+      },
+      "conceded_first_flight": {
+        "impossible": 22,
+        "feasible": 9,
+        "unresolved": 8
+      },
+      "releases": 64,
+      "mean_gap_at_release_m": 6.356607011611775
+    },
+    "ppo-s2": {
+      "assigned": 64,
+      "interceptions": 0,
+      "feasible": 20,
+      "unresolved": 0,
+      "rush_minus_policy_pp": 95.0,
+      "paired_95_pp": [
+        83.33333333333333,
+        100.0
+      ],
+      "valid_replicates": 20000,
+      "outcomes": {
+        "goal": 38,
+        "save": 26
+      },
+      "conceded_first_flight": {
+        "impossible": 23,
+        "feasible": 12,
+        "unresolved": 3
+      },
+      "releases": 64,
+      "mean_gap_at_release_m": 6.303100140089132
+    },
+    "sac-s0": {
+      "assigned": 64,
+      "interceptions": 0,
+      "feasible": 20,
+      "unresolved": 0,
+      "rush_minus_policy_pp": 95.0,
+      "paired_95_pp": [
+        83.33333333333333,
+        100.0
+      ],
+      "valid_replicates": 20000,
+      "outcomes": {
+        "goal": 33,
+        "save": 31
+      },
+      "conceded_first_flight": {
+        "impossible": 23,
+        "unresolved": 10
+      },
+      "releases": 64,
+      "mean_gap_at_release_m": 8.781439864965392
+    },
+    "sac-s1": {
+      "assigned": 64,
+      "interceptions": 15,
+      "feasible": 20,
+      "unresolved": 0,
+      "rush_minus_policy_pp": 20.0,
+      "paired_95_pp": [
+        4.761904761904762,
+        38.46153846153846
+      ],
+      "valid_replicates": 20000,
+      "outcomes": {
+        "goal": 16,
+        "save": 33,
+        "interception": 15
+      },
+      "conceded_first_flight": {
+        "impossible": 12,
+        "feasible": 2,
+        "unresolved": 2
+      },
+      "releases": 49,
+      "mean_gap_at_release_m": 3.3345786936211996
+    },
+    "sac-s2": {
+      "assigned": 64,
+      "interceptions": 0,
+      "feasible": 20,
+      "unresolved": 0,
+      "rush_minus_policy_pp": 95.0,
+      "paired_95_pp": [
+        83.33333333333333,
+        100.0
+      ],
+      "valid_replicates": 20000,
+      "outcomes": {
+        "goal": 41,
+        "save": 23
+      },
+      "conceded_first_flight": {
+        "impossible": 28,
+        "unresolved": 9,
+        "feasible": 4
+      },
+      "releases": 64,
+      "mean_gap_at_release_m": 7.470170034824236
+    }
+  },
+  "opportunities": {
+    "impossible": 44,
+    "feasible": 20
+  }
+}

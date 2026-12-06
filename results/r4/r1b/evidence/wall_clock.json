@@ -1,0 +1,26 @@
+{
+  "start_unix_s": 1796590381.5410922,
+  "ceiling_s": 1800,
+  "thread_env": {
+    "OMP_NUM_THREADS": "1",
+    "OMP_THREAD_LIMIT": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  },
+  "phases": [
+    {
+      "mode": "collect",
+      "returncode": 0,
+      "end_offset_s": 17.543676583001798
+    },
+    {
+      "mode": "verify",
+      "returncode": 0,
+      "end_offset_s": 28.610087958000804
+    }
+  ],
+  "elapsed_s": 28.61010829100269
+}

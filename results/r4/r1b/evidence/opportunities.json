@@ -1,0 +1,951 @@
+[
+  {
+    "sid": 950042000,
+    "opponent": "direct",
+    "status": "impossible",
+    "lower_m": 3.3988797608132586,
+    "grid_witness_upper_m": 3.398879760813259,
+    "witness_step": 23,
+    "witness_keeper": [
+      19.939539537599874,
+      -1.866419378297783
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042001,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 4.4726501945493204,
+    "grid_witness_upper_m": 4.472650194549322,
+    "witness_step": 30,
+    "witness_keeper": [
+      18.096871840209822,
+      -1.4526634465293076
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042002,
+    "opponent": "direct",
+    "status": "feasible",
+    "lower_m": 0.0,
+    "grid_witness_upper_m": 0.0,
+    "witness_step": 47,
+    "witness_keeper": [
+      14.147367395094285,
+      0.06405637404154674
+    ],
+    "actual_interceptions": [
+      "rush",
+      "sac-s1"
+    ],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042003,
+    "opponent": "dribbling",
+    "status": "feasible",
+    "lower_m": 0.0,
+    "grid_witness_upper_m": 0.0,
+    "witness_step": 43,
+    "witness_keeper": [
+      15.489107171985806,
+      1.4480454626106218
+    ],
+    "actual_interceptions": [
+      "rush",
+      "sac-s1"
+    ],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042004,
+    "opponent": "direct",
+    "status": "impossible",
+    "lower_m": 5.507802858680696,
+    "grid_witness_upper_m": 5.507802858680697,
+    "witness_step": 21,
+    "witness_keeper": [
+      20.449431876826804,
+      1.8544363364320595
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042005,
+    "opponent": "dribbling",
+    "status": "feasible",
+    "lower_m": 0.05721451748452289,
+    "grid_witness_upper_m": 0.05721451748452315,
+    "witness_step": 51,
+    "witness_keeper": [
+      13.72838846211436,
+      -3.319338481182692
+    ],
+    "actual_interceptions": [
+      "rush"
+    ],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042006,
+    "opponent": "direct",
+    "status": "impossible",
+    "lower_m": 2.743706786759927,
+    "grid_witness_upper_m": 2.7437067867599274,
+    "witness_step": 24,
+    "witness_keeper": [
+      19.355070504063384,
+      -0.9162884227767116
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042007,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 5.096482123998482,
+    "grid_witness_upper_m": 5.096482123998481,
+    "witness_step": 24,
+    "witness_keeper": [
+      19.608857841871384,
+      -1.6967727323463742
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042008,
+    "opponent": "direct",
+    "status": "impossible",
+    "lower_m": 2.4428439991292343,
+    "grid_witness_upper_m": 2.442843999129235,
+    "witness_step": 34,
+    "witness_keeper": [
+      18.079520868570388,
+      3.578188226705812
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042009,
+    "opponent": "dribbling",
+    "status": "feasible",
+    "lower_m": 0.0,
+    "grid_witness_upper_m": 0.0,
+    "witness_step": 44,
+    "witness_keeper": [
+      15.156577825999163,
+      2.5046073930115993
+    ],
+    "actual_interceptions": [
+      "rush"
+    ],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042010,
+    "opponent": "direct",
+    "status": "impossible",
+    "lower_m": 4.91686329748298,
+    "grid_witness_upper_m": 4.916863297482982,
+    "witness_step": 25,
+    "witness_keeper": [
+      19.08159698759617,
+      -0.6772110601435569
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042011,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 5.737182959686748,
+    "grid_witness_upper_m": 5.737182959686748,
+    "witness_step": 28,
+    "witness_keeper": [
+      18.66933927293264,
+      1.770802625921094
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042012,
+    "opponent": "direct",
+    "status": "impossible",
+    "lower_m": 6.487951428975357,
+    "grid_witness_upper_m": 6.487951428975358,
+    "witness_step": 20,
+    "witness_keeper": [
+      20.572218775118028,
+      -1.6177521748489834
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042013,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 5.300649315934665,
+    "grid_witness_upper_m": 5.300649315934666,
+    "witness_step": 21,
+    "witness_keeper": [
+      19.94800380180508,
+      0.35808240393633517
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042014,
+    "opponent": "direct",
+    "status": "feasible",
+    "lower_m": 0.0,
+    "grid_witness_upper_m": 0.0,
+    "witness_step": 45,
+    "witness_keeper": [
+      15.152045215942172,
+      2.5633171575693336
+    ],
+    "actual_interceptions": [
+      "rush",
+      "sac-s1"
+    ],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042015,
+    "opponent": "dribbling",
+    "status": "feasible",
+    "lower_m": 0.0,
+    "grid_witness_upper_m": 0.0,
+    "witness_step": 38,
+    "witness_keeper": [
+      16.129020706550403,
+      -0.05850759098785019
+    ],
+    "actual_interceptions": [
+      "rush"
+    ],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042016,
+    "opponent": "direct",
+    "status": "impossible",
+    "lower_m": 2.844291779759706,
+    "grid_witness_upper_m": 2.8442917797597063,
+    "witness_step": 23,
+    "witness_keeper": [
+      19.541655426753195,
+      -0.7013617037218146
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042017,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 2.261550728820823,
+    "grid_witness_upper_m": 2.2615507288208234,
+    "witness_step": 28,
+    "witness_keeper": [
+      18.63024195693384,
+      1.6602655215333637
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042018,
+    "opponent": "direct",
+    "status": "impossible",
+    "lower_m": 6.659580561061723,
+    "grid_witness_upper_m": 6.659580561061721,
+    "witness_step": 22,
+    "witness_keeper": [
+      19.919656648344017,
+      1.2582394383633093
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042019,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 5.728777706677031,
+    "grid_witness_upper_m": 5.728777706677032,
+    "witness_step": 22,
+    "witness_keeper": [
+      19.78165799170643,
+      -0.7589187765231209
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042020,
+    "opponent": "direct",
+    "status": "impossible",
+    "lower_m": 3.164095398430974,
+    "grid_witness_upper_m": 3.164095398430976,
+    "witness_step": 28,
+    "witness_keeper": [
+      19.287660167641278,
+      -2.9541865439954993
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042021,
+    "opponent": "dribbling",
+    "status": "feasible",
+    "lower_m": 0.0,
+    "grid_witness_upper_m": 0.0,
+    "witness_step": 51,
+    "witness_keeper": [
+      13.543179760507728,
+      1.3644098071717794
+    ],
+    "actual_interceptions": [
+      "rush",
+      "sac-s1"
+    ],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042022,
+    "opponent": "direct",
+    "status": "impossible",
+    "lower_m": 3.9719792575488286,
+    "grid_witness_upper_m": 3.9719792575488264,
+    "witness_step": 24,
+    "witness_keeper": [
+      19.739386553855773,
+      -1.9692159629353139
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042023,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 5.236385034209408,
+    "grid_witness_upper_m": 5.236385034209408,
+    "witness_step": 27,
+    "witness_keeper": [
+      19.06158562973643,
+      -2.1229408559443828
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042024,
+    "opponent": "direct",
+    "status": "feasible",
+    "lower_m": 0.5553942550622306,
+    "grid_witness_upper_m": 0.5553942550622288,
+    "witness_step": 34,
+    "witness_keeper": [
+      17.033246436388986,
+      0.605081273486694
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042025,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 6.686477423555003,
+    "grid_witness_upper_m": 6.686477423555005,
+    "witness_step": 19,
+    "witness_keeper": [
+      20.55819460026355,
+      -1.0393175597869346
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042026,
+    "opponent": "direct",
+    "status": "impossible",
+    "lower_m": 4.204248556807789,
+    "grid_witness_upper_m": 4.20424855680779,
+    "witness_step": 29,
+    "witness_keeper": [
+      18.750198569332838,
+      -2.505251757654745
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042027,
+    "opponent": "dribbling",
+    "status": "feasible",
+    "lower_m": 0.0,
+    "grid_witness_upper_m": 0.0,
+    "witness_step": 38,
+    "witness_keeper": [
+      16.52313829731524,
+      1.0053713535232642
+    ],
+    "actual_interceptions": [
+      "rush",
+      "sac-s1"
+    ],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042028,
+    "opponent": "direct",
+    "status": "impossible",
+    "lower_m": 3.478470576730235,
+    "grid_witness_upper_m": 3.478470576730233,
+    "witness_step": 24,
+    "witness_keeper": [
+      19.440093580654874,
+      -1.2398325960226457
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042029,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 6.5420953026901065,
+    "grid_witness_upper_m": 6.542095302690106,
+    "witness_step": 18,
+    "witness_keeper": [
+      20.781004634586562,
+      0.9940267616418849
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042030,
+    "opponent": "direct",
+    "status": "feasible",
+    "lower_m": 0.3674423566412317,
+    "grid_witness_upper_m": 0.36744235664123126,
+    "witness_step": 36,
+    "witness_keeper": [
+      16.574781412240696,
+      -0.5238057958375855
+    ],
+    "actual_interceptions": [
+      "rush",
+      "sac-s1"
+    ],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042031,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 3.5473030298761676,
+    "grid_witness_upper_m": 3.5473030298761676,
+    "witness_step": 28,
+    "witness_keeper": [
+      18.627088783333452,
+      -1.650987969212783
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042032,
+    "opponent": "direct",
+    "status": "feasible",
+    "lower_m": 0.0,
+    "grid_witness_upper_m": 0.0,
+    "witness_step": 41,
+    "witness_keeper": [
+      15.864370318234657,
+      -1.7413655869661293
+    ],
+    "actual_interceptions": [
+      "rush",
+      "sac-s1"
+    ],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042033,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 2.3366394969588953,
+    "grid_witness_upper_m": 2.336639496958895,
+    "witness_step": 30,
+    "witness_keeper": [
+      18.405916519089764,
+      -2.3139443574808505
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042034,
+    "opponent": "direct",
+    "status": "impossible",
+    "lower_m": 2.3402547934547497,
+    "grid_witness_upper_m": 2.3402547934547515,
+    "witness_step": 37,
+    "witness_keeper": [
+      16.966253901905795,
+      -2.952805771742991
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042035,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 1.959712821145093,
+    "grid_witness_upper_m": 1.959712821145094,
+    "witness_step": 45,
+    "witness_keeper": [
+      15.33198140294387,
+      -3.7073403132360547
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042036,
+    "opponent": "direct",
+    "status": "impossible",
+    "lower_m": 1.775825770242859,
+    "grid_witness_upper_m": 1.7758257702428586,
+    "witness_step": 34,
+    "witness_keeper": [
+      17.390350057046806,
+      2.203906208206706
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042037,
+    "opponent": "dribbling",
+    "status": "feasible",
+    "lower_m": 0.0,
+    "grid_witness_upper_m": 0.0,
+    "witness_step": 45,
+    "witness_keeper": [
+      15.122927625957088,
+      -2.086099740445686
+    ],
+    "actual_interceptions": [
+      "rush",
+      "sac-s1"
+    ],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042038,
+    "opponent": "direct",
+    "status": "impossible",
+    "lower_m": 6.959471086795023,
+    "grid_witness_upper_m": 6.959471086795024,
+    "witness_step": 16,
+    "witness_keeper": [
+      21.247229669210075,
+      -0.950289869835857
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042039,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 3.8313954569206965,
+    "grid_witness_upper_m": 3.8313954569206987,
+    "witness_step": 28,
+    "witness_keeper": [
+      18.389310021678455,
+      -0.5931887941319403
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042040,
+    "opponent": "direct",
+    "status": "impossible",
+    "lower_m": 1.6244201209261586,
+    "grid_witness_upper_m": 1.624420120926158,
+    "witness_step": 43,
+    "witness_keeper": [
+      15.009619291625329,
+      -0.7098136564333297
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042041,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 5.137473572228409,
+    "grid_witness_upper_m": 5.137473572228408,
+    "witness_step": 29,
+    "witness_keeper": [
+      18.203498585156144,
+      0.8854223639354463
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042042,
+    "opponent": "direct",
+    "status": "feasible",
+    "lower_m": 0.0,
+    "grid_witness_upper_m": 0.0,
+    "witness_step": 43,
+    "witness_keeper": [
+      15.338161457273571,
+      -0.09901532507378463
+    ],
+    "actual_interceptions": [
+      "rush",
+      "sac-s1"
+    ],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042043,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 4.1266450942743615,
+    "grid_witness_upper_m": 4.12664509427436,
+    "witness_step": 27,
+    "witness_keeper": [
+      19.318544892654067,
+      2.59264983853405
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042044,
+    "opponent": "direct",
+    "status": "impossible",
+    "lower_m": 4.061529799568075,
+    "grid_witness_upper_m": 4.061529799568074,
+    "witness_step": 23,
+    "witness_keeper": [
+      19.918550298044842,
+      -1.8258198247267783
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042045,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 5.5693309253895675,
+    "grid_witness_upper_m": 5.569330925389567,
+    "witness_step": 24,
+    "witness_keeper": [
+      19.279593786474898,
+      0.4562854291325988
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042046,
+    "opponent": "direct",
+    "status": "impossible",
+    "lower_m": 5.304149598606264,
+    "grid_witness_upper_m": 5.304149598606263,
+    "witness_step": 29,
+    "witness_keeper": [
+      18.641635843128373,
+      2.2876183508673527
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042047,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 4.480556238444229,
+    "grid_witness_upper_m": 4.480556238444229,
+    "witness_step": 27,
+    "witness_keeper": [
+      18.604133077182762,
+      -0.4867104622504872
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042048,
+    "opponent": "direct",
+    "status": "impossible",
+    "lower_m": 2.8435518488039815,
+    "grid_witness_upper_m": 2.8435518488039815,
+    "witness_step": 26,
+    "witness_keeper": [
+      18.919483311801038,
+      1.0304813773818584
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042049,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 1.1435664660391058,
+    "grid_witness_upper_m": 1.1435664660391078,
+    "witness_step": 36,
+    "witness_keeper": [
+      16.82081489836815,
+      1.903026898953113
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042050,
+    "opponent": "direct",
+    "status": "feasible",
+    "lower_m": 0.0,
+    "grid_witness_upper_m": 0.0,
+    "witness_step": 42,
+    "witness_keeper": [
+      15.380008788999449,
+      0.02935852744839651
+    ],
+    "actual_interceptions": [
+      "rush",
+      "sac-s1"
+    ],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042051,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 1.3430542888723496,
+    "grid_witness_upper_m": 1.3430542888723498,
+    "witness_step": 37,
+    "witness_keeper": [
+      17.390399725015364,
+      3.752557058847697
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042052,
+    "opponent": "direct",
+    "status": "impossible",
+    "lower_m": 1.4922583223712715,
+    "grid_witness_upper_m": 1.4922583223712726,
+    "witness_step": 34,
+    "witness_keeper": [
+      17.057266423780685,
+      0.8223193211011671
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042053,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 3.0433315753868886,
+    "grid_witness_upper_m": 3.0433315753868904,
+    "witness_step": 36,
+    "witness_keeper": [
+      16.61924782167329,
+      0.9424831353675371
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042054,
+    "opponent": "direct",
+    "status": "feasible",
+    "lower_m": 0.058404201041569515,
+    "grid_witness_upper_m": 0.058404201041567905,
+    "witness_step": 38,
+    "witness_keeper": [
+      16.284944996397684,
+      -1.621421072699256
+    ],
+    "actual_interceptions": [
+      "rush",
+      "sac-s1"
+    ],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042055,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 0.8116818019120267,
+    "grid_witness_upper_m": 0.8116818019120253,
+    "witness_step": 39,
+    "witness_keeper": [
+      16.072747744468632,
+      1.7030337438536665
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042056,
+    "opponent": "direct",
+    "status": "feasible",
+    "lower_m": 0.0,
+    "grid_witness_upper_m": 0.0,
+    "witness_step": 47,
+    "witness_keeper": [
+      15.32900814941558,
+      4.40915210925664
+    ],
+    "actual_interceptions": [
+      "rush",
+      "sac-s1"
+    ],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042057,
+    "opponent": "dribbling",
+    "status": "feasible",
+    "lower_m": 0.0,
+    "grid_witness_upper_m": 0.0,
+    "witness_step": 47,
+    "witness_keeper": [
+      14.644170056761768,
+      -2.197466463724973
+    ],
+    "actual_interceptions": [
+      "rush",
+      "sac-s1"
+    ],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042058,
+    "opponent": "direct",
+    "status": "feasible",
+    "lower_m": 0.0,
+    "grid_witness_upper_m": 0.0,
+    "witness_step": 41,
+    "witness_keeper": [
+      16.077533179628567,
+      2.8908089468071974
+    ],
+    "actual_interceptions": [
+      "rush",
+      "sac-s1"
+    ],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042059,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 3.094308324903463,
+    "grid_witness_upper_m": 3.094308324903462,
+    "witness_step": 32,
+    "witness_keeper": [
+      17.881212582310063,
+      2.229630676773456
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042060,
+    "opponent": "direct",
+    "status": "impossible",
+    "lower_m": 1.5171209390878948,
+    "grid_witness_upper_m": 1.5171209390878944,
+    "witness_step": 38,
+    "witness_keeper": [
+      16.77040146128526,
+      3.0657019600294566
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042061,
+    "opponent": "dribbling",
+    "status": "impossible",
+    "lower_m": 2.8928461616121623,
+    "grid_witness_upper_m": 2.892846161612164,
+    "witness_step": 35,
+    "witness_keeper": [
+      17.101736931210937,
+      -2.0544171199077197
+    ],
+    "actual_interceptions": [],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042062,
+    "opponent": "direct",
+    "status": "feasible",
+    "lower_m": 0.0,
+    "grid_witness_upper_m": 0.0,
+    "witness_step": 39,
+    "witness_keeper": [
+      16.346989139231862,
+      2.144423875165231
+    ],
+    "actual_interceptions": [
+      "rush",
+      "sac-s1"
+    ],
+    "complete_possession_path": true
+  },
+  {
+    "sid": 950042063,
+    "opponent": "dribbling",
+    "status": "feasible",
+    "lower_m": 0.3005616929861379,
+    "grid_witness_upper_m": 0.3005616929861394,
+    "witness_step": 39,
+    "witness_keeper": [
+      15.972740403951725,
+      1.1852269713852968
+    ],
+    "actual_interceptions": [
+      "rush"
+    ],
+    "complete_possession_path": true
+  }
+]
