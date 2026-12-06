@@ -1,0 +1,10 @@
+test_cell_entry_and_warmup_barrier (__main__.Checks.test_cell_entry_and_warmup_barrier) ... ok
+test_metrics (__main__.Checks.test_metrics) ... ok
+test_native_match_boundary_and_frozen_eval (__main__.Checks.test_native_match_boundary_and_frozen_eval) ... ok
+test_paired_intervals (__main__.Checks.test_paired_intervals) ... ok
+test_selection (__main__.Checks.test_selection) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.989s
+
+OK
