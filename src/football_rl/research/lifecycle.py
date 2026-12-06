@@ -259,6 +259,10 @@ class CountedEnv(gym.Wrapper):
         self.run.check_resources()
         if self.env.state is None or self.run.pending or self.run.failed:
             raise ValueError("Snapshot requires a confirmed observation")
+        # Gym creates these generators lazily. Resolve them here so the live and
+        # copied spaces cannot independently seed themselves after the fork.
+        for owner in (self.env, self.env.action_space, self.env.observation_space):
+            _ = owner.np_random
         token = Snapshot()
         self.run._snapshots[token] = (
             deepcopy(self.env),

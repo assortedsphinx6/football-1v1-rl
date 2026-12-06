@@ -347,6 +347,10 @@ def test_accounted_same_state_replay(checkout, tmp_path, monkeypatch):
         assert not np.shares_memory(a.env.state.ball, b.env.state.ball)
         assert a.env.feint is not b.env.feint
         assert a.env.np_random.random() == b.env.np_random.random()
+        np.testing.assert_array_equal(a.action_space.sample(), b.action_space.sample())
+        np.testing.assert_array_equal(
+            a.observation_space.sample(), b.observation_space.sample()
+        )
         while True:
             was_shot = a.env.state.shot
             action = [0.0, 1.0]
