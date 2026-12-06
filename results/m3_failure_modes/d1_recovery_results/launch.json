@@ -1,0 +1,14 @@
+{
+  "seal": "dd7ea422ab2f40080fb938a66e26c64db172a6fbb3d16ed5ef7d6c61993c64bf",
+  "label": "org.footballrl.d1-seed103-recovery-v1",
+  "argv": [
+    "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl/.venv/bin/python",
+    "-IB",
+    "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-failure-modes/results/m3_failure_modes/d1_recovery/supervise.py",
+    "--job"
+  ],
+  "boot": "{ sec = 1796531838, usec = 698364 }",
+  "started_mono": 2805.968601,
+  "deadline_mono": 6045.9686010000005,
+  "wall_unix": 1796534638.9871209
+}

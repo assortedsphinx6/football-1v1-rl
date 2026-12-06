@@ -1,0 +1,63 @@
+{
+  "recovery_train": 81920,
+  "recovery_updates_each_optimizer": 80896,
+  "recovery_sampled_rows": 5177344,
+  "recovery_eval_transitions": 53369,
+  "recovery_diagnostic": [
+    1000,
+    44886
+  ],
+  "recovery_fresh": [
+    200,
+    8483
+  ],
+  "lifetime_train": 245760,
+  "lifetime_updates_each_optimizer": 242688,
+  "lifetime_diagnostic": [
+    3000,
+    133995
+  ],
+  "lifetime_fresh_documented": [
+    500,
+    20968
+  ],
+  "unresolved_102_charge": [
+    100,
+    16000
+  ],
+  "lifetime_fresh_debited": [
+    600,
+    36968
+  ],
+  "lifetime_evaluation_steps_documented": 154963,
+  "lifetime_evaluation_steps_debited": 170963,
+  "recovery_elapsed_s": 1271.3438328749999,
+  "combined_time_charge_s": 3431.343832875,
+  "combined_time_cap_s": 5400,
+  "recovery_cap_s": 3240,
+  "child_user_seconds": 841.862048,
+  "child_system_seconds": 191.857433,
+  "resource_samples": 249,
+  "rss_group_peak_sampled_kib": 1092704,
+  "cpu_group_peak_sampled_percent": 86.0,
+  "min_sampled_free_bytes": 51937062912,
+  "final_raw_files": 72,
+  "final_raw_bytes": 525648966,
+  "sampled_peak_payload_bytes": 525636248,
+  "receipt_sha256": "971ebfca73089d2038f05616296ec51df02aed2f56667e20e8b6bd5238fa7b47",
+  "native_manifest_sha256": "30e02cd97fd50d9999c9e3dd2fcb68d02a89f57b1e490a17aaaaee345c78af0b",
+  "inventory_sha256": "7161c666e3e7c28ca7ea6235dbf0813a89b46f485fad8c0e239dc3ccca2eb5b8",
+  "original_manifest_sha256": "f9617ea606d61f1838de3157aa629b0c4586162b969cb9b3953b4becb5bb27c6",
+  "initial_and_warmup_sha256": {
+    "auto": {
+      "initial_file": "2c2c6eb178ac249ed03dce7dbb10d9ee70e4852584e957e920136a447ddce521",
+      "first_512_insertions": "14c911b0e947d93acf388bf44c701dec9259300a09574cc5815d09e5a48c4078"
+    },
+    "auto_0.01": {
+      "initial_file": "2c2c6eb178ac249ed03dce7dbb10d9ee70e4852584e957e920136a447ddce521",
+      "first_512_insertions": "14c911b0e947d93acf388bf44c701dec9259300a09574cc5815d09e5a48c4078"
+    }
+  },
+  "fresh_outcome_readout": false,
+  "original_seed102_final_isolation": "unresolved"
+}

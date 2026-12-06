@@ -1,0 +1,186 @@
+{
+  "exit_codes": {
+    "auto": 0,
+    "auto_0.01": 0
+  },
+  "elapsed": 1271.3438328749999,
+  "child_user_s": 841.862048,
+  "child_system_s": 191.857433,
+  "seed103": {
+    "auto": {
+      "curve": [
+        23,
+        18,
+        17,
+        32,
+        23
+      ],
+      "auc_pp": 19.0,
+      "worst_decline_pp": 6
+    },
+    "auto_0.01": {
+      "curve": [
+        23,
+        10,
+        17,
+        24,
+        36
+      ],
+      "auc_pp": 15.0,
+      "worst_decline_pp": 13
+    }
+  },
+  "paired_gains_pp": [
+    8.75,
+    2.75,
+    -4.0
+  ],
+  "mean_gain_pp": 2.5,
+  "rescue": false,
+  "per_arm_consumption": {
+    "auto": {
+      "journals": {
+        "snapshot-0.diagnostic": {
+          "resets": 100,
+          "steps": 4478,
+          "terminals": 100,
+          "pending_reset": 0,
+          "pending_step": 0
+        },
+        "snapshot-10240.diagnostic": {
+          "resets": 100,
+          "steps": 4540,
+          "terminals": 100,
+          "pending_reset": 0,
+          "pending_step": 0
+        },
+        "snapshot-20480.diagnostic": {
+          "resets": 100,
+          "steps": 4540,
+          "terminals": 100,
+          "pending_reset": 0,
+          "pending_step": 0
+        },
+        "snapshot-30720.diagnostic": {
+          "resets": 100,
+          "steps": 4430,
+          "terminals": 100,
+          "pending_reset": 0,
+          "pending_step": 0
+        },
+        "snapshot-40960.diagnostic": {
+          "resets": 100,
+          "steps": 4401,
+          "terminals": 100,
+          "pending_reset": 0,
+          "pending_step": 0
+        },
+        "snapshot-40960.fresh": {
+          "resets": 100,
+          "steps": 4210,
+          "terminals": 100,
+          "pending_reset": 0,
+          "pending_step": 0
+        },
+        "training": {
+          "resets": 937,
+          "steps": 40960,
+          "terminals": 936,
+          "pending_reset": 0,
+          "pending_step": 0
+        }
+      },
+      "witnesses": {
+        "insertions.bin": {
+          "records": 40960,
+          "trailing_bytes": 0
+        },
+        "updates.f64": {
+          "records": 40448,
+          "trailing_bytes": 0
+        },
+        "minibatches.bin": {
+          "records": 40448,
+          "trailing_bytes": 0
+        }
+      }
+    },
+    "auto_0.01": {
+      "journals": {
+        "snapshot-0.diagnostic": {
+          "resets": 100,
+          "steps": 4478,
+          "terminals": 100,
+          "pending_reset": 0,
+          "pending_step": 0
+        },
+        "snapshot-10240.diagnostic": {
+          "resets": 100,
+          "steps": 4547,
+          "terminals": 100,
+          "pending_reset": 0,
+          "pending_step": 0
+        },
+        "snapshot-20480.diagnostic": {
+          "resets": 100,
+          "steps": 4541,
+          "terminals": 100,
+          "pending_reset": 0,
+          "pending_step": 0
+        },
+        "snapshot-30720.diagnostic": {
+          "resets": 100,
+          "steps": 4512,
+          "terminals": 100,
+          "pending_reset": 0,
+          "pending_step": 0
+        },
+        "snapshot-40960.diagnostic": {
+          "resets": 100,
+          "steps": 4419,
+          "terminals": 100,
+          "pending_reset": 0,
+          "pending_step": 0
+        },
+        "snapshot-40960.fresh": {
+          "resets": 100,
+          "steps": 4273,
+          "terminals": 100,
+          "pending_reset": 0,
+          "pending_step": 0
+        },
+        "training": {
+          "resets": 923,
+          "steps": 40960,
+          "terminals": 922,
+          "pending_reset": 0,
+          "pending_step": 0
+        }
+      },
+      "witnesses": {
+        "insertions.bin": {
+          "records": 40960,
+          "trailing_bytes": 0
+        },
+        "updates.f64": {
+          "records": 40448,
+          "trailing_bytes": 0
+        },
+        "minibatches.bin": {
+          "records": 40448,
+          "trailing_bytes": 0
+        }
+      }
+    }
+  },
+  "original_102_intervention_fresh_and_final_isolation": "unresolved",
+  "six_cell_fresh_assessment": "incomplete",
+  "manifest_sha256": "30e02cd97fd50d9999c9e3dd2fcb68d02a89f57b1e490a17aaaaee345c78af0b",
+  "prior_custody": {
+    "raw_files": 83,
+    "raw_bytes": 1049641795,
+    "published_files": 29,
+    "original_manifest_sha256": "f9617ea606d61f1838de3157aa629b0c4586162b969cb9b3953b4becb5bb27c6",
+    "original_interruption_sha256": "6d6df0a4bf1c230881d1326ae2d6126e9a8f08a57f394cfec4f07dd36d05bcda"
+  }
+}

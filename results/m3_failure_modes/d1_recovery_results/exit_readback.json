@@ -1,0 +1,20 @@
+{
+  "label": "org.footballrl.d1-seed103-recovery-v1",
+  "pid": 15201,
+  "pgid": 15201,
+  "parent": 1,
+  "launchctl_state": "not running",
+  "launchctl_runs": 1,
+  "launchctl_exit_code": 0,
+  "terminal_receipt_sha256": "971ebfca73089d2038f05616296ec51df02aed2f56667e20e8b6bd5238fa7b47",
+  "original_evidence_final_recheck": {
+    "raw_files": 83,
+    "raw_bytes": 1049641795,
+    "published_files": 29,
+    "original_manifest_sha256": "f9617ea606d61f1838de3157aa629b0c4586162b969cb9b3953b4becb5bb27c6",
+    "original_interruption_sha256": "6d6df0a4bf1c230881d1326ae2d6126e9a8f08a57f394cfec4f07dd36d05bcda"
+  },
+  "recovery_raw_files_rechecked": 72,
+  "recovery_inventory_sha256": "7161c666e3e7c28ca7ea6235dbf0813a89b46f485fad8c0e239dc3ccca2eb5b8",
+  "empirical_retries": 0
+}

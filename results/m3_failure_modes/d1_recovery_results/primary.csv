@@ -1,0 +1,4 @@
+seed,control_auc,intervention_auc,gain_pp,control_worst_decline,intervention_worst_decline
+101,16.25,25.0,8.75,16,8
+102,19.25,22.0,2.75,14,8
+103,19.0,15.0,-4.0,6,13

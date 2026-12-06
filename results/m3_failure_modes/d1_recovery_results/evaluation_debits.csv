@@ -1,0 +1,5 @@
+arm,bank,encounters,steps
+auto,diagnostic,500,22389
+auto,fresh,100,4210
+auto_0.01,diagnostic,500,22497
+auto_0.01,fresh,100,4273
