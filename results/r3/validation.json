@@ -1,0 +1,8 @@
+{
+  "command": "python -m pytest -q -p no:cacheprovider tests/test_r3.py tests/test_reactive_release.py tests/test_shot_accuracy.py",
+  "environment": "Pinned local CPU environment, PYTHONPATH=src:., R3_M3_MODELS pointing to authenticated official-01, PYTEST_DISABLE_PLUGIN_AUTOLOAD=1, PYTHONDONTWRITEBYTECODE=1, six numerical thread caps set to 1.",
+  "passed": 63,
+  "failed": 0,
+  "seconds": 66.89,
+  "coverage": ["direct/adaptive full fixed-trajectory parity", "all R3a and R3b cells on separate mechanical fixtures", "actor authentication before and after fixture inference", "categorical endpoints and zero-release fallback", "signed paired contrast", "duplicate assignment rejection", "inherited timing, noise, geometry and accounting invariants"]
+}

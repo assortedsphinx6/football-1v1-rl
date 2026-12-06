@@ -1,0 +1,146 @@
+{
+  "plan": "080a1bbc53901015c1ee873c387ecdcf7fd38f9e",
+  "parent": "a877c359da0172abb26932c198aa13f28b290ef4",
+  "thread_count": 1,
+  "external_seconds": 1800,
+  "trace_bytes": 67108864,
+  "min_free_disk_bytes": 1073741824,
+  "min_available_memory_bytes": 536870912,
+  "retries": 0,
+  "learning_updates": 0,
+  "max_steps_per_encounter": 160,
+  "bootstrap_draws": 20000,
+  "materiality_pp": 5,
+  "a": {
+    "calibration": [
+      1970000000,
+      1970000128
+    ],
+    "assessment": [
+      1970100000,
+      1970100256
+    ],
+    "fixtures": [
+      1970010000,
+      1970010016
+    ],
+    "uniform_tag": 1970200000,
+    "bootstrap_seed": 1970200001,
+    "keepers": [
+      "greedy",
+      "rush",
+      "ppo-s0",
+      "ppo-s1",
+      "ppo-s2",
+      "sac-s0",
+      "sac-s1",
+      "sac-s2"
+    ],
+    "actors": {
+      "ppo-s0": {
+        "checkpoint": "m3-official-v1-ppo-official-s0.zip",
+        "checkpoint_sha256": "b72d03fdcf6066eca4c7b2fd97f1282bb3b760177593c21574f2ad2fa91c2156",
+        "reloaded_parameters_sha256": "5d78cfbd4a30f26beaff81fdba13cec40a3fd08530bcd880a40f508423684ec7"
+      },
+      "ppo-s1": {
+        "checkpoint": "m3-official-v1-ppo-official-s1.zip",
+        "checkpoint_sha256": "a795d4384e094c215736795e687d357a6d929ebf1ea8ef44be3ec14e28dc5384",
+        "reloaded_parameters_sha256": "55711a20718926d6b4f56254282ac3e2009b3699f4da50684d5955375cfe2182"
+      },
+      "ppo-s2": {
+        "checkpoint": "m3-official-v1-ppo-official-s2.zip",
+        "checkpoint_sha256": "b23b867b94f6eeb78f2d8e3561e7bf1f348c53e98466eb893c7d43f5481a2404",
+        "reloaded_parameters_sha256": "bfdf386b143c49fc65022dec5633ecd01736856db38309c0fb3ca14278585dd5"
+      },
+      "sac-s0": {
+        "checkpoint": "m3-official-v1-sac-official-s0.zip",
+        "checkpoint_sha256": "c263552e6868cab2f4bda3da2ad698154898d999631e95436c6d19b00dd7cf9c",
+        "reloaded_parameters_sha256": "3ac60c46b3cd3c853a5706c8fd4f71fd38dcd7adb1882f0f0500fb994bdb4151"
+      },
+      "sac-s1": {
+        "checkpoint": "m3-official-v1-sac-official-s1.zip",
+        "checkpoint_sha256": "87c63f4cd3e84ec9bb08a26e164458e2b32079d001f691e645bbdf3da09911f7",
+        "reloaded_parameters_sha256": "bf8a1c68a8a6d2061ab92df0f43107cdc33eb4bdc0a28be08427842af9e3b081"
+      },
+      "sac-s2": {
+        "checkpoint": "m3-official-v1-sac-official-s2.zip",
+        "checkpoint_sha256": "5b9d611a73c5f60d5f1b21fb2db0793c6719cca6cf707e007787ceb0d0c1c635",
+        "reloaded_parameters_sha256": "9c5cb10ffa9f56760e02f50ff677eb6ac050cb83b695606e135b4a14875ae238"
+      }
+    },
+    "arms": [
+      "direct",
+      "uniform",
+      "adaptive",
+      "matched"
+    ],
+    "steps": 1474560,
+    "encounters": 9216
+  },
+  "b": {
+    "assessment": [
+      1970110000,
+      1970110128
+    ],
+    "fixtures": [
+      1970011000,
+      1970011016
+    ],
+    "bootstrap_seed": 1970201001,
+    "timings": [
+      "fixed",
+      "reactive"
+    ],
+    "degrees": [
+      0,
+      4
+    ],
+    "archive_commit": "98ef9303d850f331d132d80269579497581eab3b",
+    "archive_sha256": "1dcca7db02b343b6f058fb37cfe11c5d421869ce471e08a42b9d183a1ffd0b03",
+    "actors": [
+      {
+        "seed": 1843001101,
+        "arm": "control",
+        "sha256": "8b3ec1aa65e1342780e8e0fe7c6dbe76b9bc21d3ce8d624f96e2f221f7886344"
+      },
+      {
+        "seed": 1843001101,
+        "arm": "demo",
+        "sha256": "bf447ae73f98bee294094d8780e3c1d5c0128ed8b4a2f13e176784dc5476de07"
+      },
+      {
+        "seed": 1843001102,
+        "arm": "control",
+        "sha256": "b675036dc1db470361b254c6542a215c41fe24a77825336232368faaece1e027"
+      },
+      {
+        "seed": 1843001102,
+        "arm": "demo",
+        "sha256": "f94b68dcfe54beffd978dd133e21712ace3153a45fd7ec851d327d69342d7e7c"
+      },
+      {
+        "seed": 1843001103,
+        "arm": "control",
+        "sha256": "1aeb279c72ac5e8afa51cf71b91fb953897ab0cad7aedd34a6f748769c525775"
+      },
+      {
+        "seed": 1843001103,
+        "arm": "demo",
+        "sha256": "6d0e42155c5262a00f0972fd4626e5a8de2e877332861c945a48e7ce34724d97"
+      }
+    ],
+    "keepers": [
+      "1843001101/control",
+      "1843001101/demo",
+      "1843001102/control",
+      "1843001102/demo",
+      "1843001103/control",
+      "1843001103/demo",
+      "rush",
+      "angle",
+      "no_contact"
+    ],
+    "steps": 737280,
+    "encounters": 4608
+  }
+}

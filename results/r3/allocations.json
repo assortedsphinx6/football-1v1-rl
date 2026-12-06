@@ -1,0 +1,296 @@
+{
+  "remote_tips": [
+    "origin d52115ef8ea5f57d29f14c58648bddca849f5d88",
+    "origin/docs-dec4-handoff-refresh 99bf46d87b6146e164f84b695f88890fbfa66346",
+    "origin/docs-final-presentation-brief 6da76d2a7ba45b3c435f86f75a1c213cdd62e3c1",
+    "origin/docs-todo-dec5-review 202bbc640290b03ac5159d1aab0ecb990e7671f8",
+    "origin/integration/final-evidence-review a22e4e1a01a8a2bfd1286ac3136e11f0115ace03",
+    "origin/main d52115ef8ea5f57d29f14c58648bddca849f5d88",
+    "origin/phase-m1-end-to-end 022de55736b101ca8ee176f08d1efd90bc8e7fd7",
+    "origin/phase-m2-data-calibration 89367a9bedb4168ff569aceae57e87646e943779",
+    "origin/phase-m2-training-readiness 61d81bd2d1df50a67ec59097177f9e754e3cbd29",
+    "origin/phase-m3-final-evaluation 0e999d2a32dafa14711877ac003fccd63ddfaa60",
+    "origin/phase-m3-official-experiments 24d091c351859e7309b30624e0f3a243a1e277d2",
+    "origin/phase-m3-official-notebooks dba3a26d2de9ffe69678946cc087b7ded5d97e35",
+    "origin/phase-m3-official-results 0b313d936c8e4bb6752ef1d50a9a0fbfec022e84",
+    "origin/phase-m4-official-dataset 5d0e5f786612f6cb0415519f08b353c343c64400",
+    "origin/phase-m4-official-evaluation e5032a1f72f009c872b81c7a9899f1456fc6105e",
+    "origin/phase-m4-official-fitting 16b66bc8a970a22149a8255056f88816de7e8337",
+    "origin/phase-m4-official-notebook 27527610ce9f31cf62d5ba95ccd2f526e74a1114",
+    "origin/phase-m4-offline-preflight e679ec1d79f3d91527a050d6404062e0b5e4b212",
+    "origin/presentation-harley-assets 2b7e1cdad04d686b2961511f9795678714348ce5",
+    "origin/presentation-mohzak-calibration 92b973a7182371c6cea29e20764a6aa5f7f1c75d",
+    "origin/qa-cross-platform-portability 32caee24565ff5152eae47e64d6c7dada22cabde",
+    "origin/qa-konark-reproduction fc0a7a15ecc8e0a86e52678477d8de9df2644b9a",
+    "origin/research-c3-correlated-exploration-v1 ec688b5ebbd12372eac84a74211d97c53e51c2f5",
+    "origin/research-demo-init-sac-v1 98ef9303d850f331d132d80269579497581eab3b",
+    "origin/research-learned-shot-accuracy-v1 fa18e7ff2fe824aafb62e490f6ce61a20930882e",
+    "origin/research-m3-failure-modes-v1 1dc8913a413fbc203ad5f72c272fde21a6582b2a",
+    "origin/research-mohzak-reactive-feint-v1 08e4280a5cf782e66bd45d0d0e6045d63b7922d4",
+    "origin/research-owner-reactive-feint-v1 eb14022476b439454496ce4ca8fbd5944f15c440",
+    "origin/research-r2-retention-v1 e101e34290463af0aa190ededf57fd39fe39b611",
+    "origin/research-r4-feint-reachability 49081778b553adb786d5af5bf709ccc4f770d46e",
+    "origin/research-r5-offline-v1 de386144dc908126b4dc4c843a014fa232939698",
+    "origin/research-reactive-release-v1 a877c359da0172abb26932c198aa13f28b290ef4",
+    "origin/research-shot-accuracy-v1 9104693520d1662bfd62630b3cb2f2f41f8e37a3"
+  ],
+  "pull_heads": [
+    "022de55736b101ca8ee176f08d1efd90bc8e7fd7",
+    "32caee24565ff5152eae47e64d6c7dada22cabde",
+    "a22e4e1a01a8a2bfd1286ac3136e11f0115ace03"
+  ],
+  "tip_files_with_candidate_neighborhood": [
+    "docs/handoffs/research_continuation_dec6.md"
+  ],
+  "prior_and_other_planned_ranges": [
+    [
+      1000000,
+      901000000
+    ],
+    [
+      910000000,
+      910000100
+    ],
+    [
+      920000000,
+      920001000
+    ],
+    [
+      930000000,
+      930000500
+    ],
+    [
+      940000000,
+      940000200
+    ],
+    [
+      940001000,
+      940001400
+    ],
+    [
+      940002000,
+      940002012
+    ],
+    [
+      950000000,
+      950000064
+    ],
+    [
+      950001000,
+      950001128
+    ],
+    [
+      950010000,
+      950010064
+    ],
+    [
+      950011000,
+      950011064
+    ],
+    [
+      950020000,
+      950020100
+    ],
+    [
+      950021000,
+      950021100
+    ],
+    [
+      950030000,
+      950030100
+    ],
+    [
+      950031000,
+      950031100
+    ],
+    [
+      950040000,
+      950041024
+    ],
+    [
+      950041024,
+      950041025
+    ],
+    [
+      950042000,
+      950042064
+    ],
+    [
+      950050000,
+      950050032
+    ],
+    [
+      960000000,
+      970000000
+    ],
+    [
+      970000000,
+      980000000
+    ],
+    [
+      1840000000,
+      1841000000
+    ],
+    [
+      1842000000,
+      1842000100
+    ],
+    [
+      1842001000,
+      1842001100
+    ],
+    [
+      1842002000,
+      1842002100
+    ],
+    [
+      1890000000,
+      1890004096
+    ],
+    [
+      1890100000,
+      1890100512
+    ],
+    [
+      1890101000,
+      1890101064
+    ],
+    [
+      1890102000,
+      1890102064
+    ],
+    [
+      1900000000,
+      1900000016
+    ],
+    [
+      1900100000,
+      1900100256
+    ],
+    [
+      1931100000,
+      1931100128
+    ],
+    [
+      1931101000,
+      1931101064
+    ],
+    [
+      1931102000,
+      1931102064
+    ],
+    [
+      1950100000,
+      1950100200
+    ],
+    [
+      1960000000,
+      1961000000
+    ],
+    [
+      1962000000,
+      1962000100
+    ],
+    [
+      1962001000,
+      1962001100
+    ],
+    [
+      1962002000,
+      1962002100
+    ],
+    [
+      1962100000,
+      1962100016
+    ],
+    [
+      1980000000,
+      1980000016
+    ],
+    [
+      1980100000,
+      1980100400
+    ],
+    [
+      1980110000,
+      1980110064
+    ],
+    [
+      1990000000,
+      1990000016
+    ],
+    [
+      1990100000,
+      1990100600
+    ],
+    [
+      1990200000,
+      1990200200
+    ],
+    [
+      1990201000,
+      1990201100
+    ],
+    [
+      2000000000,
+      2000100000
+    ],
+    [
+      2000200000,
+      2000200128
+    ]
+  ],
+  "prior_seeds": [
+    1003001001,
+    1003001002,
+    1003001003,
+    1003001004,
+    1843001101,
+    1843001201,
+    1843001301,
+    1843001401,
+    1843001501,
+    1843001102,
+    1843001202,
+    1843001302,
+    1843001402,
+    1843001502,
+    1843001103,
+    1843001203,
+    1843001303,
+    1843001403,
+    1843001503,
+    1890200001,
+    1900200001,
+    1931200001
+  ],
+  "own_intervals": [
+    [
+      1970010000,
+      1970010016
+    ],
+    [
+      1970000000,
+      1970000128
+    ],
+    [
+      1970100000,
+      1970100256
+    ],
+    [
+      1970011000,
+      1970011016
+    ],
+    [
+      1970110000,
+      1970110128
+    ]
+  ],
+  "own_seeds": [
+    1970200000,
+    1970200001,
+    1970201001
+  ],
+  "overlaps": 0,
+  "local_review": "Worktree registrations and ignored local research text searched for the 1970 series. Matches were the owner plan, R3 configuration and an unrelated fractional reward-distance decimal. Prior inventory fa18e7f includes known private reservations. Actual private runs outside this workspace are unobservable. Other packages use separate R2/R4/R5/R6 neighborhoods; R4 confirmed separation."
+}
