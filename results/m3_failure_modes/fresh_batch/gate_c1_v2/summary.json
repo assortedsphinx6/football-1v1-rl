@@ -1,0 +1,386 @@
+{
+  "greedy": {
+    "arms": {
+      "adaptive": {
+        "assigned": 128,
+        "conditional_save": 0.14705882352941177,
+        "counts": {
+          "goal": 87,
+          "interception": 26,
+          "miss": 0,
+          "save": 15,
+          "truncated": 0
+        },
+        "prevention": 0.3203125,
+        "resolved": 128,
+        "shots": 102
+      },
+      "direct": {
+        "assigned": 128,
+        "conditional_save": 0.7352941176470589,
+        "counts": {
+          "goal": 27,
+          "interception": 26,
+          "miss": 0,
+          "save": 75,
+          "truncated": 0
+        },
+        "prevention": 0.7890625,
+        "resolved": 128,
+        "shots": 102
+      }
+    },
+    "both_goal": 27,
+    "both_prevent": 41,
+    "ci95_pp": [
+      -55.46875,
+      -38.28125
+    ],
+    "conditional_save_delta_pp": -58.8235294117647,
+    "gain": 0,
+    "loss": 60,
+    "outcome_delta_pp": {
+      "goal": 46.875,
+      "interception": 0.0,
+      "miss": 0.0,
+      "save": -46.875
+    },
+    "paired_delta_pp": -46.875
+  },
+  "ppo-s0": {
+    "arms": {
+      "adaptive": {
+        "assigned": 128,
+        "conditional_save": 0.0,
+        "counts": {
+          "goal": 128,
+          "interception": 0,
+          "miss": 0,
+          "save": 0,
+          "truncated": 0
+        },
+        "prevention": 0.0,
+        "resolved": 128,
+        "shots": 128
+      },
+      "direct": {
+        "assigned": 128,
+        "conditional_save": 0.3984375,
+        "counts": {
+          "goal": 77,
+          "interception": 0,
+          "miss": 0,
+          "save": 51,
+          "truncated": 0
+        },
+        "prevention": 0.3984375,
+        "resolved": 128,
+        "shots": 128
+      }
+    },
+    "both_goal": 77,
+    "both_prevent": 0,
+    "ci95_pp": [
+      -48.4375,
+      -31.25
+    ],
+    "conditional_save_delta_pp": -39.84375,
+    "gain": 0,
+    "loss": 51,
+    "outcome_delta_pp": {
+      "goal": 39.84375,
+      "interception": 0.0,
+      "miss": 0.0,
+      "save": -39.84375
+    },
+    "paired_delta_pp": -39.84375
+  },
+  "ppo-s1": {
+    "arms": {
+      "adaptive": {
+        "assigned": 128,
+        "conditional_save": 0.0,
+        "counts": {
+          "goal": 128,
+          "interception": 0,
+          "miss": 0,
+          "save": 0,
+          "truncated": 0
+        },
+        "prevention": 0.0,
+        "resolved": 128,
+        "shots": 128
+      },
+      "direct": {
+        "assigned": 128,
+        "conditional_save": 0.3125,
+        "counts": {
+          "goal": 88,
+          "interception": 0,
+          "miss": 0,
+          "save": 40,
+          "truncated": 0
+        },
+        "prevention": 0.3125,
+        "resolved": 128,
+        "shots": 128
+      }
+    },
+    "both_goal": 88,
+    "both_prevent": 0,
+    "ci95_pp": [
+      -39.0625,
+      -23.4375
+    ],
+    "conditional_save_delta_pp": -31.25,
+    "gain": 0,
+    "loss": 40,
+    "outcome_delta_pp": {
+      "goal": 31.25,
+      "interception": 0.0,
+      "miss": 0.0,
+      "save": -31.25
+    },
+    "paired_delta_pp": -31.25
+  },
+  "ppo-s2": {
+    "arms": {
+      "adaptive": {
+        "assigned": 128,
+        "conditional_save": 0.0,
+        "counts": {
+          "goal": 128,
+          "interception": 0,
+          "miss": 0,
+          "save": 0,
+          "truncated": 0
+        },
+        "prevention": 0.0,
+        "resolved": 128,
+        "shots": 128
+      },
+      "direct": {
+        "assigned": 128,
+        "conditional_save": 0.3515625,
+        "counts": {
+          "goal": 83,
+          "interception": 0,
+          "miss": 0,
+          "save": 45,
+          "truncated": 0
+        },
+        "prevention": 0.3515625,
+        "resolved": 128,
+        "shots": 128
+      }
+    },
+    "both_goal": 83,
+    "both_prevent": 0,
+    "ci95_pp": [
+      -43.75,
+      -27.34375
+    ],
+    "conditional_save_delta_pp": -35.15625,
+    "gain": 0,
+    "loss": 45,
+    "outcome_delta_pp": {
+      "goal": 35.15625,
+      "interception": 0.0,
+      "miss": 0.0,
+      "save": -35.15625
+    },
+    "paired_delta_pp": -35.15625
+  },
+  "rush": {
+    "arms": {
+      "adaptive": {
+        "assigned": 128,
+        "conditional_save": 0.3,
+        "counts": {
+          "goal": 70,
+          "interception": 28,
+          "miss": 0,
+          "save": 30,
+          "truncated": 0
+        },
+        "prevention": 0.453125,
+        "resolved": 128,
+        "shots": 100
+      },
+      "direct": {
+        "assigned": 128,
+        "conditional_save": 0.77,
+        "counts": {
+          "goal": 23,
+          "interception": 28,
+          "miss": 0,
+          "save": 77,
+          "truncated": 0
+        },
+        "prevention": 0.8203125,
+        "resolved": 128,
+        "shots": 100
+      }
+    },
+    "both_goal": 23,
+    "both_prevent": 58,
+    "ci95_pp": [
+      -45.3125,
+      -28.125
+    ],
+    "conditional_save_delta_pp": -47.0,
+    "gain": 0,
+    "loss": 47,
+    "outcome_delta_pp": {
+      "goal": 36.71875,
+      "interception": 0.0,
+      "miss": 0.0,
+      "save": -36.71875
+    },
+    "paired_delta_pp": -36.71875
+  },
+  "sac-s0": {
+    "arms": {
+      "adaptive": {
+        "assigned": 128,
+        "conditional_save": 0.0,
+        "counts": {
+          "goal": 128,
+          "interception": 0,
+          "miss": 0,
+          "save": 0,
+          "truncated": 0
+        },
+        "prevention": 0.0,
+        "resolved": 128,
+        "shots": 128
+      },
+      "direct": {
+        "assigned": 128,
+        "conditional_save": 0.421875,
+        "counts": {
+          "goal": 74,
+          "interception": 0,
+          "miss": 0,
+          "save": 54,
+          "truncated": 0
+        },
+        "prevention": 0.421875,
+        "resolved": 128,
+        "shots": 128
+      }
+    },
+    "both_goal": 74,
+    "both_prevent": 0,
+    "ci95_pp": [
+      -50.78125,
+      -33.59375
+    ],
+    "conditional_save_delta_pp": -42.1875,
+    "gain": 0,
+    "loss": 54,
+    "outcome_delta_pp": {
+      "goal": 42.1875,
+      "interception": 0.0,
+      "miss": 0.0,
+      "save": -42.1875
+    },
+    "paired_delta_pp": -42.1875
+  },
+  "sac-s1": {
+    "arms": {
+      "adaptive": {
+        "assigned": 128,
+        "conditional_save": 0.15454545454545454,
+        "counts": {
+          "goal": 93,
+          "interception": 18,
+          "miss": 0,
+          "save": 17,
+          "truncated": 0
+        },
+        "prevention": 0.2734375,
+        "resolved": 128,
+        "shots": 110
+      },
+      "direct": {
+        "assigned": 128,
+        "conditional_save": 0.6909090909090909,
+        "counts": {
+          "goal": 34,
+          "interception": 18,
+          "miss": 0,
+          "save": 76,
+          "truncated": 0
+        },
+        "prevention": 0.734375,
+        "resolved": 128,
+        "shots": 110
+      }
+    },
+    "both_goal": 34,
+    "both_prevent": 35,
+    "ci95_pp": [
+      -54.6875,
+      -37.5
+    ],
+    "conditional_save_delta_pp": -53.63636363636363,
+    "gain": 0,
+    "loss": 59,
+    "outcome_delta_pp": {
+      "goal": 46.09375,
+      "interception": 0.0,
+      "miss": 0.0,
+      "save": -46.09375
+    },
+    "paired_delta_pp": -46.09375
+  },
+  "sac-s2": {
+    "arms": {
+      "adaptive": {
+        "assigned": 128,
+        "conditional_save": 0.015873015873015872,
+        "counts": {
+          "goal": 124,
+          "interception": 2,
+          "miss": 0,
+          "save": 2,
+          "truncated": 0
+        },
+        "prevention": 0.03125,
+        "resolved": 128,
+        "shots": 126
+      },
+      "direct": {
+        "assigned": 128,
+        "conditional_save": 0.46825396825396826,
+        "counts": {
+          "goal": 67,
+          "interception": 2,
+          "miss": 0,
+          "save": 59,
+          "truncated": 0
+        },
+        "prevention": 0.4765625,
+        "resolved": 128,
+        "shots": 126
+      }
+    },
+    "both_goal": 67,
+    "both_prevent": 4,
+    "ci95_pp": [
+      -53.125,
+      -35.9375
+    ],
+    "conditional_save_delta_pp": -45.23809523809524,
+    "gain": 0,
+    "loss": 57,
+    "outcome_delta_pp": {
+      "goal": 44.53125,
+      "interception": 0.0,
+      "miss": 0.0,
+      "save": -44.53125
+    },
+    "paired_delta_pp": -44.53125
+  }
+}

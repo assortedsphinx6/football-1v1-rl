@@ -1,0 +1,22 @@
+{
+  "assessment_checks_sha256": "c7c7756214910d531a485e6b0c6a7a9701ac99ef9244861ac0d116e43c3bf570",
+  "raw_ledger_sha256": "aea53972d36b15d52feb81c6cddf1fb362f35297b3456794a48bcc31dc4afdef",
+  "runner_status": "passed",
+  "final_in_memory_identity": "six official digests verified",
+  "checkpoint_zips": {
+    "official-01/ppo-s0/m3-official-v1-ppo-official-s0.zip": "b72d03fdcf6066eca4c7b2fd97f1282bb3b760177593c21574f2ad2fa91c2156",
+    "official-01/ppo-s1/m3-official-v1-ppo-official-s1.zip": "a795d4384e094c215736795e687d357a6d929ebf1ea8ef44be3ec14e28dc5384",
+    "official-01/ppo-s2/m3-official-v1-ppo-official-s2.zip": "b23b867b94f6eeb78f2d8e3561e7bf1f348c53e98466eb893c7d43f5481a2404",
+    "official-01/sac-s0/m3-official-v1-sac-official-s0.zip": "c263552e6868cab2f4bda3da2ad698154898d999631e95436c6d19b00dd7cf9c",
+    "official-01/sac-s1/m3-official-v1-sac-official-s1.zip": "87c63f4cd3e84ec9bb08a26e164458e2b32079d001f691e645bbdf3da09911f7",
+    "official-01/sac-s2/m3-official-v1-sac-official-s2.zip": "5b9d611a73c5f60d5f1b21fb2db0793c6719cca6cf707e007787ceb0d0c1c635"
+  },
+  "inputs_rehashed": 105,
+  "pairs": 1024,
+  "distinct_latents": 128,
+  "encounters": 2048,
+  "steps": 84358,
+  "unique_keys": true,
+  "all_decompositions_exact": true,
+  "bootstrap_reconciled": true
+}
