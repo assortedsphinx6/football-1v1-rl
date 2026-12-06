@@ -101,6 +101,8 @@ def test_seal_seeds_and_pairing(checkout):
     "lo,hi",
     [
         (940000000, 940000001),
+        (1990300500, 1990300501),
+        (2000306102, 2000306103),
         (1950100000, 1950100001),
         (930000000, 930000002),
         (100, 101),
@@ -198,3 +200,37 @@ def test_simultaneous_collision_claims(checkout, tmp_path):
         failures = [job.exception() for job in jobs]
     assert sum(e is None for e in failures) == 1
     assert any(isinstance(e, ValueError) and "Collision" in str(e) for e in failures)
+
+
+def test_evidence_index_authenticates_git_bytes(checkout, tmp_path):
+    from football_rl.research.evidence import verify_index
+
+    pin = spec(checkout)["source_commit"]
+    row = dict(
+        study="sample",
+        status="fixture",
+        source=pin,
+        checkout=pin,
+        files={"protocol.txt": file_digest(checkout / "protocol.txt")},
+    )
+    index = tmp_path / "index.json"
+    index.write_bytes(canonical([row]))
+    assert verify_index(index, checkout)[0]["verified_hashes"] == 1
+    row["files"]["protocol.txt"] = "0" * 64
+    index.write_bytes(canonical([row]))
+    with pytest.raises(ValueError, match="differs"):
+        verify_index(index, checkout)
+
+
+def test_portable_inventory_matches_independent_r6_receipt():
+    from football_rl.research.evidence import offline_inventory
+
+    ref = "2832fedd0d463de0966d6128214d4d3b21806593"
+    if subprocess.run(["git", "cat-file", "-e", ref], capture_output=True).returncode:
+        pytest.skip(f"Full history required for portable inventory parity: {ref}")
+    receipt = json.loads(
+        subprocess.check_output(
+            ["git", "show", ref + ":results/r6_compute/r5_release_readback.json"]
+        )
+    )
+    assert offline_inventory() == json.loads(receipt["cli"][-1])

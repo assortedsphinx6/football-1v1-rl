@@ -4,6 +4,7 @@ import argparse
 import json
 from pathlib import Path
 
+from .evidence import offline_inventory, verify_index
 from .lifecycle import readback
 from .protocol import Plan
 
@@ -17,9 +18,16 @@ def main():
     verify.add_argument("directory", type=Path)
     verify.add_argument("--receipt-sha256", required=True)
     verify.add_argument("--release-sha256", required=True)
+    evidence = commands.add_parser("evidence")
+    evidence.add_argument("index", type=Path)
+    commands.add_parser("offline-inventory")
     args = parser.parse_args()
     if args.operation == "plan":
         print(Plan.from_dict(json.loads(args.manifest.read_bytes())).seal)
+    elif args.operation == "offline-inventory":
+        print(json.dumps(offline_inventory(), sort_keys=True))
+    elif args.operation == "evidence":
+        print(json.dumps(verify_index(args.index, Path.cwd()), indent=2))
     else:
         print(
             json.dumps(

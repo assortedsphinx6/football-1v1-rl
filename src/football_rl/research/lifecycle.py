@@ -281,7 +281,11 @@ def execute(plan, release, expected_release_sha256, checkout, artifact_root):
     verify_inputs(plan, checkout)
     root = Path(artifact_root)
     root.mkdir(exist_ok=True, parents=True)
-    review = json.loads(safe_path(checkout, release["allocation_review"]).read_bytes())
+    review_path = release["allocation_review"]
+    review_bytes = safe_path(checkout, review_path).read_bytes()
+    if digest(review_bytes) != plan.spec["inputs"][review_path]:
+        raise ValueError("Allocation review differs from the sealed input")
+    review = json.loads(review_bytes)
     claim(root, plan, review)
     folder = root / plan.spec["study"]
     folder.mkdir()  # A failed or interrupted attempt consumes this study key too.

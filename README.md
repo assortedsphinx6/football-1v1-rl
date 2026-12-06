@@ -31,6 +31,8 @@ Lowering SAC’s initial temperature missed its early rescue criterion. Correlat
 
 Engineered shot error narrowed Rush’s advantage over Angle. The learned-policy interaction was inconclusive. Pressure-triggered release removed all 74 fixed-timing Rush interceptions in the registered comparison. Mohzak’s feint activated under its intended conditions. Its estimated scoring gain against Rush was +3 pp with a paired interval from −1 to +7 pp. Konark’s Windows reproduction and the subsequent QA corrections document where archived bytes match and where inference agrees numerically. [Detailed results, assumptions and pinned implementations](docs/EVIDENCE.md)
 
+The [R7 research framework](docs/handoffs/r7_framework.md) provides opt-in versioned mechanics, sealed experiment plans, accounting and read-only evidence intake.
+
 ## Start here
 
 - [Project scope](PROJECT_SCOPE.md) — authoritative v3.1 contract (v3.0 scientific scope unchanged), milestones and tests.

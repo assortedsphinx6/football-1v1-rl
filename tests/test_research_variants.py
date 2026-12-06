@@ -131,13 +131,13 @@ def historical(tmp_path_factory):
     # Load accepted module bytes in separate namespaces, without re-registering Gym IDs.
     directory = tmp_path_factory.mktemp("pinned-modules")
     modules = {}
-    for study in ("shot", "pressure", "feint"):
+    for study in ("shot", "pressure", "feint", "blind-uniform"):
         pin = v.VERSIONS[study + "-v1"]
         if subprocess.run(
             ["git", "cat-file", "-e", pin], capture_output=True
         ).returncode:
             pytest.skip(f"Full history required for independent adapter parity: {pin}")
-        name = "r7_original_" + study
+        name = "r7_original_" + study.replace("-", "_")
         pkg = directory / name
         pkg.mkdir()
         files = ["env", "config", "opponents", "geometry"]
@@ -146,6 +146,8 @@ def historical(tmp_path_factory):
             if study == "feint"
             else ["shot_accuracy", "shot_accuracy_env"]
         )
+        if study == "blind-uniform":
+            files.append("r3_aim")
         if study == "pressure":
             files.append("reactive_release")
         for f in files:
@@ -219,3 +221,70 @@ def test_pinned_implementations(historical, monkeypatch, study, arm, sigma):
     if study != "feint":
         original = native.terminal_record(info)
         assert original == adapted.terminal_record(info)
+
+
+@pytest.mark.parametrize(
+    "rule,probs", [("uniform", None), ("matched", [0.45, 0.0, 0.0, 0.0, 0.55])]
+)
+def test_pinned_blind_aim_and_private_release(monkeypatch, historical, rule, probs):
+    modules = historical["blind-uniform"]
+    native = modules["r3_aim"].AimEnv(
+        modules["config"].PitchConfig(), rule, 1970200000, probs
+    )
+    adapted = v.make_env(
+        v.Variant(f"blind-{rule}-v1", aim_probabilities=probs),
+        scenario_ids=range(29, 30),
+    )
+    equal_frame(
+        manufactured(adapted, monkeypatch, gap=13),
+        manufactured(native, monkeypatch, modules["env"].Scenario, gap=13),
+    )
+    calls = []
+    original = v.blind_target
+
+    def traced(cfg, sid, probabilities):
+        assert (
+            adapted.state.time >= 0
+            and cfg.length - adapted.state.ball[0] <= adapted.scenario.release_distance
+        )
+        calls.append(sid)
+        return original(cfg, sid, probabilities)
+
+    monkeypatch.setattr(v, "blind_target", traced)
+    info = compare_trajectory(native, adapted)
+    assert calls == [29]
+    assert native.terminal_record(info) == adapted.terminal_record(info)
+
+
+def test_blind_compatibility_and_frozen_config():
+    with pytest.raises(ValueError):
+        v.Variant(
+            "blind-matched-v1", aim_probabilities=[0.2, 0.2, 0.2, 0.1, float("nan")]
+        )
+    with pytest.raises(ValueError):
+        v.Variant("blind-uniform-v1", sigma_degrees=4)
+    cfg = v.PitchConfig(**json.loads(json.dumps(asdict(v.PitchConfig()))))
+    v.make_env(v.Variant(), scenario_ids=range(29, 30), config=cfg)
+    with pytest.raises(ValueError):
+        v.make_env(v.Variant(), scenario_ids=range(29, 30), config=replace(cfg, dt=0.1))
+
+
+def test_a4_switch_uses_prior_commitment(monkeypatch, historical):
+    """Drive bait, then observed lateral commitment through both steering implementations."""
+    pinned = historical["feint"]["reactive_feint"]
+    env = v.make_env(v.Variant("feint-v1", arm="A4"), scenario_ids=range(29, 30))
+    manufactured(env, monkeypatch, gap=7, depth=18)
+    native = pinned.FeintSteering(
+        "A4", 29, env.scenario, env.config, pinned.FeintConfig(**asdict(v.FEINT_CONFIG))
+    )
+    sign = native.bait_sign
+    for step in range(10):
+        keeper_v = (-1.6, 0.0 if step < 6 else 2.0 * sign)
+        args = ((7.0, 0.0), (5.0, 0.0), (14.0, 0.0), keeper_v, step, step * 0.05, 0.05)
+        np.testing.assert_array_equal(env.feint.velocity(*args), native.velocity(*args))
+        assert env.feint.mode == native.mode
+        if step == 0:
+            assert env.feint.mode == "bait"
+    assert (
+        env.feint.mode == "reverse" and env.feint.switch_step == native.switch_step == 6
+    )

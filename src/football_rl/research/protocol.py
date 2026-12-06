@@ -147,7 +147,10 @@ class Plan:
         for name, cell in spec["cells"].items():
             identifier(name)
             fields(cell, ("variant", "allocations", "streams", "limits"))
-            fields(cell["variant"], ("name", "opponent", "arm", "sigma_degrees"))
+            variant_keys = ("name", "opponent", "arm", "sigma_degrees")
+            if "aim_probabilities" in cell["variant"]:
+                variant_keys += ("aim_probabilities",)
+            fields(cell["variant"], variant_keys)
             fields(cell["limits"], COUNTERS)
             for maximum in cell["limits"].values():
                 integer(maximum)

@@ -1,6 +1,6 @@
 """Versioned environment contract. Policy-facing spaces, rewards and info stay frozen."""
 
-from dataclasses import asdict, dataclass, replace
+from dataclasses import asdict, dataclass, fields, replace
 
 import gymnasium as gym
 import numpy as np
@@ -20,6 +20,8 @@ VERSIONS = {
     "shot-v1": "9104693520d1662bfd62630b3cb2f2f41f8e37a3",
     "pressure-v1": "a877c359da0172abb26932c198aa13f28b290ef4",
     "feint-v1": "eb14022476b439454496ce4ca8fbd5944f15c440",
+    "blind-uniform-v1": "4c8f21500926b98dcab0f3796c65e5d0d8025ea0",
+    "blind-matched-v1": "4c8f21500926b98dcab0f3796c65e5d0d8025ea0",
     "composition-fixture-v1": None,
 }
 
@@ -31,7 +33,30 @@ class Variant:
     sigma_degrees: int = 0
     arm: str = "A0"
 
+    aim_probabilities: tuple[float, ...] | None = None
+
     def __post_init__(self):
+        if self.name in ("blind-uniform-v1", "blind-matched-v1") and (
+            self.opponent != "direct" or self.sigma_degrees != 0
+        ):
+            raise ValueError(
+                "R3 blind aim requires direct approach and zero shot error"
+            )
+        if self.name == "blind-matched-v1":
+            probs = self.aim_probabilities
+            if (
+                not isinstance(probs, (list, tuple))
+                or len(probs) != 5
+                or any(
+                    type(p) not in (int, float) or not np.isfinite(p) or p < 0
+                    for p in probs
+                )
+                or not np.isclose(sum(probs), 1)
+            ):
+                raise ValueError("Supply the five frozen R3 target probabilities")
+            object.__setattr__(self, "aim_probabilities", tuple(probs))
+        elif self.aim_probabilities is not None:
+            raise ValueError("Only blind-matched-v1 takes a fitted target distribution")
         if self.name not in VERSIONS or self.opponent not in (
             "direct",
             "adaptive",
@@ -53,6 +78,17 @@ class Variant:
             raise ValueError("This variant has no shot noise")
         if self.name == "pressure-v1" and self.opponent != "adaptive":
             raise ValueError("Pressure v1 requires adaptive aim")
+
+
+def blind_target(cfg, sid, probabilities):
+    """R3a common uniform draw and five-point target support, private until release."""
+    limit = min(cfg.target_y_limit, np.nextafter(cfg.goal_half_width, 0.0))
+    draw = np.random.Generator(np.random.PCG64([sid, 1970200000])).random()
+    cdf = np.cumsum(probabilities)
+    cdf[-1] = 1.0
+    return float(
+        np.linspace(-limit, limit, 5)[np.searchsorted(cdf, draw, side="right")]
+    )
 
 
 def make_env(variant=Variant(), *, scenario_ids=None, **kwargs):
@@ -77,7 +113,11 @@ class ResearchEnv(FootballEnv):
         ):
             raise ValueError("Range is negative, historical or quarantined")
         super().__init__(opponent=variant.opponent, **kwargs)
-        if self.config != PitchConfig():
+        frozen = PitchConfig()
+        if any(
+            not np.array_equal(getattr(self.config, f.name), getattr(frozen, f.name))
+            for f in fields(frozen)
+        ):
             raise ValueError("v1 mechanical compatibility requires the frozen pitch")
         self.variant = variant
         self.scenario_ids = scenario_ids
@@ -117,6 +157,10 @@ class ResearchEnv(FootballEnv):
             intended = self.scenario.target_y
             if self.opponent_id == "adaptive":
                 intended = adaptive_target(s.ball, s.keeper, c, intended)
+            elif self.variant.name in ("blind-uniform-v1", "blind-matched-v1"):
+                intended = blind_target(
+                    c, self.scenario_id, self.variant.aim_probabilities or (0.2,) * 5
+                )
             realized, z = intended, None
             if self.sigma_degrees:
                 z = standardized_draw(self.scenario_id)
