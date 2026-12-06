@@ -2,12 +2,15 @@
 
 import csv
 import hashlib
+import gzip
 import json
 from pathlib import Path
 import shutil
 import zipfile
 
-import numpy as np
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from readback import ROOT, STEPS, read, reconcile, sha
 
@@ -25,24 +28,32 @@ def write(name, rows):
 
 def build():
     reg = read(HERE / "registration.json")
-    r = read(RAW / "complete.json")
-    assert (
-        read(RAW / "success.json")["exit_code"] == 0
-        and not (RAW / "stopped.json").exists()
-    )
-    assert reconcile(RAW, reg) == r and read(RAW / "entry.json")["seal"] == sha(
-        HERE / "registration.json"
-    )
+    assert not (RAW / "success.json").exists() and not (RAW / "complete.json").exists()
+    assert (RAW / "stopped.json").exists() and "not JSON serializable" in (
+        RAW / "worker.log"
+    ).read_text()
+    assert read(RAW / "entry.json")["seal"] == sha(HERE / "registration.json")
+    r = reconcile(RAW, reg)
     OUT.mkdir(exist_ok=True)
+    # Preserve native stop and the partial writer output. Convert only scalar types
+    # in the separately named offline result; scientific equations stay sealed.
+    (OUT / "reconciled.json").write_text(
+        json.dumps(r, default=lambda v: v.item(), allow_nan=False, indent=2) + "\n"
+    )
     for name in (
         "entry.json",
         "identity.json",
-        "success.json",
-        "complete.json",
+        "stopped.json",
         "resources.jsonl",
         "worker.log",
     ):
         shutil.copyfile(RAW / name, OUT / name)
+    (partial,) = RAW.glob(".complete.json.*.tmp")
+    (OUT / "unpublished_receipt.partial.gz").write_bytes(
+        gzip.compress(partial.read_bytes(), mtime=0)
+    )
+    for name in ("launch.json", "supervisor.log", "job.plist"):
+        shutil.copyfile(RAW.with_name("r2a-launch-v1") / name, OUT / name)
     with zipfile.ZipFile(
         OUT / "native_cells.zip", "w", compression=zipfile.ZIP_DEFLATED
     ) as z:
@@ -81,7 +92,7 @@ def build():
             row = dict(
                 **ident,
                 step=step,
-                alpha=checkpoint["alpha"],
+                temperature=checkpoint["alpha"],
                 **m["optimizer_steps"],
                 replay_draws=m["replay_row_draws"],
                 discoveries=len(m["interception_exposures"]),

@@ -1,0 +1,22 @@
+{
+  "source": "e101e34290463af0aa190ededf57fd39fe39b611",
+  "registration_sha256": "8f092ac94e36073b4c5a9c860f403b33091db3f69e4df0a22d5bd23bce879144",
+  "status": "single execution stopped during aggregate JSON serialization after all six cells and all fixed assessments. Separate authenticated offline reconciliation.",
+  "launchd_runs": 1,
+  "exit_code": 1,
+  "scientific_retries": 0,
+  "reconciled_sha256": "1dd2fbdd6385a173b6b84c7e97dd5afdcf323bbd2dd3eb1fbaac9446161225e7",
+  "archive_sha256": "6c182d8ce8d0f42d233917580c196ba262f9185f209d11388450fd8b18ef5d71",
+  "cell_files": 144,
+  "partial_sha256": "9491d9eed99cbdfae56f0196ef89aabf15f352db190cd73621329165ceb8ccfe",
+  "partial_bytes": 31750,
+  "partial_matches_reconciled_prefix": true,
+  "post_run_operations": "Readback from closed files only. Independent terminal count decision and recomputation of all registered paired physical-start intervals.",
+  "preflight": {
+    "host_ram": 17179869184,
+    "system_memory_free_pct": 44,
+    "namespace_conflicts_observed": 0,
+    "distinct_r4_fixed_policy_worker": true,
+    "additional_private_ranges_unobservable": true
+  }
+}

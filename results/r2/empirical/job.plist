@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AbandonProcessGroup</key>
+	<false/>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>BLIS_NUM_THREADS</key>
+		<string>1</string>
+		<key>MKL_NUM_THREADS</key>
+		<string>1</string>
+		<key>MPLCONFIGDIR</key>
+		<string>/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r2/artifacts/r2a-launch-v1/mpl</string>
+		<key>NUMEXPR_NUM_THREADS</key>
+		<string>1</string>
+		<key>OMP_NUM_THREADS</key>
+		<string>1</string>
+		<key>OPENBLAS_NUM_THREADS</key>
+		<string>1</string>
+		<key>VECLIB_MAXIMUM_THREADS</key>
+		<string>1</string>
+	</dict>
+	<key>KeepAlive</key>
+	<false/>
+	<key>Label</key>
+	<string>org.footballrl.r2a-retention-v1</string>
+	<key>ProcessType</key>
+	<string>Standard</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/bin/caffeinate</string>
+		<string>-i</string>
+		<string>/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl/.venv/bin/python</string>
+		<string>-IB</string>
+		<string>/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r2/results/r2/supervise.py</string>
+		<string>8f092ac94e36073b4c5a9c860f403b33091db3f69e4df0a22d5bd23bce879144</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>StandardErrorPath</key>
+	<string>/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r2/artifacts/r2a-launch-v1/supervisor.log</string>
+	<key>StandardOutPath</key>
+	<string>/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r2/artifacts/r2a-launch-v1/supervisor.log</string>
+	<key>WorkingDirectory</key>
+	<string>/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r2</string>
+</dict>
+</plist>

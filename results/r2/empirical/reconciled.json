@@ -1,0 +1,1465 @@
+{
+  "totals": {
+    "eval_encounters": 4200,
+    "eval_steps": 174059,
+    "actor": 582144,
+    "critic": 611328,
+    "alpha": 611328,
+    "training_steps": 614400,
+    "replay_row_draws": 39124992,
+    "supervised_updates": 12000,
+    "supervised_draws": 1536000
+  },
+  "cells": [
+    {
+      "seed": 1963001101,
+      "arm": "ordinary",
+      "post_thaw_retention_auc_pct": 7.6923076923076925,
+      "geometry": {
+        "0/diagnostic": {
+          "pre_s": 166.07459108708346,
+          "closing_mps": 3.6748409165732694,
+          "wall_fraction": 0.002107486748628951
+        },
+        "10240/diagnostic": {
+          "pre_s": 168.95000000000002,
+          "closing_mps": -0.6715038748895691,
+          "wall_fraction": 0.4823912400118377
+        },
+        "25600/diagnostic": {
+          "pre_s": 168.95000000000002,
+          "closing_mps": 0.6343952217338498,
+          "wall_fraction": 0.011837821840781295
+        },
+        "51200/diagnostic": {
+          "pre_s": 168.87148069773022,
+          "closing_mps": 2.2213233287794063,
+          "wall_fraction": 0.0
+        },
+        "102400/diagnostic": {
+          "pre_s": 167.15346379209083,
+          "closing_mps": 2.8126166063253577,
+          "wall_fraction": 0.0005982526340248734
+        },
+        "102400/fresh": {
+          "pre_s": 173.07891612375732,
+          "closing_mps": 2.719613388052328,
+          "wall_fraction": 0.0
+        },
+        "102400/adaptive": {
+          "pre_s": 164.57170451582735,
+          "closing_mps": 2.6455162079317396,
+          "wall_fraction": 0.0
+        }
+      },
+      "replay_interception_draws": 732,
+      "replay_interceptions_ever_sampled": 41,
+      "curve": [
+        {
+          "counts": {
+            "goal": 38,
+            "save": 49,
+            "interception": 13,
+            "miss": 0
+          },
+          "interception": 13.0,
+          "prevention": 62.0,
+          "steps": 3925
+        },
+        {
+          "counts": {
+            "goal": 81,
+            "save": 19,
+            "interception": 0,
+            "miss": 0
+          },
+          "interception": 0.0,
+          "prevention": 19.0,
+          "steps": 4526
+        },
+        {
+          "counts": {
+            "goal": 63,
+            "save": 37,
+            "interception": 0,
+            "miss": 0
+          },
+          "interception": 0.0,
+          "prevention": 37.0,
+          "steps": 4385
+        },
+        {
+          "counts": {
+            "goal": 58,
+            "save": 40,
+            "interception": 2,
+            "miss": 0
+          },
+          "interception": 2.0,
+          "prevention": 42.0,
+          "steps": 4246
+        },
+        {
+          "counts": {
+            "goal": 32,
+            "save": 63,
+            "interception": 5,
+            "miss": 0
+          },
+          "interception": 5.0,
+          "prevention": 68.0,
+          "steps": 3995
+        }
+      ],
+      "first_diagnostic_interception_step": 0,
+      "adaptive_minus_fresh": {
+        "interception": -6.0,
+        "prevention": -48.0
+      },
+      "retention": [
+        {
+          "initial": 13,
+          "retained": 13,
+          "lost": 0,
+          "new_vs_initial": 0,
+          "fraction": 1.0
+        },
+        {
+          "initial": 13,
+          "retained": 0,
+          "lost": 13,
+          "new_vs_initial": 0,
+          "fraction": 0.0
+        },
+        {
+          "initial": 13,
+          "retained": 0,
+          "lost": 13,
+          "new_vs_initial": 0,
+          "fraction": 0.0
+        },
+        {
+          "initial": 13,
+          "retained": 2,
+          "lost": 11,
+          "new_vs_initial": 0,
+          "fraction": 0.15384615384615385
+        },
+        {
+          "initial": 13,
+          "retained": 2,
+          "lost": 11,
+          "new_vs_initial": 3,
+          "fraction": 0.15384615384615385
+        }
+      ],
+      "normalized_auc": {
+        "interception": 2.65,
+        "prevention": 45.625
+      },
+      "final_minus_initial": {
+        "interception": -8.0,
+        "prevention": 6.0
+      },
+      "terminal": {
+        "fresh": {
+          "counts": {
+            "goal": 46,
+            "save": 45,
+            "interception": 9,
+            "miss": 0
+          },
+          "interception": 9.0,
+          "prevention": 54.0,
+          "steps": 4186
+        },
+        "adaptive": {
+          "counts": {
+            "goal": 94,
+            "save": 3,
+            "interception": 3,
+            "miss": 0
+          },
+          "interception": 3.0,
+          "prevention": 6.0,
+          "steps": 4374
+        }
+      },
+      "first_training_interception": 38796,
+      "online_seconds": 654.966761292002,
+      "eval_seconds": 8.926466331999109,
+      "training_outcomes": {
+        "save": 946,
+        "goal": 1390,
+        "interception": 42
+      },
+      "supervision": {
+        "updates": 2000,
+        "rows_drawn": 256000,
+        "elapsed_s": 2.6652836249995744,
+        "last_batch_mse": 0.010878506116569042
+      },
+      "updates": {
+        "actor": 101888,
+        "critic": 101888,
+        "alpha": 101888
+      }
+    },
+    {
+      "seed": 1963001101,
+      "arm": "freeze",
+      "post_thaw_retention_auc_pct": 11.538461538461538,
+      "geometry": {
+        "0/diagnostic": {
+          "pre_s": 166.07459108708346,
+          "closing_mps": 3.6748409165732694,
+          "wall_fraction": 0.002107486748628951
+        },
+        "10240/diagnostic": {
+          "pre_s": 166.07459108708346,
+          "closing_mps": 3.6748409165732694,
+          "wall_fraction": 0.002107486748628951
+        },
+        "25600/diagnostic": {
+          "pre_s": 168.8964197611573,
+          "closing_mps": 2.1365867347426946,
+          "wall_fraction": 0.009769301222212562
+        },
+        "51200/diagnostic": {
+          "pre_s": 168.211815930332,
+          "closing_mps": 2.852218629093613,
+          "wall_fraction": 0.0011889771172961699
+        },
+        "102400/diagnostic": {
+          "pre_s": 167.38077790737702,
+          "closing_mps": 2.149207093909476,
+          "wall_fraction": 0.04779521340513146
+        },
+        "102400/fresh": {
+          "pre_s": 173.92486131476775,
+          "closing_mps": 2.3489489532159378,
+          "wall_fraction": 0.053758846948731766
+        },
+        "102400/adaptive": {
+          "pre_s": 164.27248021301546,
+          "closing_mps": 2.3015166005656993,
+          "wall_fraction": 0.07609308621742972
+        }
+      },
+      "replay_interception_draws": 4577,
+      "replay_interceptions_ever_sampled": 119,
+      "curve": [
+        {
+          "counts": {
+            "goal": 38,
+            "save": 49,
+            "interception": 13,
+            "miss": 0
+          },
+          "interception": 13.0,
+          "prevention": 62.0,
+          "steps": 3925
+        },
+        {
+          "counts": {
+            "goal": 38,
+            "save": 49,
+            "interception": 13,
+            "miss": 0
+          },
+          "interception": 13.0,
+          "prevention": 62.0,
+          "steps": 3925
+        },
+        {
+          "counts": {
+            "goal": 60,
+            "save": 38,
+            "interception": 2,
+            "miss": 0
+          },
+          "interception": 2.0,
+          "prevention": 40.0,
+          "steps": 4284
+        },
+        {
+          "counts": {
+            "goal": 66,
+            "save": 30,
+            "interception": 4,
+            "miss": 0
+          },
+          "interception": 4.0,
+          "prevention": 34.0,
+          "steps": 4256
+        },
+        {
+          "counts": {
+            "goal": 40,
+            "save": 53,
+            "interception": 7,
+            "miss": 0
+          },
+          "interception": 7.0,
+          "prevention": 60.0,
+          "steps": 4093
+        }
+      ],
+      "first_diagnostic_interception_step": 0,
+      "adaptive_minus_fresh": {
+        "interception": 0.0,
+        "prevention": -52.0
+      },
+      "retention": [
+        {
+          "initial": 13,
+          "retained": 13,
+          "lost": 0,
+          "new_vs_initial": 0,
+          "fraction": 1.0
+        },
+        {
+          "initial": 13,
+          "retained": 13,
+          "lost": 0,
+          "new_vs_initial": 0,
+          "fraction": 1.0
+        },
+        {
+          "initial": 13,
+          "retained": 2,
+          "lost": 11,
+          "new_vs_initial": 0,
+          "fraction": 0.15384615384615385
+        },
+        {
+          "initial": 13,
+          "retained": 1,
+          "lost": 12,
+          "new_vs_initial": 3,
+          "fraction": 0.07692307692307693
+        },
+        {
+          "initial": 13,
+          "retained": 6,
+          "lost": 7,
+          "new_vs_initial": 1,
+          "fraction": 0.46153846153846156
+        }
+      ],
+      "normalized_auc": {
+        "interception": 5.925,
+        "prevention": 46.6
+      },
+      "final_minus_initial": {
+        "interception": -6.0,
+        "prevention": -2.0
+      },
+      "terminal": {
+        "fresh": {
+          "counts": {
+            "goal": 40,
+            "save": 56,
+            "interception": 4,
+            "miss": 0
+          },
+          "interception": 4.0,
+          "prevention": 60.0,
+          "steps": 4172
+        },
+        "adaptive": {
+          "counts": {
+            "goal": 92,
+            "save": 4,
+            "interception": 4,
+            "miss": 0
+          },
+          "interception": 4.0,
+          "prevention": 8.0,
+          "steps": 4407
+        }
+      },
+      "first_training_interception": 912,
+      "online_seconds": 556.6201405829961,
+      "eval_seconds": 7.781591041999491,
+      "training_outcomes": {
+        "save": 886,
+        "goal": 1401,
+        "interception": 122
+      },
+      "supervision": {
+        "updates": 2000,
+        "rows_drawn": 256000,
+        "elapsed_s": 1.7248086250001506,
+        "last_batch_mse": 0.010878506116569042
+      },
+      "updates": {
+        "actor": 92160,
+        "critic": 101888,
+        "alpha": 101888
+      }
+    },
+    {
+      "seed": 1963001102,
+      "arm": "ordinary",
+      "post_thaw_retention_auc_pct": 17.5,
+      "geometry": {
+        "0/diagnostic": {
+          "pre_s": 164.6963969149138,
+          "closing_mps": 3.718305038109885,
+          "wall_fraction": 0.000303588912305295
+        },
+        "10240/diagnostic": {
+          "pre_s": 168.95000000000002,
+          "closing_mps": -0.5949208772173235,
+          "wall_fraction": 0.14353358981947317
+        },
+        "25600/diagnostic": {
+          "pre_s": 168.95000000000002,
+          "closing_mps": 0.9842761377015936,
+          "wall_fraction": 0.0
+        },
+        "51200/diagnostic": {
+          "pre_s": 167.63722661365813,
+          "closing_mps": 3.120897477344099,
+          "wall_fraction": 0.0
+        },
+        "102400/diagnostic": {
+          "pre_s": 165.71888942329016,
+          "closing_mps": 3.087109847302874,
+          "wall_fraction": 0.015085787798241481
+        },
+        "102400/fresh": {
+          "pre_s": 171.2963988432978,
+          "closing_mps": 2.812085959033987,
+          "wall_fraction": 0.010508101817403897
+        },
+        "102400/adaptive": {
+          "pre_s": 162.35699433487056,
+          "closing_mps": 3.077124509226519,
+          "wall_fraction": 0.018785762895494367
+        }
+      },
+      "replay_interception_draws": 3135,
+      "replay_interceptions_ever_sampled": 152,
+      "curve": [
+        {
+          "counts": {
+            "goal": 30,
+            "save": 50,
+            "interception": 20,
+            "miss": 0
+          },
+          "interception": 20.0,
+          "prevention": 70.0,
+          "steps": 3800
+        },
+        {
+          "counts": {
+            "goal": 85,
+            "save": 15,
+            "interception": 0,
+            "miss": 0
+          },
+          "interception": 0.0,
+          "prevention": 15.0,
+          "steps": 4523
+        },
+        {
+          "counts": {
+            "goal": 70,
+            "save": 30,
+            "interception": 0,
+            "miss": 0
+          },
+          "interception": 0.0,
+          "prevention": 30.0,
+          "steps": 4433
+        },
+        {
+          "counts": {
+            "goal": 59,
+            "save": 34,
+            "interception": 7,
+            "miss": 0
+          },
+          "interception": 7.0,
+          "prevention": 41.0,
+          "steps": 4172
+        },
+        {
+          "counts": {
+            "goal": 33,
+            "save": 51,
+            "interception": 16,
+            "miss": 0
+          },
+          "interception": 16.0,
+          "prevention": 67.0,
+          "steps": 3901
+        }
+      ],
+      "first_diagnostic_interception_step": 0,
+      "adaptive_minus_fresh": {
+        "interception": 1.0,
+        "prevention": -44.0
+      },
+      "retention": [
+        {
+          "initial": 20,
+          "retained": 20,
+          "lost": 0,
+          "new_vs_initial": 0,
+          "fraction": 1.0
+        },
+        {
+          "initial": 20,
+          "retained": 0,
+          "lost": 20,
+          "new_vs_initial": 0,
+          "fraction": 0.0
+        },
+        {
+          "initial": 20,
+          "retained": 0,
+          "lost": 20,
+          "new_vs_initial": 0,
+          "fraction": 0.0
+        },
+        {
+          "initial": 20,
+          "retained": 7,
+          "lost": 13,
+          "new_vs_initial": 0,
+          "fraction": 0.35
+        },
+        {
+          "initial": 20,
+          "retained": 13,
+          "lost": 7,
+          "new_vs_initial": 3,
+          "fraction": 0.65
+        }
+      ],
+      "normalized_auc": {
+        "interception": 7.625,
+        "prevention": 43.5
+      },
+      "final_minus_initial": {
+        "interception": -4.0,
+        "prevention": -3.0
+      },
+      "terminal": {
+        "fresh": {
+          "counts": {
+            "goal": 34,
+            "save": 54,
+            "interception": 12,
+            "miss": 0
+          },
+          "interception": 12.0,
+          "prevention": 66.0,
+          "steps": 4029
+        },
+        "adaptive": {
+          "counts": {
+            "goal": 78,
+            "save": 9,
+            "interception": 13,
+            "miss": 0
+          },
+          "interception": 13.0,
+          "prevention": 22.0,
+          "steps": 4221
+        }
+      },
+      "first_training_interception": 40266,
+      "online_seconds": 514.6991470849935,
+      "eval_seconds": 6.620052749000024,
+      "training_outcomes": {
+        "goal": 1336,
+        "save": 932,
+        "interception": 160
+      },
+      "supervision": {
+        "updates": 2000,
+        "rows_drawn": 256000,
+        "elapsed_s": 1.2646510829981708,
+        "last_batch_mse": 0.014103204011917114
+      },
+      "updates": {
+        "actor": 101888,
+        "critic": 101888,
+        "alpha": 101888
+      }
+    },
+    {
+      "seed": 1963001102,
+      "arm": "freeze",
+      "post_thaw_retention_auc_pct": 0.0,
+      "geometry": {
+        "0/diagnostic": {
+          "pre_s": 164.6963969149138,
+          "closing_mps": 3.718305038109885,
+          "wall_fraction": 0.000303588912305295
+        },
+        "10240/diagnostic": {
+          "pre_s": 164.6963969149138,
+          "closing_mps": 3.718305038109885,
+          "wall_fraction": 0.000303588912305295
+        },
+        "25600/diagnostic": {
+          "pre_s": 168.95000000000002,
+          "closing_mps": 1.3822426120732503,
+          "wall_fraction": 0.0
+        },
+        "51200/diagnostic": {
+          "pre_s": 168.92147658747302,
+          "closing_mps": 1.7190266438107604,
+          "wall_fraction": 0.0
+        },
+        "102400/diagnostic": {
+          "pre_s": 167.53310300695003,
+          "closing_mps": 2.9825882378575588,
+          "wall_fraction": 0.0
+        },
+        "102400/fresh": {
+          "pre_s": 170.4461491674274,
+          "closing_mps": 3.0487926301242427,
+          "wall_fraction": 0.0
+        },
+        "102400/adaptive": {
+          "pre_s": 161.69620096770225,
+          "closing_mps": 3.1020449209476433,
+          "wall_fraction": 0.0
+        }
+      },
+      "replay_interception_draws": 2894,
+      "replay_interceptions_ever_sampled": 86,
+      "curve": [
+        {
+          "counts": {
+            "goal": 30,
+            "save": 50,
+            "interception": 20,
+            "miss": 0
+          },
+          "interception": 20.0,
+          "prevention": 70.0,
+          "steps": 3800
+        },
+        {
+          "counts": {
+            "goal": 30,
+            "save": 50,
+            "interception": 20,
+            "miss": 0
+          },
+          "interception": 20.0,
+          "prevention": 70.0,
+          "steps": 3800
+        },
+        {
+          "counts": {
+            "goal": 84,
+            "save": 16,
+            "interception": 0,
+            "miss": 0
+          },
+          "interception": 0.0,
+          "prevention": 16.0,
+          "steps": 4463
+        },
+        {
+          "counts": {
+            "goal": 59,
+            "save": 40,
+            "interception": 1,
+            "miss": 0
+          },
+          "interception": 1.0,
+          "prevention": 41.0,
+          "steps": 4305
+        },
+        {
+          "counts": {
+            "goal": 38,
+            "save": 52,
+            "interception": 10,
+            "miss": 0
+          },
+          "interception": 10.0,
+          "prevention": 62.0,
+          "steps": 3994
+        }
+      ],
+      "first_diagnostic_interception_step": 0,
+      "adaptive_minus_fresh": {
+        "interception": -2.0,
+        "prevention": -40.0
+      },
+      "retention": [
+        {
+          "initial": 20,
+          "retained": 20,
+          "lost": 0,
+          "new_vs_initial": 0,
+          "fraction": 1.0
+        },
+        {
+          "initial": 20,
+          "retained": 20,
+          "lost": 0,
+          "new_vs_initial": 0,
+          "fraction": 1.0
+        },
+        {
+          "initial": 20,
+          "retained": 0,
+          "lost": 20,
+          "new_vs_initial": 0,
+          "fraction": 0.0
+        },
+        {
+          "initial": 20,
+          "retained": 0,
+          "lost": 20,
+          "new_vs_initial": 1,
+          "fraction": 0.0
+        },
+        {
+          "initial": 20,
+          "retained": 8,
+          "lost": 12,
+          "new_vs_initial": 2,
+          "fraction": 0.4
+        }
+      ],
+      "normalized_auc": {
+        "interception": 6.375,
+        "prevention": 46.325
+      },
+      "final_minus_initial": {
+        "interception": -10.0,
+        "prevention": -8.0
+      },
+      "terminal": {
+        "fresh": {
+          "counts": {
+            "goal": 36,
+            "save": 50,
+            "interception": 14,
+            "miss": 0
+          },
+          "interception": 14.0,
+          "prevention": 64.0,
+          "steps": 4011
+        },
+        "adaptive": {
+          "counts": {
+            "goal": 76,
+            "save": 12,
+            "interception": 12,
+            "miss": 0
+          },
+          "interception": 12.0,
+          "prevention": 24.0,
+          "steps": 4217
+        }
+      },
+      "first_training_interception": 768,
+      "online_seconds": 408.5490990420003,
+      "eval_seconds": 6.024497708003764,
+      "training_outcomes": {
+        "goal": 1461,
+        "save": 845,
+        "interception": 93
+      },
+      "supervision": {
+        "updates": 2000,
+        "rows_drawn": 256000,
+        "elapsed_s": 1.2020724590001919,
+        "last_batch_mse": 0.014103204011917114
+      },
+      "updates": {
+        "actor": 92160,
+        "critic": 101888,
+        "alpha": 101888
+      }
+    },
+    {
+      "seed": 1963001103,
+      "arm": "ordinary",
+      "post_thaw_retention_auc_pct": 2.380952380952381,
+      "geometry": {
+        "0/diagnostic": {
+          "pre_s": 164.57933540202325,
+          "closing_mps": 3.72148837682965,
+          "wall_fraction": 0.00030380484814732794
+        },
+        "10240/diagnostic": {
+          "pre_s": 168.95000000000002,
+          "closing_mps": 0.17924003245679454,
+          "wall_fraction": 0.0
+        },
+        "25600/diagnostic": {
+          "pre_s": 168.79508575713268,
+          "closing_mps": 1.9619887965725993,
+          "wall_fraction": 0.0
+        },
+        "51200/diagnostic": {
+          "pre_s": 168.95000000000002,
+          "closing_mps": 1.6821021381115426,
+          "wall_fraction": 0.03580941106836342
+        },
+        "102400/diagnostic": {
+          "pre_s": 167.67953802296663,
+          "closing_mps": 2.9900993778295724,
+          "wall_fraction": 0.0005963756888828221
+        },
+        "102400/fresh": {
+          "pre_s": 173.76145336842228,
+          "closing_mps": 2.945108124537742,
+          "wall_fraction": 0.0014387540801119507
+        },
+        "102400/adaptive": {
+          "pre_s": 164.6216814412448,
+          "closing_mps": 2.924924763639107,
+          "wall_fraction": 0.0
+        }
+      },
+      "replay_interception_draws": 1524,
+      "replay_interceptions_ever_sampled": 83,
+      "curve": [
+        {
+          "counts": {
+            "goal": 25,
+            "save": 54,
+            "interception": 21,
+            "miss": 0
+          },
+          "interception": 21.0,
+          "prevention": 75.0,
+          "steps": 3745
+        },
+        {
+          "counts": {
+            "goal": 69,
+            "save": 31,
+            "interception": 0,
+            "miss": 0
+          },
+          "interception": 0.0,
+          "prevention": 31.0,
+          "steps": 4466
+        },
+        {
+          "counts": {
+            "goal": 85,
+            "save": 14,
+            "interception": 1,
+            "miss": 0
+          },
+          "interception": 1.0,
+          "prevention": 15.0,
+          "steps": 4433
+        },
+        {
+          "counts": {
+            "goal": 59,
+            "save": 41,
+            "interception": 0,
+            "miss": 0
+          },
+          "interception": 0.0,
+          "prevention": 41.0,
+          "steps": 4343
+        },
+        {
+          "counts": {
+            "goal": 60,
+            "save": 35,
+            "interception": 5,
+            "miss": 0
+          },
+          "interception": 5.0,
+          "prevention": 40.0,
+          "steps": 4195
+        }
+      ],
+      "first_diagnostic_interception_step": 0,
+      "adaptive_minus_fresh": {
+        "interception": -1.0,
+        "prevention": -30.0
+      },
+      "retention": [
+        {
+          "initial": 21,
+          "retained": 21,
+          "lost": 0,
+          "new_vs_initial": 0,
+          "fraction": 1.0
+        },
+        {
+          "initial": 21,
+          "retained": 0,
+          "lost": 21,
+          "new_vs_initial": 0,
+          "fraction": 0.0
+        },
+        {
+          "initial": 21,
+          "retained": 1,
+          "lost": 20,
+          "new_vs_initial": 0,
+          "fraction": 0.047619047619047616
+        },
+        {
+          "initial": 21,
+          "retained": 0,
+          "lost": 21,
+          "new_vs_initial": 0,
+          "fraction": 0.0
+        },
+        {
+          "initial": 21,
+          "retained": 4,
+          "lost": 17,
+          "new_vs_initial": 1,
+          "fraction": 0.19047619047619047
+        }
+      ],
+      "normalized_auc": {
+        "interception": 2.5,
+        "prevention": 36.0
+      },
+      "final_minus_initial": {
+        "interception": -16.0,
+        "prevention": -35.0
+      },
+      "terminal": {
+        "fresh": {
+          "counts": {
+            "goal": 65,
+            "save": 32,
+            "interception": 3,
+            "miss": 0
+          },
+          "interception": 3.0,
+          "prevention": 35.0,
+          "steps": 4336
+        },
+        "adaptive": {
+          "counts": {
+            "goal": 95,
+            "save": 3,
+            "interception": 2,
+            "miss": 0
+          },
+          "interception": 2.0,
+          "prevention": 5.0,
+          "steps": 4351
+        }
+      },
+      "first_training_interception": 27576,
+      "online_seconds": 488.72422237499995,
+      "eval_seconds": 6.670281124996109,
+      "training_outcomes": {
+        "goal": 1396,
+        "save": 921,
+        "interception": 86
+      },
+      "supervision": {
+        "updates": 2000,
+        "rows_drawn": 256000,
+        "elapsed_s": 1.1921679160004715,
+        "last_batch_mse": 0.009065931662917137
+      },
+      "updates": {
+        "actor": 101888,
+        "critic": 101888,
+        "alpha": 101888
+      }
+    },
+    {
+      "seed": 1963001103,
+      "arm": "freeze",
+      "post_thaw_retention_auc_pct": 26.190476190476186,
+      "geometry": {
+        "0/diagnostic": {
+          "pre_s": 164.57933540202325,
+          "closing_mps": 3.72148837682965,
+          "wall_fraction": 0.00030380484814732794
+        },
+        "10240/diagnostic": {
+          "pre_s": 164.57933540202325,
+          "closing_mps": 3.72148837682965,
+          "wall_fraction": 0.00030380484814732794
+        },
+        "25600/diagnostic": {
+          "pre_s": 166.2182785762081,
+          "closing_mps": 3.477725050324302,
+          "wall_fraction": 0.0009024278273416699
+        },
+        "51200/diagnostic": {
+          "pre_s": 168.72492781621406,
+          "closing_mps": 3.1379644891904777,
+          "wall_fraction": 0.0011853613013119964
+        },
+        "102400/diagnostic": {
+          "pre_s": 166.4850425182329,
+          "closing_mps": 3.284138758319573,
+          "wall_fraction": 0.0021022909608331285
+        },
+        "102400/fresh": {
+          "pre_s": 169.78340830051874,
+          "closing_mps": 3.3328277034666303,
+          "wall_fraction": 0.0002944928512184135
+        },
+        "102400/adaptive": {
+          "pre_s": 160.8121714846319,
+          "closing_mps": 3.3512745232639576,
+          "wall_fraction": 0.0
+        }
+      },
+      "replay_interception_draws": 9908,
+      "replay_interceptions_ever_sampled": 209,
+      "curve": [
+        {
+          "counts": {
+            "goal": 25,
+            "save": 54,
+            "interception": 21,
+            "miss": 0
+          },
+          "interception": 21.0,
+          "prevention": 75.0,
+          "steps": 3745
+        },
+        {
+          "counts": {
+            "goal": 25,
+            "save": 54,
+            "interception": 21,
+            "miss": 0
+          },
+          "interception": 21.0,
+          "prevention": 75.0,
+          "steps": 3745
+        },
+        {
+          "counts": {
+            "goal": 59,
+            "save": 32,
+            "interception": 9,
+            "miss": 0
+          },
+          "interception": 9.0,
+          "prevention": 41.0,
+          "steps": 4119
+        },
+        {
+          "counts": {
+            "goal": 70,
+            "save": 26,
+            "interception": 4,
+            "miss": 0
+          },
+          "interception": 4.0,
+          "prevention": 30.0,
+          "steps": 4300
+        },
+        {
+          "counts": {
+            "goal": 29,
+            "save": 58,
+            "interception": 13,
+            "miss": 0
+          },
+          "interception": 13.0,
+          "prevention": 71.0,
+          "steps": 3883
+        }
+      ],
+      "first_diagnostic_interception_step": 0,
+      "adaptive_minus_fresh": {
+        "interception": -4.0,
+        "prevention": -49.0
+      },
+      "retention": [
+        {
+          "initial": 21,
+          "retained": 21,
+          "lost": 0,
+          "new_vs_initial": 0,
+          "fraction": 1.0
+        },
+        {
+          "initial": 21,
+          "retained": 21,
+          "lost": 0,
+          "new_vs_initial": 0,
+          "fraction": 1.0
+        },
+        {
+          "initial": 21,
+          "retained": 8,
+          "lost": 13,
+          "new_vs_initial": 1,
+          "fraction": 0.38095238095238093
+        },
+        {
+          "initial": 21,
+          "retained": 3,
+          "lost": 18,
+          "new_vs_initial": 1,
+          "fraction": 0.14285714285714285
+        },
+        {
+          "initial": 21,
+          "retained": 12,
+          "lost": 9,
+          "new_vs_initial": 1,
+          "fraction": 0.5714285714285714
+        }
+      ],
+      "normalized_auc": {
+        "interception": 10.225,
+        "prevention": 50.325
+      },
+      "final_minus_initial": {
+        "interception": -8.0,
+        "prevention": -4.0
+      },
+      "terminal": {
+        "fresh": {
+          "counts": {
+            "goal": 26,
+            "save": 55,
+            "interception": 19,
+            "miss": 0
+          },
+          "interception": 19.0,
+          "prevention": 74.0,
+          "steps": 3896
+        },
+        "adaptive": {
+          "counts": {
+            "goal": 75,
+            "save": 10,
+            "interception": 15,
+            "miss": 0
+          },
+          "interception": 15.0,
+          "prevention": 25.0,
+          "steps": 4134
+        }
+      },
+      "first_training_interception": 972,
+      "online_seconds": 404.9528252500022,
+      "eval_seconds": 6.28486420799527,
+      "training_outcomes": {
+        "goal": 1328,
+        "save": 935,
+        "interception": 212
+      },
+      "supervision": {
+        "updates": 2000,
+        "rows_drawn": 256000,
+        "elapsed_s": 1.5090004170015163,
+        "last_batch_mse": 0.009065931662917137
+      },
+      "updates": {
+        "actor": 92160,
+        "critic": 101888,
+        "alpha": 101888
+      }
+    }
+  ],
+  "contrasts": {
+    "fresh": [
+      {
+        "interception": {
+          "effect_pp": -5.0,
+          "ci95": [
+            -12.0,
+            1.0
+          ]
+        },
+        "prevention": {
+          "effect_pp": 6.0,
+          "ci95": [
+            -7.000000000000001,
+            19.0
+          ]
+        }
+      },
+      {
+        "interception": {
+          "effect_pp": 2.0,
+          "ci95": [
+            -5.0,
+            9.0
+          ]
+        },
+        "prevention": {
+          "effect_pp": -2.0,
+          "ci95": [
+            -14.000000000000002,
+            10.0
+          ]
+        }
+      },
+      {
+        "interception": {
+          "effect_pp": 16.0,
+          "ci95": [
+            9.0,
+            23.0
+          ]
+        },
+        "prevention": {
+          "effect_pp": 39.0,
+          "ci95": [
+            27.0,
+            51.0
+          ]
+        }
+      },
+      {
+        "interception": {
+          "effect_pp": 4.333333333333333,
+          "ci95": [
+            0.0,
+            9.0
+          ]
+        },
+        "prevention": {
+          "effect_pp": 14.333333333333332,
+          "ci95": [
+            5.666666666666668,
+            22.666666666666686
+          ]
+        }
+      }
+    ],
+    "adaptive": [
+      {
+        "interception": {
+          "effect_pp": 1.0,
+          "ci95": [
+            -3.0,
+            5.0
+          ]
+        },
+        "prevention": {
+          "effect_pp": 2.0,
+          "ci95": [
+            -3.0,
+            7.000000000000001
+          ]
+        }
+      },
+      {
+        "interception": {
+          "effect_pp": -1.0,
+          "ci95": [
+            -9.0,
+            7.000000000000001
+          ]
+        },
+        "prevention": {
+          "effect_pp": 2.0,
+          "ci95": [
+            -8.0,
+            11.024999999997817
+          ]
+        }
+      },
+      {
+        "interception": {
+          "effect_pp": 13.0,
+          "ci95": [
+            6.0,
+            20.0
+          ]
+        },
+        "prevention": {
+          "effect_pp": 20.0,
+          "ci95": [
+            11.0,
+            28.999999999999996
+          ]
+        }
+      },
+      {
+        "interception": {
+          "effect_pp": 4.333333333333333,
+          "ci95": [
+            -0.6666666666666659,
+            9.666666666666666
+          ]
+        },
+        "prevention": {
+          "effect_pp": 7.999999999999999,
+          "ci95": [
+            2.333333333333333,
+            13.666666666666668
+          ]
+        }
+      }
+    ]
+  },
+  "criteria": {
+    "mean_interception": false,
+    "positive_pairs": true,
+    "prevention": true
+  },
+  "pass_screen": false,
+  "raw_files": {
+    "1963001101/freeze/0-diagnostic.jsonl": "4c5f056f8c0eb435ace95504cebb433082c939569008f0e1ee272def1ea4e335",
+    "1963001101/freeze/10240-diagnostic.jsonl": "4c5f056f8c0eb435ace95504cebb433082c939569008f0e1ee272def1ea4e335",
+    "1963001101/freeze/102400-adaptive.jsonl": "e628b03c19b4426ef8252a1decf7eb124a19ce2e494b3b14b678dfb7dd91e272",
+    "1963001101/freeze/102400-diagnostic.jsonl": "626ab5854f05823bd6e06ff5c0866484a40dfc48605bb1cd2b95ba4488e3a94e",
+    "1963001101/freeze/102400-fresh.jsonl": "ad7957c1ec65cc02f600dcbd8fd81dc38d8dc70193a6f1ad75f8067d23fd981a",
+    "1963001101/freeze/25600-diagnostic.jsonl": "d36da491639b83ed862ae587e280a49f774dee93df0580c28d85c79b492a58ae",
+    "1963001101/freeze/51200-diagnostic.jsonl": "06bd1d6e698a407c9b0c9b7f1958f47f12f417afae77a84e57c32fa340633e7e",
+    "1963001101/freeze/actor-0.pt": "5c87e556efaa001ea0fae655c2da5254f6d8d0ce33d56a8e475dace3cc739718",
+    "1963001101/freeze/actor-10240.pt": "5c87e556efaa001ea0fae655c2da5254f6d8d0ce33d56a8e475dace3cc739718",
+    "1963001101/freeze/actor-102400.pt": "32617adbd162abf5c419a4a5e334dfe4a0914027048adc8c969a81114ac4ec96",
+    "1963001101/freeze/actor-25600.pt": "6b0cf4d8f4b1608f04f3641c737016c9baa7caa56b19080fa2cad447cbb08908",
+    "1963001101/freeze/actor-51200.pt": "8dcc1fa5d54303ae8ddf2a34034d64d464d887c7265cc8e76b986618bcc832ff",
+    "1963001101/freeze/checkpoint-0.json": "a2be2f606527661e3c094a57800d8c3bd1de80d65f3f408c911c38f6431b4863",
+    "1963001101/freeze/checkpoint-10240.json": "4949ad50c24835c4a61d9ac2695d598316011bc0f8cf15ea6e71acc67db7c1e7",
+    "1963001101/freeze/checkpoint-102400.json": "a175c3d073dbaa5932f315d3d97845ff367df29ed70f408571311a5c0d5581aa",
+    "1963001101/freeze/checkpoint-25600.json": "9c625f379f5fa4bb82b638160826bc2ca73891c5b7d6391ed72ae20b9f5d2e59",
+    "1963001101/freeze/checkpoint-51200.json": "ade5a92f651f0a4bf1965c9d8918e7d5c667fbaab3b098f8685c259432d7c412",
+    "1963001101/freeze/initial.json": "64c0f6127d43dfe3d016db15f2c3041a08fa652998cddf03072499ade50a5746",
+    "1963001101/freeze/initial_diagnostics.json": "9dc7cfcf62f93ce61c187c03dae19f94e0a49799a1f454f01d236d7cb186c224",
+    "1963001101/freeze/prefit.json": "8baa0342ee090a360304603fb088126a4db2445a93e16fc5fb4a620e5da353f8",
+    "1963001101/freeze/report.json": "8393c9b03c21abba294842338d5b3d0dda148949e3ca07f1d1dc6b45b2d7b7b3",
+    "1963001101/freeze/supervision.json": "eed3c81f19aca55c246b9d7747fb40a51d59d2cb3e661d3cfe55a0e69a3880bd",
+    "1963001101/freeze/training.jsonl": "dfce44eb0fcfb408c559e1190d694a57cf0ed5d6108a5d830bdf89fd28e7d2c7",
+    "1963001101/freeze/warmup.json": "bed037209474ca6847993447ff03816d3e880e6ea4baadfa6427cfce4021b121",
+    "1963001101/ordinary/0-diagnostic.jsonl": "4c5f056f8c0eb435ace95504cebb433082c939569008f0e1ee272def1ea4e335",
+    "1963001101/ordinary/10240-diagnostic.jsonl": "0955d30ed197ae100266b7d592e2fe5c1d81b63fe375f6ef10e8ab0e2e6684dc",
+    "1963001101/ordinary/102400-adaptive.jsonl": "b575673a4a6d37404eacbb8b4fb9f27e2800bac9a89b67e0a9826839b2fee99a",
+    "1963001101/ordinary/102400-diagnostic.jsonl": "237b26d33085e92f7fe24ce489f832a7e5eab61433634c15ba2916c3cea68912",
+    "1963001101/ordinary/102400-fresh.jsonl": "be123c15bfc3e4703befbccab69dae966864fc52b6cae5384f6925d51f761c4e",
+    "1963001101/ordinary/25600-diagnostic.jsonl": "c9a8716e7345d567591213bcff7ca0cf27230b62fee2e052e3c4a1c24aae0279",
+    "1963001101/ordinary/51200-diagnostic.jsonl": "63bb6063a43ca50f92e59f5d55a19f24d66ecbff38b28c9451c73ef2d75db82c",
+    "1963001101/ordinary/actor-0.pt": "5c87e556efaa001ea0fae655c2da5254f6d8d0ce33d56a8e475dace3cc739718",
+    "1963001101/ordinary/actor-10240.pt": "aab9ee1bca671689c01f993c309ebfabed59c2a6a943cb8fb4a20eedd7a50362",
+    "1963001101/ordinary/actor-102400.pt": "86079513586f670454bcdbbfd5132cb2b428386df494739940bcf9154234de8a",
+    "1963001101/ordinary/actor-25600.pt": "033be7715580b1194c41fc6da31132d3a993aac4cb44646e17145d5fca710671",
+    "1963001101/ordinary/actor-51200.pt": "0f382576d649590e9423181c0c71775933c1debbfd82317cd2551cfba3d08a69",
+    "1963001101/ordinary/checkpoint-0.json": "dda9d46f9c3231e0325c1560909b2736622da4c415800479ea4fa8afbcee0a33",
+    "1963001101/ordinary/checkpoint-10240.json": "4fabf168e5e3b7674166166df5a8fe7e83233a6ac0e1e0a4df2ff93b7d68a7d1",
+    "1963001101/ordinary/checkpoint-102400.json": "57c773c038c8cf9598befc03126a03265e213191f07f121338d24bcab063cccc",
+    "1963001101/ordinary/checkpoint-25600.json": "48ae676fae3795c575c39fe6231845613d6642088ff5235c468d6bfb5a08e9a2",
+    "1963001101/ordinary/checkpoint-51200.json": "d1468a5d85edeab82bd3ffd813cde21f475a6c633668f7fd589d4e38911cb960",
+    "1963001101/ordinary/initial.json": "64c0f6127d43dfe3d016db15f2c3041a08fa652998cddf03072499ade50a5746",
+    "1963001101/ordinary/initial_diagnostics.json": "9dc7cfcf62f93ce61c187c03dae19f94e0a49799a1f454f01d236d7cb186c224",
+    "1963001101/ordinary/prefit.json": "8baa0342ee090a360304603fb088126a4db2445a93e16fc5fb4a620e5da353f8",
+    "1963001101/ordinary/report.json": "b4d8a2bf7b50b852355f2d99a03e2213be5b0bd736a0180f79eaca1494dd122f",
+    "1963001101/ordinary/supervision.json": "54ee307f9eba0d0ca8e832d7c4e79df64eb7496852bbc4d968ca76ed6b79cc00",
+    "1963001101/ordinary/training.jsonl": "23ad174b76a995ecab3be0582a18543c1448e67d1c34298cb1332313dde7f576",
+    "1963001101/ordinary/warmup.json": "bed037209474ca6847993447ff03816d3e880e6ea4baadfa6427cfce4021b121",
+    "1963001102/freeze/0-diagnostic.jsonl": "625b37f58c306ec58e41966401d4f3ba32aa1cea3dc967339d1ac03e37f02ae8",
+    "1963001102/freeze/10240-diagnostic.jsonl": "625b37f58c306ec58e41966401d4f3ba32aa1cea3dc967339d1ac03e37f02ae8",
+    "1963001102/freeze/102400-adaptive.jsonl": "d3bd1060c08c391d9e7ca17c0a43d4c357a5f8d2e0624b13dc3a626694842699",
+    "1963001102/freeze/102400-diagnostic.jsonl": "54fc5054816baa72dabef8b91adb12265f9afeafd2ef317cdfb394264ea24fd1",
+    "1963001102/freeze/102400-fresh.jsonl": "fa3546bf0149575bd314634e0a5bc20b844d11244960847541f06d9de33648c7",
+    "1963001102/freeze/25600-diagnostic.jsonl": "ca07234865ac0a030f22cdeaaa16c7c4d12ef95a5011a3b3a987775cba3a65da",
+    "1963001102/freeze/51200-diagnostic.jsonl": "b4200916c744a87252d6fa58866635084d031d8665b226751ce7e857dd437a5a",
+    "1963001102/freeze/actor-0.pt": "667125390210454d7963331ca80055f9893ad835b6f75e2f288dad309d4dbc17",
+    "1963001102/freeze/actor-10240.pt": "667125390210454d7963331ca80055f9893ad835b6f75e2f288dad309d4dbc17",
+    "1963001102/freeze/actor-102400.pt": "4d3df5c48524bdc36f012f47de32191e752803c54c07c67ca416321a547c4a16",
+    "1963001102/freeze/actor-25600.pt": "42ac43fc84fd01efe9e6595e0f72c1907c835f6044ccd82b3309a7dc2176eab5",
+    "1963001102/freeze/actor-51200.pt": "2b7f2a4cd99504d112f754751b1b4312397cc0e2cbc82d8dc3de4a74d4f9314e",
+    "1963001102/freeze/checkpoint-0.json": "70b5e5ab9fc9b572017cd9157993046e2dd99ae2d0ad9492f9ba1f8ea08d8261",
+    "1963001102/freeze/checkpoint-10240.json": "a7f63d7680e203799184cc56a3aaf1c0fa41f6459977e7af5b590f6c0beb0bbb",
+    "1963001102/freeze/checkpoint-102400.json": "cb5c04cc6ad458f2cf7361f6d11e3d57ca61b0d0e48cb7157c6be7f616cf9cb7",
+    "1963001102/freeze/checkpoint-25600.json": "0ff4c6d8a836c23c5b9ea1f1d8be40b815c5edadc1ffd4d285e395abc4ea49e1",
+    "1963001102/freeze/checkpoint-51200.json": "a8cbc87efdc6a7c001c93effa726198392db30cc90c868ca586e03abaaa00580",
+    "1963001102/freeze/initial.json": "362d3fa2be449cd7fb1a8af40c08d81b802640f3422bf08d7b04336958e54637",
+    "1963001102/freeze/initial_diagnostics.json": "b77830249766378c3a894bdcb3413e2a4adac62ca08a151e21acdcff30dc6f46",
+    "1963001102/freeze/prefit.json": "35cc19a5d795b0c81305d11c1427bfb1c1545899748ecc6eefe2fd2c1d6c09cc",
+    "1963001102/freeze/report.json": "ac186c455d604460f8df34dc772296c8d932818cbdeebd07e593bdc60064090d",
+    "1963001102/freeze/supervision.json": "d47d8a9e31dfe6d2670164046a6a5b4070c32f072716edfa341d5fa2ed38e184",
+    "1963001102/freeze/training.jsonl": "9f34805c2bfe51b05797b36ca52c4ccb456885efbc5ab0f37117a03864e457ca",
+    "1963001102/freeze/warmup.json": "3d0f8fc5707392b54f387bebb1588258c6b81e2f8da133fd836d3bcf21e3875b",
+    "1963001102/ordinary/0-diagnostic.jsonl": "625b37f58c306ec58e41966401d4f3ba32aa1cea3dc967339d1ac03e37f02ae8",
+    "1963001102/ordinary/10240-diagnostic.jsonl": "20976a77f8525b2bdd7567e9dde9c949295253009b0e049f19d51d3cf55ae61c",
+    "1963001102/ordinary/102400-adaptive.jsonl": "199f0d57c0823711ed0e9948b74eaabdb305dfe8ce439c97799dfab77f5ad71c",
+    "1963001102/ordinary/102400-diagnostic.jsonl": "351cdbf570b808c3e20d89c652e79b32a7d3b6dcd67778bb5569242ea5005c75",
+    "1963001102/ordinary/102400-fresh.jsonl": "25d9f554a4a66049275a0f1f525ef78462a46e8dab04331a774ffa5f065b64a5",
+    "1963001102/ordinary/25600-diagnostic.jsonl": "32d937ca62a77a52576705cc0dfbe8466f821accad06964a85dfdd5fd62fc51e",
+    "1963001102/ordinary/51200-diagnostic.jsonl": "6720029823780bd012f1d415a070c3976a882c8f097b52272fdedd5cb8e4d4da",
+    "1963001102/ordinary/actor-0.pt": "667125390210454d7963331ca80055f9893ad835b6f75e2f288dad309d4dbc17",
+    "1963001102/ordinary/actor-10240.pt": "ec979ae1a40c4130b880ef4779e1d33da51acbae0b775f2b244679149a5dd4c1",
+    "1963001102/ordinary/actor-102400.pt": "48430646097636226d22f9a4f9d234c3b0cac05a4343a4c1eff4fc706c8830ea",
+    "1963001102/ordinary/actor-25600.pt": "25b05c1440dc08e0e10922c6977f55ddb2bd716ee3cf1b2ebdc3acc91170853b",
+    "1963001102/ordinary/actor-51200.pt": "56b6bf6b29f2ef7f1252d1afd07e5db161de5ff29c458a1afbaa7f3e866486bf",
+    "1963001102/ordinary/checkpoint-0.json": "b2d3e529b4fd34b80cfde54ca362a2b15052b5da267a5c372db6c3c71d94f1da",
+    "1963001102/ordinary/checkpoint-10240.json": "9dbba3c70bcc2c38cd73d7287207cbf4fd5cbe22a1a31a1868ff9352155e9648",
+    "1963001102/ordinary/checkpoint-102400.json": "f7284479d69b021e2974a0a85b5a3ed598db96bf5ce557a88dc9edbbd4db0df2",
+    "1963001102/ordinary/checkpoint-25600.json": "bf6403d64afd71ddfc9bb44fddaf7c8d15dbc48a5f8c225daac64691e0ce5cb7",
+    "1963001102/ordinary/checkpoint-51200.json": "1c2eba9ea921a007a2a1c725386cfe7f2aa68471e49fd7a7ec08862c7277831a",
+    "1963001102/ordinary/initial.json": "362d3fa2be449cd7fb1a8af40c08d81b802640f3422bf08d7b04336958e54637",
+    "1963001102/ordinary/initial_diagnostics.json": "b77830249766378c3a894bdcb3413e2a4adac62ca08a151e21acdcff30dc6f46",
+    "1963001102/ordinary/prefit.json": "35cc19a5d795b0c81305d11c1427bfb1c1545899748ecc6eefe2fd2c1d6c09cc",
+    "1963001102/ordinary/report.json": "7a1dc270a1c2dcf757dfb42a2306da5df392f0c69e9d374d87529ed06340eca4",
+    "1963001102/ordinary/supervision.json": "569912003a15e60f1fa6aacadb8871e150089e1d0280d39a2efa245cd853b253",
+    "1963001102/ordinary/training.jsonl": "43714f2c25c2bb943a081e7d6e0b3b2f397d3bb41fa00bf95919569b93531719",
+    "1963001102/ordinary/warmup.json": "3d0f8fc5707392b54f387bebb1588258c6b81e2f8da133fd836d3bcf21e3875b",
+    "1963001103/freeze/0-diagnostic.jsonl": "e970c98e7604d246b092a6ffc54d82653e98c07feaa13bba747716aa37d08a45",
+    "1963001103/freeze/10240-diagnostic.jsonl": "e970c98e7604d246b092a6ffc54d82653e98c07feaa13bba747716aa37d08a45",
+    "1963001103/freeze/102400-adaptive.jsonl": "94383bd030dd93c6d416fe80470c4458dd6c79ccdf951272569d03b78c238205",
+    "1963001103/freeze/102400-diagnostic.jsonl": "e5dbf217c018ea61eb524b141fb6ec26208765833fefe9a9e4d0462a9e906825",
+    "1963001103/freeze/102400-fresh.jsonl": "6ed1a8c51589bdfb48081c451748c37be2ae96368c8841883078bcb906dddfe2",
+    "1963001103/freeze/25600-diagnostic.jsonl": "c0f0694d8748666c65a2312486545c53ef229663a74b48e2863ff4a05fd4efc7",
+    "1963001103/freeze/51200-diagnostic.jsonl": "97354d36eab56103de5ba88161a2e32fec85809e29f0e99a5dc12063f98983bb",
+    "1963001103/freeze/actor-0.pt": "e025c7e0880d24451b593cb5e9752ac8053818184ac0cb6555d302b5f0c01d39",
+    "1963001103/freeze/actor-10240.pt": "e025c7e0880d24451b593cb5e9752ac8053818184ac0cb6555d302b5f0c01d39",
+    "1963001103/freeze/actor-102400.pt": "150c45a089d75e97133d34a468e4d8dfea77c8999a7cf7107253d1351b451a03",
+    "1963001103/freeze/actor-25600.pt": "ff0a73e1073e4f08ad15e86b9530455f11928d93beb80997772ca12989fbc740",
+    "1963001103/freeze/actor-51200.pt": "24649eab532cd1224f0709c9b4e05b29658d85cb642ee3ac817211c24241edca",
+    "1963001103/freeze/checkpoint-0.json": "5b18ec79271f9b82a5009172e4c1a7fbc2ed625f7fe48ed3f96d0f0b2bc4fd09",
+    "1963001103/freeze/checkpoint-10240.json": "c5cd0bc1d1393e20c73ea81c0d481e3da5fb77e302ee32371bb4c02a5f1475c3",
+    "1963001103/freeze/checkpoint-102400.json": "29fc8ca7fdebe1dd33194bc9be818b3870b77c8bf8910e51da48bd8ffc3b07f5",
+    "1963001103/freeze/checkpoint-25600.json": "2469015a85c93b650eae31dd26890820be0f311af227218145e245314b6f130a",
+    "1963001103/freeze/checkpoint-51200.json": "254f069d7f01bb012325bb2e925ef4109cf6da4935b9f1549a2c69445841249c",
+    "1963001103/freeze/initial.json": "d52bd4801c829a8b3e9630d3c915e74d16ba05a5b277ded78617bafcd6068ea7",
+    "1963001103/freeze/initial_diagnostics.json": "41dda2de7b87d982b57d613194a9b38de249ec822f50db565f5f710e572cfc13",
+    "1963001103/freeze/prefit.json": "6074f80947cbe07c28b81e7e786a4ab5b85485e50df979e696f9195448af596d",
+    "1963001103/freeze/report.json": "d927bf7b8e7a29311a9edf7ca178a06d69acab078eb3413297cfeaa4beffeff3",
+    "1963001103/freeze/supervision.json": "508138ee4baf36a9d2d18907355e9062a95cd10f730dbb946513022b3a0e20e5",
+    "1963001103/freeze/training.jsonl": "357ddfbd77ca6344ed85efa6a00d00ee5c376b16b52afc3ab1e7239adf11870e",
+    "1963001103/freeze/warmup.json": "0af18999584e881499911c28629e23cde277279c61ea05ede2d92728df807e6c",
+    "1963001103/ordinary/0-diagnostic.jsonl": "e970c98e7604d246b092a6ffc54d82653e98c07feaa13bba747716aa37d08a45",
+    "1963001103/ordinary/10240-diagnostic.jsonl": "dff1de13c0e0841277b89b686e4be3f3156d636fb15740f7779bf0c300e3e34f",
+    "1963001103/ordinary/102400-adaptive.jsonl": "938bc27e0faaf81859863f261634ed8f134788d1a44ba59c2e884e454af9d349",
+    "1963001103/ordinary/102400-diagnostic.jsonl": "e727d06c09edf43a27b8c7a4a742bc494bf63c2a022c14927826519e3ed628c2",
+    "1963001103/ordinary/102400-fresh.jsonl": "f6b6e9116274ccf34ec7fd521cadf87e87c4e03834c95fb05d6f7170f1789149",
+    "1963001103/ordinary/25600-diagnostic.jsonl": "75dc2eef30eaebcb374b67298ad414cb3e013c80bcf6baa53d136e896f5ddb10",
+    "1963001103/ordinary/51200-diagnostic.jsonl": "bfd01df72fa110256e05b2c687d7394d67fd94390580ccdf400525f8c5bd7b1c",
+    "1963001103/ordinary/actor-0.pt": "e025c7e0880d24451b593cb5e9752ac8053818184ac0cb6555d302b5f0c01d39",
+    "1963001103/ordinary/actor-10240.pt": "09dbb83ba7d2f05de5edb37908b89212283d3ad0d1c39edf84b29a06d508e7aa",
+    "1963001103/ordinary/actor-102400.pt": "5e4deb3f5379028f62b0e9b27fd4f9cf197f463a7ad59b03adff01f6f3533d95",
+    "1963001103/ordinary/actor-25600.pt": "42fd3c5bc6c92d32e247903d4afb78266392b2e106c54c186131289d8439bbe1",
+    "1963001103/ordinary/actor-51200.pt": "7958bfd6f3d62b6a87366ce9fbde133d220985e2366670400c326e256686e035",
+    "1963001103/ordinary/checkpoint-0.json": "1166e5829b464abc40d66ac2514cb46032fe745af13cc95d9a5d6b5062f7ff42",
+    "1963001103/ordinary/checkpoint-10240.json": "e0ee1b90570548ae63e5345f3ce9c9eeffd927f2e27936eef43251526aedee65",
+    "1963001103/ordinary/checkpoint-102400.json": "1c4311c55df30a6459fc284303ed38532c0cdbfe0a1793bf574ee152599d166c",
+    "1963001103/ordinary/checkpoint-25600.json": "dfd5a031088adf676a4e99ac8e205a8d7ae638b20e25eedcb0d2632dfc4566d4",
+    "1963001103/ordinary/checkpoint-51200.json": "930b713fb2e97b2601f0a5144ed63befda3f735e51cd4dcc1c3723aea9b40860",
+    "1963001103/ordinary/initial.json": "d52bd4801c829a8b3e9630d3c915e74d16ba05a5b277ded78617bafcd6068ea7",
+    "1963001103/ordinary/initial_diagnostics.json": "41dda2de7b87d982b57d613194a9b38de249ec822f50db565f5f710e572cfc13",
+    "1963001103/ordinary/prefit.json": "6074f80947cbe07c28b81e7e786a4ab5b85485e50df979e696f9195448af596d",
+    "1963001103/ordinary/report.json": "0424abe0f97be545329aac0453fbe3031c271bc81c29950a42615bccda148549",
+    "1963001103/ordinary/supervision.json": "a977e4f52c916cef5ad344e87a54ef6dd56fa0cce8684682405bb6250f607229",
+    "1963001103/ordinary/training.jsonl": "6f249e237a6af89596c624c7121d53ad895e9c51b85a82b121b126ffc1c8e625",
+    "1963001103/ordinary/warmup.json": "0af18999584e881499911c28629e23cde277279c61ea05ede2d92728df807e6c"
+  }
+}

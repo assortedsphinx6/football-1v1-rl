@@ -1,0 +1,28 @@
+Matplotlib is building the font cache; this may take a moment.
+Starting 1963001101 ordinary
+Starting 1963001101 freeze
+Starting 1963001102 freeze
+Starting 1963001102 ordinary
+Starting 1963001103 ordinary
+Starting 1963001103 freeze
+Traceback (most recent call last):
+  File "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r2/results/r2/experiment.py", line 273, in <module>
+    job(args.seal)
+  File "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r2/results/r2/experiment.py", line 260, in job
+    save(ART / "complete.json", reconcile(ART, reg))
+  File "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r2/results/m3_failure_modes/d1_recovery/evidence.py", line 42, in save
+    json.dump(data, f, indent=2, allow_nan=False)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/json/__init__.py", line 179, in dump
+    for chunk in iterable:
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type bool is not JSON serializable

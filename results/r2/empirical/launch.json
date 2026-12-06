@@ -1,0 +1,16 @@
+{
+  "seal": "8f092ac94e36073b4c5a9c860f403b33091db3f69e4df0a22d5bd23bce879144",
+  "label": "org.footballrl.r2a-retention-v1",
+  "argv": [
+    "/usr/bin/caffeinate",
+    "-i",
+    "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl/.venv/bin/python",
+    "-IB",
+    "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r2/results/r2/supervise.py",
+    "8f092ac94e36073b4c5a9c860f403b33091db3f69e4df0a22d5bd23bce879144"
+  ],
+  "boot": "{ sec = 1796531838, usec = 545992 }",
+  "started_mono": 20343.812780333,
+  "deadline_mono": 31143.812780333,
+  "wall_unix": 1796590242.9435399
+}

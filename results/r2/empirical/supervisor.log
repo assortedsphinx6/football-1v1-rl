@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r2/results/r2/supervise.py", line 112, in <module>
+    main(sys.argv[1])
+  File "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r2/results/r2/supervise.py", line 94, in main
+    raise RuntimeError(f"worker returned {worker.returncode}")
+RuntimeError: worker returned 1
