@@ -1,0 +1,77 @@
+{
+  "ranges": [
+    [
+      2000000000,
+      2000025000
+    ],
+    [
+      2000200000,
+      2000200096
+    ],
+    [
+      2000306101,
+      2000306103
+    ]
+  ],
+  "inspected": {
+    "git_blobs": 809,
+    "zip_members": 810,
+    "local_files": 6720
+  },
+  "distinct_texts": 2448,
+  "matches": {
+    "football-1v1-rl-r3/results/r3/allocations.json": [
+      "2000000000",
+      "2000200000",
+      "[2000000000,2000100000)",
+      "[2000200000,2000200128)"
+    ],
+    "football-1v1-rl-r5/artifacts/r5prep/clean/docs/handoffs/research_continuation_dec6.md": [
+      "2000000000",
+      "2000200000",
+      "[2000000000,2000100000)",
+      "[2000200000,2000200128)"
+    ],
+    "football-1v1-rl-r5/docs/handoffs/research_continuation_dec6.md": [
+      "2000000000",
+      "2000200000",
+      "[2000000000,2000100000)",
+      "[2000200000,2000200128)"
+    ],
+    "football-1v1-rl-r6/docs/handoffs/research_continuation_dec6.md": [
+      "2000000000",
+      "2000200000",
+      "[2000000000,2000100000)",
+      "[2000200000,2000200128)"
+    ],
+    "football-1v1-rl-r6/results/r6_compute/namespace.py": [
+      "2000000000",
+      "2000200000",
+      "2000306101"
+    ],
+    "football-1v1-rl-r7/docs/handoffs/research_continuation_dec6.md": [
+      "2000000000",
+      "2000200000",
+      "[2000000000,2000100000)",
+      "[2000200000,2000200128)"
+    ],
+    "football-1v1-rl-r7/src/football_rl/research/reservations.py": [
+      "2000000000",
+      "2000200000",
+      "[2000000000,2000100000)",
+      "[2000200000,2000200128)"
+    ],
+    "git:6835abdcd3145abdd5fba12b21c5e7bc80214d58!docs/handoffs/research_continuation_dec6.md": [
+      "2000000000",
+      "2000200000",
+      "[2000000000,2000100000)",
+      "[2000200000,2000200128)"
+    ],
+    "git:f2f85439ed9615f302f5f6e50fe455fffe34f22f!results/r3/allocations.json": [
+      "2000000000",
+      "2000200000",
+      "[2000000000,2000100000)",
+      "[2000200000,2000200128)"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "cpu": "forward/backward, recipe and save/reload passed; zero resets, steps, Adam calls",
+  "mps": "forward/backward, recipe and save/reload passed; zero resets, steps, Adam calls"
+}

@@ -1,0 +1,14 @@
+{
+  "committed_sha256": "e80ca5a4a818144d7786c0770bd9a245f68d178be4d1f0b25ff333271743f1ce",
+  "reproduction_sha256": "74e8ed1ba77eb351ab4af3ccd48e29b738d113615b67dcc82dcf53a1a0861a94",
+  "differences": [
+    {
+      "path": [
+        "environment",
+        "python"
+      ],
+      "committed": "3.11.14",
+      "reproduction": "3.11.4"
+    }
+  ]
+}
