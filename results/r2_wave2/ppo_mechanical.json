@@ -1,0 +1,16 @@
+{
+  "stage": "R2 Wave 2 \u00a73 PPO",
+  "registration": "ppo_plan.json",
+  "tests_passed": 4,
+  "elapsed_pytest_s": 6.9,
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 MPLCONFIGDIR=/tmp/r2-wave2-ppo-mpl ../football-1v1-rl/.venv/bin/python -IB -m pytest -q results/r2_wave2/test_ppo.py",
+  "observations": "Paired initial critic and log SD, synthetic fit gradient/Adam isolation, exact native deterministic action, old-latent transformed density, finite entropy, fixed source hashes, whole-ID bootstrap screen, complete fabricated ledger readback and corrupt checkpoint rejection.",
+  "scientific_encounters": 0,
+  "online_updates": 0,
+  "fixture_adam_updates_per_synthetic_fit": 2,
+  "source_sha256": {
+    "ppo.py": "3e191fbedb81ca6dc29fd154930bf0f7fa6738247bb1c971f6368b42b7d065f5",
+    "test_ppo.py": "bc8c5744cb81053da9dacd65aa7e9731de267ab0af4af9830a807fdc10f2a89c",
+    "ppo_plan.json": "bb9a004a97e6334b57b3a7c9bf6da3d105cc8a68e237b7edcc803ccf1466d92f"
+  }
+}

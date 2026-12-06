@@ -1,0 +1,29 @@
+{
+  "physical_ids": {
+    "prefix": [
+      2102300000,
+      2102300128
+    ]
+  },
+  "rng_domains": {
+    "prefix_sim": [
+      2102530000,
+      2102530128
+    ],
+    "continuation": [
+      2102531000,
+      2102531004
+    ],
+    "bootstrap": [
+      2102532000,
+      2102532003
+    ]
+  },
+  "cap_s": 760,
+  "job": "joint-ranking",
+  "actors": {
+    "0": "c263552e6868cab2f4bda3da2ad698154898d999631e95436c6d19b00dd7cf9c",
+    "1": "87c63f4cd3e84ec9bb08a26e164458e2b32079d001f691e645bbdf3da09911f7",
+    "2": "5b9d611a73c5f60d5f1b21fb2db0793c6719cca6cf707e007787ceb0d0c1c635"
+  }
+}

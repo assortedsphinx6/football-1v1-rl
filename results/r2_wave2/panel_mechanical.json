@@ -1,0 +1,26 @@
+{
+  "scope": "Synthetic and archived tensor fixtures only",
+  "empirical_resets": 0,
+  "empirical_training_updates": 0,
+  "source": "tests at the sealed preparation commit",
+  "commands": [
+    {
+      "selection": "test_native_density_and_action; test_branch_and_discount",
+      "result": "2 passed in 49.49s",
+      "cases": "all 3 demo prefit and 3 full endpoint actors; deterministic action parity, coupled sampler and native squashed density, R7 synthetic id 29 branch and restore, fixed first command entropy"
+    },
+    {
+      "selection": "test_entropy_begins_after_fixed_command",
+      "result": "1 passed, 2 deselected in 52.48s",
+      "cases": "two-step discounted hard and native soft continuation on a synthetic two-step process"
+    }
+  ],
+  "fixture_steps": 1,
+  "fixture_resets": 1,
+  "fixture_restores": 1,
+  "empirical_suffixes": 0,
+  "other_fixtures": {
+    "test_prefit_trace.py": "1 passed in 7.25s, manufactured release and fractional terminal; rejects numerical and custody corruption",
+    "test_rank_readback.py": "passing full synthetic prefix/restore/soft readback, 2.74s"
+  }
+}

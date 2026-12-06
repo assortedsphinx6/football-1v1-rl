@@ -1,0 +1,72 @@
+{
+  "banks": {
+    "train": [
+      2102001000,
+      2102246760
+    ],
+    "diagnostic": [
+      2102250000,
+      2102250064
+    ],
+    "fresh": [
+      2102251000,
+      2102251200
+    ],
+    "adaptive": [
+      2102252000,
+      2102252100
+    ]
+  },
+  "pairs": [
+    {
+      "seed": 2102510000,
+      "reset": 2102510100,
+      "fit": 2102510200,
+      "online": 2102510300
+    },
+    {
+      "seed": 2102510001,
+      "reset": 2102510101,
+      "fit": 2102510201,
+      "online": 2102510301
+    },
+    {
+      "seed": 2102510002,
+      "reset": 2102510102,
+      "fit": 2102510202,
+      "online": 2102510302
+    }
+  ],
+  "bootstrap_seed": 2102510400,
+  "bootstrap_draws": 20000,
+  "adaptive_bootstrap_seed": 2102510401,
+  "checkpoints": [
+    0,
+    2048,
+    10240,
+    20480,
+    40960
+  ],
+  "per_cell": {
+    "online_transitions": 40960,
+    "ppo_rollouts": 20,
+    "nominal_epochs": 200,
+    "maximum_native_adam_minibatches": 1600,
+    "native_minibatch_size": 256,
+    "maximum_native_row_uses": 409600,
+    "control_supervised_minibatches": 0,
+    "treated_supervised_minibatches": 2000,
+    "supervised_minibatch_size": 128,
+    "treated_supervised_row_draws": 256000,
+    "diagnostic_encounters": 320,
+    "fresh_encounters": 200,
+    "adaptive_encounters": 100,
+    "maximum_eval_transitions": 99200
+  },
+  "order": [
+    "control/demo",
+    "demo/control",
+    "control/demo"
+  ],
+  "primary": "Equal-pair fresh IID interception gain >=5 pp and positive in >=2 pairs and mean gain in IID prevention >=0 pp. Report both metrics with whole-physical-ID paired 95% percentile intervals conditional on all three pairs. Stratify fresh IID by parity. Same starts reused across all arms and seeds."
+}

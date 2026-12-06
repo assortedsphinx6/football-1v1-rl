@@ -1,0 +1,18 @@
+{
+  "registration_sha256": "16e87e03db5c3d819a83f275432ee41cf9a1948bc70310084361de918ff83128",
+  "test_command": "env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 MKL_NUM_THREADS=1 MPLCONFIGDIR=/tmp/r2-native-mpl ../football-1v1-rl/.venv/bin/python -IB -m pytest -q results/r2_wave2/auxiliary/test_auxiliary.py",
+  "pytest_result": "5 passed in 5.98s",
+  "sealed_verify_exit": 0,
+  "eligible_frozen_demonstration_rows": 5194,
+  "synthetic_scope": [
+    "native update control parity and first actual joint gradient",
+    "combined actor Adam versus directly summed objective",
+    "separate worker randomness and auxiliary draws",
+    "paired 200-row known effect",
+    "native optimizer endpoint roundtrip",
+    "complete six-cell synthetic receipt serialization"
+  ],
+  "scientific_encounters": 0,
+  "scientific_optimizer_updates": 0,
+  "registered_output_unused": true
+}
