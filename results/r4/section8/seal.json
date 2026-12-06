@@ -1,0 +1,59 @@
+{
+  "registration": {
+    "stage": "section-8",
+    "accepted_section_6_commit": "16e773ab01925eb00956286c7b6df9c40d170eb6",
+    "feint_config": "configs/reactive_feint_v1.json",
+    "scenario_id_start": 1980100000,
+    "scenario_id_stop_exclusive": 1980100400,
+    "max_resets": 12000,
+    "max_steps_per_reset": 160,
+    "max_total_steps": 1920000,
+    "order": [
+      "scenario_id",
+      "arm",
+      "keeper"
+    ],
+    "bootstrap_seed": 1380336211,
+    "bootstrap_resamples": 10000,
+    "induction_lag_steps": 6,
+    "output": "artifacts/reactive-feint-v1/section-8-fresh-1980100000"
+  },
+  "arms": [
+    "A0",
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+  ],
+  "keepers": [
+    "stationary",
+    "random",
+    "greedy",
+    "rush",
+    "angle-aware",
+    "cautious"
+  ],
+  "ordered_assignments_sha256": "33cda8b7725c3fdfe9c7998246ea9f3fba0a8666073cbc23099fc25c4c7a0474",
+  "sources_sha256": {
+    "configs/reactive_feint_v1_section8.json": "6f44f306b3ad79f292a68059c4aee83cafbb1b539f1a73183ad0c7f440a3d61d",
+    "configs/reactive_feint_v1.json": "92ce352b5b13828a092d5f96f07d8bd4fd51de6dedb3db0f6211730ff7ec0158",
+    "configs/m3_official.json": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644",
+    "pyproject.toml": "0373f640ff62670bb9377fb1bd219a4736a53c710494e21a8aaae52ef857ab10",
+    "results/reactive_feint_v1/REACTIVE_FEINT_HANDOFF.md": "dbecf889d7e8d9232e6b5ebe87b37fefc945f5abf416577ac18046e26416627c",
+    "results/reactive_feint_v1/mechanical_verification.json": "32c6b207fa9910c896ebcbeccc46bfa36157509e336682d80f434a2bc4bfc927",
+    "src/football_rl/__init__.py": "2489858f72a6aa479b5444c639a85b857721e8335a027cc2937607446028960a",
+    "src/football_rl/config.py": "385042f5e9e081c0075dc0cb8a289bdf1c31d305eb0c77ebda7293d4c4d8d44b",
+    "src/football_rl/env.py": "01572eb67ca53a37c6abb498177367224a93c975f99b48e232ecb20bb9513e34",
+    "src/football_rl/evaluation.py": "fdbd2e79eabf117b85d95490f150c79cb8f71cc91606646312f31df5dd17e7fc",
+    "src/football_rl/geometry.py": "f1c02ef752aeeda3623c0490e4379da3c997ba66911f10121caf219a23c38eff",
+    "src/football_rl/opponents.py": "d458af7c8c3b0d1dd7732de69c6204de458defdbb6ae3680e23df10546665945",
+    "src/football_rl/reactive_feint.py": "bff7a7d52f50201c92ab4f351bd88f892f3f5499c599a668bbc14ed0127113d2",
+    "src/football_rl/reactive_feint_section8.py": "e7569a8a271106e63cf4cd348d87ac027d02e0ba00048f1680baea8efd2e9491",
+    "src/football_rl/reactive_feint_summary.py": "7da8f5336d1b1d8b932b63e8bf452601d5107044a9363f7a41d085970d405b75",
+    "src/football_rl/reactive_feint_trace.py": "23c8463cf2cd90b27e5f555049f920237f760d77c3983b41f2259428974d8097",
+    "tests/test_reactive_feint_section8.py": "92a5fb698d4a6c668c4fe781b8ed514dbf55d0599979f117c86ed421fe6a64e5",
+    "results/r4/section8/watchdog.py": "a889f8229aded1f02bf83221a1b81ac0a7ec5eb756bb7f3244f461f0d17c0e06"
+  },
+  "trace_bytes_per_step": 240,
+  "seal_sha256": "de7478d5581c06e410a7eaff5b36e5947d407a34aa2ec6d0a835222967cf4c6f"
+}

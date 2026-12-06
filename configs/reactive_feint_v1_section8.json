@@ -1,0 +1,19 @@
+{
+  "stage": "section-8",
+  "accepted_section_6_commit": "16e773ab01925eb00956286c7b6df9c40d170eb6",
+  "feint_config": "configs/reactive_feint_v1.json",
+  "scenario_id_start": 1980100000,
+  "scenario_id_stop_exclusive": 1980100400,
+  "max_resets": 12000,
+  "max_steps_per_reset": 160,
+  "max_total_steps": 1920000,
+  "order": [
+    "scenario_id",
+    "arm",
+    "keeper"
+  ],
+  "bootstrap_seed": 1380336211,
+  "bootstrap_resamples": 10000,
+  "induction_lag_steps": 6,
+  "output": "artifacts/reactive-feint-v1/section-8-fresh-1980100000"
+}
