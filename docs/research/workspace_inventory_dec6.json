@@ -1,0 +1,923 @@
+{
+  "rows": [
+    {
+      "path": "football-1v1-rl",
+      "common": "football-1v1-rl/.git",
+      "branch": "main",
+      "head": "f099d344f60c155840bc65393da0add8af360031",
+      "origin": "https://github.com/assortedsphinx6/football-1v1-rl.git",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        ".DS_Store",
+        ".pytest_cache/",
+        ".venv/",
+        "artifacts/",
+        "results/m2_action_sandbox.zip",
+        "results/m4_final/__pycache__/",
+        "results/m4_fits/__pycache__/",
+        "src/football_1v1_rl.egg-info/",
+        "src/football_rl/__pycache__/",
+        "tests/__pycache__/"
+      ],
+      "files": 354,
+      "bytes": 36933437,
+      "backup_matches": 337,
+      "single_checkout_no_backup": 8,
+      "examples": [
+        "artifacts/m3-official-v1/final-01/episodes.csv",
+        "artifacts/m2-b-verified.ipynb",
+        "results/m2_action_sandbox.zip",
+        "artifacts/m4-mixed-paired-v1/final-01/episodes.csv",
+        "artifacts/m2-action-verified.ipynb"
+      ],
+      "unpublished_head_commits": [],
+      "custody": {
+        "backup_zip_member": 337,
+        "unverified_external_custody": 12
+      },
+      "largest_unverified": [
+        "artifacts/ipython/profile_default/history.sqlite",
+        "artifacts/mpl/fontlist-v390.json",
+        "artifacts/black-cache/25.9.0/Grammar3.11.4.final.0.pickle",
+        "artifacts/black-cache/25.9.0/cache.11.88.1.0.0.0.1.0.0.@.pickle",
+        "artifacts/black-cache/25.9.0/PatternGrammar3.11.4.final.0.pickle"
+      ]
+    },
+    {
+      "path": "football-1v1-rl-c3",
+      "common": "football-1v1-rl/.git",
+      "branch": "research-c3-correlated-exploration-v1",
+      "head": "ec688b5ebbd12372eac84a74211d97c53e51c2f5",
+      "origin": "https://github.com/assortedsphinx6/football-1v1-rl.git",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        "artifacts/"
+      ],
+      "files": 1080,
+      "bytes": 54742681,
+      "backup_matches": 2,
+      "single_checkout_no_backup": 1077,
+      "examples": [
+        "artifacts/c3-exploration-v1/encounters.json",
+        "artifacts/c3-preparation/mpl/fontlist-v390.json",
+        "artifacts/c3-exploration-v1/950050017-1003001002-3-white.jsonl",
+        "artifacts/c3-exploration-v1/950050017-1003001002-1-ar1.jsonl",
+        "artifacts/c3-exploration-v1/950050017-1003001003-0-white.jsonl"
+      ],
+      "unpublished_head_commits": [],
+      "custody": {
+        "unverified_external_custody": 1068,
+        "backup_zip_member": 2,
+        "published_git_blob": 9,
+        "published_archive_member": 1
+      },
+      "largest_unverified": [
+        "artifacts/c3-preparation/mpl/fontlist-v390.json",
+        "artifacts/c3-exploration-v1/950050017-1003001002-3-white.jsonl",
+        "artifacts/c3-exploration-v1/950050017-1003001002-1-ar1.jsonl",
+        "artifacts/c3-exploration-v1/950050017-1003001003-0-white.jsonl",
+        "artifacts/c3-exploration-v1/950050017-1003001004-1-white.jsonl"
+      ]
+    },
+    {
+      "path": "football-1v1-rl-demo-init",
+      "common": "football-1v1-rl/.git",
+      "branch": "research-demo-init-sac-v1",
+      "head": "98ef9303d850f331d132d80269579497581eab3b",
+      "origin": "https://github.com/assortedsphinx6/football-1v1-rl.git",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        "artifacts/"
+      ],
+      "files": 142,
+      "bytes": 1059439,
+      "backup_matches": 0,
+      "single_checkout_no_backup": 141,
+      "examples": [
+        "artifacts/demo-init-sac-v1/mpl/fontlist-v390.json",
+        "artifacts/demo-init-sac-v1/1843001102/demo/training.jsonl",
+        "artifacts/demo-init-sac-v1/1843001103/control/training.jsonl",
+        "artifacts/demo-init-sac-v1/1843001101/demo/training.jsonl",
+        "artifacts/demo-init-sac-v1/1843001102/control/training.jsonl"
+      ],
+      "unpublished_head_commits": [],
+      "custody": {
+        "published_git_blob": 6,
+        "unverified_external_custody": 2,
+        "published_archive_member": 134
+      },
+      "largest_unverified": [
+        "artifacts/demo-init-sac-v1/mpl/fontlist-v390.json",
+        "artifacts/demo-init-observer-v1/observe.py"
+      ]
+    },
+    {
+      "path": "football-1v1-rl-failure-modes",
+      "common": "football-1v1-rl/.git",
+      "branch": "research-m3-failure-modes-v1",
+      "head": "760b4d9541552240d82015a7f7b4bd7655482747",
+      "origin": "https://github.com/assortedsphinx6/football-1v1-rl.git",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        "artifacts/"
+      ],
+      "files": 334,
+      "bytes": 3754699223,
+      "backup_matches": 22,
+      "single_checkout_no_backup": 311,
+      "examples": [
+        "artifacts/d1-execution-support/storage-reserve",
+        "artifacts/d1-seed103-recovery-v1/103-auto_0.01/minibatches.bin",
+        "artifacts/d1-seed103-recovery-v1/103-auto/minibatches.bin",
+        "artifacts/d1-temperature-v1/101-auto/minibatches.bin",
+        "artifacts/d1-temperature-v1/102-auto_0.01/minibatches.bin"
+      ],
+      "unpublished_head_commits": [],
+      "custody": {
+        "published_git_blob": 17,
+        "unverified_external_custody": 295,
+        "backup_zip_member": 22
+      },
+      "largest_unverified": [
+        "artifacts/d1-execution-support/storage-reserve",
+        "artifacts/d1-temperature-v1/102-auto_0.01/minibatches.bin",
+        "artifacts/d1-temperature-v1/102-auto/minibatches.bin",
+        "artifacts/d1-temperature-v1/101-auto_0.01/minibatches.bin",
+        "artifacts/d1-temperature-v1/101-auto/minibatches.bin"
+      ]
+    },
+    {
+      "path": "football-1v1-rl-integration",
+      "common": "football-1v1-rl/.git",
+      "branch": "integration/final-evidence-review",
+      "head": "ec68b5d26a83161dfca0784308b09b93bf83e5e0",
+      "origin": "https://github.com/assortedsphinx6/football-1v1-rl.git",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        ".pytest_cache/"
+      ],
+      "files": 4,
+      "bytes": 1018,
+      "backup_matches": 0,
+      "single_checkout_no_backup": 0,
+      "examples": [
+        ".pytest_cache/v/cache/nodeids",
+        ".pytest_cache/README.md",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/.gitignore"
+      ],
+      "unpublished_head_commits": [],
+      "custody": {},
+      "largest_unverified": []
+    },
+    {
+      "path": "football-1v1-rl-learned-accuracy",
+      "common": "football-1v1-rl/.git",
+      "branch": "research-learned-shot-accuracy-v1",
+      "head": "fa18e7ff2fe824aafb62e490f6ce61a20930882e",
+      "origin": "https://github.com/assortedsphinx6/football-1v1-rl.git",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        ".pytest_cache/",
+        "artifacts/"
+      ],
+      "files": 8,
+      "bytes": 3899920,
+      "backup_matches": 0,
+      "single_checkout_no_backup": 5,
+      "examples": [
+        "artifacts/learned-shot-accuracy-v1/encounters.jsonl",
+        "artifacts/learned-shot-accuracy-v1/results.json",
+        "artifacts/learned-shot-accuracy-v1/complete.json",
+        "artifacts/learned-shot-accuracy-v1/entry.json",
+        ".pytest_cache/v/cache/nodeids"
+      ],
+      "unpublished_head_commits": [],
+      "custody": {
+        "published_git_blob": 3,
+        "published_archive_member": 1
+      },
+      "largest_unverified": []
+    },
+    {
+      "path": "football-1v1-rl-m3",
+      "common": "football-1v1-rl-m3/.git",
+      "branch": "phase-m3-official-experiments",
+      "head": "24d091c351859e7309b30624e0f3a243a1e277d2",
+      "origin": "https://github.com/assortedsphinx6/football-1v1-rl.git",
+      "dirty": "",
+      "local_commits": [
+        "24d091c351859e7309b30624e0f3a243a1e277d2",
+        "69250f42f985821fedf6433878417c04a140204d"
+      ],
+      "head_only": [
+        "24d091c351859e7309b30624e0f3a243a1e277d2",
+        "69250f42f985821fedf6433878417c04a140204d"
+      ],
+      "ignored_roots": [
+        ".pytest_cache/",
+        ".venv/",
+        "artifacts/",
+        "src/football_1v1_rl.egg-info/",
+        "src/football_rl/__pycache__/",
+        "tests/__pycache__/"
+      ],
+      "files": 34,
+      "bytes": 918924,
+      "backup_matches": 24,
+      "single_checkout_no_backup": 3,
+      "examples": [
+        "artifacts/m3-official-v1/preflight-907/ppo-s907/m3-official-v1-ppo-preflight-s907.zip",
+        "artifacts/mpl/fontlist-v390.json",
+        "artifacts/m3-official-v1/preflight-907/sac-s907/m3-official-v1-sac-preflight-s907.zip",
+        "artifacts/m3-official-v1/preflight-907/ppo-s907/episodes.csv",
+        "artifacts/m3-official-v1/preflight-907/sac-s907/episodes.csv"
+      ],
+      "unpublished_head_commits": [],
+      "custody": {
+        "backup_zip_member": 24,
+        "unverified_external_custody": 6
+      },
+      "largest_unverified": [
+        "artifacts/mpl/fontlist-v390.json",
+        "src/football_1v1_rl.egg-info/SOURCES.txt",
+        "src/football_1v1_rl.egg-info/PKG-INFO",
+        "src/football_1v1_rl.egg-info/requires.txt",
+        "src/football_1v1_rl.egg-info/top_level.txt"
+      ]
+    },
+    {
+      "path": "football-1v1-rl-owner-reactive-feint-v1",
+      "common": "football-1v1-rl/.git",
+      "branch": "research-owner-reactive-feint-v1",
+      "head": "eb14022476b439454496ce4ca8fbd5944f15c440",
+      "origin": "https://github.com/assortedsphinx6/football-1v1-rl.git",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        "artifacts/"
+      ],
+      "files": 13,
+      "bytes": 72091009,
+      "backup_matches": 2,
+      "single_checkout_no_backup": 11,
+      "examples": [
+        "artifacts/reactive-feint-v1/section-7-diagnostic-1950100000/transitions.bin",
+        "artifacts/reactive-feint-v1/section-7-diagnostic-1950100000/episodes.jsonl",
+        "artifacts/reactive-feint-v1/section-7-evidence.tar.xz",
+        "artifacts/reactive-feint-v1/section-7-diagnostic-1950100000/attempts.jsonl",
+        "artifacts/reactive-feint-v1/timing-1950100000/collect.json"
+      ],
+      "unpublished_head_commits": [],
+      "custody": {
+        "published_git_blob": 2,
+        "unverified_external_custody": 4,
+        "backup_zip_member": 2,
+        "published_archive_member": 5
+      },
+      "largest_unverified": [
+        "artifacts/reactive-feint-v1/timing-1950100000/collect.json",
+        "artifacts/reactive-feint-v1/timing-1950100000/wall_clock.json",
+        "artifacts/reactive-feint-v1/owner-1950100000.json",
+        "artifacts/reactive-feint-v1/timing-1950100000/verify.json"
+      ]
+    },
+    {
+      "path": "football-1v1-rl-qa-portability",
+      "common": "football-1v1-rl/.git",
+      "branch": "qa-cross-platform-portability",
+      "head": "32caee24565ff5152eae47e64d6c7dada22cabde",
+      "origin": "https://github.com/assortedsphinx6/football-1v1-rl.git",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        ".pytest_cache/",
+        ".venv/",
+        "artifacts/",
+        "data/",
+        "results/m4_final/__pycache__/",
+        "results/m4_fits/__pycache__/",
+        "src/football_1v1_rl.egg-info/",
+        "src/football_rl/__pycache__/",
+        "src/football_rl/qa/__pycache__/",
+        "tests/__pycache__/"
+      ],
+      "files": 193,
+      "bytes": 528533233,
+      "backup_matches": 7,
+      "single_checkout_no_backup": 174,
+      "examples": [
+        "data/calibration/metrica/e706dd506b360d69d9d123d5b8026e7294b13996/Sample_Game_1_RawTrackingData_Home_Team.csv",
+        "data/calibration/metrica/e706dd506b360d69d9d123d5b8026e7294b13996/Sample_Game_1_RawTrackingData_Away_Team.csv",
+        "data/calibration/metrica/e706dd506b360d69d9d123d5b8026e7294b13996/Sample_Game_2_RawTrackingData_Home_Team.csv",
+        "data/calibration/metrica/e706dd506b360d69d9d123d5b8026e7294b13996/Sample_Game_2_RawTrackingData_Away_Team.csv",
+        "data/calibration/statsbomb/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3869420.json"
+      ],
+      "unpublished_head_commits": [],
+      "custody": {
+        "unverified_external_custody": 180,
+        "backup_zip_member": 7,
+        "published_git_blob": 2
+      },
+      "largest_unverified": [
+        "data/calibration/metrica/e706dd506b360d69d9d123d5b8026e7294b13996/Sample_Game_1_RawTrackingData_Home_Team.csv",
+        "data/calibration/metrica/e706dd506b360d69d9d123d5b8026e7294b13996/Sample_Game_1_RawTrackingData_Away_Team.csv",
+        "data/calibration/metrica/e706dd506b360d69d9d123d5b8026e7294b13996/Sample_Game_2_RawTrackingData_Home_Team.csv",
+        "data/calibration/metrica/e706dd506b360d69d9d123d5b8026e7294b13996/Sample_Game_2_RawTrackingData_Away_Team.csv",
+        "data/calibration/statsbomb/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/3869420.json"
+      ]
+    },
+    {
+      "path": "football-1v1-rl-r2",
+      "common": "football-1v1-rl/.git",
+      "branch": "research-r2-retention-v1",
+      "head": "8b92ab7b4efd2e0abec0f353cd9fbce07a224f86",
+      "origin": "https://github.com/assortedsphinx6/football-1v1-rl.git",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        ".pytest_cache/",
+        "artifacts/"
+      ],
+      "files": 158,
+      "bytes": 1462698,
+      "backup_matches": 0,
+      "single_checkout_no_backup": 155,
+      "examples": [
+        "artifacts/r2a-launch-v1/mpl/fontlist-v390.json",
+        "artifacts/r2a-retention-v1/1963001103/freeze/training.jsonl",
+        "artifacts/r2a-retention-v1/1963001102/ordinary/training.jsonl",
+        "artifacts/r2a-retention-v1/1963001101/freeze/training.jsonl",
+        "artifacts/r2a-retention-v1/1963001103/ordinary/training.jsonl"
+      ],
+      "unpublished_head_commits": [],
+      "custody": {
+        "published_git_blob": 8,
+        "published_archive_member": 145,
+        "unverified_external_custody": 1
+      },
+      "largest_unverified": [
+        "artifacts/r2a-launch-v1/mpl/fontlist-v390.json"
+      ]
+    },
+    {
+      "path": "football-1v1-rl-r3",
+      "common": "football-1v1-rl/.git",
+      "branch": "research-r3-strategic-interaction-v1",
+      "head": "4c8f21500926b98dcab0f3796c65e5d0d8025ea0",
+      "origin": "https://github.com/assortedsphinx6/football-1v1-rl.git",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        "artifacts/"
+      ],
+      "files": 15,
+      "bytes": 44549128,
+      "backup_matches": 0,
+      "single_checkout_no_backup": 15,
+      "examples": [
+        "artifacts/r3a/assessment.jsonl",
+        "artifacts/r3b/assessment.jsonl",
+        "artifacts/r3a/calibration.jsonl",
+        "artifacts/r3b/summary.json",
+        "artifacts/r3a/summary.json"
+      ],
+      "unpublished_head_commits": [],
+      "custody": {
+        "published_git_blob": 10,
+        "unverified_external_custody": 2,
+        "published_archive_member": 3
+      },
+      "largest_unverified": [
+        "artifacts/write_handoff.py",
+        "artifacts/pack_r3.py"
+      ]
+    },
+    {
+      "path": "football-1v1-rl-r4",
+      "common": "football-1v1-rl/.git",
+      "branch": "research-r4-feint-reachability",
+      "head": "84c8f5b08bfc99b9e96968917ba9ba8c83c54434",
+      "origin": "https://github.com/assortedsphinx6/football-1v1-rl.git",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        "artifacts/"
+      ],
+      "files": 14,
+      "bytes": 143409365,
+      "backup_matches": 2,
+      "single_checkout_no_backup": 12,
+      "examples": [
+        "artifacts/reactive-feint-v1/section-8-fresh-1980100000/transitions.bin",
+        "artifacts/reactive-feint-v1/section-8-fresh-1980100000/episodes.jsonl",
+        "artifacts/reactive-feint-v1/section-8-evidence.tar.xz",
+        "artifacts/reactive-feint-v1/section-8-fresh-1980100000/attempts.jsonl",
+        "artifacts/reactive-feint-v1/timing-1980100000/collect.json"
+      ],
+      "unpublished_head_commits": [],
+      "custody": {
+        "published_git_blob": 2,
+        "unverified_external_custody": 5,
+        "backup_zip_member": 2,
+        "published_archive_member": 5
+      },
+      "largest_unverified": [
+        "artifacts/reactive-feint-v1/timing-1980100000/collect.json",
+        "artifacts/r4/namespace-audit.txt",
+        "artifacts/reactive-feint-v1/timing-1980100000/wall_clock.json",
+        "artifacts/reactive-feint-v1/owner-1980100000.json",
+        "artifacts/reactive-feint-v1/timing-1980100000/verify.json"
+      ]
+    },
+    {
+      "path": "football-1v1-rl-r4-r1b",
+      "common": "football-1v1-rl/.git",
+      "branch": "research-r4-r1b",
+      "head": "1c62b1d2985939f602aab39192d718995a67e3f4",
+      "origin": "https://github.com/assortedsphinx6/football-1v1-rl.git",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        "artifacts/"
+      ],
+      "files": 10,
+      "bytes": 3205795,
+      "backup_matches": 2,
+      "single_checkout_no_backup": 8,
+      "examples": [
+        "artifacts/r4/r1b-950042000/traces.jsonl.gz",
+        "artifacts/r4/r1b-950042000/landmarks.json",
+        "artifacts/r4/r1b-950042000/attempts.jsonl",
+        "artifacts/r4/r1b-950042000/opportunities.json",
+        "artifacts/r4/r1b-950042000/readback.json"
+      ],
+      "unpublished_head_commits": [],
+      "custody": {
+        "published_git_blob": 8,
+        "backup_zip_member": 2
+      },
+      "largest_unverified": []
+    },
+    {
+      "path": "football-1v1-rl-r5",
+      "common": "football-1v1-rl/.git",
+      "branch": "research-r5-offline-v1",
+      "head": "fe0be03d14a0b0831a2f8ad8d194cfcfdde5a600",
+      "origin": "https://github.com/assortedsphinx6/football-1v1-rl.git",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        ".pytest_cache/",
+        "artifacts/",
+        "scripts/r5a/__pycache__/",
+        "src/football_rl/__pycache__/",
+        "src/football_rl/qa/__pycache__/",
+        "tests/__pycache__/"
+      ],
+      "files": 66,
+      "bytes": 12438619,
+      "backup_matches": 0,
+      "single_checkout_no_backup": 62,
+      "examples": [
+        "artifacts/r5a-v1-evidence.zip",
+        "artifacts/r5a-v1/1500/transitions.npz",
+        "artifacts/r5a-v1/300/transitions.npz",
+        "artifacts/r5a-v1/evaluation.jsonl",
+        "artifacts/r5a-v1/300-1990300000-iql/checkpoint.pt"
+      ],
+      "unpublished_head_commits": [],
+      "custody": {
+        "unverified_external_custody": 47,
+        "published_git_blob": 13,
+        "published_archive_member": 2
+      },
+      "largest_unverified": [
+        "artifacts/r5a-v1-evidence.zip",
+        "artifacts/r5a-v1/1500/transitions.npz",
+        "artifacts/r5a-v1/300/transitions.npz",
+        "artifacts/r5a-v1/300-1990300002-iql/checkpoint.pt",
+        "artifacts/r5a-v1/300-1990300001-iql/checkpoint.pt"
+      ]
+    },
+    {
+      "path": "football-1v1-rl-r5/artifacts/r5prep/clean",
+      "common": "football-1v1-rl-r5/artifacts/r5prep/clean/.git",
+      "branch": "research-r5-offline-v1",
+      "head": "de386144dc908126b4dc4c843a014fa232939698",
+      "origin": "$WORKSPACE/football-1v1-rl-r5/.",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        "src/football_rl/__pycache__/",
+        "src/football_rl/qa/__pycache__/"
+      ],
+      "files": 0,
+      "bytes": 0,
+      "backup_matches": 0,
+      "single_checkout_no_backup": 0,
+      "examples": [],
+      "unpublished_head_commits": [],
+      "custody": {},
+      "largest_unverified": []
+    },
+    {
+      "path": "football-1v1-rl-r6",
+      "common": "football-1v1-rl/.git",
+      "branch": "qa-r6-compute-readiness",
+      "head": "5ab07ed7010577276c51a5401fb209e67b022bfc",
+      "origin": "https://github.com/assortedsphinx6/football-1v1-rl.git",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        ".pytest_cache/",
+        "artifacts/",
+        "results/r6_compute/__pycache__/",
+        "src/football_rl/__pycache__/"
+      ],
+      "files": 79,
+      "bytes": 1843327,
+      "backup_matches": 5,
+      "single_checkout_no_backup": 69,
+      "examples": [
+        "artifacts/r6-v2/m1-mps/ppo/checkpoint.zip",
+        "artifacts/r6-v2/m1-cpu/ppo/checkpoint.zip",
+        "artifacts/r6-v2/mpl/fontlist-v390.json",
+        "artifacts/r6-preflight/mpl/fontlist-v390.json",
+        "artifacts/r6-v1/mpl/fontlist-v390.json"
+      ],
+      "unpublished_head_commits": [],
+      "custody": {
+        "published_archive_member": 34,
+        "backup_zip_member": 5,
+        "unverified_external_custody": 20,
+        "published_git_blob": 16
+      },
+      "largest_unverified": [
+        "artifacts/r6-v2/mpl/fontlist-v390.json",
+        "artifacts/r6-v1/mpl/fontlist-v390.json",
+        "artifacts/r6-preflight/mpl/fontlist-v390.json",
+        "artifacts/r6-preflight/install.log",
+        "artifacts/r6-preflight/queue.jsonl"
+      ]
+    },
+    {
+      "path": "football-1v1-rl-r6/artifacts/r6-preflight/clean-main",
+      "common": "football-1v1-rl-r6/artifacts/r6-preflight/clean-main/.git",
+      "branch": "(detached)",
+      "head": "d52115ef8ea5f57d29f14c58648bddca849f5d88",
+      "origin": "https://github.com/assortedsphinx6/football-1v1-rl.git",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        ".pytest_cache/",
+        ".venv/",
+        "artifacts/",
+        "results/m4_final/__pycache__/",
+        "results/m4_fits/__pycache__/",
+        "src/football_1v1_rl.egg-info/",
+        "src/football_rl/__pycache__/",
+        "src/football_rl/qa/__pycache__/",
+        "tests/__pycache__/"
+      ],
+      "files": 21,
+      "bytes": 2245246,
+      "backup_matches": 0,
+      "single_checkout_no_backup": 8,
+      "examples": [
+        "artifacts/r6-notebooks/02_m2_readiness_archive.ipynb",
+        "artifacts/r6-notebooks/03_evaluation.ipynb",
+        "artifacts/r6-notebooks/04_offline_learning.ipynb",
+        "artifacts/r6-notebooks/02_online_learning.ipynb",
+        "artifacts/r6-notebooks/05_data_calibration.ipynb"
+      ],
+      "unpublished_head_commits": [],
+      "custody": {
+        "unverified_external_custody": 14,
+        "published_git_blob": 3
+      },
+      "largest_unverified": [
+        "artifacts/r6-notebooks/02_m2_readiness_archive.ipynb",
+        "artifacts/r6-notebooks/03_evaluation.ipynb",
+        "artifacts/r6-notebooks/04_offline_learning.ipynb",
+        "artifacts/r6-notebooks/02_online_learning.ipynb",
+        "artifacts/r6-notebooks/05_data_calibration.ipynb"
+      ]
+    },
+    {
+      "path": "football-1v1-rl-r6/artifacts/r6-preflight/clean-published-r6",
+      "common": "football-1v1-rl-r6/artifacts/r6-preflight/clean-published-r6/.git",
+      "branch": "qa-r6-compute-readiness",
+      "head": "5ab07ed7010577276c51a5401fb209e67b022bfc",
+      "origin": "https://github.com/assortedsphinx6/football-1v1-rl.git",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        ".pytest_cache/",
+        "results/r6_compute/__pycache__/",
+        "src/football_rl/__pycache__/"
+      ],
+      "files": 4,
+      "bytes": 977,
+      "backup_matches": 0,
+      "single_checkout_no_backup": 0,
+      "examples": [
+        ".pytest_cache/v/cache/nodeids",
+        ".pytest_cache/README.md",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/.gitignore"
+      ],
+      "unpublished_head_commits": [],
+      "custody": {},
+      "largest_unverified": []
+    },
+    {
+      "path": "football-1v1-rl-r6/artifacts/r6-preflight/clean-r5",
+      "common": "football-1v1-rl-r6/artifacts/r6-preflight/clean-r5/.git",
+      "branch": "(detached)",
+      "head": "de386144dc908126b4dc4c843a014fa232939698",
+      "origin": "$WORKSPACE/football-1v1-rl-r6/../football-1v1-rl-r5",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        "src/football_rl/__pycache__/",
+        "src/football_rl/qa/__pycache__/"
+      ],
+      "files": 0,
+      "bytes": 0,
+      "backup_matches": 0,
+      "single_checkout_no_backup": 0,
+      "examples": [],
+      "unpublished_head_commits": [],
+      "custody": {},
+      "largest_unverified": []
+    },
+    {
+      "path": "football-1v1-rl-r6/artifacts/r6-preflight/clean-r5-published",
+      "common": "football-1v1-rl-r6/artifacts/r6-preflight/clean-r5-published/.git",
+      "branch": "(detached)",
+      "head": "e1974b05d261f836daa9e90cd569a877d80359d9",
+      "origin": "https://github.com/assortedsphinx6/football-1v1-rl.git",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        ".pytest_cache/",
+        "scripts/r5a/__pycache__/",
+        "src/football_rl/__pycache__/",
+        "src/football_rl/qa/__pycache__/",
+        "tests/__pycache__/"
+      ],
+      "files": 4,
+      "bytes": 749,
+      "backup_matches": 0,
+      "single_checkout_no_backup": 1,
+      "examples": [
+        ".pytest_cache/README.md",
+        ".pytest_cache/v/cache/nodeids",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/.gitignore"
+      ],
+      "unpublished_head_commits": [],
+      "custody": {},
+      "largest_unverified": []
+    },
+    {
+      "path": "football-1v1-rl-r7",
+      "common": "football-1v1-rl/.git",
+      "branch": "research-r7-framework-v1",
+      "head": "1417454f50cc99a5569c2db9cde5c1f9aa1427e7",
+      "origin": "https://github.com/assortedsphinx6/football-1v1-rl.git",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        ".pytest_cache/",
+        "src/football_rl/__pycache__/",
+        "src/football_rl/research/__pycache__/",
+        "tests/__pycache__/"
+      ],
+      "files": 4,
+      "bytes": 4118,
+      "backup_matches": 0,
+      "single_checkout_no_backup": 1,
+      "examples": [
+        ".pytest_cache/v/cache/nodeids",
+        ".pytest_cache/README.md",
+        ".pytest_cache/CACHEDIR.TAG",
+        ".pytest_cache/.gitignore"
+      ],
+      "unpublished_head_commits": [],
+      "custody": {},
+      "largest_unverified": []
+    },
+    {
+      "path": "football-1v1-rl-reactive-release-v1",
+      "common": "football-1v1-rl/.git",
+      "branch": "research-reactive-release-v1",
+      "head": "a877c359da0172abb26932c198aa13f28b290ef4",
+      "origin": "https://github.com/assortedsphinx6/football-1v1-rl.git",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        "artifacts/"
+      ],
+      "files": 4,
+      "bytes": 2717338,
+      "backup_matches": 0,
+      "single_checkout_no_backup": 4,
+      "examples": [
+        "artifacts/reactive_release_v1/encounters.jsonl",
+        "artifacts/reactive_release_v1/summary.json",
+        "artifacts/reactive_release_v1_preflight.json",
+        "artifacts/reactive_release_v1_invocation.jsonl"
+      ],
+      "unpublished_head_commits": [],
+      "custody": {
+        "unverified_external_custody": 2,
+        "published_git_blob": 1,
+        "published_archive_member": 1
+      },
+      "largest_unverified": [
+        "artifacts/reactive_release_v1_preflight.json",
+        "artifacts/reactive_release_v1_invocation.jsonl"
+      ]
+    },
+    {
+      "path": "football-1v1-rl-shot-accuracy-v1",
+      "common": "football-1v1-rl/.git",
+      "branch": "research-shot-accuracy-v1",
+      "head": "9104693520d1662bfd62630b3cb2f2f41f8e37a3",
+      "origin": "https://github.com/assortedsphinx6/football-1v1-rl.git",
+      "dirty": "",
+      "local_commits": [],
+      "head_only": [],
+      "ignored_roots": [
+        "artifacts/"
+      ],
+      "files": 3,
+      "bytes": 3341290,
+      "backup_matches": 0,
+      "single_checkout_no_backup": 3,
+      "examples": [
+        "artifacts/shot_accuracy_v1/encounters.jsonl",
+        "artifacts/shot_accuracy_v1/summary.json",
+        "artifacts/shot_accuracy_invocation.jsonl"
+      ],
+      "unpublished_head_commits": [],
+      "custody": {
+        "unverified_external_custody": 1,
+        "published_git_blob": 1,
+        "published_archive_member": 1
+      },
+      "largest_unverified": [
+        "artifacts/shot_accuracy_invocation.jsonl"
+      ]
+    }
+  ],
+  "venvs": [
+    "football-1v1-rl-m3/.venv",
+    "football-1v1-rl-qa-portability/.venv",
+    "football-1v1-rl/.venv",
+    "football-1v1-rl-r6/artifacts/r6-preflight/clean-main/.venv"
+  ],
+  "archives": {
+    "backups/20261204T062157Z/football-evidence.zip": {
+      "sha256": "001fe10965eee58025686246abc22b6098663814104899952a9ac07691e570c5",
+      "members": 376,
+      "distinct_payloads": 376
+    },
+    "backups/20261204T062157Z/historical-development.png": {
+      "sha256": "5808b2ae6597f8b844d7ac0bf16788ceb93fca41a3c1ce41317bd9a8e6e1fa8e"
+    },
+    "backups/20261204T190605Z/m4-supplement.zip": {
+      "sha256": "e9596623964a332f65dfdfd167562f5314032cab08e4644db636f3dea2024bb0",
+      "members": 39,
+      "distinct_payloads": 35
+    },
+    "backups/20261204T190605Z/verification.json": {
+      "sha256": "fa99c67581272c918be9d64cbe90eda4a4984bb6636090145677e075c0feb07e"
+    },
+    "backups/20261204T232747Z/m4-completion.zip": {
+      "sha256": "a89de94e9f026fcbfcffc4705b10ec20c5c7a929948c1ce86afade5667deb348",
+      "members": 70,
+      "distinct_payloads": 70
+    },
+    "backups/20261204T232747Z/tree-inventory.json": {
+      "sha256": "06fa56a109d93e2036ca1ea7654b14fd47b5f1bfc1ef67951bae2eb84884de61"
+    },
+    "backups/20261204T232747Z/verification.json": {
+      "sha256": "014fd0f3ec2d7840b0ed2b3a8af3d67bcc3ded04e0e93b0874009f1d332a45e5"
+    },
+    "independent-ppo-diagnostics-18b8708.zip": {
+      "sha256": "b4159845116bf293f5de801296a717a96ca08bd95f4fc5c401cbeab357b8dd95",
+      "members": 38,
+      "distinct_payloads": 36
+    }
+  },
+  "databases": {
+    "football-1v1-rl/.git": {
+      "local_ref_or_reflog_commits": [
+        "5e33da0925d82a80020aea5ccf3f24d79fcc9458",
+        "d09245620ca3e8aa7511fc3463ecd8c3bd422527"
+      ],
+      "unique_git_objects": 437,
+      "total_visible_objects": 1876
+    },
+    "football-1v1-rl-m3/.git": {
+      "local_ref_or_reflog_commits": [],
+      "unique_git_objects": 0,
+      "total_visible_objects": 323
+    },
+    "football-1v1-rl-r5/artifacts/r5prep/clean/.git": {
+      "local_ref_or_reflog_commits": [],
+      "unique_git_objects": 0,
+      "total_visible_objects": 1356
+    },
+    "football-1v1-rl-r6/artifacts/r6-preflight/clean-main/.git": {
+      "local_ref_or_reflog_commits": [],
+      "unique_git_objects": 0,
+      "total_visible_objects": 654
+    },
+    "football-1v1-rl-r6/artifacts/r6-preflight/clean-published-r6/.git": {
+      "local_ref_or_reflog_commits": [],
+      "unique_git_objects": 0,
+      "total_visible_objects": 721
+    },
+    "football-1v1-rl-r6/artifacts/r6-preflight/clean-r5/.git": {
+      "local_ref_or_reflog_commits": [],
+      "unique_git_objects": 0,
+      "total_visible_objects": 661
+    },
+    "football-1v1-rl-r6/artifacts/r6-preflight/clean-r5-published/.git": {
+      "local_ref_or_reflog_commits": [],
+      "unique_git_objects": 0,
+      "total_visible_objects": 677
+    }
+  },
+  "runtime_paths": {
+    "football-1v1-rl-m3/.venv": [
+      "#!/bin/sh",
+      "'''exec' \"$WORKSPACE/football-1v1-rl-m3/.venv/bin/python3.11\" \"$0\" \"$@\""
+    ],
+    "football-1v1-rl-qa-portability/.venv": [
+      "#!/bin/sh",
+      "'''exec' \"$WORKSPACE/football-1v1-rl-qa-portability/.venv/bin/python3.11\" \"$0\" \"$@\""
+    ],
+    "football-1v1-rl/.venv": [
+      "#!/bin/sh",
+      "'''exec' \"$WORKSPACE/football-1v1-rl/.venv/bin/python3.11\" \"$0\" \"$@\""
+    ],
+    "football-1v1-rl-r6/artifacts/r6-preflight/clean-main/.venv": [
+      "#!/bin/sh",
+      "'''exec' \"$WORKSPACE/football-1v1-rl-r6/artifacts/r6-preflight/clean-main/.venv/bin/python3.11\" \"$0\" \"$@\""
+    ]
+  },
+  "scope": "Read-only inventory of Desktop/1V1 Football before the hardening commits; paths relative to workspace. Origins use $WORKSPACE. All HEAD reachability evaluated against refreshed primary origin refs.",
+  "absolute_workspace_launch_records": [
+    "football-1v1-rl-c3/artifacts/c3-os-submission-v1/job.plist",
+    "football-1v1-rl-c3/results/m3_failure_modes/c3_scientific/job.plist",
+    "football-1v1-rl-demo-init/artifacts/demo-init-sac-v1/job.plist",
+    "football-1v1-rl-failure-modes/artifacts/d1-recovery-synthetic/os-gpnih38r/guardian-loss/job.plist",
+    "football-1v1-rl-failure-modes/artifacts/d1-recovery-synthetic/os-gpnih38r/mismatch/job.plist",
+    "football-1v1-rl-failure-modes/artifacts/d1-recovery-synthetic/os-gpnih38r/success/job.plist",
+    "football-1v1-rl-failure-modes/artifacts/d1-recovery-synthetic/os-gpnih38r/timeout/job.plist",
+    "football-1v1-rl-failure-modes/artifacts/d1-recovery-synthetic/os-lypl9tqz/guardian-loss/job.plist",
+    "football-1v1-rl-failure-modes/artifacts/d1-recovery-synthetic/os-lypl9tqz/mismatch/job.plist",
+    "football-1v1-rl-failure-modes/artifacts/d1-recovery-synthetic/os-lypl9tqz/success/job.plist",
+    "football-1v1-rl-failure-modes/artifacts/d1-recovery-synthetic/os-lypl9tqz/timeout/job.plist",
+    "football-1v1-rl-failure-modes/artifacts/d1-recovery-synthetic/os-ng8bri65/guardian-loss/job.plist",
+    "football-1v1-rl-failure-modes/artifacts/d1-recovery-synthetic/os-ng8bri65/mismatch/job.plist",
+    "football-1v1-rl-failure-modes/artifacts/d1-recovery-synthetic/os-ng8bri65/success/job.plist",
+    "football-1v1-rl-failure-modes/artifacts/d1-recovery-synthetic/os-ng8bri65/timeout/job.plist",
+    "football-1v1-rl-failure-modes/artifacts/d1-seed103-recovery-v1/job.plist",
+    "football-1v1-rl-r2/artifacts/r2a-launch-v1/job.plist",
+    "football-1v1-rl-r2/results/r2/empirical/job.plist"
+  ],
+  "process_check": "ps -axo pid,comm,args filtered for workspace and python/supervisor/training; zero matching research workers at inventory time. Instantaneous and path-based."
+}
