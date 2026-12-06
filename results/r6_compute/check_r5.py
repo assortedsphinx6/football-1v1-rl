@@ -17,7 +17,14 @@ from football_rl import env, offline_collect_r5 as r5
 from football_rl.offline_data import canonical, config, schedule
 
 revision = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
-assert revision == "de386144dc908126b4dc4c843a014fa232939698" and r5.ROOT == root
+assert (
+    revision
+    in {
+        "de386144dc908126b4dc4c843a014fa232939698",
+        "e1974b05d261f836daa9e90cd569a877d80359d9",
+    }
+    and r5.ROOT == root
+)
 assert (
     not (root / "artifacts").exists()
     and not (root / "results/m2_action_sandbox.zip").exists()

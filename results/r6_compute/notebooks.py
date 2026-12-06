@@ -59,8 +59,37 @@ def main(root, cache):
                 and archived["actual_transitions"] == 4096
             )
             assert prevented / len(panel) == archived["evaluation"]["ppo"]["prevention"]
+            with (root / "results/m1_episodes.csv").open() as f:
+                ledger = list(csv.DictReader(f))
+            for bank in ("development", "evaluation"):
+                for policy, summary in archived[bank].items():
+                    records = [
+                        r for r in ledger if r["bank"] == bank and r["policy"] == policy
+                    ]
+                    assert sum(int(r["steps"]) for r in records) == summary["steps"]
+                    assert (
+                        len({r["scenario_id"] for r in records}) == summary["episodes"]
+                    )
+                    for label, event in [
+                        ("goals", "goal"),
+                        ("saves", "save"),
+                        ("interceptions", "interception"),
+                        ("misses", "miss"),
+                        ("truncations", "truncated"),
+                    ]:
+                        assert (
+                            sum(r["outcome"] == event for r in records)
+                            == summary[label]
+                        )
+            replay = archived["replay"]
+            assert any(
+                int(r["scenario_id"]) == replay["scenario_id"]
+                and int(r["steps"]) == replay["steps"]
+                and r["outcome"] == replay["outcome"]
+                for r in panel
+            )
         elif path.name.startswith("02_m2"):
-            selected = [1, 3, 6, 8, 15, 16, 19]
+            selected = [i for i in code if i not in (10, 13)]
         elif path.name.startswith("05_"):
             selected = [1, 3, 4, 6, 7, 13, 15]
         else:
@@ -77,6 +106,7 @@ def main(root, cache):
                         "sanity_summary=json.loads((repo/'results/m2_data_calibration.json').read_bytes())['development']"
                     )
                 )
+            code[index].metadata["r6_original_cell"] = index
             cells.append(code[index])
         book.cells = cells
         NotebookClient(
@@ -86,12 +116,29 @@ def main(root, cache):
             resources={"metadata": {"path": str(root)}},
         ).execute()
         nbformat.write(book, out / path.name)
+        saved = nbformat.reads(raw.decode(), as_version=4)
+
+        def payload(cell):
+            return [
+                {k: v for k, v in item.items() if k != "execution_count"}
+                for item in cell.outputs
+            ]
+
+        equal, different = [], []
+        for c in book.cells:
+            if "r6_original_cell" in c.metadata:
+                i = c.metadata["r6_original_cell"]
+                (equal if payload(c) == payload(saved.cells[i]) else different).append(
+                    i
+                )
         rows.append(
             dict(
                 notebook=path.name,
                 source_sha256=digest(raw),
                 accepted_output_sha256=identity,
                 code_cells=selected,
+                exact_regenerated_output_cells=equal,
+                nonidentical_regenerated_output_cells=different,
                 historical_output_cells=sum(
                     bool(c.get("outputs")) for c in json.loads(raw)["cells"]
                 ),

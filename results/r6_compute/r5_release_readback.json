@@ -1,0 +1,26 @@
+{
+  "revision": "e1974b05d261f836daa9e90cd569a877d80359d9",
+  "zip_present": false,
+  "artifact_directory_present": false,
+  "cli": [
+    "25 expanded members, 4621 distinct eligible member IDs, 20366 frozen exclusion IDs, 300 planned rows match. No collection.",
+    "{\"episodes\": 300, \"exclusions\": 20366, \"inventory\": \"7cfe187885ef92feff4e0db0d2cc66febfd2b913aa65cb09696e60c15c84ea9d\", \"members\": 25, \"plan\": \"eaaa2c24599b89aff26d3e96f74c9f54517858761675c52c0c2e4aeabacda096\"}"
+  ],
+  "members": 25,
+  "excluded": 20366,
+  "historical_plan_rows": 300,
+  "assignments": 1500,
+  "starts": 600,
+  "nested_rows": 300,
+  "nested_starts": 120,
+  "allow_sha256": "7e8ba4b48b36579b52d3ac92a42394a1ac465e5e35599624072e3c1cff906745",
+  "tamper_rejections": {
+    "expanded member": "m2_action_sandbox/m2-action-v1-a0-distance-ppo-extended-s17-episodes.csv.gz",
+    "snapshot": "exclusion snapshot",
+    "inventory": "frozen inventory",
+    "plan": "frozen plan hash",
+    "assignment": "R5a allow-list mismatch"
+  },
+  "forbidden_calls": 0,
+  "clean_exit": true
+}
