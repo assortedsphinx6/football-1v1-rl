@@ -92,9 +92,9 @@ def mean(x):
     return float(np.mean(x,dtype=np.float64)) if len(x) else None
 
 
-def mechanisms():
+def mechanisms(seeds=SEEDS):
     phase_stats, exposures, discovery, durations, behavior, timeline = [], [], [], [], [], []
-    for seed,arm in itertools.product(SEEDS,ARMS):
+    for seed,arm in itertools.product(seeds,ARMS):
         key = dict(seed=seed,arm=arm)
         folder = ROOT/f"{seed}-{arm}"
         rows = np.fromfile(folder/"insertions.bin",dtype=INSERT)
@@ -176,6 +176,12 @@ def mechanisms():
                 expo = dict(**window,success=OUTCOMES[label],slots_at_endpoint=occupied,buffer_size=hi,
                             samples=b.size,terminal_uses=int((b["outcome"]==label).sum()),
                             prior_row_uses=int((eligible&(b["done"]==0)).sum()),mean_age=mean(b["age"][eligible]))
+                resident = (final_label[:hi]==label)&(terminal_at[:hi]<hi)
+                assert int(resident.sum())==occupied
+                expo["occupied_fraction"]=occupied/hi
+                expo["mean_resident_age"]=mean(hi-1-np.flatnonzero(resident))
+                expo["resident_terminal_rows"]=int(complete.sum())
+                expo["prior_uses_before_episode_completion"]=int(np.sum((final_label[slots]==label)&~eligible))
                 expo["mean_prior_age"]=mean(b["age"][eligible&(b["done"]==0)])
                 expo["mean_terminal_age"]=mean(b["age"][b["outcome"]==label])
                 # Expected exposure under uniform replay over the evolving buffer.

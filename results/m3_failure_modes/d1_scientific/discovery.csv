@@ -1,0 +1,5 @@
+seed,arm,first_training,second_training,n_training_interceptions,training_censor,first_eval,n_checkpoints_with_interception,eval_censor,complete_episodes,trailing_rows
+101,auto,,,0,40960,,0,40960,926,24
+101,auto_0.01,8664,,1,40960,10240,1,40960,938,30
+102,auto,,,0,40960,,0,40960,928,31
+102,auto_0.01,,,0,40960,,0,40960,924,12

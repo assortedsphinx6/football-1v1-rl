@@ -14,10 +14,9 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def audit():
+def audit(seeds=SEEDS):
     rows = []
-    assert read(OUT/"invocation.json")["exit_code"]==0
-    for seed in SEEDS:
+    for seed in seeds:
         for arm in ARMS:
             folder=ROOT/f"{seed}-{arm}"
             ins=np.fromfile(folder/"insertions.bin",dtype=INSERT)
@@ -51,4 +50,5 @@ def audit():
 
 
 if __name__=="__main__":
+    assert read(OUT/"invocation.json")["exit_code"]==0
     audit()

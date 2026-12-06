@@ -1,0 +1,22 @@
+{
+  "artifact_bytes_by_type": {
+    "updates.f64": 19415040,
+    ".pt": 2120628,
+    ".sha256": 260,
+    ".json": 108171,
+    "insertions.bin": 23592960,
+    "minibatches.bin": 1004404736
+  },
+  "disk_samples": 141,
+  "min_sampled_free_bytes": 27282948096,
+  "max_sampled_raw_bytes": 1045080010,
+  "snapshot_to_final_ledger_mtime_s": 135.91488242149353,
+  "historical_training_scaled_s": 585.9798695549447,
+  "handoff_eval_reference_scaled_s": 15.972222222222221,
+  "elapsed_is_lower_bound": true,
+  "reference_total_s": 601.9520917771669,
+  "excess_over_reference_s": 1502.388908222833,
+  "wall_ratio_to_reference": 3.4958612632896933,
+  "native_runtime_identification": "Historical comparison includes differing seeds, launches, evaluations and system load. No uninstrumented matched run.",
+  "trace_bytes": 1047412736
+}
