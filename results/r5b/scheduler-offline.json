@@ -1,0 +1,40 @@
+[
+  {
+    "calendar_s": 22843.29697585106,
+    "claim": "f60dc4f8c677476caa4b69157ffca9f9",
+    "end_unix": 1796603296.7030241,
+    "job": "r5-offline",
+    "kind": "acquire",
+    "lane": "short",
+    "owner": [
+      60336,
+      1796600296.42501
+    ],
+    "previous": "9bca59e335c3a1709462bd239906bc06de795114284b61093aff61a67fbf4f14",
+    "remaining_worker_s": 10800,
+    "unix": 1796600296.706343
+  },
+  {
+    "claim": "f60dc4f8c677476caa4b69157ffca9f9",
+    "job": "r5-offline",
+    "kind": "enter",
+    "previous": "2e642431328df2270f654e48f2af95d421e65e5b2a52d61ea0de2c3be589d166",
+    "unix": 1796600296.926226,
+    "worker": [
+      60353,
+      1796600296.708599
+    ]
+  },
+  {
+    "claim": "f60dc4f8c677476caa4b69157ffca9f9",
+    "elapsed_s": 1051.7848858329999,
+    "exit_code": 0,
+    "job": "r5-offline",
+    "kind": "release",
+    "lane": "short",
+    "previous": "ff95a7b16adf3e7f26970568cc5fc5026090896ee4ea5bd45be1b7df729324b3",
+    "status": "finished",
+    "unix": 1796601348.478463,
+    "worker_pid": 60353
+  }
+]
