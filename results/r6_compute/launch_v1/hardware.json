@@ -1,0 +1,35 @@
+{
+  "platform": "macOS-26.3-arm64-arm-64bit",
+  "machine": "arm64",
+  "cpu": "Apple M1",
+  "physical_cores": 8,
+  "logical_cores": 8,
+  "ram": 17179869184,
+  "available_ram": 3790487552,
+  "disk_total": 494384795648,
+  "disk_free": 44197330944,
+  "mps_built": true,
+  "mps_available": true,
+  "cuda_build": null,
+  "cuda_available": false,
+  "torch": "2.9.1",
+  "numpy": "2.2.6",
+  "blas": {
+    "name": "accelerate",
+    "version": "unknown",
+    "openblas configuration": "unknown"
+  },
+  "torch_parallel": "ATen/Parallel:\n\tat::get_num_threads() : 1\n\tat::get_num_interop_threads() : 1\nOpenMP 201811\n\tomp_get_max_threads() : 1\nMKLDNN not found\nstd::thread::hardware_concurrency() : 8\nEnvironment variables:\n\tOMP_NUM_THREADS : 1\nATen parallel backend: OpenMP\n",
+  "thread_env": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  },
+  "backend": "cpu",
+  "deterministic_algorithms": false,
+  "mps_fallback": "0",
+  "torch_interop": 1
+}

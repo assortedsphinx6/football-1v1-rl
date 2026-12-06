@@ -184,7 +184,7 @@ def cell(name, spec, assignment, cfg, path):
     start = perf_counter()
     require(
         psutil.virtual_memory().available >= spec["ram_min"]
-        and psutil.disk_usage(str(path)).free >= spec["disk_min"],
+        and psutil.disk_usage(str(path.parent)).free >= spec["disk_min"],
         "cell resources",
     )
     pitch = PitchConfig(**cfg["pitch"])

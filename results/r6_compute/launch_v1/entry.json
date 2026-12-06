@@ -1,0 +1,11 @@
+{
+  "commit": "2832fedd0d463de0966d6128214d4d3b21806593",
+  "seal": "1e83334989c4cacd630be642859bf21a134f9e1f1ea9bfff67022cfdc1c2c9a4",
+  "time_unix": 1796593439.968682,
+  "capacity": {
+    "available": 3891970048,
+    "free": 44243841024,
+    "ac": true,
+    "competitors": []
+  }
+}

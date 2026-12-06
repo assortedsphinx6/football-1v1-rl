@@ -1,0 +1,20 @@
+Matplotlib is building the font cache; this may take a moment.
+Traceback (most recent call last):
+  File "$R6/results/r6_compute/pilot.py", line 377, in <module>
+    worker(label, seal, out)
+  File "$R6/results/r6_compute/pilot.py", line 344, in worker
+    results = [cell(n, spec, a, cfg, out / n) for n in a["order"]]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$R6/results/r6_compute/pilot.py", line 344, in <listcomp>
+    results = [cell(n, spec, a, cfg, out / n) for n in a["order"]]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$R6/results/r6_compute/pilot.py", line 187, in cell
+    and psutil.disk_usage(str(path)).free >= spec["disk_min"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$R6/artifacts/r6-preflight/clean-main/.venv/lib/python3.11/site-packages/psutil/__init__.py", line 2081, in disk_usage
+    return _psplatform.disk_usage(path)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "$R6/artifacts/r6-preflight/clean-main/.venv/lib/python3.11/site-packages/psutil/_psposix.py", line 321, in disk_usage
+    st = os.statvfs(path)
+         ^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '$R6/artifacts/r6-v1/m1-cpu/ppo'
