@@ -204,7 +204,7 @@ def verify():
     return dict(
         job=r["job"],
         source=r["source_commit"],
-        registration_sha256=grant["reservation_sha256"],
+        reservation_sha256=grant["reservation_sha256"],
         native_receipt_sha256=sha(raw / "receipt.json"),
         scheduler_s=released["elapsed_s"],
         checkpoint_count=len(reports),

@@ -1,0 +1,88 @@
+{
+  "job": "r5-offline",
+  "source": "7dd51616ff0f0a28a88e8bea99fb391cd29d4f96",
+  "reservation_sha256": "11a4b2f0c07b200c2b7f027ffcb6d6d59ffe2a1be1b45b19ef59ed80ff9c726e",
+  "native_receipt_sha256": "c992cffa1ab5895975a3e77948fdf9277a9dc5bc1490edf58788ddb6fca7d66c",
+  "scheduler_s": 1051.7848858329999,
+  "checkpoint_count": 48,
+  "adam_steps": {
+    "bc/actor": 120000,
+    "iql/actor": 120000,
+    "iql/value": 120000,
+    "iql/joint_critics": 120000
+  },
+  "fit_environment_calls": {
+    "FootballEnv.__init__": 0,
+    "FootballEnv.reset": 0,
+    "FootballEnv.step": 0,
+    "Scenario.from_id": 0
+  },
+  "assessment_steps": 600255,
+  "assessment_starts": 14400,
+  "native_row_draws": 30720000,
+  "extra_actor_draws": 3840000,
+  "missing": [],
+  "prevention_interaction": [
+    {
+      "bank": "iid",
+      "arm": "competent",
+      "per_seed": [
+        -12.5,
+        1.0,
+        18.0
+      ],
+      "seed_sd_pp": 15.283433296656002
+    },
+    {
+      "bank": "iid",
+      "arm": "phase",
+      "per_seed": [
+        2.0,
+        0.0,
+        -22.0
+      ],
+      "seed_sd_pp": 13.316656236958785
+    },
+    {
+      "bank": "iid",
+      "arm": "episode",
+      "per_seed": [
+        3.5,
+        2.5,
+        -12.5
+      ],
+      "seed_sd_pp": 8.962886439832502
+    },
+    {
+      "bank": "adaptive",
+      "arm": "competent",
+      "per_seed": [
+        -11.0,
+        -4.0,
+        5.0
+      ],
+      "seed_sd_pp": 8.020806277010642
+    },
+    {
+      "bank": "adaptive",
+      "arm": "phase",
+      "per_seed": [
+        9.0,
+        1.0,
+        -10.0
+      ],
+      "seed_sd_pp": 9.539392014169456
+    },
+    {
+      "bank": "adaptive",
+      "arm": "episode",
+      "per_seed": [
+        8.0,
+        3.0,
+        -3.0
+      ],
+      "seed_sd_pp": 5.507570547286102
+    }
+  ],
+  "checked_contrasts": 72
+}
