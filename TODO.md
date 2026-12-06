@@ -1,6 +1,6 @@
 # Project TODO — The Art of the Finish
 
-**Current coordination checkpoint: December 6, 2026 · M0–M4, dispatched follow-ups and repository integration complete; owner intends further scientific investigation, not presentation. Presentation held. Reprioritize remaining research and obtain explicit bounded releases; no new empirical allocation authorized by this update.**
+**Current coordination checkpoint: December 6, 2026 · Original M0–M4 and prior assigned investigations integrated; owner approved continued scientific research. Six coordinated packages and independent retired-coordinator review planned; presentation held. First-wave runs require explicit bounded owner prompts, no blanket release.**
 
 **Presentation: Monday, December 7, 2026, 3 PM Chicago time · 10 minutes + 5 minutes Q&A · all four teammates participate.**
 
@@ -42,7 +42,7 @@ This is the maintained action list, not a new research specification. PROJECT_SC
 | Closed | Existing Central 02 Codex, C3 isolated worktree | C3 complete; negative screen | 1,056 encounters consumed; no repeat or rho tuning on revealed bank |
 | Closed | Existing Central 02 Codex | Learned robustness completed at fa18e7f; primary +2.08 pp inconclusive, heuristic −19.53 pp replicated | 4,608 encounters consumed; no rerun/training |
 | Closed | Existing Shot Accuracy v1 Codex | Reactive release completed at a877c35; timing × noise interaction +19.92 pp | 3,072 encounters consumed; no repeat/tuning/training |
-| Priority review | Owner / existing research Codex workstreams | Controlled demo-skill retention; matched-support blind aim; learned reactive-release robustness; R1-B; feasibility of larger paired training | Prepare separate bounded registrations in parallel; no new simulator calls/training before explicit owner release; E1 remains held |
+| Dispatch | Existing Central 02 / Stochastic Shot / Reactive Feint / new Offline / QA / Integration | [Research continuation handoff](docs/handoffs/research_continuation_dec6.md): six packages R2–R7, exact proposed first-wave caps and full 53-line crosswalk | Owner transmits bounded release per package after seal and allocation checks; later waves depend on evidence; no presentation |
 | Deferred | Conditional backlog | PPO likelihood, richer features, offline robustness, further strategy, physics and algorithms | Future research; no implicit expansion |
 
 At every handoff: deliver exact commit, actual counters, compact numerical evidence, raw trace hashes, negative/null outcomes, blockers and remaining choices. Stop dependent work on failure, preserve consumed budgets and do not retry automatically. Avoid redundant preparation loops. The owner should explicitly choose or defer each new empirical allocation. Sunday evening is the planned hard cutoff for new pre-presentation experiments; use accepted frozen evidence if optional tasks remain incomplete. Exam preparation remains protected.
@@ -201,7 +201,7 @@ At every handoff: deliver exact commit, actual counters, compact numerical evide
 | A15 | Complete design/mechanical review | Mohzak Gate A and Section 6 accepted at mechanical evidence level |
 | A16 | Section 7 complete, scoring inconclusive | Activation passed; conditional bait-response evidence, +3 pp primary [−1,7]; Section 8 held |
 | A17 | Accuracy and reactive release complete | Fixed-timing heuristic effect replicated; timing × uncertainty +19.92 pp; learned robustness primary inconclusive; further aim/timing combinations deferred |
-| A18 | Independent Windows QA and portability corrections accepted within tested scope | 32caee2 draft PR #2; native Windows CI success, macOS/Windows regression148+2; merge and full corrected Windows11 notebooks pending |
+| A18 | QA corrections integrated; further device QA open | PR #2 included via PR #3; Mac/hosted Windows verified; full corrected Windows11 notebooks, independent retraining/hardware and portable collector validation R5/R6 open |
 | A19 | Partial | Reference fixtures and source comparison complete; citation/license/narrative and optional full original learning replication |
 | A20 | Fresh assessments complete | C1/C2 diagnostic and fresh passed; R1-A published, optional R1-B pending |
 | A21 | D1 primary complete, negative; fresh partial closeout | All six trained, recovery passed, primary failed; five saved fresh ledgers read-only +3 pp complete-pair mean, missing sixth remains unresolved |
@@ -288,10 +288,10 @@ Retain all the following even when low priority. These elaborate existing A IDs 
 | H9 calibration | Bounded empirical checks and sensitivity complete; engineered assumptions/external validity and independent reproduction remain |
 | H10 strategic interaction | R1-A 19/64 feasible pre-release; 295/461 conceded locally impossible from first flight,92 feasible,74 unresolved; reactive release removed74 fixed Rush interceptions, timing×noise +19.92 pp; feint activated, +3 pp scoring inconclusive |
 | H11 mechanics | Future proposals documented, no default expansion |
-| H12 replication/correctness | Reference/source audit and bounded Mac/hosted Windows QA accepted; PR #2 unmerged, M4 future collection archive dependency remains |
+| H12 replication/correctness | Reference/source audit, Mac/hosted Windows QA accepted; PRs #2/#3 merged and verified; M4 historical dependency remains, new versioned repair and additional independent tests R5/R6 |
 | H13 confounds | C2 fixed deployment, C3 fixed random fixtures not training; D1 matched temperature primary negative; R1 local reachability limitations; preserve distinct estimands |
 | H14 offline | B1 gradient rotation/phase critic errors and BC/IQL heterogeneous performance; causal interventions and dataset robustness open |
-| H15 presentation | Gate E scientific synthesis complete; evidence integration and citations pending; presentation preparation expressly held |
+| H15 presentation | Gate E synthesis and original evidence integration/citations complete; future results need framework/index integration; presentation held |
 
 ## 9. Historical record and change control
 
@@ -359,6 +359,9 @@ Owner decision, December 6: approved the governance synchronization and ancestry
 
 
 **Correction and research reactivation:** owner explicitly clarified that presentation production is NOT authorized and wants continued scientific work on the outstanding checklist. No new presentation branch appeared in the checked remote inventory; local activity unknown. Cancel any previously dispatched presentation work, retain artifacts if already generated, and do not merge. Gate E documents evidence sufficiency for original course scope, not resolution of outstanding research questions. Keep all 53 open checkboxes and historical text; prioritize scientific discriminators and portability, avoid reopening consumed banks, preserve E1's negative gate, and do not treat a desire for parallel research as blanket authorization of arbitrary new runs. Next proposed wave: existing Central 02 (demo-initialized SAC retention and static PPO discriminator), Stochastic Shot (same-support blind aim and learned reactive-release bridge), Reactive Feint (R1-B opportunity census registration, separate Section 8 assessment decision), QA (M4 clean-clone inventory/collector portability and multi-device readiness). Coordinate namespace, exact caps and dependencies centrally; owner approves bounded empirical runs together rather than each routine substep. No presentation until explicit request.
+
+
+**Research continuation plan:** [Full pinned handoff](https://github.com/assortedsphinx6/football-1v1-rl/blob/080a1bbc53901015c1ee873c387ecdcf7fd38f9e/docs/handoffs/research_continuation_dec6.md). Reviewed both historical retirement documents, current evidence index, accepted branch pins, all 34 actions/15 hypotheses and all 53 unchecked lines. Six packages: R2 learning/retention/optimization/scale, R3 aim/accuracy/timing, R4 feint confirmation/R1-B, R5 portable offline collection and dataset/learning, R6 device QA/throughput, R7 opt-in common framework. Full crosswalk retains every low-priority/rejected proposal and the presentation hold. First-wave numerical budgets and prospective ID blocks are documented; no launch by documentation update. E1 unchanged negative predecessor gate, D2/E2 and larger training depend on mechanism/hardware evidence. No automatic retries or original reserved access. Retired Coordinators 01/02 invited to read-only critique; no duplicate worker assignments. Exact controls and bounded release are transmitted in owner prompts. User wants meaningful checkpoints and broad coverage, not unlimited physical compute or loss of scientific comparability. No new work marked complete, no presentation.
 
 <details>
 <summary>December 4 historical TODO — original text, not the live checklist</summary>
