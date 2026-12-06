@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "exit_code": 0,
+  "attempts": 1,
+  "seconds": 3.435518749989569,
+  "command": [
+    "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl/.venv/bin/python",
+    "-IB",
+    "test_synthetic.py",
+    "Fixture.test_snapshot_and_isolation_witness"
+  ],
+  "cwd": "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-failure-modes/results/m3_failure_modes/gate_d1",
+  "python": "3.11.4 (v3.11.4:d2340ef257, Jun  6 2023, 19:15:51) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "versions": {
+    "numpy": "2.2.6",
+    "torch": "2.9.1",
+    "stable-baselines3": "2.7.1",
+    "gymnasium": "1.2.2"
+  },
+  "registration_sha256": "1827824593021abfd1ea7c1cb87d7aa96897207869308a961a7a43e85794db85",
+  "source_hashes": {
+    "run.py": "5042983672f61ecae854317774cb4c5710253dae8a21c3066a98b0e0941b306e",
+    "trace_d1.py": "9662d5ad2f450bfc2f0da4c1222e84fdacdb38370790cc9a5d0c955a14e7d044",
+    "analysis_d1.py": "5dcbfd4f240bdbb82a0d37299784df2623a25f869f599792cd3da92c6015f9b1",
+    "test_synthetic.py": "f89013509b138a54102a111f1bfe795a92c005d16bc4c26e3bc566b2177d0a94",
+    "runtime.json": "06297962dc501c2a0fcab8c4d2bb13ced540fd7de79b3e933209bc32adae6e6e",
+    "../../../configs/m3_official.json": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644",
+    "../gate_c1_v2/run.py": "0d10937c04aa3537d7d2574b8ce3e32e1976ea422a1c9a402fb314c12f1be457",
+    "../D1_IMPLEMENTATION_READINESS.md": "e2b63e2ecc11978d7ec59d1fd2d5240fc48c190274d6561be2939a984f659cee"
+  },
+  "runtime_module_hashes": {
+    "stable_baselines3.sac.sac": "a8606c1c55404f3aa16a4346b2bf0b69321d59818f0018cc73426710de19e236",
+    "stable_baselines3.sac.policies": "6381c5d4b1a6d962bebdfafb884c485c2f9dda906d7b1d8cc1295553cb08e876",
+    "stable_baselines3.common.buffers": "eadb4950eff1722663cbe98e025b6b505f85a7d67a2382db8cb21c36f8cb028a",
+    "stable_baselines3.common.policies": "28a7b69ef3c3d7ebb5a3dad17980165c77ee7f0b6d30b9371d58b1499d670751",
+    "stable_baselines3.common.off_policy_algorithm": "6d295168a5f9607b7784470c24b3fff77a5b43dc10f507dabb88fb63b0a8f285",
+    "stable_baselines3.common.base_class": "7a118cb9fb49c15548f1793ab4883653ac83e379ca354de79d8b1b309238688d",
+    "stable_baselines3.common.vec_env.dummy_vec_env": "391ac9e447e9b9b2823b2edc3be2cfbfd54239036494ea2f0ff4e8e5585407b8",
+    "football_rl.config": "385042f5e9e081c0075dc0cb8a289bdf1c31d305eb0c77ebda7293d4c4d8d44b",
+    "football_rl.env": "6c67931a90ebb3215b9b36a4797f42f09e9ac25a28f048837fc4ce96e0a18b54",
+    "football_rl.opponents": "d458af7c8c3b0d1dd7732de69c6204de458defdbb6ae3680e23df10546665945",
+    "football_rl.geometry": "f1c02ef752aeeda3623c0490e4379da3c997ba66911f10121caf219a23c38eff",
+    "football_rl.official": "450dfabd4a01beca744b6eb433a8affa864c97d9819b67ae3a90f43888713fdb"
+  },
+  "original_failed_output_sha256": "1874ad4f420e771ac8af550710854e63bbcf80b9f390fbe1d566912aaec5098e",
+  "output_sha256": "353239c6a391a5fe2e900b988e30c68aa3a27170e16d3a962ba3592c634b44fa"
+}
