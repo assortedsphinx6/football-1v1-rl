@@ -1,0 +1,116 @@
+{
+  "refs": [
+    "refs/heads/integration/final-evidence-review ec68b5d26a83161dfca0784308b09b93bf83e5e0",
+    "refs/heads/main 14687e880a8e8c2c1d670eda75bd2b582efcced9",
+    "refs/heads/phase-a1-reference-audit e223553b61aec05ed1e3979ee202efe73789c903",
+    "refs/heads/phase-m1-end-to-end 210347fc6393a9a9e3b2c975d54969dddf7f8a45",
+    "refs/heads/phase-m2-training-readiness 61d81bd2d1df50a67ec59097177f9e754e3cbd29",
+    "refs/heads/phase-m3-final-evaluation 0e999d2a32dafa14711877ac003fccd63ddfaa60",
+    "refs/heads/phase-m3-official-notebooks dba3a26d2de9ffe69678946cc087b7ded5d97e35",
+    "refs/heads/phase-m3-official-results 0b313d936c8e4bb6752ef1d50a9a0fbfec022e84",
+    "refs/heads/phase-m4-official-dataset 5d0e5f786612f6cb0415519f08b353c343c64400",
+    "refs/heads/phase-m4-official-evaluation e5032a1f72f009c872b81c7a9899f1456fc6105e",
+    "refs/heads/phase-m4-official-fitting 16b66bc8a970a22149a8255056f88816de7e8337",
+    "refs/heads/phase-m4-official-notebook 27527610ce9f31cf62d5ba95ccd2f526e74a1114",
+    "refs/heads/phase-m4-offline-preflight e679ec1d79f3d91527a050d6404062e0b5e4b212",
+    "refs/heads/qa-cross-platform-portability 32caee24565ff5152eae47e64d6c7dada22cabde",
+    "refs/heads/qa-r6-compute-readiness d52115ef8ea5f57d29f14c58648bddca849f5d88",
+    "refs/heads/research-c3-correlated-exploration-v1 ec688b5ebbd12372eac84a74211d97c53e51c2f5",
+    "refs/heads/research-demo-init-sac-v1 98ef9303d850f331d132d80269579497581eab3b",
+    "refs/heads/research-learned-shot-accuracy-v1 fa18e7ff2fe824aafb62e490f6ce61a20930882e",
+    "refs/heads/research-m3-failure-modes-v1 760b4d9541552240d82015a7f7b4bd7655482747",
+    "refs/heads/research-owner-reactive-feint-v1 eb14022476b439454496ce4ca8fbd5944f15c440",
+    "refs/heads/research-r2-retention-v1 98ef9303d850f331d132d80269579497581eab3b",
+    "refs/heads/research-r3-strategic-interaction-v1 a877c359da0172abb26932c198aa13f28b290ef4",
+    "refs/heads/research-r4-feint-reachability 49081778b553adb786d5af5bf709ccc4f770d46e",
+    "refs/heads/research-r4-r1b eb14022476b439454496ce4ca8fbd5944f15c440",
+    "refs/heads/research-r5-offline-v1 de386144dc908126b4dc4c843a014fa232939698",
+    "refs/heads/research-r7-framework-v1 d52115ef8ea5f57d29f14c58648bddca849f5d88",
+    "refs/heads/research-reactive-release-v1 a877c359da0172abb26932c198aa13f28b290ef4",
+    "refs/heads/research-shot-accuracy-v1 9104693520d1662bfd62630b3cb2f2f41f8e37a3",
+    "refs/remotes/origin/HEAD d52115ef8ea5f57d29f14c58648bddca849f5d88",
+    "refs/remotes/origin/docs-dec4-handoff-refresh 99bf46d87b6146e164f84b695f88890fbfa66346",
+    "refs/remotes/origin/docs-final-presentation-brief 6da76d2a7ba45b3c435f86f75a1c213cdd62e3c1",
+    "refs/remotes/origin/docs-todo-dec5-review 202bbc640290b03ac5159d1aab0ecb990e7671f8",
+    "refs/remotes/origin/integration/final-evidence-review a22e4e1a01a8a2bfd1286ac3136e11f0115ace03",
+    "refs/remotes/origin/main d52115ef8ea5f57d29f14c58648bddca849f5d88",
+    "refs/remotes/origin/phase-m1-end-to-end 022de55736b101ca8ee176f08d1efd90bc8e7fd7",
+    "refs/remotes/origin/phase-m2-data-calibration 89367a9bedb4168ff569aceae57e87646e943779",
+    "refs/remotes/origin/phase-m2-training-readiness 61d81bd2d1df50a67ec59097177f9e754e3cbd29",
+    "refs/remotes/origin/phase-m3-final-evaluation 0e999d2a32dafa14711877ac003fccd63ddfaa60",
+    "refs/remotes/origin/phase-m3-official-experiments 24d091c351859e7309b30624e0f3a243a1e277d2",
+    "refs/remotes/origin/phase-m3-official-notebooks dba3a26d2de9ffe69678946cc087b7ded5d97e35",
+    "refs/remotes/origin/phase-m3-official-results 0b313d936c8e4bb6752ef1d50a9a0fbfec022e84",
+    "refs/remotes/origin/phase-m4-official-dataset 5d0e5f786612f6cb0415519f08b353c343c64400",
+    "refs/remotes/origin/phase-m4-official-evaluation e5032a1f72f009c872b81c7a9899f1456fc6105e",
+    "refs/remotes/origin/phase-m4-official-fitting 16b66bc8a970a22149a8255056f88816de7e8337",
+    "refs/remotes/origin/phase-m4-official-notebook 27527610ce9f31cf62d5ba95ccd2f526e74a1114",
+    "refs/remotes/origin/phase-m4-offline-preflight e679ec1d79f3d91527a050d6404062e0b5e4b212",
+    "refs/remotes/origin/presentation-harley-assets 2b7e1cdad04d686b2961511f9795678714348ce5",
+    "refs/remotes/origin/presentation-mohzak-calibration 92b973a7182371c6cea29e20764a6aa5f7f1c75d",
+    "refs/remotes/origin/qa-cross-platform-portability 32caee24565ff5152eae47e64d6c7dada22cabde",
+    "refs/remotes/origin/qa-konark-reproduction fc0a7a15ecc8e0a86e52678477d8de9df2644b9a",
+    "refs/remotes/origin/research-c3-correlated-exploration-v1 ec688b5ebbd12372eac84a74211d97c53e51c2f5",
+    "refs/remotes/origin/research-demo-init-sac-v1 98ef9303d850f331d132d80269579497581eab3b",
+    "refs/remotes/origin/research-learned-shot-accuracy-v1 fa18e7ff2fe824aafb62e490f6ce61a20930882e",
+    "refs/remotes/origin/research-m3-failure-modes-v1 1dc8913a413fbc203ad5f72c272fde21a6582b2a",
+    "refs/remotes/origin/research-mohzak-reactive-feint-v1 08e4280a5cf782e66bd45d0d0e6045d63b7922d4",
+    "refs/remotes/origin/research-owner-reactive-feint-v1 eb14022476b439454496ce4ca8fbd5944f15c440",
+    "refs/remotes/origin/research-r4-feint-reachability 49081778b553adb786d5af5bf709ccc4f770d46e",
+    "refs/remotes/origin/research-r5-offline-v1 de386144dc908126b4dc4c843a014fa232939698",
+    "refs/remotes/origin/research-reactive-release-v1 a877c359da0172abb26932c198aa13f28b290ef4",
+    "refs/remotes/origin/research-shot-accuracy-v1 9104693520d1662bfd62630b3cb2f2f41f8e37a3"
+  ],
+  "unique_ref_blobs": 624,
+  "local_metadata_files": 5784,
+  "archive_files": 71,
+  "unique_payloads": 5840,
+  "candidate_hits": [
+    [
+      "refs/heads/qa-r6-compute-readiness:docs/handoffs/research_continuation_dec6.md",
+      4,
+      [
+        1990000000,
+        1990100000,
+        1990200000,
+        1990201000
+      ]
+    ],
+    [
+      "refs/heads/research-r5-offline-v1:configs/r5a_assignments.json",
+      600,
+      [
+        1990100000,
+        1990100001,
+        1990100002,
+        1990100003,
+        1990100004,
+        1990100005,
+        1990100006,
+        1990100007,
+        1990100008,
+        1990100009,
+        1990100010,
+        1990100011
+      ]
+    ],
+    [
+      "refs/heads/research-r5-offline-v1:src/football_rl/offline_collect_r5.py",
+      5,
+      [
+        1990100000,
+        1990200000,
+        1990201000,
+        1990300300,
+        1990300400
+      ]
+    ],
+    [
+      "football-1v1-rl-r6/artifacts/r6-preflight/clean-main/.venv/lib/python3.11/site-packages/sympy/polys/polyquinticconst.py",
+      1,
+      [
+        1990000000
+      ]
+    ]
+  ]
+}
