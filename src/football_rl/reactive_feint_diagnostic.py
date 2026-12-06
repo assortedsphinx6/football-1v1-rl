@@ -27,10 +27,10 @@ SECTION_6_HANDOFF = "results/reactive_feint_v1/REACTIVE_FEINT_HANDOFF.md"
 SECTION_6 = "16e773ab01925eb00956286c7b6df9c40d170eb6"
 STAGE = "section-7"
 OWNER = "@assortedsphinx6"
-DIAGNOSTIC_IDS = range(940_000_000, 940_000_200)
+DIAGNOSTIC_IDS = range(1_950_100_000, 1_950_100_200)
 ARMS = ("A0", "A1", "A2", "A3", "A4")
 KEEPERS = ("stationary", "random", "greedy", "rush", "angle-aware", "cautious")
-OUTPUT = "artifacts/reactive-feint-v1/section-7-diagnostic-01"
+OUTPUT = "artifacts/reactive-feint-v1/section-7-diagnostic-1950100000"
 SOURCES = (
     REGISTRATION, FROZEN_CONFIG, "configs/m3_official.json", "pyproject.toml",
     SECTION_6_HANDOFF, MECHANICAL_RECEIPT, "src/football_rl/__init__.py",

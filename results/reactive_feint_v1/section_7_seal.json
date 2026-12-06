@@ -3,8 +3,8 @@
     "stage": "section-7",
     "accepted_section_6_commit": "16e773ab01925eb00956286c7b6df9c40d170eb6",
     "feint_config": "configs/reactive_feint_v1.json",
-    "scenario_id_start": 940000000,
-    "scenario_id_stop_exclusive": 940000200,
+    "scenario_id_start": 1950100000,
+    "scenario_id_stop_exclusive": 1950100200,
     "max_resets": 6000,
     "max_steps_per_reset": 160,
     "max_total_steps": 960000,
@@ -16,7 +16,7 @@
     "bootstrap_seed": 1380336211,
     "bootstrap_resamples": 10000,
     "induction_lag_steps": 6,
-    "output": "artifacts/reactive-feint-v1/section-7-diagnostic-01"
+    "output": "artifacts/reactive-feint-v1/section-7-diagnostic-1950100000"
   },
   "arms": [
     "A0",
@@ -33,9 +33,9 @@
     "angle-aware",
     "cautious"
   ],
-  "ordered_assignments_sha256": "cd1bfd2b641bb1f9d028f3a1c1f906f2bcf1efaaed89dfe3e905452d6bd20422",
+  "ordered_assignments_sha256": "c9e989b3094591d9ab2d90e76a61e986108df48706c944944b7e1e6fd269a985",
   "sources_sha256": {
-    "configs/reactive_feint_v1_diagnostic.json": "583532f55f7c00bfb29fd8bcdf8b519594ef02ee467cd48ae3f63a1f6a9e46d0",
+    "configs/reactive_feint_v1_diagnostic.json": "f99f1b077bbde5378d25995a7a6b9c5b6f05bf9e6e6b8f5f8fe7ad533ea8d6ef",
     "configs/reactive_feint_v1.json": "92ce352b5b13828a092d5f96f07d8bd4fd51de6dedb3db0f6211730ff7ec0158",
     "configs/m3_official.json": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644",
     "pyproject.toml": "0373f640ff62670bb9377fb1bd219a4736a53c710494e21a8aaae52ef857ab10",
@@ -48,11 +48,11 @@
     "src/football_rl/geometry.py": "f1c02ef752aeeda3623c0490e4379da3c997ba66911f10121caf219a23c38eff",
     "src/football_rl/opponents.py": "d458af7c8c3b0d1dd7732de69c6204de458defdbb6ae3680e23df10546665945",
     "src/football_rl/reactive_feint.py": "bff7a7d52f50201c92ab4f351bd88f892f3f5499c599a668bbc14ed0127113d2",
-    "src/football_rl/reactive_feint_diagnostic.py": "c11c3253c0ec2a3eb2877ab22bc024f3c4d7b641d1f0a1ddcd91dd2d9e047c78",
+    "src/football_rl/reactive_feint_diagnostic.py": "0967b1673372d494bdca848febd919f1f56ccbb0ef0a7a17e79e3bc21875db69",
     "src/football_rl/reactive_feint_summary.py": "7da8f5336d1b1d8b932b63e8bf452601d5107044a9363f7a41d085970d405b75",
     "src/football_rl/reactive_feint_trace.py": "23c8463cf2cd90b27e5f555049f920237f760d77c3983b41f2259428974d8097",
-    "tests/test_reactive_feint_diagnostic.py": "e57c77bc060a25324356190fd90a24f2e1bffc3440c68fdd79276cfc1d333605"
+    "tests/test_reactive_feint_diagnostic.py": "6c17b9bd57f0bb7c37384f53afc07f792896149729a253460125cdc40a77ba2f"
   },
   "trace_bytes_per_step": 240,
-  "seal_sha256": "0e081a7e869769e1b5f29eca503efc3e46c9e932a9652875ae8f008311c0ea6c"
+  "seal_sha256": "bfdaf7c2f730596bc957899b3dd133299c163571bac4bb9911cc85e5f42c5944"
 }

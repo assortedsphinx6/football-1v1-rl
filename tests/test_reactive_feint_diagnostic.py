@@ -22,9 +22,9 @@ def test_registration_and_release_fail_closed(monkeypatch, tmp_path):
     manifest = runner.seal()
     keys = runner.planned_keys()
     assert len(keys) == len(set(keys)) == 6000
-    assert keys[0] == (940000000, "A0", "stationary")
-    assert keys[5] == (940000000, "A0", "cautious")
-    assert keys[-1] == (940000199, "A4", "cautious")
+    assert keys[0] == (1950100000, "A0", "stationary")
+    assert keys[5] == (1950100000, "A0", "cautious")
+    assert keys[-1] == (1950100199, "A4", "cautious")
     assert manifest["registration"]["max_total_steps"] == 960000
     assert manifest["trace_bytes_per_step"] == 240
     approval = tmp_path / "invalid.json"
@@ -40,7 +40,7 @@ def test_registration_and_release_fail_closed(monkeypatch, tmp_path):
 def test_budget_rejects_wrong_order_limits_and_bank_before_dispatch():
     class Stub:
         bank = "development"
-        scenario_id = 940000000
+        scenario_id = 1950100000
         reset_calls = 0
         step_calls = 0
 
@@ -59,6 +59,11 @@ def test_budget_rejects_wrong_order_limits_and_bank_before_dispatch():
         journal.start(keys[1])
     with pytest.raises(ValueError, match="forbidden"):
         journal.start((940001000, "A0", "stationary"))
+    for sid in (940000000, 940000199, 1950099999, 1950100200):
+        forbidden_key = (sid, "A0", "stationary")
+        invalid_schedule = runner.CollectionJournal(registration, [forbidden_key], *files)
+        with pytest.raises(ValueError, match="forbidden"):
+            invalid_schedule.start(forbidden_key)
     journal.start(keys[0])
     with pytest.raises(ValueError, match="assigned ID"):
         journal.reset(env, keys[0][0])
