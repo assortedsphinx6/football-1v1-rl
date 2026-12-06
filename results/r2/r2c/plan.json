@@ -1,0 +1,165 @@
+{
+  "status": "proposed, unexecuted, separate release required",
+  "source_sha256": {
+    "results/m3_official/ppo-s0/run.json": "40016cbde8dea5df6d50d41c830f289df187e2f9b01dd4c6b533b4ff3c47dcc1",
+    "results/m3_official/ppo-s1/run.json": "c974cb20e3ccc4b3c9d38c9c64165295edee84f378b6ae64da27a76c65e519c2",
+    "results/m3_official/ppo-s2/run.json": "57a929c1c6571cc44082a31d73ea9632d4b6df09f8b6176dc073cb384758c255",
+    "results/m3_official/sac-s0/run.json": "53b8110d0cb34109bcb2c6dee9f66cecdae11dbf52a27084eab87f3af29bd96a",
+    "results/m3_official/sac-s1/run.json": "c332afa2bc4960d9dd87855337468567ec74fed331c05ba021b42b2360dafd30",
+    "results/m3_official/sac-s2/run.json": "c507591f4315f827c8a94e37db17021e2520df2f59b378a59736c24fc3ae261e",
+    "results/m3_failure_modes/demo_init_scientific/costs.csv": "6e1bcd25cdfc74eaffd3d4f2f5557cdccb9322d0d8d3380dcd23fcbe632b321f"
+  },
+  "historical_m3": {
+    "ppo": [
+      {
+        "seed": 0,
+        "transitions": 204800,
+        "training_s": 96.2050602909585,
+        "evaluation_s": 10.549548751034308,
+        "evaluation_steps": 47005,
+        "training_steps_per_s": 2128.7861509634895
+      },
+      {
+        "seed": 1,
+        "transitions": 204800,
+        "training_s": 83.06931345706107,
+        "evaluation_s": 9.011716417007847,
+        "evaluation_steps": 47151,
+        "training_steps_per_s": 2465.41101011822
+      },
+      {
+        "seed": 2,
+        "transitions": 204800,
+        "training_s": 88.14883566505159,
+        "evaluation_s": 9.278439876012271,
+        "evaluation_steps": 47024,
+        "training_steps_per_s": 2323.3432234794354
+      }
+    ],
+    "sac": [
+      {
+        "seed": 0,
+        "transitions": 204800,
+        "training_s": 782.5513247500057,
+        "evaluation_s": 13.060367959027644,
+        "evaluation_steps": 47712,
+        "training_steps_per_s": 261.70807399172895
+      },
+      {
+        "seed": 1,
+        "transitions": 204800,
+        "training_s": 694.2318580400024,
+        "evaluation_s": 10.263410746993031,
+        "evaluation_steps": 43373,
+        "training_steps_per_s": 295.0023074109618
+      },
+      {
+        "seed": 2,
+        "transitions": 204800,
+        "training_s": 720.6413280410343,
+        "evaluation_s": 11.059996831987519,
+        "evaluation_steps": 47240,
+        "training_steps_per_s": 284.1913057591646
+      }
+    ]
+  },
+  "historical_rates": {
+    "ppo": {
+      "train_steps_per_s": 2297.481962573325,
+      "eval_steps_per_s": 4895.3343934807535
+    },
+    "sac": {
+      "train_steps_per_s": 279.60004858944643,
+      "eval_steps_per_s": 4022.9729817510606
+    }
+  },
+  "historical_instrumented_sac_online_steps_per_s": 175.42040460589675,
+  "projected_seconds_serial_training_from_m3": 6572.927253984302,
+  "projected_seconds_serial_training_using_instrumented_sac_rate": 10052.977042314851,
+  "projected_seconds_eval_at_max_steps_from_m3": 318.80536154834067,
+  "candidate_ids_half_open": {
+    "train": [
+      2031000000,
+      2031100000
+    ],
+    "diagnostic": [
+      2031200000,
+      2031200100
+    ],
+    "fresh_iid": [
+      2031210000,
+      2031210200
+    ],
+    "fresh_adaptive": [
+      2031220000,
+      2031220100
+    ],
+    "synthetic_only": [
+      2031230000,
+      2031230016
+    ]
+  },
+  "pairs": [
+    {
+      "pair": 1,
+      "init": 2031300001,
+      "resets": 2031300101,
+      "online": 2031300201,
+      "order": [
+        "ppo",
+        "sac"
+      ]
+    },
+    {
+      "pair": 2,
+      "init": 2031300002,
+      "resets": 2031300102,
+      "online": 2031300202,
+      "order": [
+        "sac",
+        "ppo"
+      ]
+    },
+    {
+      "pair": 3,
+      "init": 2031300001,
+      "resets": 2031300102,
+      "online": 2031300203,
+      "order": [
+        "sac",
+        "ppo"
+      ]
+    },
+    {
+      "pair": 4,
+      "init": 2031300002,
+      "resets": 2031300101,
+      "online": 2031300204,
+      "order": [
+        "ppo",
+        "sac"
+      ]
+    }
+  ],
+  "bootstrap_seed": 2031300301,
+  "budget": {
+    "cells": 8,
+    "training_steps_per_cell": 409600,
+    "training_steps_total": 3276800,
+    "checkpoint_steps": [
+      0,
+      102400,
+      204800,
+      307200,
+      409600
+    ],
+    "diagnostic_encounters": 4000,
+    "fresh_iid_encounters": 3200,
+    "adaptive_encounters": 1600,
+    "max_evaluation_steps": 1408000,
+    "sac_updates_per_optimizer": 1636352,
+    "sac_shared_replay_draws": 104726528,
+    "ppo_max_adam_steps": 64000,
+    "ppo_max_optimized_rows": 16384000
+  }
+}
