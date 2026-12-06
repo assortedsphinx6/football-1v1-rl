@@ -70,11 +70,14 @@ def test_disabled_hooks_exact(opponent, monkeypatch):
         (5.0, 13.0, "steer"),
     ],
 )
-def test_combined_priority_and_no_action_leakage(monkeypatch, gap, depth, expected):
+@pytest.mark.parametrize("aim", ["direct", "adaptive"])
+def test_combined_priority_and_no_action_leakage(
+    monkeypatch, gap, depth, expected, aim
+):
     records = []
     for action in ([-1.0, -1.0], [1.0, 1.0]):
         env = v.make_env(
-            v.Variant("composition-fixture-v1", "direct", 4, "A4"),
+            v.Variant("composition-fixture-v1", aim, 4, "A4"),
             scenario_ids=range(29, 30),
         )
         manufactured(env, monkeypatch, gap=gap, depth=depth)
@@ -104,6 +107,14 @@ def test_combined_priority_and_no_action_leakage(monkeypatch, gap, depth, expect
         )
         if expected == "overlap":
             assert term and env.terminal_record(info)["shot_fixed"] is None
+        if expected in ("mandatory", "pressure") and aim == "adaptive":
+            release = env.release
+            assert release.intended_y == v.adaptive_target(
+                np.asarray(release.origin),
+                np.asarray(release.keeper),
+                env.config,
+                env.scenario.target_y,
+            )
         records.append((env.release, env.trigger_ttc, env.feint.mode))
     assert records[0] == records[1]
 
@@ -288,3 +299,42 @@ def test_a4_switch_uses_prior_commitment(monkeypatch, historical):
     assert (
         env.feint.mode == "reverse" and env.feint.switch_step == native.switch_step == 6
     )
+
+
+def test_crossed_phase_controllers(monkeypatch):
+    from football_rl.research.controllers import phase_action
+
+    def rollout(before, after, *, native=False, gap=15):
+        env = v.make_env(v.Variant("shot-v1"), scenario_ids=range(29, 30))
+        manufactured(env, monkeypatch, gap=gap, depth=13)
+        obs = env._observation()
+        rows = []
+
+        def policy(label):
+            def act(o):
+                assert o.shape == (14,)
+                rows.append((label, bool(o[12]), o.tobytes()))
+                return [-0.5, 0.1] if label == "L" else [0.2, -0.6]
+
+            return act
+
+        while True:
+            action = (
+                policy(before)(obs)
+                if native
+                else phase_action(obs, policy(before), policy(after))
+            )
+            obs, r, terminated, truncated, info = env.step(action)
+            if terminated or truncated:
+                return rows, info
+
+    for x, y in [("L", "A"), ("A", "L")]:
+        same = rollout(x, x)
+        assert same == rollout(x, x, native=True)
+        rows, _ = rollout(x, y)
+        assert [r for r in rows if not r[1]] == [r for r in same[0] if not r[1]]
+        assert any(r[1] for r in rows) and all(
+            label == (y if shot else x) for label, shot, _ in rows
+        )
+    rows, info = rollout("L", "A", gap=0.1)
+    assert len(rows) == 1 and rows[0][0] == "L" and info["outcome"] == "interception"

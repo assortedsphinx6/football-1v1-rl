@@ -1,19 +1,43 @@
 [
   {
     "study": "r2a",
-    "status": "registered",
+    "status": "stopped during receipt serialization; accepted offline reconciliation; primary screen failed",
     "source": "e101e34290463af0aa190ededf57fd39fe39b611",
-    "checkout": "e101e34290463af0aa190ededf57fd39fe39b611",
+    "checkout": "8b92ab7b4efd2e0abec0f353cd9fbce07a224f86",
     "files": {
       "results/r2/registration.json": "8f092ac94e36073b4c5a9c860f403b33091db3f69e4df0a22d5bd23bce879144",
       "results/r2/namespace.json": "b7f816b6afbd8e0a911d710d549a7672bb9ab8bdff75caade241f07dd747931c",
       "results/r2/mechanical.json": "7be83d7842e049a06af1c733e3576ef1aa17fb46e4f8a8943eb9822e12a1444f",
-      "results/r2/PROTOCOL.md": "e075a9291ddb2c0722f98cdff5e8cd6fe49ec60920ae68c8ff50e96b7b80748a"
+      "results/r2/PROTOCOL.md": "e075a9291ddb2c0722f98cdff5e8cd6fe49ec60920ae68c8ff50e96b7b80748a",
+      "results/r2/empirical/NUMERICAL_RESULTS.md": "32edd5acea806e03542a40e60acce3b18f4b05e169be3c54271894fac0316ef6",
+      "results/r2/empirical/custody.json": "eddba4f434841d324d09aa39df4d0929535a77904360f459fd522fba92dbcdc7",
+      "results/r2/empirical/diagnostics.csv": "4792971de342cfe2dec6cdd785f7c9a063bfff7fe1f5bb0392555e47dec744b7",
+      "results/r2/empirical/effects.csv": "f73077635d5e403facc31992ff67e005b23adc6aa474ddabb86913d360d77f56",
+      "results/r2/empirical/entry.json": "99f003b4d47625252da76a96f4f31f054946db5dc38d92aed0b83d40cc94a2a8",
+      "results/r2/empirical/evidence.sha256": "112ea498c587f49fda36c0994fc7a1730d3e519030f54a99efd2554ebb9314ea",
+      "results/r2/empirical/identity.json": "af1fb56dc5909b754451a38ed1cde188ce04e68bf44a9362d37d47013acb0a8a",
+      "results/r2/empirical/interceptions.csv": "f9f0efe7e38cbfe4d054dc8bd017295af6cbbd0e06c0aaec4afbb81c30a0258c",
+      "results/r2/empirical/job.plist": "0df873d5c1b9de177193d39d5897623b8a33749915b17daa8f9805102b2c1eab",
+      "results/r2/empirical/launch.json": "d7cc8658027ba3229cf7523d1ab9b8081147bbd245861eb7844daf6c5816ec48",
+      "results/r2/empirical/native_cells.zip": "6c182d8ce8d0f42d233917580c196ba262f9185f209d11388450fd8b18ef5d71",
+      "results/r2/empirical/optimizer_and_replay.csv": "e40ef2194938267bc232a08e0ba0c71275240c89d41fa0a7ef889a019610c661",
+      "results/r2/empirical/reconciled.json": "1dd2fbdd6385a173b6b84c7e97dd5afdcf323bbd2dd3eb1fbaac9446161225e7",
+      "results/r2/empirical/resources.jsonl": "1adc7713dadb3df68c441381f3e51f11ba1ca741a07e8b7c2ba81119eaad981d",
+      "results/r2/empirical/stopped.json": "7b9a38a0869debb617c361d212aec8afff15bf60d8ce942e4ed6a821b89908cf",
+      "results/r2/empirical/supervisor.log": "02d4d69e3bdf1f2b69e8f6527bb48e6f41c962ee10e1140b7cc34214273ab85a",
+      "results/r2/empirical/terminal.csv": "958809630b4798121816658ed3ca88fe100a847487380cfd6adcc0a3e1a4a0f3",
+      "results/r2/empirical/training.csv": "eb4de9ed34e69d6a2d59050b5c295c63eb97533d56d0b1175883a6f89d207012",
+      "results/r2/empirical/unpublished_receipt.partial.gz": "e25ac18247fede5a57fad2b0e86adeed13762c33182a70cf745fbb3abeaf8677",
+      "results/r2/empirical/worker.log": "3f3ae673109d9d2ebb51de9bed338cd1c2c1a0f9ca6d9b480bb4e2a3fc727af6",
+      "results/r2/HANDOFF.md": "c90b24ce5cfeb28d8d0cf1be555ededfb9efe48737ab1a4532c4add297b0d742",
+      "results/r2/verify_results.py": "0491337163d86764aed995a5b824832aaa7b74064a9a321fa827c6c5ef2cc396",
+      "results/r2/r2c/QA_READBACK.md": "c24f23d2740df14cd94821826601434b5ba829b246f385b5d60d5336997099aa"
     },
     "source_hash_map": [
       "results/r2/registration.json",
       "files"
-    ]
+    ],
+    "checksum_file": "results/r2/empirical/evidence.sha256"
   },
   {
     "study": "r2b",
@@ -150,7 +174,7 @@
   },
   {
     "study": "r6",
-    "status": "clean-clone and portable-collector QA; hardware pilot registered",
+    "status": "original registration and independent QA; consumed failure in replacement evidence",
     "source": "64f4f9e34e42b48532d6efac36b7d52076018fd3",
     "checkout": "2832fedd0d463de0966d6128214d4d3b21806593",
     "files": {
@@ -177,5 +201,50 @@
       "results/r6_compute/registration.json",
       "sha256"
     ]
+  },
+  {
+    "study": "r6v2",
+    "status": "separately registered replacement succeeded; original failure retained",
+    "source": "50a7b2c89cdc2705b3f0060fcf2fdf169b777a13",
+    "files": {
+      "results/r6_compute/HANDOFF.md": "d407802dd74505a6e75f3dc17a5cf5777ee0a4529c90c9aa06db0249a658b1cc",
+      "results/r6_compute/PROTOCOL.md": "288e9f80512121d18961a7e5ca29382cb59908d2d3e2d46b7384c14e3faafdc0",
+      "results/r6_compute/calibration.json": "a4f0dab49d3414ef5cf80bf8ed1d0d3b9f732127d19edd920955bc31ef0ec32a",
+      "results/r6_compute/check_r5.py": "678739291259dc5aca1200bc13d22b8214f6c056f6f663580d4e844fa96a59e0",
+      "results/r6_compute/inventory.json": "7a5f062386ca6098572afde5828f7de911970d1af9efeb0092cf9821efef1ca1",
+      "results/r6_compute/launch_v1/entry.json": "ea06a09aac5977b043363b4a54ae14901564080e2d8dd6db3ed9d76f814346e2",
+      "results/r6_compute/launch_v1/hardware.json": "1c958d7fa8bf221f452b03e7920a87cd011241851afbd69e3d25019c9855c11f",
+      "results/r6_compute/launch_v1/namespace_entry.json": "34ee4f61c57895286d0c26b582028a9e2b7b5a39903c1c77d2d880ca31650a6a",
+      "results/r6_compute/launch_v1/provenance.json": "a00154748208040f983055c7d480b2dd37066a83c38d91533242da12605ae33c",
+      "results/r6_compute/launch_v1/readback.json": "933d955674db3daa4431e7239d223bd59062d48964c811a7155e149c97a312d8",
+      "results/r6_compute/launch_v1/registration.json": "1e83334989c4cacd630be642859bf21a134f9e1f1ea9bfff67022cfdc1c2c9a4",
+      "results/r6_compute/launch_v1/samples.jsonl": "394b5eb4e7bc3ad740a062befcb8be52592d54bb3e5cf4cf7afeee35b8e62eb6",
+      "results/r6_compute/launch_v1/stopped.json": "79d359d2ed00d8060bc1f97e9abc5e88006a382af8783ff9557425d0b44ebbd4",
+      "results/r6_compute/launch_v1/traceback.txt": "56779b0e37cf05fef06881c2ac5cbf83fe0972ee98566b10f5f69ff8fecac0ea",
+      "results/r6_compute/m4_backend.json": "c1ba40516b854fc89380d008bd8edd2928d1aeb6cdf20db427b40610beed4fbc",
+      "results/r6_compute/m4_backend.py": "484500f804ffbc71417a2e51eaa285a3df7d230ad01897c5431774b4a14cbf6c",
+      "results/r6_compute/mechanical.json": "805fa7c869fbc72c3ae05834d6b9f98c0d5a45a8bd9bc67b1701507c20806979",
+      "results/r6_compute/mechanical.py": "551b78259cfc6bfe7c538d19d00a7572cfac3f4b3bf41f4df25cff21fa95becf",
+      "results/r6_compute/namespace.json": "3cbdd8912d2d1c386b4efb88139a28caafe0928c0af1a610c180ed2c2d88f257",
+      "results/r6_compute/namespace.py": "1a2db16ec916596b8cb7171f6b8532914e1c430b8dc674f1246f8750e3b23cd9",
+      "results/r6_compute/notebooks.json": "7a94fb4dc93fd12e8cadc3efd40c204d40346dff8299b58845434b8fcffabf93",
+      "results/r6_compute/notebooks.py": "ab927b7945d3bf791c2ad87c24ee37476764c8c3e600839b1e16ea3819bd3250",
+      "results/r6_compute/pilot-evidence.tar.gz": "59b646b65ff991bacd3df784c6f5b21169247faa40bee0f8aadcf65353bed0cc",
+      "results/r6_compute/pilot.py": "90b85ce70a31bac8d42d5c38921e8024850893c3e70ec9d0e5f6827714aa8993",
+      "results/r6_compute/pilot_summary.json": "49b91e82d4c04b5902a214a6fbaa16a949c6c7b9c243b2bb7716f6534c08b916",
+      "results/r6_compute/project_r2c.py": "c8fbad79acce89b6161fe5f4c7c28a11ee27f9b411a14529fcd2dd215015ea5d",
+      "results/r6_compute/r5_readback.json": "053fd70ec393cfaa769a784a6a4629462022f581fb0979c4f697f10c544280a4",
+      "results/r6_compute/r5_release_readback.json": "d6f9bc65a102ff312f075aec13c077cdfdc270e8497e48490a088a34699e9f11",
+      "results/r6_compute/readback.py": "ce7a45c69d4ae0471bbf3798abf1c754a001eccecab2e86497b897807ff15391",
+      "results/r6_compute/registration.json": "7d8e94c5e7ee33762b28b020687b9584bea530647c3e12d7ab3e247128a5b41c",
+      "results/r6_compute/supervise.py": "a112801ecf740eac6d330896b8492ebd3ce0e3c6524b41a5daae856dacf790a5",
+      "results/r6_compute/test_cell_entry.py": "9640a74ca9d08a7abf074599c25be0f26445a98ed7f959c29492d703d3e6a0e3",
+      "results/r6_compute/verify_published.py": "84d2471461153a2dc0cab942fabaa054a00c2aa1b164076e4ce06005f35b7be6"
+    },
+    "source_hash_map": [
+      "results/r6_compute/registration.json",
+      "sha256"
+    ],
+    "checkout": "5ab07ed7010577276c51a5401fb209e67b022bfc"
   }
 ]

@@ -1,6 +1,9 @@
 """One-shot execution and saved-file readback for registered, trusted study drivers."""
 
 from contextlib import contextmanager
+from copy import deepcopy
+from tempfile import NamedTemporaryFile
+from weakref import WeakKeyDictionary
 from hashlib import sha256
 import numpy as np
 from importlib.metadata import version
@@ -19,7 +22,6 @@ from time import monotonic, process_time
 
 from .variants import Variant, make_env
 from .protocol import (
-    COUNTERS,
     Plan,
     canonical,
     digest,
@@ -31,8 +33,19 @@ from .protocol import (
 
 
 def write_new(path, data):
-    with path.open("xb") as stream:
-        stream.write(canonical(data))
+    payload = canonical(data)
+    with NamedTemporaryFile(dir=path.parent, prefix=".pending-", delete=False) as f:
+        temporary = Path(f.name)
+        try:
+            f.write(payload)
+            f.flush()
+            os.fsync(f.fileno())
+            f.close()
+            os.link(
+                temporary, path
+            )  # Publish complete bytes, exclusively, on one filesystem.
+        finally:
+            temporary.unlink(missing_ok=True)
 
 
 def authorize(plan, release, expected_release_sha256):
@@ -152,7 +165,8 @@ class Execution:
         self._spec = plan.spec
         self.started = monotonic()
         self.cpu = process_time()
-        self.actual = {k: 0 for k in COUNTERS}
+        self.actual = dict.fromkeys(self._spec["limits"], 0)
+        self._snapshots = WeakKeyDictionary()
         self.per_cell = {name: self.actual.copy() for name in self._spec["cells"]}
         self.pending = None
         self.failed = False
@@ -175,7 +189,7 @@ class Execution:
             raise OSError("Study disk reserve unavailable")
 
     @contextmanager
-    def debit(self, cell, **counts):
+    def debit(self, cell, *, branch=None, **counts):
         self.check_resources()
         if (
             self.failed
@@ -193,6 +207,8 @@ class Execution:
             ):
                 raise ValueError(f"Invalid or exhausted budget: {k}")
         self.pending = {"cell": cell, "counts": counts}
+        if branch is not None:
+            self.pending["branch"] = branch
         self.record(dict(event="begin", **self.pending))
         start = monotonic()
         try:
@@ -224,13 +240,60 @@ class Execution:
         )
 
 
+class Snapshot:
+    """Opaque, in-process capability. Only its issuing execution can resolve it."""
+
+    __slots__ = ("__weakref__",)
+
+
 class CountedEnv(gym.Wrapper):
     """Gymnasium adapter requiring an explicit assigned ID at each reset."""
 
     def __init__(self, run, cell, phase, env):
         super().__init__(env)
         self.run, self.cell, self.phase = run, cell, phase
+        self.allocated_ids = env.scenario_ids
         self.possession_prefix = sha256()
+
+    def snapshot(self):
+        self.run.check_resources()
+        if self.env.state is None or self.run.pending or self.run.failed:
+            raise ValueError("Snapshot requires a confirmed observation")
+        token = Snapshot()
+        self.run._snapshots[token] = (
+            deepcopy(self.env),
+            self.possession_prefix.copy(),
+            deepcopy(self.last_info),
+            self.cell,
+            self.phase,
+        )
+        return token
+
+    def restore(self, token):
+        if type(token) is not Snapshot or token not in self.run._snapshots:
+            raise ValueError("Unknown snapshot or different execution")
+        source, prefix, info, origin, phase = self.run._snapshots[token]
+        if (
+            source.variant != self.env.variant
+            or phase != self.phase
+            or source.scenario_id not in self.env.scenario_ids
+            or canonical(vars(source.config)) != canonical(vars(self.env.config))
+            or source.contact_enabled != self.env.contact_enabled
+        ):
+            raise ValueError("Incompatible snapshot")
+        branch = dict(
+            origin_cell=origin,
+            scenario_id=source.scenario_id,
+            step=source.state.steps,
+            prefix=prefix.hexdigest(),
+        )
+        with self.run.debit(self.cell, branch=branch, branch_restores=1):
+            self.env = deepcopy(source)
+            # Keep the receiving cell's allocation even when the ranges overlap.
+            self.env.scenario_ids = self.allocated_ids
+            self.possession_prefix = prefix.copy()
+            self.last_info = deepcopy(info)
+            return self.env._observation(), deepcopy(info)
 
     def reset(self, *, seed=None, options=None):
         scenario_id = (options or {}).get("scenario_id")
@@ -238,6 +301,7 @@ class CountedEnv(gym.Wrapper):
             raise ValueError("Unassigned physical ID")
         with self.run.debit(self.cell, **self._count("resets")):
             result = self.env.reset(seed=seed, options=options)
+            self.last_info = deepcopy(result[-1])
             self.possession_prefix = sha256()
             return result
 
@@ -250,6 +314,7 @@ class CountedEnv(gym.Wrapper):
                 else None
             )
             result = self.env.step(action)
+            self.last_info = deepcopy(result[-1])
             if observation is not None:
                 # R3 prefix through the submitted action on the release frame.
                 for vector in (
@@ -280,7 +345,18 @@ def execute(plan, release, expected_release_sha256, checkout, artifact_root):
     authorize(plan, release, expected_release_sha256)
     verify_inputs(plan, checkout)
     root = Path(artifact_root)
-    root.mkdir(exist_ok=True, parents=True)
+    if (
+        not root.parent.is_dir()
+        or root.is_symlink()
+        or (root.exists() and not root.is_dir())
+    ):
+        raise ValueError("Expected an existing artifact parent and a directory root")
+    if (
+        shutil.disk_usage(root if root.exists() else root.parent).free
+        < plan.spec["min_free_bytes"]
+    ):
+        raise OSError("Insufficient disk before namespace claim")
+    root.mkdir(exist_ok=True)
     review_path = release["allocation_review"]
     review_bytes = safe_path(checkout, review_path).read_bytes()
     if digest(review_bytes) != plan.spec["inputs"][review_path]:
@@ -288,11 +364,14 @@ def execute(plan, release, expected_release_sha256, checkout, artifact_root):
     review = json.loads(review_bytes)
     claim(root, plan, review)
     folder = root / plan.spec["study"]
-    folder.mkdir()  # A failed or interrupted attempt consumes this study key too.
-    write_new(folder / "plan.json", plan.spec)
-    write_new(folder / "release.json", release)
-    run = Execution(plan, folder)
+    run = None
+    owned = False
     try:
+        folder.mkdir()
+        owned = True
+        write_new(folder / "plan.json", plan.spec)
+        write_new(folder / "release.json", release)
+        run = Execution(plan, folder)
         run.check_resources()
         yield run
         if run.failed or run.pending is not None:
@@ -328,17 +407,24 @@ def execute(plan, release, expected_release_sha256, checkout, artifact_root):
         write_new(folder / "complete.json", receipt)
     except BaseException as error:
         write_new(
-            folder / "failure.json",
+            (
+                (folder / "failure.json")
+                if owned
+                else (root / (plan.spec["study"] + ".failure.json"))
+            ),
             dict(
                 error=type(error).__name__,
-                actual=run.actual,
-                pending=run.pending,
+                message=str(error),
+                actual=run.actual if run else {},
+                pending=run.pending if run else None,
+                stage="execution" if run else "initialization",
                 plan_sha256=plan.seal,
             ),
         )
         raise
     finally:
-        run.closed = True
+        if run is not None:
+            run.closed = True
 
 
 def inventory(root):
@@ -366,6 +452,24 @@ def readback(folder, expected_receipt_sha256, expected_release_sha256):
     if digest(data) != expected_receipt_sha256:
         raise ValueError("Completion receipt digest mismatch")
     receipt = json.loads(data)
+    required = (
+        "schema",
+        "plan_sha256",
+        "release_sha256",
+        "actual",
+        "per_cell",
+        "artifacts",
+        "usage_sha256",
+        "wall_seconds",
+        "process_cpu_seconds",
+        "platform",
+        "python",
+        "numerical_threads",
+        "dependencies",
+    )
+    fields(receipt, required)
+    if canonical(receipt) != data:
+        raise ValueError("Incomplete or noncanonical completion")
     if (
         receipt["schema"] != "football-readback/v1"
         or receipt["plan_sha256"] != plan.seal
@@ -375,12 +479,16 @@ def readback(folder, expected_receipt_sha256, expected_release_sha256):
     ):
         raise ValueError("Artifact or provenance mismatch")
     # Reconcile independent begin/completed pairs against the retained counters.
-    observed = {cell: dict.fromkeys(COUNTERS, 0) for cell in plan.spec["cells"]}
+    observed = {
+        cell: dict.fromkeys(plan.spec["limits"], 0) for cell in plan.spec["cells"]
+    }
     pending = None
     with (folder / "usage.jsonl").open("rb") as stream:
         for line in stream:
             record = json.loads(line)
-            op = (record["cell"], record["counts"])
+            if canonical(record) + b"\n" != line:
+                raise ValueError("Incomplete or noncanonical journal entry")
+            op = (record["cell"], record["counts"], record.get("branch"))
             if record["event"] == "begin" and pending is None:
                 pending = op
             elif record["event"] == "completed" and pending == op:
@@ -392,10 +500,10 @@ def readback(folder, expected_receipt_sha256, expected_release_sha256):
                 raise ValueError("Unpaired accounting entry")
     if pending is not None or observed != receipt["per_cell"]:
         raise ValueError("Journal and per-cell accounting disagree")
-    fields(receipt["actual"], COUNTERS)
+    fields(receipt["actual"], plan.spec["limits"])
     fields(receipt["per_cell"], plan.spec["cells"])
     for cell, counts in receipt["per_cell"].items():
-        fields(counts, COUNTERS)
+        fields(counts, plan.spec["limits"])
         for key, value in counts.items():
             integer(value)
             if value > plan.spec["cells"][cell]["limits"][key]:

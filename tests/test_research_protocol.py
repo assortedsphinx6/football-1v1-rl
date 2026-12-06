@@ -142,6 +142,8 @@ def test_lifecycle_and_tampering(checkout, tmp_path, monkeypatch):
         with pytest.raises(ValueError):
             env.reset(options={"scenario_id": 30})
         env.reset(options={"scenario_id": 29})
+        with pytest.raises(ValueError, match="budget"):
+            env.restore(env.snapshot())
         env.step([0.0, 0.0])
         with pytest.raises(ValueError, match="budget"):
             env.step([0.0, 0.0])
@@ -234,3 +236,176 @@ def test_portable_inventory_matches_independent_r6_receipt():
         )
     )
     assert offline_inventory() == json.loads(receipt["cli"][-1])
+
+
+def test_scientific_scalars_and_exclusive_publication(tmp_path, monkeypatch):
+    import numpy as np
+    import football_rl.research.lifecycle as lifecycle
+
+    receipt = tmp_path / "complete.json"
+    data = {"pass": np.bool_(False), "n": np.int64(3), "value": np.float32(0.5)}
+    for invalid in [np.nan, np.float32(np.inf), -float("inf"), np.array([1])]:
+        with pytest.raises((ValueError, TypeError)):
+            lifecycle.write_new(receipt, {"invalid": invalid})
+        assert not receipt.exists()
+    with monkeypatch.context() as m:
+
+        def interrupted(*args):
+            raise KeyboardInterrupt
+
+        m.setattr(lifecycle.os, "link", interrupted)
+        with pytest.raises(KeyboardInterrupt):
+            lifecycle.write_new(receipt, data)
+        assert not receipt.exists()
+    lifecycle.write_new(receipt, data)
+    with pytest.raises(FileExistsError):
+        lifecycle.write_new(receipt, {})
+    assert json.loads(receipt.read_bytes()) == {"pass": False, "n": 3, "value": 0.5}
+
+
+def test_preflight_and_failed_initialization(checkout, tmp_path, monkeypatch):
+    import football_rl.research.lifecycle as lifecycle
+
+    plan = Plan.from_dict(spec(checkout))
+
+    def attempt(root):
+        with execute(plan, *release(plan), checkout, root):
+            pytest.fail("Unexpected launch")
+
+    with pytest.raises(ValueError, match="parent"):
+        attempt(tmp_path / "absent" / "artifacts")
+    root = tmp_path / "runs"
+    with monkeypatch.context() as m:
+        from types import SimpleNamespace
+
+        m.setattr(lifecycle.shutil, "disk_usage", lambda p: SimpleNamespace(free=-1))
+        with pytest.raises(OSError, match="disk"):
+            attempt(root)
+    assert not root.exists()
+    with monkeypatch.context() as m:
+
+        def stop(*args):
+            raise OSError("fixture storage fault")
+
+        m.setattr(lifecycle.Execution, "__init__", stop)
+        with pytest.raises(OSError, match="storage"):
+            attempt(root)
+    folder = root / plan.spec["study"]
+    failure = json.loads((folder / "failure.json").read_bytes())
+    assert (
+        failure["stage"] == "initialization"
+        and failure["message"] == "fixture storage fault"
+    )
+    assert not (folder / "complete.json").exists()
+    with pytest.raises(FileExistsError):
+        attempt(root)
+
+
+def test_accounted_same_state_replay(checkout, tmp_path, monkeypatch):
+    from dataclasses import replace
+    import numpy as np
+    from football_rl.env import Scenario
+    from football_rl.research.lifecycle import Snapshot
+
+    monkeypatch.setattr(
+        Scenario,
+        "from_id",
+        classmethod(lambda cls, sid, cfg: cls(7.0, 0.0, 5.0, 20.0, 8.0, 1.2)),
+    )
+    raw = spec(checkout)
+    import copy
+
+    raw["cells"]["b"] = copy.deepcopy(raw["cells"]["a"])
+    for cell in raw["cells"].values():
+        cell["limits"].update(fixture_steps=400, branch_restores=4)
+        cell["variant"] = asdict(Variant("composition-fixture-v1", "adaptive", 4, "A4"))
+    raw["limits"] = {k: 2 * n for k, n in raw["cells"]["a"]["limits"].items()}
+    plan = Plan.from_dict(raw)
+    with execute(plan, *release(plan), checkout, tmp_path / "runs") as run:
+        a, b = (run.environment(cell, "examples") for cell in ("a", "b"))
+        with pytest.raises(ValueError):
+            a.snapshot()
+        with pytest.raises(ValueError):
+            b.restore(Snapshot())
+        a.reset(seed=17, options={"scenario_id": 29})
+        a.env.state = replace(
+            a.env.state, keeper=np.array([14.0, 0.0]), keeper_v=np.array([-1.5, 0.0])
+        )
+        a.step([0.0, 0.0])
+        assert a.env.feint.mode == "bait"
+        # Manufactured wall-clamped keeper while retaining the live steering memory.
+        a.env.state = replace(
+            a.env.state, keeper=np.array([23.0, 12.0]), keeper_v=np.array([0.0, 2.0])
+        )
+        bait = a.snapshot()
+        original_variant = b.env.variant
+        b.env.variant = Variant()
+        with pytest.raises(ValueError, match="Incompatible"):
+            b.restore(bait)
+        b.env.variant = original_variant
+        b.restore(bait)
+        assert not np.shares_memory(a.env.state.ball, b.env.state.ball)
+        assert a.env.feint is not b.env.feint
+        assert a.env.np_random.random() == b.env.np_random.random()
+        while True:
+            was_shot = a.env.state.shot
+            action = [0.0, 1.0]
+            x, y = a.step(action), b.step(action)
+            np.testing.assert_array_equal(x[0], y[0])
+            assert x[1:] == y[1:]
+            assert a.possession_prefix.hexdigest() == b.possession_prefix.hexdigest()
+            assert a.env.state.keeper[1] == 12.0
+            if not was_shot and a.env.state.shot:
+                flight = a.snapshot()
+                b.restore(flight)
+                assert a.env.release == b.env.release
+            if x[2] or x[3]:
+                break
+        assert a.env.terminal_record(x[-1]) == b.env.terminal_record(y[-1])
+        obs, info = b.restore(a.snapshot())
+        np.testing.assert_array_equal(obs, x[0])
+        assert info == x[-1]
+        assert (
+            run.per_cell["b"]["branch_restores"] == 3
+            and run.per_cell["b"]["fixture_resets"] == 0
+        )
+    result = readback(
+        run.folder, file_digest(run.folder / "complete.json"), release(plan)[1]
+    )
+    assert result["actual"]["branch_restores"] == 3
+
+
+def test_interrupted_partial_write_is_invisible(tmp_path, monkeypatch):
+    import football_rl.research.lifecycle as life
+    from contextlib import contextmanager
+
+    make_temp = life.NamedTemporaryFile
+
+    @contextmanager
+    def partial(**kwargs):
+        with make_temp(**kwargs) as f:
+
+            class InterruptedFile:
+                name = f.name
+
+                def write(self, payload):
+                    f.write(payload[:3])
+                    raise OSError("interrupted fixture write")
+
+            yield InterruptedFile()
+
+    monkeypatch.setattr(life, "NamedTemporaryFile", partial)
+    with pytest.raises(OSError, match="interrupted fixture"):
+        life.write_new(tmp_path / "complete.json", {"complete": True})
+    assert not list(tmp_path.iterdir())
+
+
+def test_partial_receipt_and_unknown_interrupted_work(checkout, tmp_path):
+    plan = Plan.from_dict(spec(checkout))
+    with execute(plan, *release(plan), checkout, tmp_path / "r") as run:
+        pass
+    f = run.folder / "complete.json"
+    for data in [b'{"actual":', b"{}"]:
+        f.write_bytes(data)  # Damage only the disposable fixture.
+        with pytest.raises(ValueError):
+            readback(run.folder, digest(data), release(plan)[1])

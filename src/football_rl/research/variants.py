@@ -70,8 +70,10 @@ class Variant:
         if self.arm != "A0" and self.name not in ("feint-v1", "composition-fixture-v1"):
             raise ValueError("Steering requires the feint variant")
         if (
-            self.name in ("feint-v1", "composition-fixture-v1")
+            self.name == "feint-v1"
             and self.opponent != "direct"
+            or self.name == "composition-fixture-v1"
+            and self.opponent == "dribbling"
         ):
             raise ValueError("Feint requires fixed direct approach")
         if self.sigma_degrees and self.name in ("baseline-v1", "feint-v1"):

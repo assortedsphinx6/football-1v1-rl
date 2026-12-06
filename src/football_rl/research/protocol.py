@@ -32,9 +32,23 @@ COUNTERS = (
 PHASES = ("train", "eval", "collection", "fixture")
 
 
+def scientific_scalar(value):
+    if isinstance(value, np.bool_):
+        return bool(value)
+    if isinstance(value, np.integer):
+        return int(value)
+    if isinstance(value, np.floating) and value.dtype.itemsize <= 8:
+        return float(value)
+    raise TypeError(f"Unsupported scientific JSON value: {type(value).__name__}")
+
+
 def canonical(obj):
     return json.dumps(
-        obj, allow_nan=False, sort_keys=True, separators=(",", ":")
+        obj,
+        default=scientific_scalar,
+        allow_nan=False,
+        sort_keys=True,
+        separators=(",", ":"),
     ).encode("utf-8")
 
 
@@ -144,6 +158,9 @@ class Plan:
         if not spec["cells"]:
             raise ValueError("Empty cell panel")
         used_allocations, used_streams = set(), set()
+        counters = COUNTERS + (
+            ("branch_restores",) if "branch_restores" in spec["limits"] else ()
+        )
         for name, cell in spec["cells"].items():
             identifier(name)
             fields(cell, ("variant", "allocations", "streams", "limits"))
@@ -151,7 +168,7 @@ class Plan:
             if "aim_probabilities" in cell["variant"]:
                 variant_keys += ("aim_probabilities",)
             fields(cell["variant"], variant_keys)
-            fields(cell["limits"], COUNTERS)
+            fields(cell["limits"], counters)
             for maximum in cell["limits"].values():
                 integer(maximum)
             variant = Variant(**cell["variant"])
@@ -170,7 +187,7 @@ class Plan:
                 used.update(names)
         if used_allocations != allocations.keys() or used_streams != streams.keys():
             raise ValueError("Unused allocation or seed stream")
-        fields(spec["limits"], COUNTERS)
+        fields(spec["limits"], counters)
         for key, maximum in spec["limits"].items():
             integer(maximum)
             if maximum != sum(cell["limits"][key] for cell in spec["cells"].values()):
@@ -178,7 +195,9 @@ class Plan:
         integer(spec["wall_seconds"], 1)
         integer(spec["min_free_bytes"])
         if spec["kind"] == "fixture" and any(
-            n for k, n in spec["limits"].items() if not k.startswith("fixture_")
+            n
+            for k, n in spec["limits"].items()
+            if not k.startswith("fixture_") and k != "branch_restores"
         ):
             raise ValueError("Synthetic fixtures have zero scientific debits")
 
