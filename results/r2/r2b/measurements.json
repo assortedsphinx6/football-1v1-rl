@@ -1,0 +1,670 @@
+{
+  "historical": {
+    "results/m2_optimization_sandbox/m2-optimization-v1-b1-ppo-extended-s17.json": {
+      "seed": 17,
+      "logged_checkpoints": 25,
+      "optimizer_steps": 6400,
+      "endpoint_prevention": 0.35,
+      "final_adam_step": {
+        "checkpoint_sha256": "15f999ed73ae2b47620ac33a3d77b3b5b19bb8cd7f2eed3053b372c0cb59ac07",
+        "joint_l2": 0.0031115159359468873,
+        "actor_l2": 0.00251025312229059,
+        "value_l2": 0.0018385213302221381
+      },
+      "series": {
+        "clip_fraction": {
+          "mean": 0.012431640625,
+          "min": 0.0,
+          "max": 0.0426025390625,
+          "last": 0.0321044921875
+        },
+        "approx_kl": {
+          "mean": 0.0032218669273424896,
+          "min": 0.000197007815586403,
+          "max": 0.006038765888661146,
+          "last": 0.005476443096995354
+        },
+        "explained_variance": {
+          "mean": 0.09432268381118775,
+          "min": -0.0038688182830810547,
+          "max": 0.1928788423538208,
+          "last": 0.12422353029251099
+        },
+        "policy_gradient_loss": {
+          "mean": -0.001994902654769248,
+          "min": -0.005545481399167329,
+          "max": -6.922197644598782e-05,
+          "last": -0.005545481399167329
+        },
+        "value_loss": {
+          "mean": 0.14520552971633152,
+          "min": 0.09584986869595014,
+          "max": 0.18387857865309343,
+          "last": 0.15100858226651326
+        }
+      },
+      "rollouts": 50,
+      "kl_stops": 0,
+      "peak_preupdate_ratio_error": 1.9073486328125e-06,
+      "first_training_interception": null
+    },
+    "results/m2_optimization_sandbox/m2-optimization-v1-b1-ppo-extended-s23.json": {
+      "seed": 23,
+      "logged_checkpoints": 25,
+      "optimizer_steps": 6400,
+      "endpoint_prevention": 0.49,
+      "final_adam_step": {
+        "checkpoint_sha256": "53d666bdea56909c960b022c9ad756bdbfcfdcba0cab2cfdc81e7be09e42b5f8",
+        "joint_l2": 0.0049424229779422065,
+        "actor_l2": 0.0025863125711652335,
+        "value_l2": 0.004211713686508592
+      },
+      "series": {
+        "clip_fraction": {
+          "mean": 0.0241943359375,
+          "min": 0.000244140625,
+          "max": 0.0594482421875,
+          "last": 0.020751953125
+        },
+        "approx_kl": {
+          "mean": 0.00403973831795156,
+          "min": 0.001464583445340395,
+          "max": 0.006832705810666084,
+          "last": 0.002901987172663212
+        },
+        "explained_variance": {
+          "mean": 0.20654546976089477,
+          "min": 0.00466388463973999,
+          "max": 0.35388869047164917,
+          "last": 0.3237570524215698
+        },
+        "policy_gradient_loss": {
+          "mean": -0.002373546756716678,
+          "min": -0.00555125781102106,
+          "max": -0.0004860986337007489,
+          "last": -0.0016769846952229273
+        },
+        "value_loss": {
+          "mean": 0.14316688839549896,
+          "min": 0.06419679368991638,
+          "max": 0.18988703715149313,
+          "last": 0.1686573339975439
+        }
+      },
+      "rollouts": 50,
+      "kl_stops": 0,
+      "peak_preupdate_ratio_error": 2.0265579223632812e-06,
+      "first_training_interception": 25113
+    },
+    "results/m2_optimization_sandbox/m2-optimization-v1-b2-ppo-extended-s17.json": {
+      "seed": 17,
+      "logged_checkpoints": 25,
+      "optimizer_steps": 6400,
+      "endpoint_prevention": 0.24,
+      "final_adam_step": {
+        "checkpoint_sha256": "4f18556cedb20477c2bbe026c403cf008d47f8b6f444e2b8057023307fef5985",
+        "joint_l2": 0.00766090579389831,
+        "actor_l2": 0.0036483665357423213,
+        "value_l2": 0.00673638621249259
+      },
+      "series": {
+        "clip_fraction": {
+          "mean": 0.00046875,
+          "min": 0.0,
+          "max": 0.0078125,
+          "last": 0.0
+        },
+        "approx_kl": {
+          "mean": 0.000539841502904892,
+          "min": 3.549456596374512e-05,
+          "max": 0.0020983959548175335,
+          "last": 0.00017379317432641983
+        },
+        "explained_variance": {
+          "mean": 0.32216042518615723,
+          "min": -0.3023371696472168,
+          "max": 0.8917334079742432,
+          "last": 0.49531763792037964
+        },
+        "policy_gradient_loss": {
+          "mean": -0.0017238193517550827,
+          "min": -0.007735733641311526,
+          "max": 0.0003831121139228344,
+          "last": -0.0003694728948175907
+        },
+        "value_loss": {
+          "mean": 0.12621926501160488,
+          "min": 0.0070558503502979875,
+          "max": 0.4616480730473995,
+          "last": 0.04174016276374459
+        }
+      },
+      "rollouts": 800,
+      "kl_stops": 0,
+      "peak_preupdate_ratio_error": 1.9073486328125e-06,
+      "first_training_interception": 93263,
+      "entropy_loss_head_grad_norm": {
+        "mean": 0.02321737639411367,
+        "min": 0.0001027101679937914,
+        "max": 0.06177859008312225,
+        "last": 0.04201894998550415
+      },
+      "entropy_loss_log_sd_grad_norm": {
+        "mean": 0.002353271976899123,
+        "min": 0.0007293566013686359,
+        "max": 0.005261409096419811,
+        "last": 0.00374220940284431
+      }
+    },
+    "results/m2_optimization_sandbox/m2-optimization-v1-b2-ppo-extended-s23.json": {
+      "seed": 23,
+      "logged_checkpoints": 25,
+      "optimizer_steps": 6400,
+      "endpoint_prevention": 0.28,
+      "final_adam_step": {
+        "checkpoint_sha256": "de3775701180aea6ec2efef84db7f73fd9695244e4c864fe954ccc42cc7cf788",
+        "joint_l2": 0.008555614182781888,
+        "actor_l2": 0.006486588723824027,
+        "value_l2": 0.005578772335610906
+      },
+      "series": {
+        "clip_fraction": {
+          "mean": 7.8125e-05,
+          "min": 0.0,
+          "max": 0.001953125,
+          "last": 0.0
+        },
+        "approx_kl": {
+          "mean": 0.0003937017917633057,
+          "min": 1.0975170880556107e-05,
+          "max": 0.0022280090488493443,
+          "last": 0.000536683015525341
+        },
+        "explained_variance": {
+          "mean": 0.5324292683601379,
+          "min": -0.33424460887908936,
+          "max": 0.9025889039039612,
+          "last": 0.85792475938797
+        },
+        "policy_gradient_loss": {
+          "mean": -0.0009988170885480941,
+          "min": -0.005275361938402057,
+          "max": 0.0008256169967353344,
+          "last": -0.004391978494822979
+        },
+        "value_loss": {
+          "mean": 0.07751284170197323,
+          "min": 0.0038518704823218286,
+          "max": 0.2690255902707577,
+          "last": 0.03904023999348283
+        }
+      },
+      "rollouts": 800,
+      "kl_stops": 0,
+      "peak_preupdate_ratio_error": 1.9073486328125e-06,
+      "first_training_interception": 25097,
+      "entropy_loss_head_grad_norm": {
+        "mean": 0.032361225508375356,
+        "min": 0.0001735670812195167,
+        "max": 0.08470648527145386,
+        "last": 0.02771339938044548
+      },
+      "entropy_loss_log_sd_grad_norm": {
+        "mean": 0.0023594166388284064,
+        "min": 0.00031101793865673244,
+        "max": 0.005856843199580908,
+        "last": 0.0018168906681239605
+      }
+    },
+    "results/m2_optimization_sandbox/m2-optimization-v1-b3-ppo-extended-s17.json": {
+      "seed": 17,
+      "logged_checkpoints": 25,
+      "optimizer_steps": 4000,
+      "endpoint_prevention": 0.39,
+      "final_adam_step": {
+        "checkpoint_sha256": "a7f7bddc8460872ca8cf1c53bca77e50abff45e425b797d7c678afe56f635b78",
+        "joint_l2": 0.008154597490495519,
+        "actor_l2": 0.0054332474931770725,
+        "value_l2": 0.006080894828056219
+      },
+      "series": {
+        "clip_fraction": {
+          "mean": 0.05514453125,
+          "min": 0.027197265625,
+          "max": 0.117333984375,
+          "last": 0.041845703125
+        },
+        "approx_kl": {
+          "mean": 0.00040544227696955206,
+          "min": 0.0002617106365505606,
+          "max": 0.000990845961496234,
+          "last": 0.000434285553637892
+        },
+        "explained_variance": {
+          "mean": 0.0981585431098938,
+          "min": -0.031177639961242676,
+          "max": 0.24985110759735107,
+          "last": 0.15956509113311768
+        },
+        "policy_gradient_loss": {
+          "mean": -0.0012297813646146094,
+          "min": -0.0022765767062082887,
+          "max": -0.00047877916658762844,
+          "last": -0.0010349780961405486
+        },
+        "value_loss": {
+          "mean": 0.13679058723710477,
+          "min": 0.09573693270795047,
+          "max": 0.16973783113062382,
+          "last": 0.12475307183340192
+        }
+      },
+      "rollouts": 50,
+      "kl_stops": 0,
+      "peak_preupdate_ratio_error": 1.430511474609375e-06,
+      "first_training_interception": null,
+      "entropy_loss_head_grad_norm": {
+        "mean": 0.0028982252410787624,
+        "min": 9.683085227152333e-05,
+        "max": 0.005571697372943163,
+        "last": 0.005571697372943163
+      },
+      "entropy_loss_log_sd_grad_norm": {
+        "mean": 0.0022483279986772685,
+        "min": 0.0009656160837039351,
+        "max": 0.0032774158753454685,
+        "last": 0.0009656160837039351
+      }
+    },
+    "results/m2_optimization_sandbox/m2-optimization-v1-b3-ppo-extended-s23.json": {
+      "seed": 23,
+      "logged_checkpoints": 25,
+      "optimizer_steps": 4000,
+      "endpoint_prevention": 0.45,
+      "final_adam_step": {
+        "checkpoint_sha256": "ddb1741bd3d1ede6ddc5133fd02ace8abeed4b213d2d188111377826c37d1dba",
+        "joint_l2": 0.0063152406346534355,
+        "actor_l2": 0.005196853117134538,
+        "value_l2": 0.003588172508744105
+      },
+      "series": {
+        "clip_fraction": {
+          "mean": 0.061599609375,
+          "min": 0.0341796875,
+          "max": 0.148291015625,
+          "last": 0.071240234375
+        },
+        "approx_kl": {
+          "mean": 0.0003950020123738796,
+          "min": 0.00023752095876261592,
+          "max": 0.0008302526548504829,
+          "last": 0.00041040609357878566
+        },
+        "explained_variance": {
+          "mean": 0.06219568729400635,
+          "min": -0.17693758010864258,
+          "max": 0.2340119481086731,
+          "last": 0.07729178667068481
+        },
+        "policy_gradient_loss": {
+          "mean": -0.001295202565728687,
+          "min": -0.0022962441929848866,
+          "max": -0.0007334958529099822,
+          "last": -0.0015420665993588045
+        },
+        "value_loss": {
+          "mean": 0.13895460750348865,
+          "min": 0.0983842866960913,
+          "max": 0.17833258099853994,
+          "last": 0.1022822093218565
+        }
+      },
+      "rollouts": 50,
+      "kl_stops": 0,
+      "peak_preupdate_ratio_error": 1.9073486328125e-06,
+      "first_training_interception": null,
+      "entropy_loss_head_grad_norm": {
+        "mean": 0.002635760903067421,
+        "min": 0.00010423535422887653,
+        "max": 0.0036599861923605204,
+        "last": 0.0026668652426451445
+      },
+      "entropy_loss_log_sd_grad_norm": {
+        "mean": 0.001900636493228376,
+        "min": 0.00122001301497221,
+        "max": 0.002989774802699685,
+        "last": 0.0012353667989373207
+      }
+    },
+    "results/m2_optimization_sandbox/m2-optimization-v1-b4-ppo-extended-s17.json": {
+      "seed": 17,
+      "logged_checkpoints": 25,
+      "optimizer_steps": 6400,
+      "endpoint_prevention": 0.46,
+      "final_adam_step": {
+        "checkpoint_sha256": "2c5c13661c1b489eabc14ddddedc67a533273d595c0c2d241dbe14aeff7b3f6b",
+        "joint_l2": 0.004365099066024941,
+        "actor_l2": 0.003201512851415178,
+        "value_l2": 0.0029672218182055865
+      },
+      "series": {
+        "clip_fraction": {
+          "mean": 0.015546875,
+          "min": 0.0,
+          "max": 0.0579833984375,
+          "last": 0.0400390625
+        },
+        "approx_kl": {
+          "mean": 0.003505117071326822,
+          "min": 0.0006623907829634845,
+          "max": 0.005602785851806402,
+          "last": 0.004520523361861706
+        },
+        "explained_variance": {
+          "mean": 0.08804507970809937,
+          "min": -0.11816489696502686,
+          "max": 0.24113887548446655,
+          "last": 0.16881513595581055
+        },
+        "policy_gradient_loss": {
+          "mean": -0.0021549630170193267,
+          "min": -0.0053553493999061175,
+          "max": -0.0004182324446446728,
+          "last": -0.0037541880883509293
+        },
+        "value_loss": {
+          "mean": 0.14023237310932019,
+          "min": 0.0956497322767973,
+          "max": 0.19491614057915285,
+          "last": 0.15628891016240232
+        }
+      },
+      "rollouts": 50,
+      "kl_stops": 0,
+      "peak_preupdate_ratio_error": 1.9073486328125e-06,
+      "first_training_interception": null
+    },
+    "results/m2_optimization_sandbox/m2-optimization-v1-b4-ppo-extended-s23.json": {
+      "seed": 23,
+      "logged_checkpoints": 25,
+      "optimizer_steps": 6400,
+      "endpoint_prevention": 0.26,
+      "final_adam_step": {
+        "checkpoint_sha256": "b3703c64d2390902c2c5e3d91f9a5c5e1ea4d978dde4ff939b2e297fd4a96045",
+        "joint_l2": 0.003167160769299159,
+        "actor_l2": 0.0021256845384534672,
+        "value_l2": 0.002347844241334487
+      },
+      "series": {
+        "clip_fraction": {
+          "mean": 0.014482421875,
+          "min": 0.0,
+          "max": 0.0621337890625,
+          "last": 0.0394287109375
+        },
+        "approx_kl": {
+          "mean": 0.003273834950523451,
+          "min": 0.00026871918817050755,
+          "max": 0.006513339467346668,
+          "last": 0.005919000133872032
+        },
+        "explained_variance": {
+          "mean": 0.12742191553115845,
+          "min": -0.06677472591400146,
+          "max": 0.3061150908470154,
+          "last": 0.2278386950492859
+        },
+        "policy_gradient_loss": {
+          "mean": -0.00190095234385808,
+          "min": -0.005403065311838873,
+          "max": -0.00029530808023991995,
+          "last": -0.0034922411250590812
+        },
+        "value_loss": {
+          "mean": 0.13461381760891528,
+          "min": 0.08414775322307833,
+          "max": 0.20326669537462294,
+          "last": 0.129586396709783
+        }
+      },
+      "rollouts": 50,
+      "kl_stops": 0,
+      "peak_preupdate_ratio_error": 1.9073486328125e-06,
+      "first_training_interception": 85794
+    },
+    "results/m3_official/ppo-s0/run.json": {
+      "seed": 0,
+      "logged_checkpoints": 10,
+      "optimizer_steps": 8000,
+      "endpoint_prevention": 0.51,
+      "final_adam_step": {
+        "checkpoint_sha256": "b72d03fdcf6066eca4c7b2fd97f1282bb3b760177593c21574f2ad2fa91c2156",
+        "joint_l2": 0.010723704973125615,
+        "actor_l2": 0.006846829259574067,
+        "value_l2": 0.00825341004923901
+      },
+      "series": {
+        "clip_fraction": {
+          "mean": 0.0615966796875,
+          "min": 0.03349609375,
+          "max": 0.1111328125,
+          "last": 0.077392578125
+        },
+        "approx_kl": {
+          "mean": 0.0004016532067907974,
+          "min": 0.00023848185082897544,
+          "max": 0.0009174992446787655,
+          "last": 0.0003946850192733109
+        },
+        "explained_variance": {
+          "mean": 0.11773280501365661,
+          "min": -0.025098800659179688,
+          "max": 0.29880577325820923,
+          "last": 0.22576433420181274
+        },
+        "policy_gradient_loss": {
+          "mean": -0.001202247253677342,
+          "min": -0.0020057966583408417,
+          "max": -0.00076380810351111,
+          "last": -0.0015594486583722755
+        },
+        "value_loss": {
+          "mean": 0.1391700128186494,
+          "min": 0.0694802921731025,
+          "max": 0.16944012865424157,
+          "last": 0.15606462750583888
+        }
+      }
+    },
+    "results/m3_official/ppo-s1/run.json": {
+      "seed": 1,
+      "logged_checkpoints": 10,
+      "optimizer_steps": 8000,
+      "endpoint_prevention": 0.43,
+      "final_adam_step": {
+        "checkpoint_sha256": "a795d4384e094c215736795e687d357a6d929ebf1ea8ef44be3ec14e28dc5384",
+        "joint_l2": 0.009116873610451642,
+        "actor_l2": 0.0050671541379798376,
+        "value_l2": 0.007579006093868994
+      },
+      "series": {
+        "clip_fraction": {
+          "mean": 0.06708496093750001,
+          "min": 0.03115234375,
+          "max": 0.095458984375,
+          "last": 0.057470703125
+        },
+        "approx_kl": {
+          "mean": 0.00036601201572921126,
+          "min": 0.0002794995962176472,
+          "max": 0.0005031879991292953,
+          "last": 0.00032137861126102507
+        },
+        "explained_variance": {
+          "mean": 0.15539829134941102,
+          "min": 0.055544912815093994,
+          "max": 0.26030677556991577,
+          "last": 0.26030677556991577
+        },
+        "policy_gradient_loss": {
+          "mean": -0.0011284760572743834,
+          "min": -0.0016798667173134163,
+          "max": -0.0004621927844709717,
+          "last": -0.0004621927844709717
+        },
+        "value_loss": {
+          "mean": 0.14706521266605704,
+          "min": 0.10789476125501096,
+          "max": 0.1812135586515069,
+          "last": 0.15307213887572288
+        }
+      }
+    },
+    "results/m3_official/ppo-s2/run.json": {
+      "seed": 2,
+      "logged_checkpoints": 10,
+      "optimizer_steps": 8000,
+      "endpoint_prevention": 0.45,
+      "final_adam_step": {
+        "checkpoint_sha256": "b23b867b94f6eeb78f2d8e3561e7bf1f348c53e98466eb893c7d43f5481a2404",
+        "joint_l2": 0.00870042289276244,
+        "actor_l2": 0.0045604138180291185,
+        "value_l2": 0.007409452363112527
+      },
+      "series": {
+        "clip_fraction": {
+          "mean": 0.0648486328125,
+          "min": 0.0244140625,
+          "max": 0.096337890625,
+          "last": 0.096337890625
+        },
+        "approx_kl": {
+          "mean": 0.0003709681477630511,
+          "min": 0.00020574091468006372,
+          "max": 0.0004845199582632631,
+          "last": 0.0004793803673237562
+        },
+        "explained_variance": {
+          "mean": 0.0790836751461029,
+          "min": -0.028527379035949707,
+          "max": 0.22152090072631836,
+          "last": 0.22152090072631836
+        },
+        "policy_gradient_loss": {
+          "mean": -0.0012714187396341003,
+          "min": -0.0018495000986149535,
+          "max": -0.0005482633976498618,
+          "last": -0.0018495000986149535
+        },
+        "value_loss": {
+          "mean": 0.15570360763929786,
+          "min": 0.11815213691443205,
+          "max": 0.1895699454471469,
+          "last": 0.15856703640893102
+        }
+      }
+    }
+  },
+  "frozen_gae": {
+    "17": {
+      "rows": 22894,
+      "pre_rows": 17839,
+      "ev": {
+        "pre": 0.0035593037048864407,
+        "flight": 0.002354820819594483
+      },
+      "lambda_sensitivity": {
+        "0.95": {
+          "pre_adv_mc_sign_agreement": 0.9104209877235271,
+          "actor_gradient_norm": 0.06749258634575611,
+          "cosine_mc": 0.9798934859610203,
+          "pre_cosine_mc": 0.9248036652486439,
+          "pre_signed_projection": 0.790780128301634,
+          "raw_pre_adv_positive": 0.25797410168731433,
+          "median_steps_remaining_pre": 27.0
+        },
+        "0.98": {
+          "pre_adv_mc_sign_agreement": 0.9233140871125063,
+          "actor_gradient_norm": 0.06115935097667175,
+          "cosine_mc": 0.9870855628289531,
+          "pre_cosine_mc": 0.983459462798916,
+          "pre_signed_projection": 0.7928350490819305,
+          "raw_pre_adv_positive": 0.24698693872974942,
+          "median_steps_remaining_pre": 27.0
+        },
+        "1.0": {
+          "pre_adv_mc_sign_agreement": 0.9240428275127529,
+          "actor_gradient_norm": 0.052886776900902856,
+          "cosine_mc": 0.9657089831828629,
+          "pre_cosine_mc": 0.9617136985350626,
+          "pre_signed_projection": 0.851794706023437,
+          "raw_pre_adv_positive": 0.2464824261449633,
+          "median_steps_remaining_pre": 27.0
+        }
+      }
+    },
+    "23": {
+      "rows": 22297,
+      "pre_rows": 17735,
+      "ev": {
+        "pre": 0.09089247725529404,
+        "flight": 0.15947240540893937
+      },
+      "lambda_sensitivity": {
+        "0.95": {
+          "pre_adv_mc_sign_agreement": 0.9171694389625035,
+          "actor_gradient_norm": 0.09882178491606967,
+          "cosine_mc": 0.9479070243692116,
+          "pre_cosine_mc": 0.9412068243593877,
+          "pre_signed_projection": 0.9392413372687685,
+          "raw_pre_adv_positive": 0.21900197349873132,
+          "median_steps_remaining_pre": 26.0
+        },
+        "0.98": {
+          "pre_adv_mc_sign_agreement": 0.9356639413588949,
+          "actor_gradient_norm": 0.09876547374444487,
+          "cosine_mc": 0.9483061727723608,
+          "pre_cosine_mc": 0.9393010072850028,
+          "pre_signed_projection": 0.9475246198682851,
+          "raw_pre_adv_positive": 0.20062024245841556,
+          "median_steps_remaining_pre": 26.0
+        },
+        "1.0": {
+          "pre_adv_mc_sign_agreement": 0.9441217930645616,
+          "actor_gradient_norm": 0.0941924555135724,
+          "cosine_mc": 0.939382352279123,
+          "pre_cosine_mc": 0.9272178936489299,
+          "pre_signed_projection": 0.94601403778291,
+          "raw_pre_adv_positive": 0.1973498731322244,
+          "median_steps_remaining_pre": 26.0
+        }
+      }
+    }
+  },
+  "iql_weight_rotation_deg": {
+    "iql-s0": 34.201855180704314,
+    "iql-s1": 76.50597186254089,
+    "iql-s2": 42.48143279836981
+  },
+  "ppo_deterministic_pre_release_closing_command_mps": {
+    "ppo-s0": 0.8058353925319136,
+    "ppo-s1": -0.27739107331799023,
+    "ppo-s2": 0.8466893821672379
+  },
+  "source_sha256": {
+    "results/m2_optimization_sandbox/m2-optimization-v1-b1-ppo-extended-s17.json": "dfcbb24eb5435cecf221614691e7473540709c283bac18042692f3192deb9823",
+    "results/m2_optimization_sandbox/m2-optimization-v1-b1-ppo-extended-s23.json": "30eaf39e151918b39971ef64df254a6fa26b5e8b98e7587495acdc107b6c30a0",
+    "results/m2_optimization_sandbox/m2-optimization-v1-b2-ppo-extended-s17.json": "31eb1530634e6eb49f45c70af2819d2fb612b6ad3dcf898404c1eaa307723937",
+    "results/m2_optimization_sandbox/m2-optimization-v1-b2-ppo-extended-s23.json": "f68e69f31acdb2e16d9bfe89bcb1dd3c9c5871e0a76f29ac617a18c315dc90ce",
+    "results/m2_optimization_sandbox/m2-optimization-v1-b3-ppo-extended-s17.json": "5837ef68abc9961454a5ad71869adb0577c7baf9965b75ee828f21e6f97f6c35",
+    "results/m2_optimization_sandbox/m2-optimization-v1-b3-ppo-extended-s23.json": "7b442d0594428beeb34b575781780b8ff70db98e0237ff7a20bf613db52bcae9",
+    "results/m2_optimization_sandbox/m2-optimization-v1-b4-ppo-extended-s17.json": "7aa182933b7852c18d4fd9695a840fb1d5efc48c8d1ddd585c952330e9144a89",
+    "results/m2_optimization_sandbox/m2-optimization-v1-b4-ppo-extended-s23.json": "92814e8fdb5916d72f3c7f87d4e6bc66077562d4b94df31e2779c44ed041cbfa",
+    "results/m3_official/ppo-s0/run.json": "40016cbde8dea5df6d50d41c830f289df187e2f9b01dd4c6b533b4ff3c47dcc1",
+    "results/m3_official/ppo-s1/run.json": "c974cb20e3ccc4b3c9d38c9c64165295edee84f378b6ae64da27a76c65e519c2",
+    "results/m3_official/ppo-s2/run.json": "57a929c1c6571cc44082a31d73ea9632d4b6df09f8b6176dc073cb384758c255",
+    "results/m3_failure_modes/gate_b1/outputs/gradients.csv": "536c2c18015b26fc61524f66b01b1022759430fa485b5d18c0288d8584f92df1",
+    "results/m3_failure_modes/gate_b2/outputs/action_phase.csv": "75ae39c83e8d68d2fc5b23e3e8d59879e252b65062da6e714c869702abb81aad"
+  },
+  "independent_diagnostic_archive_sha256": "b4159845116bf293f5de801296a717a96ca08bd95f4fc5c401cbeab357b8dd95"
+}

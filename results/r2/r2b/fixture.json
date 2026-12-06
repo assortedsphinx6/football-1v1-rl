@@ -1,0 +1,39 @@
+{
+  "e2_conditional_checks": {
+    "0.0": {
+      "joint_log_density_abs_error": 3.552713678800501e-15,
+      "conditional_kl_max_abs_error": 3.2959746043559335e-16,
+      "conditional_entropy_nats": [
+        -0.49051913723550955,
+        0.8376069429511439,
+        0.7489167418768995,
+        1.241171955612923,
+        -0.6377514633734992,
+        0.20460246794757297,
+        1.0346695772064967,
+        1.2753898896791738
+      ]
+    },
+    "0.9": {
+      "joint_log_density_abs_error": 1.1368683772161603e-13,
+      "conditional_kl_max_abs_error": 3.2959746043559335e-16,
+      "conditional_entropy_nats": [
+        -0.49051913723550955,
+        -5.5111465312151395,
+        -0.8888125882500382,
+        1.241171955612923,
+        -3.5927206686376163,
+        -7.680716173882183,
+        1.0346695772064967,
+        -0.03555707202136166
+      ]
+    }
+  },
+  "unsigned_crossing_fraction": 1.0,
+  "active_fraction_by_advantage_assignment": [
+    1.0,
+    0.0
+  ],
+  "optimizer_updates": 0,
+  "rollouts": 0
+}
