@@ -1,0 +1,55 @@
+{
+  "platform": "macOS-26.3-arm64-arm-64bit",
+  "machine": "arm64",
+  "cpu": "Apple M1",
+  "physical_cores": 8,
+  "logical_cores": 8,
+  "ram": 17179869184,
+  "available_ram": 3513548800,
+  "disk_total": 494384795648,
+  "disk_free": 44364128256,
+  "mps_built": true,
+  "mps_available": true,
+  "cuda_build": null,
+  "cuda_available": false,
+  "torch": "2.9.1",
+  "numpy": "2.2.6",
+  "blas": {
+    "name": "accelerate",
+    "version": "unknown",
+    "openblas configuration": "unknown"
+  },
+  "graphics": {
+    "spdisplays_mtlgpufamilysupport": "spdisplays_metal4",
+    "spdisplays_vendor": "sppci_vendor_Apple",
+    "sppci_cores": "7",
+    "sppci_model": "Apple M1"
+  },
+  "python": "3.11.4",
+  "versions": {
+    "setuptools": "80.9.0",
+    "numpy": "2.2.6",
+    "gymnasium": "1.2.2",
+    "torch": "2.9.1",
+    "stable-baselines3": "2.7.1",
+    "matplotlib": "3.10.7",
+    "pytest": "8.4.2",
+    "ipykernel": "7.1.0",
+    "nbconvert": "7.16.6",
+    "pandas": "2.3.3",
+    "pillow": "12.0.0"
+  },
+  "occupied": [
+    {
+      "pid": 98126,
+      "checkout": "football-1v1-rl-r2",
+      "entry": "supervise.py"
+    },
+    {
+      "pid": 98132,
+      "checkout": "football-1v1-rl-r2",
+      "entry": "experiment.py"
+    }
+  ],
+  "ac": true
+}

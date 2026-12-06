@@ -1,0 +1,32 @@
+{
+  "source": {
+    "commit": "2832fedd0d463de0966d6128214d4d3b21806593",
+    "seal": "1e83334989c4cacd630be642859bf21a134f9e1f1ea9bfff67022cfdc1c2c9a4",
+    "time_unix": 1796593439.968682,
+    "capacity": {
+      "available": 3891970048,
+      "free": 44243841024,
+      "ac": true,
+      "competitors": []
+    }
+  },
+  "state": "consumed failed before first cell",
+  "external_s": 35.32985470800122,
+  "cells_started": 0,
+  "scenarios": 0,
+  "train_steps": 0,
+  "evaluation_episodes": 0,
+  "evaluation_steps": 0,
+  "optimizer_steps": 0,
+  "timed_rates": null,
+  "peak_sampled_rss": 261275648,
+  "evidence_sha256": {
+    "entry.json": "ea06a09aac5977b043363b4a54ae14901564080e2d8dd6db3ed9d76f814346e2",
+    "m1-cpu/entry.json": "fd2a9be745147a19124eed077afc64d4d9540568dda286f3b781c39853702d07",
+    "m1-cpu/hardware.json": "1c958d7fa8bf221f452b03e7920a87cd011241851afbd69e3d25019c9855c11f",
+    "m1-cpu/provenance.json": "a00154748208040f983055c7d480b2dd37066a83c38d91533242da12605ae33c",
+    "m1-cpu/worker.log": "80aa330dbe8c5e136343a6db594cf9127792c68ee8b8754b7377dd1b99ba6962",
+    "samples.jsonl": "394b5eb4e7bc3ad740a062befcb8be52592d54bb3e5cf4cf7afeee35b8e62eb6",
+    "stopped.json": "79d359d2ed00d8060bc1f97e9abc5e88006a382af8783ff9557425d0b44ebbd4"
+  }
+}

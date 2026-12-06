@@ -1,0 +1,74 @@
+{
+  "cpu_log": [
+    "macOS-26.3-arm64-arm-64bit, Torch 2.9.1, CPU/1 thread; mandatory original init/prediction bytes: True",
+    "bc-s0: checkpoint/tensors exact; init bytes=True; prediction bytes=True; rows=11433; max absolute action error=0",
+    "bc-s1: checkpoint/tensors exact; init bytes=True; prediction bytes=True; rows=11433; max absolute action error=0",
+    "bc-s2: checkpoint/tensors exact; init bytes=True; prediction bytes=True; rows=11433; max absolute action error=0",
+    "iql-s0: checkpoint/tensors exact; init bytes=True; prediction bytes=True; rows=11433; max absolute action error=0",
+    "iql-s1: checkpoint/tensors exact; init bytes=True; prediction bytes=True; rows=11433; max absolute action error=0",
+    "iql-s2: checkpoint/tensors exact; init bytes=True; prediction bytes=True; rows=11433; max absolute action error=0"
+  ],
+  "mps_fallback": false,
+  "mps": {
+    "bc-s0": {
+      "shape": [
+        11433,
+        2
+      ],
+      "max_abs": 5.066394805908203e-07,
+      "rms": 6.868176952541585e-08,
+      "original_prediction_bytes": false,
+      "fits_default_close": true
+    },
+    "bc-s1": {
+      "shape": [
+        11433,
+        2
+      ],
+      "max_abs": 4.76837158203125e-07,
+      "rms": 8.588080348904793e-08,
+      "original_prediction_bytes": false,
+      "fits_default_close": true
+    },
+    "bc-s2": {
+      "shape": [
+        11433,
+        2
+      ],
+      "max_abs": 5.364418029785156e-07,
+      "rms": 8.18678583686415e-08,
+      "original_prediction_bytes": false,
+      "fits_default_close": true
+    },
+    "iql-s0": {
+      "shape": [
+        11433,
+        2
+      ],
+      "max_abs": 4.172325134277344e-07,
+      "rms": 6.998662991488686e-08,
+      "original_prediction_bytes": false,
+      "fits_default_close": true
+    },
+    "iql-s1": {
+      "shape": [
+        11433,
+        2
+      ],
+      "max_abs": 4.172325134277344e-07,
+      "rms": 7.407750797418164e-08,
+      "original_prediction_bytes": false,
+      "fits_default_close": true
+    },
+    "iql-s2": {
+      "shape": [
+        11433,
+        2
+      ],
+      "max_abs": 4.172325134277344e-07,
+      "rms": 7.846153667103082e-08,
+      "original_prediction_bytes": false,
+      "fits_default_close": true
+    }
+  }
+}

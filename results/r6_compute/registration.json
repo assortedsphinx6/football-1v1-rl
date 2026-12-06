@@ -1,0 +1,99 @@
+{
+  "version": "r6-local-v2",
+  "base": "d52115ef8ea5f57d29f14c58648bddca849f5d88",
+  "steps": 4096,
+  "train": [
+    2000025000,
+    2000050000
+  ],
+  "stream_seed": 2000306112,
+  "policy_seed": 2000306111,
+  "wall_s": 1764,
+  "ram_min": 2147483648,
+  "ram_floor": 1073741824,
+  "disk_min": 2147483648,
+  "devices": {
+    "m1-cpu": {
+      "backend": "cpu",
+      "os": "Darwin",
+      "arch": [
+        "arm64"
+      ],
+      "order": [
+        "ppo",
+        "sac"
+      ],
+      "eval": [
+        2000200064,
+        2000200096
+      ]
+    },
+    "m1-mps": {
+      "backend": "mps",
+      "os": "Darwin",
+      "arch": [
+        "arm64"
+      ],
+      "order": [
+        "sac",
+        "ppo"
+      ],
+      "eval": [
+        2000200096,
+        2000200128
+      ]
+    }
+  },
+  "sha256": {
+    "src/football_rl/__init__.py": "2489858f72a6aa479b5444c639a85b857721e8335a027cc2937607446028960a",
+    "src/football_rl/action_profiles.py": "43c148485dc180514ceea152ee10c289dc5fc681eaaa555031ef4117fe19b8fc",
+    "src/football_rl/action_sandbox.py": "37a02e93bd5c4b8857e3eacb2d4e61a4d0bc7c3a6d8ca7ca5c45d6c80b27c44c",
+    "src/football_rl/behavior_diagnostics.py": "6af0c5609df84bf2fbe146d9a1f982fbb67070c589d217be5e0a5df862c6d960",
+    "src/football_rl/config.py": "385042f5e9e081c0075dc0cb8a289bdf1c31d305eb0c77ebda7293d4c4d8d44b",
+    "src/football_rl/diagnostic_runs.py": "a1691b9edf0042158334828f76c5a47d3b87fc6de99b4eb603114da4cfea8e4d",
+    "src/football_rl/env.py": "6c67931a90ebb3215b9b36a4797f42f09e9ac25a28f048837fc4ce96e0a18b54",
+    "src/football_rl/evaluation.py": "fdbd2e79eabf117b85d95490f150c79cb8f71cc91606646312f31df5dd17e7fc",
+    "src/football_rl/geometry.py": "f1c02ef752aeeda3623c0490e4379da3c997ba66911f10121caf219a23c38eff",
+    "src/football_rl/official.py": "450dfabd4a01beca744b6eb433a8affa864c97d9819b67ae3a90f43888713fdb",
+    "src/football_rl/offline_collect.py": "e43627ef22cf3afb56aa69eb2e3ee50797bb81b0576269ea005d779f1bbcfd99",
+    "src/football_rl/offline_data.py": "af56f1c17c9485a9064414a1ecd0ca45af91fea12ebba40da3ed2c67504cd035",
+    "src/football_rl/offline_learning.py": "ee8e6bf55cd7730e31c692b62433b6765e2943ae12fa6fd4cf8caf045e148523",
+    "src/football_rl/opponents.py": "d458af7c8c3b0d1dd7732de69c6204de458defdbb6ae3680e23df10546665945",
+    "src/football_rl/optimization_sandbox.py": "35d6650580df9561fc03f5ba47d3968570bd52f2a78f2a030b0da9ed7a6c1004",
+    "src/football_rl/ppo_actions.py": "268ecb8c286327225267d2c0a24cff3ddd74dd9848826ba4b7945394a8cc022a",
+    "src/football_rl/qa/__init__.py": "40019871dbb03e6da351a3f953e914776e9736438224e58b5bed2f114c092714",
+    "src/football_rl/qa/calibration.py": "99bf7152a9b03213bce80f701ca1ffd9b3fa4af42946b16af07540061bf15c80",
+    "src/football_rl/qa/m3_tables.py": "4704e3e08c99a24ba576bfec238128d0f5f7fe96f515ca846273049f498630ef",
+    "src/football_rl/qa/m4.py": "8c0b81debc2ce7756e30356f881907c6edc88ec6b56fc8d879a3e966261bce2a",
+    "src/football_rl/qa/m4_inventory.py": "200ff84d3364422a87e3c330cefd4c3f1a71ab72ef2d0fe47b51df1a8727eab8",
+    "src/football_rl/reference.py": "a618b389b83b1b3297bfaacc359b1a70b87e027f52b109fb570a5ca87d74dc92",
+    "src/football_rl/render.py": "fef67b8b2026ba3a55140c2866a5a219d7a23ed0bef48f0cc288bc3c2a10a136",
+    "src/football_rl/reward_sandbox.py": "44a88f3434eb9e41e7834f3e6f9f4971f9becdf844a8305a55ace4e01e24432e",
+    "src/football_rl/shaping.py": "55ddb188ecec119a0d6a1da2225734a758cc315af05959b0aaffc3e91ad9c3cb",
+    "src/football_rl/terminal_reward.py": "ce2df7e8fb855c360c8308dd0103732326af8b57026a913c15ed3982ca70424f",
+    "src/football_rl/training.py": "9ccedc1bcf8917cffcb59188bbdf06c2df0cf7de400b79d0c33472785de04f18",
+    "configs/m2_action_sandbox.json": "23778cc2256d05589ac55d41262b8af7d05baa8e7a828158b4cfedabb9f6eb62",
+    "configs/m2_diagnostics.json": "a209fc6744666001cf9f810f5e4e48cd7ae1683617fab9c1c820e4c204b67833",
+    "configs/m2_optimization_sandbox.json": "5850d0abe45a09ad2c91c9e9faae69a0f8ed722ce4611c5518ee786bbb340cdc",
+    "configs/m2_readiness.json": "959c0e274839600db7c35627268a9b1db0a12bb566865227bafc692bdc5211c4",
+    "configs/m2_reward_sandbox.json": "0b974489016a9997afa2910497dc49a693bb91133aa999abbf975369e1cfc8fb",
+    "configs/m3_official.json": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644",
+    "configs/m4_offline.json": "6d2b9ac15ff98226d3d4d685ab5e4d7e7e7b4ec34986575d8111093fd7a55e9a",
+    "configs/ppo_smoke.json": "8b20dd2a7aff9fa8e39204f0f729a16937bec45f1004270231050d233ade8bfc",
+    "pyproject.toml": "0373f640ff62670bb9377fb1bd219a4736a53c710494e21a8aaae52ef857ab10",
+    "results/r6_compute/PROTOCOL.md": "288e9f80512121d18961a7e5ca29382cb59908d2d3e2d46b7384c14e3faafdc0",
+    "results/r6_compute/namespace.py": "1a2db16ec916596b8cb7171f6b8532914e1c430b8dc674f1246f8750e3b23cd9",
+    "results/r6_compute/namespace.json": "3cbdd8912d2d1c386b4efb88139a28caafe0928c0af1a610c180ed2c2d88f257",
+    "results/r6_compute/pilot.py": "90b85ce70a31bac8d42d5c38921e8024850893c3e70ec9d0e5f6827714aa8993",
+    "results/r6_compute/mechanical.py": "551b78259cfc6bfe7c538d19d00a7572cfac3f4b3bf41f4df25cff21fa95becf",
+    "results/r6_compute/mechanical.json": "805fa7c869fbc72c3ae05834d6b9f98c0d5a45a8bd9bc67b1701507c20806979",
+    "results/r6_compute/supervise.py": "a112801ecf740eac6d330896b8492ebd3ce0e3c6524b41a5daae856dacf790a5",
+    "results/r6_compute/launch_v1/registration.json": "1e83334989c4cacd630be642859bf21a134f9e1f1ea9bfff67022cfdc1c2c9a4",
+    "results/r6_compute/launch_v1/readback.json": "933d955674db3daa4431e7239d223bd59062d48964c811a7155e149c97a312d8",
+    "results/r6_compute/readback.py": "ce7a45c69d4ae0471bbf3798abf1c754a001eccecab2e86497b897807ff15391",
+    "results/r6_compute/test_cell_entry.py": "9640a74ca9d08a7abf074599c25be0f26445a98ed7f959c29492d703d3e6a0e3"
+  },
+  "cumulative_wall_s": 1800,
+  "previous_seal": "1e83334989c4cacd630be642859bf21a134f9e1f1ea9bfff67022cfdc1c2c9a4",
+  "previous_external_s": 35.32985470800122
+}
