@@ -1,0 +1,32 @@
+{
+  "prior_commit": "117944037def58215fe229d0b724fb2c1f6037dc",
+  "raw_files": 83,
+  "raw_bytes": 1049641795,
+  "verified_prior_published_files": 29,
+  "manifest_sha256": "f9617ea606d61f1838de3157aa629b0c4586162b969cb9b3953b4becb5bb27c6",
+  "interruption_receipt_sha256": "6d6df0a4bf1c230881d1326ae2d6126e9a8f08a57f394cfec4f07dd36d05bcda",
+  "resource_series_sha256": "c0c445f3f7a9b54d77929982b9e7c4d93f10fb02322e1f3240d7655f32d1f3ed",
+  "process_sample_sha256": "1102b1464758f3f1b2061f0cc7ada13b391d154837d74452c803d0b5bb42f1d3",
+  "launch_wrapper_sha256": "f330c783918403f7d80d7c161b004213aacee3d1fab1c1e8d7ab2efbd659273e",
+  "console_sha256": "cace1071573ef725e762e8856427937617c8c67e5d0784c45c0e854e56a803a8",
+  "clock": "America/Chicago CST",
+  "monitor_created_unix": 1796529694.304993,
+  "last_monotonic_elapsed_s": 2104.341,
+  "last_monitor_mtime_unix": 1796531798.5887933,
+  "last_scientific_mtime_unix": 1796531814.101572,
+  "shutdown_log": "2026-12-06T04:36:37.791Z info [mac-system-shutdown] macOS system shutdown requested; allowing app quit",
+  "shutdown_log_line_sha256": "36b31f71a154690b5e7ca7acbfa0088ea757948ee09361a69e676bca1d00e928",
+  "last_command_records": [
+    "shutdown time Sat Dec 5 22:36",
+    "reboot time Sat Dec 5 22:37"
+  ],
+  "next_kernel_boot_unix": 1796531838.698364,
+  "boot_minus_prelaunch_file_creation_s": 2144.393371105194,
+  "conservative_original_charge_s": 2160,
+  "recovery_cap_s": 3240,
+  "combined_charge_ceiling_s": 5400,
+  "original_exit_status": null,
+  "fourth_fresh_ledger_and_final_isolation": "unresolved",
+  "original_signal": null,
+  "interpretation": "Host shutdown overlaps the last monitor sample and final diagnostic write. New boot bounds the lifetime of the old worker; specific worker exit and shutdown initiator unavailable."
+}

@@ -1,0 +1,67 @@
+{
+  "experiment": "D1 seed-103-only recovery v1",
+  "accepted_checkpoint": "117944037def58215fe229d0b724fb2c1f6037dc",
+  "checklist": "0577771008a970ec0e970610995d9425756d457b",
+  "baseline": "27527610ce9f31cf62d5ba95ccd2f526e74a1114",
+  "native_driver_registration": "1827824593021abfd1ea7c1cb87d7aa96897207869308a961a7a43e85794db85",
+  "recovery_artifact_root": "artifacts/d1-seed103-recovery-v1",
+  "seed": 103,
+  "reset_stream": 39103,
+  "arms": [
+    "auto",
+    "auto_0.01"
+  ],
+  "target_entropy": -2,
+  "training_range": [
+    960000000,
+    970000000
+  ],
+  "diagnostic_range": [
+    950020000,
+    950020100
+  ],
+  "fresh_range": [
+    950021000,
+    950021100
+  ],
+  "steps": [
+    0,
+    10240,
+    20480,
+    30720,
+    40960
+  ],
+  "pair_train": 81920,
+  "pair_warmup": 1024,
+  "pair_updates_per_optimizer": 80896,
+  "diagnostic_encounters": 1000,
+  "diagnostic_steps_cap": 160000,
+  "fresh_encounters": 200,
+  "fresh_steps_cap": 32000,
+  "debit_unknown_102": [
+    100,
+    16000
+  ],
+  "original_time_charge_seconds": 2160,
+  "recovery_seconds": 3240,
+  "cleanup_reserve_seconds": 5,
+  "combined_seconds": 5400,
+  "auto_retries": 0,
+  "files": {
+    "results/m3_failure_modes/d1_recovery/PROTOCOL.md": "7e7dbec4cf1017420f287676f05df212ec7a963b1993557762498c6953e6aef9",
+    "results/m3_failure_modes/d1_recovery/evidence.py": "28770f7f5d542b5b0146a749fa131c9166b5b3a1933cabf240128830553e78db",
+    "results/m3_failure_modes/d1_recovery/worker.py": "c006aa7efa374ac7b340f59f90a0979a4cd5f940b383c613ea9a3343d07fd52c",
+    "results/m3_failure_modes/d1_recovery/supervise.py": "fe4d146351aa5244845fe954ad7c0ecada28c23a3364f57fc6ccb9a5edca8d80",
+    "results/m3_failure_modes/d1_recovery/synthetic.py": "87957032b4e9d0bfa162304f1399ab016d8c4a4aa17f983d32ff78771672e9f2",
+    "results/m3_failure_modes/d1_recovery/custody.json": "7491673fd0af46f84e8fb89eb26a0ddc8797bd88b57fd0743e551a2e0c22bec4",
+    "results/m3_failure_modes/gate_d1/registration.json": "1827824593021abfd1ea7c1cb87d7aa96897207869308a961a7a43e85794db85",
+    "results/m3_failure_modes/gate_d1/run.py": "5042983672f61ecae854317774cb4c5710253dae8a21c3066a98b0e0941b306e",
+    "results/m3_failure_modes/gate_d1/trace_d1.py": "9662d5ad2f450bfc2f0da4c1222e84fdacdb38370790cc9a5d0c955a14e7d044",
+    "results/m3_failure_modes/gate_d1/analysis_d1.py": "5dcbfd4f240bdbb82a0d37299784df2623a25f869f599792cd3da92c6015f9b1",
+    "results/m3_failure_modes/gate_d1/test_synthetic.py": "f89013509b138a54102a111f1bfe795a92c005d16bc4c26e3bc566b2177d0a94",
+    "results/m3_failure_modes/gate_d1/runtime.json": "06297962dc501c2a0fcab8c4d2bb13ced540fd7de79b3e933209bc32adae6e6e",
+    "configs/m3_official.json": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644",
+    "results/m3_failure_modes/gate_c1_v2/run.py": "0d10937c04aa3537d7d2574b8ce3e32e1976ea422a1c9a402fb314c12f1be457",
+    "results/m3_failure_modes/D1_IMPLEMENTATION_READINESS.md": "e2b63e2ecc11978d7ec59d1fd2d5240fc48c190274d6561be2939a984f659cee"
+  }
+}

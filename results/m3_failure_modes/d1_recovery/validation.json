@@ -1,0 +1,127 @@
+{
+  "status": "passed synthetic validation; pending independent release",
+  "registration_sha256": "dd7ea422ab2f40080fb938a66e26c64db172a6fbb3d16ed5ef7d6c61993c64bf",
+  "python": "3.11.4, isolated mode, CPU",
+  "scientific_encounters": 0,
+  "training_transitions": 0,
+  "optimizer_updates": 0,
+  "empirical_namespace_created": false,
+  "local_fixture_path": "artifacts/d1-recovery-synthetic/os-ng8bri65",
+  "submitter": {
+    "pid": 11976,
+    "time_mono": 2053.112789791
+  },
+  "lifecycle": {
+    "success": {
+      "receipt": "complete.json",
+      "reason": null,
+      "service_facts": null,
+      "exit_codes": {
+        "auto": 0,
+        "auto_0.01": 0
+      },
+      "elapsed_s": 3.276914874999875,
+      "supervisor_pid": 11991,
+      "parent_pid": 1,
+      "process_group": 11991,
+      "monotonic_deadline": 2113.040801166,
+      "sha256": {
+        "complete.json": "a7456af893c604fc50dedc42954c09723214cdfd7a78723bdda40a77343c6e21",
+        "identity.json": "eb9dd7f1b1c822667b1dd807d82df68e036b7fbfcf9abbf797ca9cca4ce37e2a",
+        "launch.json": "44d3a81b406440cc51149813f1ffcdf9dfb356373d2ea6836c5d3a2bd10c6274",
+        "resources.jsonl": "1cb7469d8576d555ea8bac3a6603cdec1d9d2d2bf38cd833b4c09157d4ff4a4a",
+        "barriers.jsonl": "dae8b82f6a6fd5663ed0c3bdd525ddc57fa2c7930c367e4ea7aa06484993761c",
+        "processes.jsonl": "5a323228a7f3f1502d8f0e68a68b61f421cf028afdaed607abcc2a405a952d65"
+      }
+    },
+    "mismatch": {
+      "receipt": "stopped.json",
+      "reason": "ValueError('paired warmup')",
+      "service_facts": null,
+      "exit_codes": {
+        "auto": -15,
+        "auto_0.01": -15
+      },
+      "elapsed_s": 0.6491436249998515,
+      "supervisor_pid": 11994,
+      "parent_pid": 1,
+      "process_group": 11994,
+      "monotonic_deadline": 2113.062762083,
+      "sha256": {
+        "stopped.json": "0192ad536dd5f5c3f00592efc56c666b1c73ef869fbafbb26d8f1a3a6771c99d",
+        "identity.json": "2c8ed38475e957033cb3784ccf2b9de2895b25b1d7411363ff0d2b19446c72ee",
+        "launch.json": "e1fb51f4b126caa81c39b858cae4e796e7475a81ca31b6b24594d40882faaec0",
+        "resources.jsonl": "a27be38184dc0c12e94773d29cbe9e0518588c175c77f7d8a1f7abe7a1da6faa",
+        "barriers.jsonl": "b21499b0de3ed88214b15205faeb6d9e1861e78536e9dc0ccf6666072d41d3f5",
+        "processes.jsonl": "9ecfcb210a5c5a857824f320071361a493cb7e508a5e799d2ba1df90007226ee"
+      }
+    },
+    "timeout": {
+      "receipt": "stopped.json",
+      "reason": "ValueError('monotonic scientific cutoff')",
+      "service_facts": null,
+      "exit_codes": {
+        "auto": -15,
+        "auto_0.01": -15
+      },
+      "elapsed_s": 13.087180707999778,
+      "supervisor_pid": 11997,
+      "parent_pid": 1,
+      "process_group": 11997,
+      "monotonic_deadline": 2071.078972833,
+      "sha256": {
+        "stopped.json": "e766f3d59846737e7509b21493f08619f39756a6befa7690bde369baa2d1d9b0",
+        "identity.json": "42c429100f9c07a1bc3f671b702e4b15bfc7d86ba8d028a61624d52b8276b076",
+        "launch.json": "77cfd5aa8dee83ff5b1a9cbec7a659b45b733b0eebea3787a704ee80b4cb552a",
+        "resources.jsonl": "dba9086bf4144f94d40c760810ae9526e6de60fa5cf0fa4b6567513efff784a5",
+        "barriers.jsonl": "9e23f31d39977dadc700b2fc60a0ec62bfa62644cf378c2ba6bbb297fe8cbcbe",
+        "processes.jsonl": "8e491806177afcdffc6db1d12d680daba0dd9ba18f1b28aab694d28b17b522d3",
+        "grandchild.json": "6fcfce5c5a01ad52783a989599d58d16d07c8d0fc1bcb5350597c8e046a3f62b"
+      }
+    },
+    "guardian-loss": {
+      "receipt": "stopped.json",
+      "reason": "launchd recorded exit without supervisor receipt",
+      "service_facts": [
+        "state = not running",
+        "last terminating signal = Killed: 9"
+      ],
+      "exit_codes": null,
+      "elapsed_s": null,
+      "supervisor_pid": 12000,
+      "parent_pid": 1,
+      "process_group": 12000,
+      "monotonic_deadline": 2113.095501875,
+      "sha256": {
+        "stopped.json": "7b2e4a092f48e17bf9f9e6fe9705cc28d844755a0cc60a42b573bbec48b49852",
+        "identity.json": "8c2480ff316975629b074af45bb1b3cd79e41e067eec2523027e91247b441d7e",
+        "launch.json": "62dfaf40b4c4b75d0c60c6665caf03c15ee26b9910ceed877e221eea9f9597a1",
+        "resources.jsonl": "ce2f2314ab18b54b0e8168138be050d336f5aa22b07d89d85ce898699ead0488",
+        "barriers.jsonl": "e0a7dce476af496788ef28c005233d031960c7b0ae5f41cd341e2eb2cf415b53",
+        "processes.jsonl": "a113fad94c17df3cc5612c16cdba6f2142ad2deda43f0f6014fed286b65a762c",
+        "grandchild.json": "208e09e86414ffcabfaee5a0ee1f38158a4181c722924ced80ddf83b1fe8653a"
+      }
+    }
+  },
+  "checks": [
+    "Intent/commit journal retained a single pending synthetic step",
+    "Seed-103 worker and snapshot entry points routed to mock native functions with the original inputs and return values",
+    "Wrong checkpoint bank, arm, seed and path rejected",
+    "Mock full census for both arms passed; missing encounter rejected",
+    "Three-pair calculation passed the inclusive 3.50 pp boundary and rejected a lower gain",
+    "Both successful mock workers exited 0 after launchd took ownership; each journal recorded one reset and two steps",
+    "Warm-up mismatch stopped the pair before its second release",
+    "Deadline and abrupt-supervisor-loss checks each verified the synthetic grandchild was absent from the job group before unloading",
+    "Pinned production --verify-only succeeded; exact original 83-file manifest, 29 published files, authenticated sources, runtime pins and unused release namespace verified"
+  ],
+  "preparation_history": [
+    "Startup deadlines expired during macOS Desktop consent; preserved stopped fixtures with zero worker exposure",
+    "An intermediate mock lacked ResearchEnv in its fake native globals and stopped before job submission; fixture corrected",
+    "The final four actual-worktree LaunchAgent fixtures passed, and all four test services were unloaded"
+  ],
+  "commands": [
+    "../football-1v1-rl/.venv/bin/python -IB results/m3_failure_modes/d1_recovery/synthetic.py submit",
+    "../football-1v1-rl/.venv/bin/python -IB results/m3_failure_modes/d1_recovery/synthetic.py verify \"$PWD/artifacts/d1-recovery-synthetic/os-ng8bri65\"",
+    "../football-1v1-rl/.venv/bin/python -IB results/m3_failure_modes/d1_recovery/supervise.py --verify-only"
+  ]
+}
