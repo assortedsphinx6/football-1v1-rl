@@ -1,0 +1,1578 @@
+{
+  "950050000": {
+    "summary": {
+      "gap_m": 1.3672911432664459,
+      "approach_mps": 3.918799253234824,
+      "closing_mps": 7.218981639811938,
+      "pursuit_s": 2.0,
+      "longest_pursuit_s": 2.0,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 4.084825855536796,
+      "free_acceleration_mps2": 2.6357178684388347,
+      "pre_release_s": 2.1,
+      "radial_fraction": 0.20930232558139536,
+      "box_saturation": 0.0,
+      "acceleration_cap": 0.3023255813953488,
+      "interception": 0,
+      "prevention": 1,
+      "outcome": "save",
+      "steps": 43,
+      "release_state": {
+        "attacker": [
+          14.157266361973308,
+          -2.329964122096743
+        ],
+        "attacker_v": [
+          3.342551385619254,
+          0.0
+        ],
+        "ball": [
+          14.157266361973308,
+          -2.329964122096743
+        ],
+        "ball_v": [
+          3.342551385619254,
+          0.0
+        ],
+        "keeper": [
+          15.50482369252725,
+          -2.098502869777485
+        ],
+        "keeper_v": [
+          -3.8807822208963625,
+          -1.1572001385485342
+        ],
+        "shot": false,
+        "time": 2.1
+      },
+      "trace_sha256": "2b66e556a511c37c1af73a8c8bdbba3630035af67c9604a6007a35f71b88b569"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 1.3338838730858882,
+      "upper": 1.333883873085889
+    }
+  },
+  "950050001": {
+    "summary": {
+      "gap_m": 4.841968629611765,
+      "approach_mps": 3.4742944905882567,
+      "closing_mps": 8.349599587143308,
+      "pursuit_s": 1.15,
+      "longest_pursuit_s": 1.15,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.725573093345835,
+      "free_acceleration_mps2": 6.917009315874244,
+      "pre_release_s": 1.25,
+      "radial_fraction": 0.5517241379310345,
+      "box_saturation": 0.3448275862068966,
+      "acceleration_cap": 0.6896551724137931,
+      "interception": 0,
+      "prevention": 1,
+      "outcome": "save",
+      "steps": 29,
+      "release_state": {
+        "attacker": [
+          14.525462472228238,
+          -1.923803854231149
+        ],
+        "attacker_v": [
+          4.784923382793386,
+          -1.7146105973695713
+        ],
+        "ball": [
+          14.525462472228238,
+          -1.923803854231149
+        ],
+        "ball_v": [
+          4.784923382793386,
+          -1.7146105973695713
+        ],
+        "keeper": [
+          19.257074046026403,
+          -0.8959360977353626
+        ],
+        "keeper_v": [
+          -3.6004852500141853,
+          -2.699352878826755
+        ],
+        "shot": false,
+        "time": 1.25
+      },
+      "trace_sha256": "afc170b87d179c75ef9460a5378cf1a50a92fe3374696534801d8eabdb3e12ce"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 4.708417353059204,
+      "upper": 4.708417353059202
+    }
+  },
+  "950050002": {
+    "summary": {
+      "gap_m": 0.807518065554423,
+      "approach_mps": 3.822303901749806,
+      "closing_mps": 7.7922498617664,
+      "pursuit_s": 1.9,
+      "longest_pursuit_s": 1.9,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.9920168979144446,
+      "free_acceleration_mps2": 3.2086623624120336,
+      "pre_release_s": 2.0,
+      "radial_fraction": 0.5609756097560976,
+      "box_saturation": 0.0,
+      "acceleration_cap": 0.34146341463414637,
+      "interception": 0,
+      "prevention": 1,
+      "outcome": "save",
+      "steps": 41,
+      "release_state": {
+        "attacker": [
+          15.436137563305302,
+          2.758515283862659
+        ],
+        "attacker_v": [
+          4.047190649567008,
+          0.0
+        ],
+        "ball": [
+          15.436137563305302,
+          2.758515283862659
+        ],
+        "ball_v": [
+          4.047190649567008,
+          0.0
+        ],
+        "keeper": [
+          16.221758617813897,
+          2.5717400582315295
+        ],
+        "keeper_v": [
+          -3.0639087247837833,
+          1.2980304129553837
+        ],
+        "shot": false,
+        "time": 2.0
+      },
+      "trace_sha256": "f0b82f0f52e80c561be9a3b36d3da5b8f4f49f22935c4693c66672e6f8e3080a"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "feasible",
+      "lower": 0.6776336287112361,
+      "upper": 0.6776336287112357
+    }
+  },
+  "950050003": {
+    "summary": {
+      "gap_m": 6.959668557668711,
+      "approach_mps": 3.4042602140248195,
+      "closing_mps": 7.852265418177386,
+      "pursuit_s": 1.05,
+      "longest_pursuit_s": 1.05,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.673904193384012,
+      "free_acceleration_mps2": 7.411507791264712,
+      "pre_release_s": 1.1500000000000001,
+      "radial_fraction": 0.6571428571428571,
+      "box_saturation": 0.0,
+      "acceleration_cap": 0.8571428571428571,
+      "interception": 0,
+      "prevention": 0,
+      "outcome": "goal",
+      "steps": 35,
+      "release_state": {
+        "attacker": [
+          13.611968422392215,
+          -4.560108477837036
+        ],
+        "attacker_v": [
+          4.724876754877272,
+          -1.7456560667206087
+        ],
+        "ball": [
+          13.611968422392215,
+          -4.560108477837036
+        ],
+        "ball_v": [
+          4.724876754877272,
+          -1.7456560667206087
+        ],
+        "keeper": [
+          19.99211486337629,
+          -1.7796916342323383
+        ],
+        "keeper_v": [
+          -3.1884997454210033,
+          -3.0955288491672355
+        ],
+        "shot": false,
+        "time": 1.1500000000000001
+      },
+      "trace_sha256": "6f5628939870a6cad3b5b6dea5a45d9811bba07623441eeae16b0fa956694eda"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 6.868882303037807,
+      "upper": 6.8688823030378074
+    }
+  },
+  "950050004": {
+    "summary": {
+      "gap_m": 5.122515367262476,
+      "approach_mps": 3.4399944024710662,
+      "closing_mps": 8.766133644919869,
+      "pursuit_s": 1.0,
+      "longest_pursuit_s": 1.0,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.7240322285705423,
+      "free_acceleration_mps2": 4.117822311217468,
+      "pre_release_s": 1.1,
+      "radial_fraction": 0.6923076923076923,
+      "box_saturation": 0.4230769230769231,
+      "acceleration_cap": 0.46153846153846156,
+      "interception": 0,
+      "prevention": 1,
+      "outcome": "save",
+      "steps": 26,
+      "release_state": {
+        "attacker": [
+          14.637335093855402,
+          0.925156675305161
+        ],
+        "attacker_v": [
+          5.339622631091419,
+          0.0
+        ],
+        "ball": [
+          14.637335093855402,
+          0.925156675305161
+        ],
+        "ball_v": [
+          5.339622631091419,
+          0.0
+        ],
+        "keeper": [
+          19.74590597731435,
+          0.5474435347928484
+        ],
+        "keeper_v": [
+          -4.441993424486128,
+          0.7202044271052511
+        ],
+        "shot": false,
+        "time": 1.1
+      },
+      "trace_sha256": "e66dc767ef91ec5e08d470b0eb67ab71407c3d41a1197e4129fb8fff112c47c8"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 5.115821741706469,
+      "upper": 5.115821741706472
+    }
+  },
+  "950050005": {
+    "summary": {
+      "gap_m": 0.8302531007071129,
+      "approach_mps": 3.660133450498406,
+      "closing_mps": 6.909096980798157,
+      "pursuit_s": 1.75,
+      "longest_pursuit_s": 1.75,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.8353901449728336,
+      "free_acceleration_mps2": 6.140860408908207,
+      "pre_release_s": 1.85,
+      "radial_fraction": 0.2894736842105263,
+      "box_saturation": 0.34210526315789475,
+      "acceleration_cap": 0.6052631578947368,
+      "interception": 0,
+      "prevention": 1,
+      "outcome": "save",
+      "steps": 38,
+      "release_state": {
+        "attacker": [
+          16.171808306353224,
+          -1.9319692739938659
+        ],
+        "attacker_v": [
+          3.3280675399490183,
+          1.6054146750422291
+        ],
+        "ball": [
+          16.171808306353224,
+          -1.9319692739938659
+        ],
+        "ball_v": [
+          3.3280675399490183,
+          1.6054146750422291
+        ],
+        "keeper": [
+          16.99348332994925,
+          -1.8129299240618102
+        ],
+        "keeper_v": [
+          -3.5907845381337307,
+          0.562709581388317
+        ],
+        "shot": false,
+        "time": 1.85
+      },
+      "trace_sha256": "b7318156372dbf58767ac3fb16c7c70fccca46834286f8f05ae899588c4f96aa"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "feasible",
+      "lower": 0.4085815806448885,
+      "upper": 0.4085815806448876
+    }
+  },
+  "950050006": {
+    "summary": {
+      "gap_m": 7.599679701532418,
+      "approach_mps": 3.4062412807749003,
+      "closing_mps": 6.306151863029415,
+      "pursuit_s": 1.0,
+      "longest_pursuit_s": 1.0,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.6871200509378474,
+      "free_acceleration_mps2": 5.22148838516003,
+      "pre_release_s": 1.1,
+      "radial_fraction": 0.5862068965517241,
+      "box_saturation": 0.06896551724137931,
+      "acceleration_cap": 0.5862068965517241,
+      "interception": 0,
+      "prevention": 1,
+      "outcome": "save",
+      "steps": 29,
+      "release_state": {
+        "attacker": [
+          13.266192098874356,
+          4.9441121114915765
+        ],
+        "attacker_v": [
+          3.1236493822354614,
+          0.0
+        ],
+        "ball": [
+          13.266192098874356,
+          4.9441121114915765
+        ],
+        "ball_v": [
+          3.1236493822354614,
+          0.0
+        ],
+        "keeper": [
+          20.24710628148618,
+          1.9404528863308765
+        ],
+        "keeper_v": [
+          -3.602767015684157,
+          2.696306701897667
+        ],
+        "shot": false,
+        "time": 1.1
+      },
+      "trace_sha256": "8a3d57b4ca20886b42b4a61b4d341cfc8d5e0e9234f4f6f15409a573f9f4e7e4"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 7.570521049566507,
+      "upper": 7.570521049566505
+    }
+  },
+  "950050007": {
+    "summary": {
+      "gap_m": 2.079345921120025,
+      "approach_mps": 3.5428710912364054,
+      "closing_mps": 8.115104175546639,
+      "pursuit_s": 1.35,
+      "longest_pursuit_s": 1.35,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.760864233650922,
+      "free_acceleration_mps2": 5.722555176854075,
+      "pre_release_s": 1.4500000000000002,
+      "radial_fraction": 0.4838709677419355,
+      "box_saturation": 0.45161290322580644,
+      "acceleration_cap": 0.3870967741935484,
+      "interception": 0,
+      "prevention": 1,
+      "outcome": "save",
+      "steps": 31,
+      "release_state": {
+        "attacker": [
+          16.443042044038332,
+          1.4739817100651191
+        ],
+        "attacker_v": [
+          4.401841568011163,
+          2.050847770773212
+        ],
+        "ball": [
+          16.443042044038332,
+          1.4739817100651191
+        ],
+        "ball_v": [
+          4.401841568011163,
+          2.050847770773212
+        ],
+        "keeper": [
+          18.48076068501879,
+          1.0599983772131276
+        ],
+        "keeper_v": [
+          -3.5350556972337888,
+          2.784489399774208
+        ],
+        "shot": false,
+        "time": 1.4500000000000002
+      },
+      "trace_sha256": "d31e0b6ca8bf4d84bdb93d5dbe45054c7f8b77f7b9ed66cf2819cbef625dc29f"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 1.8392494528776817,
+      "upper": 1.8392494528776822
+    }
+  },
+  "950050008": {
+    "summary": {
+      "gap_m": 1.5634796790079142,
+      "approach_mps": 3.92570810554919,
+      "closing_mps": 8.064007731573206,
+      "pursuit_s": 1.9500000000000002,
+      "longest_pursuit_s": 1.9500000000000002,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 4.096257304011548,
+      "free_acceleration_mps2": 2.5379750337107168,
+      "pre_release_s": 2.0500000000000003,
+      "radial_fraction": 0.047619047619047616,
+      "box_saturation": 0.9523809523809523,
+      "acceleration_cap": 0.30952380952380953,
+      "interception": 0,
+      "prevention": 1,
+      "outcome": "save",
+      "steps": 42,
+      "release_state": {
+        "attacker": [
+          13.888937796184111,
+          -0.05187460105999797
+        ],
+        "attacker_v": [
+          4.138321447154996,
+          0.0
+        ],
+        "ball": [
+          13.888937796184111,
+          -0.05187460105999797
+        ],
+        "ball_v": [
+          4.138321447154996,
+          0.0
+        ],
+        "keeper": [
+          15.45240827003202,
+          -0.04650952170505221
+        ],
+        "keeper_v": [
+          -4.077196719872367,
+          -0.02652679622824721
+        ],
+        "shot": false,
+        "time": 2.0500000000000003
+      },
+      "trace_sha256": "b315cb35be88f47b0de42754292c03cb2c7c89e481021d6c65348c66eabe8a88"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 1.5412021963879976,
+      "upper": 1.541202196387997
+    }
+  },
+  "950050009": {
+    "summary": {
+      "gap_m": 0.6999999999999997,
+      "approach_mps": 3.7926967035880974,
+      "closing_mps": 6.572868630756432,
+      "pursuit_s": 1.955636327667384,
+      "longest_pursuit_s": 1.955636327667384,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.956100108559071,
+      "free_acceleration_mps2": 5.211024520908765,
+      "pre_release_s": 2.055636327667384,
+      "radial_fraction": 0.4523809523809524,
+      "box_saturation": 0.5,
+      "acceleration_cap": 0.3333333333333333,
+      "interception": 1,
+      "prevention": 1,
+      "outcome": "interception",
+      "steps": 42,
+      "release_state": null,
+      "trace_sha256": "6291b3007a235fd9dc3dcf9ec85301aaa5487d1cc8ef663f380eb415c2aecab9"
+    },
+    "reference": {
+      "rush": true,
+      "classification": "feasible",
+      "lower": null,
+      "upper": null
+    }
+  },
+  "950050010": {
+    "summary": {
+      "gap_m": 2.9802358270639426,
+      "approach_mps": 3.6420618171074257,
+      "closing_mps": 9.022671222176486,
+      "pursuit_s": 1.25,
+      "longest_pursuit_s": 1.25,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.8854328591370795,
+      "free_acceleration_mps2": 4.3989536856671565,
+      "pre_release_s": 1.35,
+      "radial_fraction": 0.5135135135135135,
+      "box_saturation": 0.7567567567567568,
+      "acceleration_cap": 0.5405405405405406,
+      "interception": 0,
+      "prevention": 0,
+      "outcome": "goal",
+      "steps": 37,
+      "release_state": {
+        "attacker": [
+          15.613135726673313,
+          0.4351458427136212
+        ],
+        "attacker_v": [
+          5.383504924652423,
+          0.0
+        ],
+        "ball": [
+          15.613135726673313,
+          0.4351458427136212
+        ],
+        "ball_v": [
+          5.383504924652423,
+          0.0
+        ],
+        "keeper": [
+          18.5916658927775,
+          0.33433099002378674
+        ],
+        "keeper_v": [
+          -4.487603342182868,
+          0.3337907177097012
+        ],
+        "shot": false,
+        "time": 1.35
+      },
+      "trace_sha256": "8d732c1dd67f019a34917be4206ff47097dd2777f83a09a2683c468905d921a6"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 2.9788594094532295,
+      "upper": 2.978859409453229
+    }
+  },
+  "950050011": {
+    "summary": {
+      "gap_m": 4.112367321256519,
+      "approach_mps": 3.7111708650415607,
+      "closing_mps": 8.609680860400074,
+      "pursuit_s": 1.55,
+      "longest_pursuit_s": 1.55,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.9122768839391586,
+      "free_acceleration_mps2": 5.042071803325848,
+      "pre_release_s": 1.6500000000000001,
+      "radial_fraction": 0.5405405405405406,
+      "box_saturation": 0.4864864864864865,
+      "acceleration_cap": 0.35135135135135137,
+      "interception": 0,
+      "prevention": 1,
+      "outcome": "save",
+      "steps": 37,
+      "release_state": {
+        "attacker": [
+          13.264773985996813,
+          0.17343898970371463
+        ],
+        "attacker_v": [
+          5.03551417900338,
+          0.3398512409745936
+        ],
+        "ball": [
+          13.264773985996813,
+          0.17343898970371463
+        ],
+        "ball_v": [
+          5.03551417900338,
+          0.3398512409745936
+        ],
+        "keeper": [
+          17.376403230671624,
+          0.2513488047038859
+        ],
+        "keeper_v": [
+          -4.464444903091395,
+          0.5645632889776554
+        ],
+        "shot": false,
+        "time": 1.6500000000000001
+      },
+      "trace_sha256": "be6b580306a73e815182c9f2795d783d29ce685283d6ba02ef78daff1afcd921"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 3.9666953965074585,
+      "upper": 3.96669539650746
+    }
+  },
+  "950050012": {
+    "summary": {
+      "gap_m": 0.7000000000000013,
+      "approach_mps": 3.8595581706145676,
+      "closing_mps": 7.307850990345371,
+      "pursuit_s": 1.9615768107456795,
+      "longest_pursuit_s": 1.9615768107456795,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 4.025771047033323,
+      "free_acceleration_mps2": 3.037567887295421,
+      "pre_release_s": 2.0615768107456796,
+      "radial_fraction": 0.6428571428571429,
+      "box_saturation": 0.0,
+      "acceleration_cap": 0.3333333333333333,
+      "interception": 1,
+      "prevention": 1,
+      "outcome": "interception",
+      "steps": 42,
+      "release_state": null,
+      "trace_sha256": "093fa189c9ebf2c13ecdd334cd8cefc81c060438d20e18141ce046c91140f1c8"
+    },
+    "reference": {
+      "rush": true,
+      "classification": "feasible",
+      "lower": null,
+      "upper": null
+    }
+  },
+  "950050013": {
+    "summary": {
+      "gap_m": 0.7000000000000001,
+      "approach_mps": 3.83224019393389,
+      "closing_mps": 7.7895610394002235,
+      "pursuit_s": 2.167818659391028,
+      "longest_pursuit_s": 2.167818659391028,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.982034554439443,
+      "free_acceleration_mps2": 5.9014468680086845,
+      "pre_release_s": 2.267818659391028,
+      "radial_fraction": 0.4782608695652174,
+      "box_saturation": 0.2391304347826087,
+      "acceleration_cap": 0.5869565217391305,
+      "interception": 1,
+      "prevention": 1,
+      "outcome": "interception",
+      "steps": 46,
+      "release_state": null,
+      "trace_sha256": "4657f8d232ace042efdd37027df18bb4a4868e8eac6537b5327f93ce59d46747"
+    },
+    "reference": {
+      "rush": true,
+      "classification": "feasible",
+      "lower": null,
+      "upper": null
+    }
+  },
+  "950050014": {
+    "summary": {
+      "gap_m": 1.8303683993320141,
+      "approach_mps": 3.6307475133790774,
+      "closing_mps": 8.418113345644134,
+      "pursuit_s": 1.35,
+      "longest_pursuit_s": 1.35,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.855420966538047,
+      "free_acceleration_mps2": 3.71646912212188,
+      "pre_release_s": 1.4500000000000002,
+      "radial_fraction": 0.41935483870967744,
+      "box_saturation": 0.03225806451612903,
+      "acceleration_cap": 0.41935483870967744,
+      "interception": 0,
+      "prevention": 1,
+      "outcome": "save",
+      "steps": 31,
+      "release_state": {
+        "attacker": [
+          16.73040520480377,
+          -2.3367898323969083
+        ],
+        "attacker_v": [
+          4.876661544560122,
+          0.0
+        ],
+        "ball": [
+          16.73040520480377,
+          -2.3367898323969083
+        ],
+        "ball_v": [
+          4.876661544560122,
+          0.0
+        ],
+        "keeper": [
+          18.52275618384111,
+          -1.9656746949838344
+        ],
+        "keeper_v": [
+          -3.9190662503242493,
+          -1.7085769325494766
+        ],
+        "shot": false,
+        "time": 1.4500000000000002
+      },
+      "trace_sha256": "e310630b85b52d8a3edf9c63af243cf23146e6f40ba3e236dbfa9b7c6e3019f4"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 1.791564103737496,
+      "upper": 1.791564103737498
+    }
+  },
+  "950050015": {
+    "summary": {
+      "gap_m": 6.452745317050308,
+      "approach_mps": 3.275440734490296,
+      "closing_mps": 7.224781893225208,
+      "pursuit_s": 1.05,
+      "longest_pursuit_s": 1.05,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.530331033201831,
+      "free_acceleration_mps2": 7.241371995752306,
+      "pre_release_s": 1.1500000000000001,
+      "radial_fraction": 0.4444444444444444,
+      "box_saturation": 0.3055555555555556,
+      "acceleration_cap": 0.8611111111111112,
+      "interception": 0,
+      "prevention": 0,
+      "outcome": "goal",
+      "steps": 36,
+      "release_state": {
+        "attacker": [
+          13.851711798780434,
+          3.373797407094848
+        ],
+        "attacker_v": [
+          4.495277078474146,
+          1.4014625695940683
+        ],
+        "ball": [
+          13.851711798780434,
+          3.373797407094848
+        ],
+        "ball_v": [
+          4.495277078474146,
+          1.4014625695940683
+        ],
+        "keeper": [
+          20.009429902329753,
+          1.4449558158967402
+        ],
+        "keeper_v": [
+          -3.1045831739902496,
+          3.2575393617153168
+        ],
+        "shot": false,
+        "time": 1.1500000000000001
+      },
+      "trace_sha256": "1dcc471b1e474ce162ed16f25a8482217f768e2a806af1ed621a010c5caecdd9"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 6.201153269465858,
+      "upper": 6.201153269465857
+    }
+  },
+  "950050016": {
+    "summary": {
+      "gap_m": 5.682878249981584,
+      "approach_mps": 3.6438202637092303,
+      "closing_mps": 8.217693353267519,
+      "pursuit_s": 1.35,
+      "longest_pursuit_s": 1.35,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.869603278367013,
+      "free_acceleration_mps2": 3.984444273241717,
+      "pre_release_s": 1.4500000000000002,
+      "radial_fraction": 0.47058823529411764,
+      "box_saturation": 0.058823529411764705,
+      "acceleration_cap": 0.4411764705882353,
+      "interception": 0,
+      "prevention": 1,
+      "outcome": "save",
+      "steps": 34,
+      "release_state": {
+        "attacker": [
+          13.055375949677664,
+          3.472905275536793
+        ],
+        "attacker_v": [
+          4.695058040352952,
+          0.0
+        ],
+        "ball": [
+          13.055375949677664,
+          3.472905275536793
+        ],
+        "ball_v": [
+          4.695058040352952,
+          0.0
+        ],
+        "keeper": [
+          18.569413055747386,
+          2.097950731924529
+        ],
+        "keeper_v": [
+          -3.9843525531660973,
+          2.0916344642596623
+        ],
+        "shot": false,
+        "time": 1.4500000000000002
+      },
+      "trace_sha256": "62054dd0a2cdd743ad6b793d1fc1b0d28aedb7d156ed08804b35cd4470aa686e"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 5.636872516996961,
+      "upper": 5.636872516996963
+    }
+  },
+  "950050017": {
+    "summary": {
+      "gap_m": 0.7000000000000005,
+      "approach_mps": 3.836761961731734,
+      "closing_mps": 6.973998008941363,
+      "pursuit_s": 2.1580829085279247,
+      "longest_pursuit_s": 2.1580829085279247,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.986823220687137,
+      "free_acceleration_mps2": 5.282185783655572,
+      "pre_release_s": 2.258082908527925,
+      "radial_fraction": 0.391304347826087,
+      "box_saturation": 0.15217391304347827,
+      "acceleration_cap": 0.41304347826086957,
+      "interception": 1,
+      "prevention": 1,
+      "outcome": "interception",
+      "steps": 46,
+      "release_state": null,
+      "trace_sha256": "1872e30c59353834373b4d569720f8d6ead86470e73a48150bc6e8d1e76c03bb"
+    },
+    "reference": {
+      "rush": true,
+      "classification": "feasible",
+      "lower": null,
+      "upper": null
+    }
+  },
+  "950050018": {
+    "summary": {
+      "gap_m": 0.7000000000000015,
+      "approach_mps": 3.7886828186344377,
+      "closing_mps": 7.646462718270618,
+      "pursuit_s": 1.9550554549160672,
+      "longest_pursuit_s": 1.9550554549160672,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.9519925486299683,
+      "free_acceleration_mps2": 3.281813651586741,
+      "pre_release_s": 2.0550554549160673,
+      "radial_fraction": 0.4523809523809524,
+      "box_saturation": 0.0,
+      "acceleration_cap": 0.35714285714285715,
+      "interception": 1,
+      "prevention": 1,
+      "outcome": "interception",
+      "steps": 42,
+      "release_state": null,
+      "trace_sha256": "b6e0cde8ebfd2f3f9e81f6f49a994a87e3ae91f56a467de63bb365ef58e2230c"
+    },
+    "reference": {
+      "rush": true,
+      "classification": "feasible",
+      "lower": null,
+      "upper": null
+    }
+  },
+  "950050019": {
+    "summary": {
+      "gap_m": 2.5591726176157588,
+      "approach_mps": 3.7507794603561173,
+      "closing_mps": 7.139277350961052,
+      "pursuit_s": 1.85,
+      "longest_pursuit_s": 1.85,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.9214371407852835,
+      "free_acceleration_mps2": 4.019286937227568,
+      "pre_release_s": 1.9500000000000002,
+      "radial_fraction": 0.3902439024390244,
+      "box_saturation": 0.14634146341463414,
+      "acceleration_cap": 0.2926829268292683,
+      "interception": 0,
+      "prevention": 1,
+      "outcome": "save",
+      "steps": 41,
+      "release_state": {
+        "attacker": [
+          14.319916805248093,
+          -3.8343965578032226
+        ],
+        "attacker_v": [
+          3.7028958834241807,
+          -0.5324268602207304
+        ],
+        "ball": [
+          14.319916805248093,
+          -3.8343965578032226
+        ],
+        "ball_v": [
+          3.7028958834241807,
+          -0.5324268602207304
+        ],
+        "keeper": [
+          16.761166174258186,
+          -3.0664994259801386
+        ],
+        "keeper_v": [
+          -3.5508871972560883,
+          -2.764272004365921
+        ],
+        "shot": false,
+        "time": 1.9500000000000002
+      },
+      "trace_sha256": "cf30f002688c931e56e86b077925b7ef37a22f3de49e7346f9f8901e0370a0b4"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 2.328694609096189,
+      "upper": 2.3286946090961873
+    }
+  },
+  "950050020": {
+    "summary": {
+      "gap_m": 0.6999999999999996,
+      "approach_mps": 3.914757218591038,
+      "closing_mps": 7.615117832041666,
+      "pursuit_s": 2.2206569449424984,
+      "longest_pursuit_s": 2.2206569449424984,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 4.064166605769857,
+      "free_acceleration_mps2": 2.6859232923963225,
+      "pre_release_s": 2.3206569449424985,
+      "radial_fraction": 0.7446808510638298,
+      "box_saturation": 0.0,
+      "acceleration_cap": 0.2978723404255319,
+      "interception": 1,
+      "prevention": 1,
+      "outcome": "interception",
+      "steps": 47,
+      "release_state": null,
+      "trace_sha256": "5fcc32bb6b3b2468bf61fd3a0177d5be91bcba4f14155c3e08c098945dd2b81d"
+    },
+    "reference": {
+      "rush": true,
+      "classification": "feasible",
+      "lower": null,
+      "upper": null
+    }
+  },
+  "950050021": {
+    "summary": {
+      "gap_m": 6.142258368831704,
+      "approach_mps": 3.4054817706863347,
+      "closing_mps": 6.849281932373637,
+      "pursuit_s": 1.0,
+      "longest_pursuit_s": 1.0,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.686947634769207,
+      "free_acceleration_mps2": 6.4622849091829,
+      "pre_release_s": 1.1,
+      "radial_fraction": 0.46875,
+      "box_saturation": 0.375,
+      "acceleration_cap": 0.65625,
+      "interception": 0,
+      "prevention": 0,
+      "outcome": "goal",
+      "steps": 32,
+      "release_state": {
+        "attacker": [
+          13.69662658693456,
+          -1.2929117317618999
+        ],
+        "attacker_v": [
+          3.583268694879588,
+          0.034582353331745766
+        ],
+        "ball": [
+          13.69662658693456,
+          -1.2929117317618999
+        ],
+        "ball_v": [
+          3.583268694879588,
+          0.034582353331745766
+        ],
+        "keeper": [
+          19.765562058669342,
+          -0.34667703074823913
+        ],
+        "keeper_v": [
+          -4.418534338474274,
+          -0.8523808792233467
+        ],
+        "shot": false,
+        "time": 1.1
+      },
+      "trace_sha256": "08532c0073ea42a62e8f56ba67700c94b8e4dc1da16e6e5ecbe9d15276783144"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 6.093263296561529,
+      "upper": 6.0932632965615285
+    }
+  },
+  "950050022": {
+    "summary": {
+      "gap_m": 2.2388657426394962,
+      "approach_mps": 3.9317667074473635,
+      "closing_mps": 7.670230191275412,
+      "pursuit_s": 2.0,
+      "longest_pursuit_s": 2.0,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 4.0984653564508315,
+      "free_acceleration_mps2": 2.3549301415773525,
+      "pre_release_s": 2.1,
+      "radial_fraction": 0.29545454545454547,
+      "box_saturation": 0.0,
+      "acceleration_cap": 0.2727272727272727,
+      "interception": 0,
+      "prevention": 1,
+      "outcome": "save",
+      "steps": 44,
+      "release_state": {
+        "attacker": [
+          13.209068191716286,
+          2.2060456267910533
+        ],
+        "attacker_v": [
+          3.7725248123981325,
+          0.0
+        ],
+        "ball": [
+          13.209068191716286,
+          2.2060456267910533
+        ],
+        "ball_v": [
+          3.7725248123981325,
+          0.0
+        ],
+        "keeper": [
+          15.425553448568015,
+          1.890272100789229
+        ],
+        "keeper_v": [
+          -4.351153958532362,
+          1.1478062681254884
+        ],
+        "shot": false,
+        "time": 2.1
+      },
+      "trace_sha256": "518b07a13151546400a03de6f8322348d19df0780f4b5fcfdad7693a7b6298e3"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 2.2297287276313895,
+      "upper": 2.2297287276313895
+    }
+  },
+  "950050023": {
+    "summary": {
+      "gap_m": 3.4964756338284504,
+      "approach_mps": 3.592628834366422,
+      "closing_mps": 6.268404351582083,
+      "pursuit_s": 1.35,
+      "longest_pursuit_s": 1.35,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.8145149235661413,
+      "free_acceleration_mps2": 5.466618261461699,
+      "pre_release_s": 1.4500000000000002,
+      "radial_fraction": 0.375,
+      "box_saturation": 0.34375,
+      "acceleration_cap": 0.46875,
+      "interception": 0,
+      "prevention": 1,
+      "outcome": "save",
+      "steps": 32,
+      "release_state": {
+        "attacker": [
+          14.805537184618967,
+          -0.031224119125317404
+        ],
+        "attacker_v": [
+          2.3664345677725573,
+          -1.875497307050454
+        ],
+        "ball": [
+          14.805537184618967,
+          -0.031224119125317404
+        ],
+        "ball_v": [
+          2.3664345677725573,
+          -1.875497307050454
+        ],
+        "keeper": [
+          18.30116920113588,
+          0.045578635108847465
+        ],
+        "keeper_v": [
+          -4.185910373926163,
+          -1.6517122238874435
+        ],
+        "shot": false,
+        "time": 1.4500000000000002
+      },
+      "trace_sha256": "afef0617398cbd84c0e6b69b3c9f83ac1de599f4ad3a3ee6d60326cb47762d34"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 3.324518882241767,
+      "upper": 3.3245188822417684
+    }
+  },
+  "950050024": {
+    "summary": {
+      "gap_m": 0.7000000000000001,
+      "approach_mps": 3.851044092419245,
+      "closing_mps": 7.083680630884122,
+      "pursuit_s": 2.0083366910178233,
+      "longest_pursuit_s": 2.0083366910178233,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 4.013038230903258,
+      "free_acceleration_mps2": 3.069202413483643,
+      "pre_release_s": 2.1083366910178234,
+      "radial_fraction": 0.5581395348837209,
+      "box_saturation": 0.0,
+      "acceleration_cap": 0.32558139534883723,
+      "interception": 1,
+      "prevention": 1,
+      "outcome": "interception",
+      "steps": 43,
+      "release_state": null,
+      "trace_sha256": "c8ff455acd9cfac8c13ff00d8fcf9517907cdcbd2c42c67f66e1e964fcfcfca9"
+    },
+    "reference": {
+      "rush": true,
+      "classification": "feasible",
+      "lower": null,
+      "upper": null
+    }
+  },
+  "950050025": {
+    "summary": {
+      "gap_m": 5.839775231564764,
+      "approach_mps": 3.4863083697602057,
+      "closing_mps": 7.1321190946751845,
+      "pursuit_s": 1.2,
+      "longest_pursuit_s": 1.2,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.7284880659725705,
+      "free_acceleration_mps2": 6.566188634531063,
+      "pre_release_s": 1.3,
+      "radial_fraction": 0.5277777777777778,
+      "box_saturation": 0.2222222222222222,
+      "acceleration_cap": 0.6944444444444444,
+      "interception": 0,
+      "prevention": 0,
+      "outcome": "goal",
+      "steps": 36,
+      "release_state": {
+        "attacker": [
+          13.147971317593246,
+          -0.8146177935828247
+        ],
+        "attacker_v": [
+          4.013751654664147,
+          0.14613000091494383
+        ],
+        "ball": [
+          13.147971317593246,
+          -0.8146177935828247
+        ],
+        "ball_v": [
+          4.013751654664147,
+          0.14613000091494383
+        ],
+        "keeper": [
+          18.93023861894784,
+          0.0029148423912734103
+        ],
+        "keeper_v": [
+          -4.473882523546332,
+          -0.44492450006058515
+        ],
+        "shot": false,
+        "time": 1.3
+      },
+      "trace_sha256": "fbd899557a611b1ff3b5e1492e8ffc356ac43269d778a731ea8b964d058945c5"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 5.689031008765038,
+      "upper": 5.68903100876504
+    }
+  },
+  "950050026": {
+    "summary": {
+      "gap_m": 0.7000000000000002,
+      "approach_mps": 3.8318337687752875,
+      "closing_mps": 8.94754090392329,
+      "pursuit_s": 1.8710712563461627,
+      "longest_pursuit_s": 1.8710712563461627,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 4.00456206119592,
+      "free_acceleration_mps2": 3.093500669037729,
+      "pre_release_s": 1.9710712563461628,
+      "radial_fraction": 0.35,
+      "box_saturation": 0.9,
+      "acceleration_cap": 0.375,
+      "interception": 1,
+      "prevention": 1,
+      "outcome": "interception",
+      "steps": 40,
+      "release_state": null,
+      "trace_sha256": "9e50c7f9a2652bf54a42042f805e22e03e0f050802e6bf0c18b475624144b1aa"
+    },
+    "reference": {
+      "rush": true,
+      "classification": "feasible",
+      "lower": null,
+      "upper": null
+    }
+  },
+  "950050027": {
+    "summary": {
+      "gap_m": 6.575497890042728,
+      "approach_mps": 3.5003605938826987,
+      "closing_mps": 6.924726887875677,
+      "pursuit_s": 1.15,
+      "longest_pursuit_s": 1.15,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.7526272945865475,
+      "free_acceleration_mps2": 5.702054195119441,
+      "pre_release_s": 1.25,
+      "radial_fraction": 0.5666666666666667,
+      "box_saturation": 0.0,
+      "acceleration_cap": 0.5,
+      "interception": 0,
+      "prevention": 1,
+      "outcome": "save",
+      "steps": 30,
+      "release_state": {
+        "attacker": [
+          13.260166848296207,
+          -3.9095750291332
+        ],
+        "attacker_v": [
+          3.2735578062671795,
+          -1.5668603137675212
+        ],
+        "ball": [
+          13.260166848296207,
+          -3.9095750291332
+        ],
+        "ball_v": [
+          3.2735578062671795,
+          -1.5668603137675212
+        ],
+        "keeper": [
+          19.473802165274787,
+          -1.7583175713767225
+        ],
+        "keeper_v": [
+          -3.3022158443927765,
+          -3.057019829750061
+        ],
+        "shot": false,
+        "time": 1.25
+      },
+      "trace_sha256": "35aec64bf019adf7e6251d62ece1aa25533c6a2514cf19158519401480ef2d49"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 6.4907919368608535,
+      "upper": 6.4907919368608535
+    }
+  },
+  "950050028": {
+    "summary": {
+      "gap_m": 1.2879823231501748,
+      "approach_mps": 3.831925510357472,
+      "closing_mps": 7.5156388802517045,
+      "pursuit_s": 1.8,
+      "longest_pursuit_s": 1.8,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 4.011576893155706,
+      "free_acceleration_mps2": 3.0542094811874945,
+      "pre_release_s": 1.9000000000000001,
+      "radial_fraction": 0.5641025641025641,
+      "box_saturation": 0.0,
+      "acceleration_cap": 0.3333333333333333,
+      "interception": 0,
+      "prevention": 1,
+      "outcome": "save",
+      "steps": 39,
+      "release_state": {
+        "attacker": [
+          15.326746287971801,
+          -2.761213761616511
+        ],
+        "attacker_v": [
+          3.761899974570292,
+          0.0
+        ],
+        "ball": [
+          15.326746287971801,
+          -2.761213761616511
+        ],
+        "ball_v": [
+          3.761899974570292,
+          0.0
+        ],
+        "keeper": [
+          16.58304393580048,
+          -2.4772865089487675
+        ],
+        "keeper_v": [
+          -3.6143892659256642,
+          -1.4930748470859283
+        ],
+        "shot": false,
+        "time": 1.9000000000000001
+      },
+      "trace_sha256": "93d470b32bed5c259f2abe36dd2dd306ce6dd9638b29d224d288e0f6d786f21d"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 1.2320723700756746,
+      "upper": 1.2320723700756746
+    }
+  },
+  "950050029": {
+    "summary": {
+      "gap_m": 1.2769126460020905,
+      "approach_mps": 3.688768355599474,
+      "closing_mps": 8.62493912313562,
+      "pursuit_s": 1.75,
+      "longest_pursuit_s": 1.75,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.8653509161128423,
+      "free_acceleration_mps2": 6.2419186659972645,
+      "pre_release_s": 1.85,
+      "radial_fraction": 0.47368421052631576,
+      "box_saturation": 0.2631578947368421,
+      "acceleration_cap": 0.631578947368421,
+      "interception": 0,
+      "prevention": 1,
+      "outcome": "save",
+      "steps": 38,
+      "release_state": {
+        "attacker": [
+          15.465731465016264,
+          0.6630992273739057
+        ],
+        "attacker_v": [
+          4.8204069549521655,
+          -2.1832373694953304
+        ],
+        "ball": [
+          15.465731465016264,
+          0.6630992273739057
+        ],
+        "ball_v": [
+          4.8204069549521655,
+          -2.1832373694953304
+        ],
+        "keeper": [
+          16.72750012326389,
+          0.8591751274331506
+        ],
+        "keeper_v": [
+          -4.119070700484994,
+          -0.5822033947551888
+        ],
+        "shot": false,
+        "time": 1.85
+      },
+      "trace_sha256": "a68b59279688d6818d7afdc300972a44761eca13da12bdad3b5212c58fb3914d"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 0.8915861638745506,
+      "upper": 0.8915861638745526
+    }
+  },
+  "950050030": {
+    "summary": {
+      "gap_m": 5.855995408735136,
+      "approach_mps": 3.27644440099879,
+      "closing_mps": 7.172575746155938,
+      "pursuit_s": 0.95,
+      "longest_pursuit_s": 0.95,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.5588381884462503,
+      "free_acceleration_mps2": 5.451453442355463,
+      "pre_release_s": 1.05,
+      "radial_fraction": 0.5666666666666667,
+      "box_saturation": 0.1,
+      "acceleration_cap": 0.6333333333333333,
+      "interception": 0,
+      "prevention": 0,
+      "outcome": "goal",
+      "steps": 30,
+      "release_state": {
+        "attacker": [
+          15.247956870885892,
+          -4.388822177684132
+        ],
+        "attacker_v": [
+          4.1860027846811985,
+          0.0
+        ],
+        "ball": [
+          15.247956870885892,
+          -4.388822177684132
+        ],
+        "ball_v": [
+          4.1860027846811985,
+          0.0
+        ],
+        "keeper": [
+          20.647472578538466,
+          -2.122125826176035
+        ],
+        "keeper_v": [
+          -3.3867443203926086,
+          -2.9631001353263855
+        ],
+        "shot": false,
+        "time": 1.05
+      },
+      "trace_sha256": "fe4b1b4555fc5dcc0c10c4eca119db8258167c3adcaa21760b744e8a68eb4ca0"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 5.776548877103862,
+      "upper": 5.776548877103861
+    }
+  },
+  "950050031": {
+    "summary": {
+      "gap_m": 4.326645439313132,
+      "approach_mps": 3.454772118905577,
+      "closing_mps": 7.32153476961353,
+      "pursuit_s": 1.15,
+      "longest_pursuit_s": 1.15,
+      "retreat_s": 0.0,
+      "wall_fraction": 0.0,
+      "pursuit_speed_mps": 3.7035265623257754,
+      "free_acceleration_mps2": 6.542312989548975,
+      "pre_release_s": 1.25,
+      "radial_fraction": 0.5945945945945946,
+      "box_saturation": 0.35135135135135137,
+      "acceleration_cap": 0.7027027027027027,
+      "interception": 0,
+      "prevention": 0,
+      "outcome": "goal",
+      "steps": 37,
+      "release_state": {
+        "attacker": [
+          14.996285684088102,
+          1.5948644245278927
+        ],
+        "attacker_v": [
+          3.8273996947676068,
+          1.4520331051517983
+        ],
+        "ball": [
+          14.996285684088102,
+          1.5948644245278927
+        ],
+        "ball_v": [
+          3.8273996947676068,
+          1.4520331051517983
+        ],
+        "keeper": [
+          19.276216081774248,
+          0.9607851325688893
+        ],
+        "keeper_v": [
+          -3.8512623759914693,
+          2.327612104984966
+        ],
+        "shot": false,
+        "time": 1.25
+      },
+      "trace_sha256": "e6de27bfa4f86fda7c3a6e42e0c7128c334d107aabe7fe60f1db44cb4d765c38"
+    },
+    "reference": {
+      "rush": false,
+      "classification": "impossible",
+      "lower": 4.181979524898891,
+      "upper": 4.181979524898889
+    }
+  }
+}

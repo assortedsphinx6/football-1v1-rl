@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AbandonProcessGroup</key>
+	<false/>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>MPLCONFIGDIR</key>
+		<string>/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-c3/artifacts/c3-preparation/mpl</string>
+	</dict>
+	<key>KeepAlive</key>
+	<false/>
+	<key>Label</key>
+	<string>org.footballrl.c3-scientific-v1</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl/.venv/bin/python</string>
+		<string>-IB</string>
+		<string>/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-c3/results/m3_failure_modes/gate_c3/run.py</string>
+		<string>--released-registration</string>
+		<string>fe10b8b817a4aa823b0273f6b24e08276e494fbc49a74c948529d8917ef5d3e1</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>StandardErrorPath</key>
+	<string>/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-c3/artifacts/c3-os-submission-v1/stderr.log</string>
+	<key>StandardOutPath</key>
+	<string>/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-c3/artifacts/c3-os-submission-v1/stdout.log</string>
+	<key>WorkingDirectory</key>
+	<string>/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-c3</string>
+</dict>
+</plist>

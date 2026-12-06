@@ -1,0 +1,38 @@
+{
+  "source": "4be3f9b1c38aa904a93074b6acfce9b53e9e7501",
+  "d1": "2e3c5d0349ab81906feaa1fda568a040ac6e428e",
+  "checklist": "577cfdc147ffa7dc32e0dfa346cff9aca4d772af",
+  "other_research": "08e4280a5cf782e66bd45d0d0e6045d63b7922d4",
+  "registration_sha256": "fe10b8b817a4aa823b0273f6b24e08276e494fbc49a74c948529d8917ef5d3e1",
+  "available_bytes": 51910225920,
+  "verified_files": 13,
+  "verified_installed_modules": 6,
+  "pins": {
+    "numpy": "2.2.6",
+    "torch": "2.9.1",
+    "gymnasium": "1.2.2",
+    "stable-baselines3": "2.7.1"
+  },
+  "python": "3.11.4",
+  "unused_empirical_namespace": true,
+  "competing_empirical_workers_observed": 0,
+  "physical_range": [
+    950050000,
+    950050032
+  ],
+  "fixture_seeds": [
+    1003001001,
+    1003001002,
+    1003001003,
+    1003001004
+  ],
+  "namespace_scope": "Published branch heads and locally known allocations including completed D1 recovery; private unreported reservations are unobservable.",
+  "plist_sha256": "0cdf74a6fe7987ee67c754103e136d3498d8a987e57eab2869cb61d014c5a82f",
+  "command": [
+    "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl/.venv/bin/python",
+    "-IB",
+    "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-c3/results/m3_failure_modes/gate_c3/run.py",
+    "--released-registration",
+    "fe10b8b817a4aa823b0273f6b24e08276e494fbc49a74c948529d8917ef5d3e1"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "serialized_weight_hashes_verified": {
+    "1003001001": "1ad815a28ee70fdfc97f1b327185fe3ebe001f5edcea420de55c1861de55860e",
+    "1003001002": "5e247df515cb0269556bafb4a6cd5f31a3ef2bc76beb2994c7979ea37afb6055",
+    "1003001003": "f63bd394d07d0dcda61820c13fa1bbb3ab06e2a589fa27597f6db16598096f4c",
+    "1003001004": "ca705e0652e3edd3e3c8ae37e7e73be4f6490f9bb554ca0dd95a572d15954a28"
+  },
+  "observed_first_two_fixed_times_all_512_paths_per_law": {
+    "ar1": {
+      "variance_per_axis_at_t0": [
+        1.0711859780285216,
+        0.9603935959084154
+      ],
+      "variance_per_axis_at_t1": [
+        1.0864529431090246,
+        1.0100960508916021
+      ],
+      "lag_one_by_axis": [
+        0.9078610369710105,
+        0.8909412424589863
+      ]
+    },
+    "white": {
+      "variance_per_axis_at_t0": [
+        1.0711859780285216,
+        0.9603935959084154
+      ],
+      "variance_per_axis_at_t1": [
+        1.0063423038901222,
+        1.0972953537740833
+      ],
+      "lag_one_by_axis": [
+        0.03386529039108281,
+        0.029413756966138252
+      ]
+    }
+  }
+}

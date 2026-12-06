@@ -1,0 +1,39 @@
+{
+  "status": "complete",
+  "source": "4be3f9b1c38aa904a93074b6acfce9b53e9e7501",
+  "registration_sha256": "fe10b8b817a4aa823b0273f6b24e08276e494fbc49a74c948529d8917ef5d3e1",
+  "native_receipt_sha256": "6c5187f173dc6a3554095b52dc1f9395bf89bba3d5bdde4b442cdf0e9cf591d6",
+  "native_analysis_sha256": "a728523060d07507b8ae600b23786a8e5a4076f3c0b0c32ecfc6b977c296105d",
+  "raw_inventory_sha256": "96a7d27bf528b4632c18bbfd05799c5c98a9a7546a12abfd22aca0d6f0c25a57",
+  "encounter_ledger_sha256": "ef301ecfe575e40fc9b422ef3d0a8bbf54138ea2bd832e67439a83ed19bf859d",
+  "raw_files": 1066,
+  "raw_bytes": 54604812,
+  "paired_innovation_prefix_and_first_action_matches": 512,
+  "analysis_exactly_reproduced": true,
+  "physical_starts": 32,
+  "rush_encounters": 32,
+  "policy_encounters": 1024,
+  "rush_steps": 1196,
+  "policy_steps": 46782,
+  "encounters": 1056,
+  "steps": 47978,
+  "trace_bytes": 52921677,
+  "elapsed_s": 64.76064883300023,
+  "updates": 0,
+  "screen_pass": false,
+  "screen_components": {
+    "gap": false,
+    "retreat": true,
+    "wall": false,
+    "prevention": true
+  },
+  "rush_outcomes": {
+    "save": 17,
+    "goal": 7,
+    "interception": 8
+  },
+  "reference_classes": {
+    "impossible": 22,
+    "feasible": 10
+  }
+}
