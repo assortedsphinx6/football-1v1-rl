@@ -42,6 +42,21 @@ def cross(r, root, claim):
     q.require(
         complete["claim"] == claim and complete["updates"] == 0, "completed identity"
     )
+    for name, tensor_hash in complete["model_tensors"].items():
+        baseline = subprocess.check_output(
+            [
+                "git",
+                "-C",
+                root,
+                "show",
+                r["source_commit"] + ":results/m3_official/" + name + "/run.json",
+            ]
+        )
+        q.require(
+            json.loads(baseline)["reloaded_parameters_sha256"] == tensor_hash,
+            "accepted endpoint identity",
+        )
+    q.require(len(complete["model_tensors"]) == 6, "frozen model census")
     assignments = pinned(r, "allowlist")
     outcomes = ("ongoing", "interception", "save", "goal", "miss", "truncated")
     result = {}
@@ -207,6 +222,11 @@ def strategy(r, root, claim):
     for name, h in complete["files"].items():
         q.require(q.digest((out / name).read_bytes()) == h, "file seal")
     cfg = pinned(r, "config")
+    q.require(
+        entry["weights"]
+        == {k: v["reloaded_parameters_sha256"] for k, v in cfg["actors"].items()},
+        "registered model identity",
+    )
     ids = pinned(r, "allowlist")
     summary = q.read(out / "summary.json")
     attempts = iter(readlines(out / "attempts.jsonl"))
@@ -298,6 +318,11 @@ def strategy(r, root, claim):
             steps=stage_steps,
             physical_starts=len(starts),
             goal_delta_pp=estimates,
+            learned_panel_seed_sd_pp={
+                algo: statistics.stdev(estimates[f"{algo}-s{i}"] for i in range(3))
+                for algo in ("ppo", "sac")
+                if all(f"{algo}-s{i}" in estimates for i in range(3))
+            },
         )
     q.require(
         next(attempts, None) is None

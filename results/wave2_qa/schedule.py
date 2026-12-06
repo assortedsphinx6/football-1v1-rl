@@ -285,6 +285,25 @@ def validate(g):
         ),
         "incomplete reservation",
     )
+    if job == "r5-ranking":
+        (verified,) = [
+            e
+            for e in events()
+            if e["kind"] == "verified" and e["job"] == "joint-ranking"
+        ]
+        binding = record["prefix_replay"]
+        require(
+            not record["physical_ids"]
+            and binding["reservation_sha256"] == verified["reservation_sha256"]
+            and binding["manifest_sha256"] == verified["manifest_sha256"]
+            and binding["producer_receipt_sha256"] == verified["native_receipt_sha256"]
+            and binding["manifest_sha256"]
+            in (
+                record["files"].get(binding["manifest"]),
+                record["checkpoints"].get(binding["manifest"]),
+            ),
+            "dependent replay differs from independently verified producer",
+        )
     dest = (root / record["receipt_path"]).resolve()
     require(
         dest.is_relative_to(root) and not dest.exists(),
@@ -545,6 +564,7 @@ def main():
             and end.tzinfo
             and start < end
             and lane in ("short", "long")
+            and (lane != "long" or (end - start).total_seconds() <= 21600)
             and receipt,
             "invalid window",
         )
