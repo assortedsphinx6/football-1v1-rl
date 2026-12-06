@@ -1,0 +1,3725 @@
+{
+  "input_sha256": "b8193ea82fd05811b216797c2ef2c8c959323c8c9d1c5e5a37a5249f61bc9965",
+  "registered": {
+    "impossible": 137,
+    "feasible": 34,
+    "unresolved": 39
+  },
+  "refined": {
+    "impossible": 152,
+    "feasible": 50,
+    "unresolved": 8
+  },
+  "certificates": [
+    {
+      "sid": 950042000,
+      "keeper": "ppo-s0",
+      "registered": "impossible",
+      "lower_m": 2.407867017228906,
+      "upper_m": 2.420199787747053,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.24240869297001122,
+        -0.9701742243394074,
+        0.17810127962262606
+      ],
+      "baseline_upper_m": 2.4242576902939508,
+      "goal_time_s": 0.28253177376692507,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042000,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 2.7070983351591806,
+      "upper_m": 2.7216357527117063,
+      "constant_command": null,
+      "baseline_witness": [
+        0.2682429183220085,
+        -0.9633513049610158,
+        0.19160810332930062
+      ],
+      "baseline_upper_m": 2.727420737582424,
+      "goal_time_s": 0.28253177376692507,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042000,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 2.9071194337299833,
+      "upper_m": 2.9223628212848753,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.2548816404045638,
+        -0.9669722588495903,
+        0.18499491647719363
+      ],
+      "baseline_upper_m": 2.92705954700853,
+      "goal_time_s": 0.28253177376692507,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042000,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 2.6424656518099274,
+      "upper_m": 2.657249992172812,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.3756776501076932,
+        -0.9267503996274087,
+        0.27234951387825235
+      ],
+      "baseline_upper_m": 2.697512216177978,
+      "goal_time_s": 0.28253177376692507,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042000,
+      "keeper": "sac-s1",
+      "registered": "impossible",
+      "lower_m": 0.8789134283884357,
+      "upper_m": 0.8886287818316457,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.09410943259581085,
+        -0.9955618587995898,
+        0.06971760421491137
+      ],
+      "baseline_upper_m": 0.895984358923118,
+      "goal_time_s": 0.28253177376692507,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042000,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 1.6643913636928316,
+      "upper_m": 1.6689981992840046,
+      "constant_command": null,
+      "baseline_witness": [
+        0.5007136250961824,
+        -0.8656129999272422,
+        0.2646289307349201
+      ],
+      "baseline_upper_m": 1.6692227879836625,
+      "goal_time_s": 0.28253177376692507,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042002,
+      "keeper": "ppo-s1",
+      "registered": "feasible",
+      "lower_m": 0.03381984292423956,
+      "upper_m": 0.04479743036405175,
+      "constant_command": {
+        "command": [
+          -0.8314695954322815,
+          0.5555702447891235
+        ],
+        "time_s": 0.3557449852012152,
+        "segment_minimum_m": 0.42790933159139505
+      },
+      "baseline_witness": [
+        0.6121034427467583,
+        0.790777702883412,
+        0.4739102149880852
+      ],
+      "baseline_upper_m": 0.2982911794198763,
+      "goal_time_s": 0.6790741742193342,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042002,
+      "keeper": "ppo-s2",
+      "registered": "feasible",
+      "lower_m": 0.012534222248671067,
+      "upper_m": 0.022535746132760267,
+      "constant_command": {
+        "command": [
+          -0.9238795042037964,
+          0.3826834261417389
+        ],
+        "time_s": 0.33105103669348657,
+        "segment_minimum_m": 0.44724722418870694
+      },
+      "baseline_witness": [
+        -0.9027071753002862,
+        0.4302554539588994,
+        0.36506692812145247
+      ],
+      "baseline_upper_m": 0.3369214200916733,
+      "goal_time_s": 0.6790741742193342,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042002,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 1.3851618819425642,
+      "upper_m": 1.4034024544592383,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.5069544054927966,
+        0.8619728712386748,
+        0.5888139895590432
+      ],
+      "baseline_upper_m": 1.811163851597595,
+      "goal_time_s": 0.6790741742193342,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042003,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 1.3175269309796924,
+      "upper_m": 1.326099574438583,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.2592649198880719,
+        -0.965806244189502,
+        0.18781137885901836
+      ],
+      "baseline_upper_m": 1.3266276256017828,
+      "goal_time_s": 0.3834268731468788,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042003,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 1.3133625197723264,
+      "upper_m": 1.4380018995468198,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.6722390647961952,
+        -0.7403341406162064,
+        0.3235393578600302
+      ],
+      "baseline_upper_m": 1.486867894717021,
+      "goal_time_s": 0.3834268731468788,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042003,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 2.1767339152251965,
+      "upper_m": 2.2993663207366475,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.5039361929029911,
+        -0.8637408832991751,
+        0.310478138572034
+      ],
+      "baseline_upper_m": 2.3020338254708905,
+      "goal_time_s": 0.3834268731468788,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042004,
+      "keeper": "rush",
+      "registered": "impossible",
+      "lower_m": 0.9078065966744031,
+      "upper_m": 0.9123926313504258,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.9935991209267017,
+        0.11296365297601668,
+        0.15324371103883394
+      ],
+      "baseline_upper_m": 0.9126688393957993,
+      "goal_time_s": 0.4201704060073384,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042004,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 1.3173330472879532,
+      "upper_m": 1.56738477449444,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.7804255337121316,
+        -0.6252487395670099,
+        0.33879836953229475
+      ],
+      "baseline_upper_m": 1.5931691062819913,
+      "goal_time_s": 0.4201704060073384,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042004,
+      "keeper": "sac-s1",
+      "registered": "impossible",
+      "lower_m": 1.0914552794832755,
+      "upper_m": 1.100637373634531,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.8618074298890153,
+        -0.5072355998824313,
+        0.21180295473578103
+      ],
+      "baseline_upper_m": 1.1106585211433107,
+      "goal_time_s": 0.4201704060073384,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042004,
+      "keeper": "sac-s2",
+      "registered": "unresolved",
+      "lower_m": 0.7647276098823639,
+      "upper_m": 0.771923471682992,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.9761340838383992,
+        -0.21716871406574426,
+        0.22242871853246168
+      ],
+      "baseline_upper_m": 0.771923471682992,
+      "goal_time_s": 0.4201704060073384,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042006,
+      "keeper": "ppo-s2",
+      "registered": "feasible",
+      "lower_m": 0.6036146816168095,
+      "upper_m": 0.6106354472685487,
+      "constant_command": {
+        "command": [
+          -0.27778512239456177,
+          -0.41573479771614075
+        ],
+        "time_s": 0.24793941773003952,
+        "segment_minimum_m": 0.6862484736040627
+      },
+      "baseline_witness": [
+        0.7956450127299007,
+        -0.605763166359623,
+        0.28259921360670814
+      ],
+      "baseline_upper_m": 0.6988343682291622,
+      "goal_time_s": 0.42823939689050894,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042006,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 1.3028094622645554,
+      "upper_m": 1.3083370585895238,
+      "constant_command": null,
+      "baseline_witness": [
+        0.2644976061720983,
+        -0.9643863418408775,
+        0.1929151554645671
+      ],
+      "baseline_upper_m": 1.3238708432997761,
+      "goal_time_s": 0.42823939689050894,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042008,
+      "keeper": "ppo-s0",
+      "registered": "feasible",
+      "lower_m": 0.5786270493717378,
+      "upper_m": 0.5853177226681157,
+      "constant_command": {
+        "command": [
+          -0.19509032368659973,
+          0.9807852506637573
+        ],
+        "time_s": 0.22598581240440008,
+        "segment_minimum_m": 0.6300398650729468
+      },
+      "baseline_witness": [
+        -0.26472808410445686,
+        0.9643231001518028,
+        0.23836555807157545
+      ],
+      "baseline_upper_m": 0.6437534674183011,
+      "goal_time_s": 0.4292188892326064,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042008,
+      "keeper": "ppo-s2",
+      "registered": "feasible",
+      "lower_m": 0.3574778913900456,
+      "upper_m": 0.3625870405246328,
+      "constant_command": {
+        "command": [
+          -0.3826834261417389,
+          0.9238795042037964
+        ],
+        "time_s": 0.23836561521610317,
+        "segment_minimum_m": 0.5350707663663761
+      },
+      "baseline_witness": [
+        0.9708238134529081,
+        0.2397939182563923,
+        0.2857465877463319
+      ],
+      "baseline_upper_m": 0.5011340400689815,
+      "goal_time_s": 0.4292188892326064,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042008,
+      "keeper": "sac-s2",
+      "registered": "unresolved",
+      "lower_m": 0.7002415461627844,
+      "upper_m": 0.7058344351191984,
+      "constant_command": null,
+      "baseline_witness": [
+        0.8895314896002046,
+        0.45687386553581866,
+        0.0675968306841343
+      ],
+      "baseline_upper_m": 0.7243302070294667,
+      "goal_time_s": 0.4292188892326064,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042009,
+      "keeper": "ppo-s0",
+      "registered": "impossible",
+      "lower_m": 1.1148597749010674,
+      "upper_m": 1.1262377610359653,
+      "constant_command": null,
+      "baseline_witness": [
+        0.01776394092676134,
+        0.9998422087523363,
+        0.23751183271284604
+      ],
+      "baseline_upper_m": 1.1265445004955605,
+      "goal_time_s": 0.4645641119226104,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042009,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 0.9405167784632518,
+      "upper_m": 0.9511604250795256,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.37266328825683803,
+        0.927966633875163,
+        0.2592730452720258
+      ],
+      "baseline_upper_m": 0.9933705927189024,
+      "goal_time_s": 0.4645641119226104,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042009,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 1.271450726239645,
+      "upper_m": 1.2791602398856037,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.35468138695639395,
+        0.9349872265152551,
+        0.24538238458842693
+      ],
+      "baseline_upper_m": 1.279755776109667,
+      "goal_time_s": 0.4645641119226104,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042009,
+      "keeper": "sac-s0",
+      "registered": "unresolved",
+      "lower_m": 0.6242845067342211,
+      "upper_m": 0.6450278503660936,
+      "constant_command": {
+        "command": [
+          -0.19509032368659973,
+          0.9807852506637573
+        ],
+        "time_s": 0.4278898466982077,
+        "segment_minimum_m": 0.6898939727878837
+      },
+      "baseline_witness": [
+        -0.7365830609415204,
+        0.6763470960490778,
+        0.4109226675587417
+      ],
+      "baseline_upper_m": 1.0058351321901025,
+      "goal_time_s": 0.4645641119226104,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042011,
+      "keeper": "rush",
+      "registered": "impossible",
+      "lower_m": 1.0567340988091605,
+      "upper_m": 1.0610996742125167,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.987814076293941,
+        -0.15563852567904923,
+        0.18444735453068312
+      ],
+      "baseline_upper_m": 1.0642011113157066,
+      "goal_time_s": 0.5822383243636013,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042011,
+      "keeper": "ppo-s0",
+      "registered": "feasible",
+      "lower_m": 0.40585074561161427,
+      "upper_m": 0.41482324597451214,
+      "constant_command": {
+        "command": [
+          -0.9807852506637573,
+          -0.19509032368659973
+        ],
+        "time_s": 0.3090471086907063,
+        "segment_minimum_m": 0.5600304226528807
+      },
+      "baseline_witness": [
+        -0.9916942167736005,
+        -0.12861796304480513,
+        0.3250652342160377
+      ],
+      "baseline_upper_m": 0.5916137341961328,
+      "goal_time_s": 0.5822383243636013,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042011,
+      "keeper": "ppo-s1",
+      "registered": "unresolved",
+      "lower_m": 0.6617665548860542,
+      "upper_m": 0.894610884574811,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.015368921152449505,
+        -0.9998818911564555,
+        0.4115949595016003
+      ],
+      "baseline_upper_m": 0.9599821859582771,
+      "goal_time_s": 0.5822383243636013,
+      "refined": "unresolved"
+    },
+    {
+      "sid": 950042011,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 0.8032529798107575,
+      "upper_m": 1.0378774616342112,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.03206248272613113,
+        -0.9994858664340565,
+        0.41208085256792115
+      ],
+      "baseline_upper_m": 1.0918937375081643,
+      "goal_time_s": 0.5822383243636013,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042011,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 1.5364775872972904,
+      "upper_m": 1.8403535567759137,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.765975485751117,
+        -0.6428697809263867,
+        0.48376568963601785
+      ],
+      "baseline_upper_m": 1.9553146934323744,
+      "goal_time_s": 0.5822383243636013,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042011,
+      "keeper": "sac-s1",
+      "registered": "impossible",
+      "lower_m": 0.9973060012047643,
+      "upper_m": 1.0060098002998108,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.9750802997358152,
+        -0.22185222348922473,
+        0.1874856268536589
+      ],
+      "baseline_upper_m": 1.0100557037533826,
+      "goal_time_s": 0.5822383243636013,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042011,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 1.378774667722099,
+      "upper_m": 1.397737616477111,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.9994605913383258,
+        -0.03284092510335149,
+        0.2597026353908627
+      ],
+      "baseline_upper_m": 1.402204101307177,
+      "goal_time_s": 0.5822383243636013,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042012,
+      "keeper": "ppo-s0",
+      "registered": "feasible",
+      "lower_m": 0.21329794685771652,
+      "upper_m": 0.2184907552100718,
+      "constant_command": {
+        "command": [
+          -0.3826834261417389,
+          -0.9238795042037964
+        ],
+        "time_s": 0.3345710734566037,
+        "segment_minimum_m": 0.4703625602503357
+      },
+      "baseline_witness": [
+        0.4154521753383436,
+        -0.9096150229666604,
+        0.3852301608809845
+      ],
+      "baseline_upper_m": 0.21951051797740576,
+      "goal_time_s": 0.5272649094586216,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042012,
+      "keeper": "ppo-s1",
+      "registered": "feasible",
+      "lower_m": 0.1036631722231256,
+      "upper_m": 0.10915548258927744,
+      "constant_command": {
+        "command": [
+          -0.5555702447891235,
+          -0.8314695954322815
+        ],
+        "time_s": 0.3362434938044072,
+        "segment_minimum_m": 0.4832879458395763
+      },
+      "baseline_witness": [
+        0.246337023392501,
+        -0.9691842296004007,
+        0.38522146635040433
+      ],
+      "baseline_upper_m": 0.11255088480141844,
+      "goal_time_s": 0.5272649094586216,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042012,
+      "keeper": "ppo-s2",
+      "registered": "feasible",
+      "lower_m": 0.6118263862938562,
+      "upper_m": 0.6182052505851019,
+      "constant_command": {
+        "command": [
+          0.0,
+          -1.0
+        ],
+        "time_s": 0.37484965797861025,
+        "segment_minimum_m": 0.6628502655224489
+      },
+      "baseline_witness": [
+        0.2544265886812391,
+        -0.9670920902230704,
+        0.3938231622328236
+      ],
+      "baseline_upper_m": 0.6232558885558329,
+      "goal_time_s": 0.5272649094586216,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042013,
+      "keeper": "rush",
+      "registered": "impossible",
+      "lower_m": 0.886199647668025,
+      "upper_m": 0.9015424049284603,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.9149629144326263,
+        -0.4035379352836045,
+        0.1483029294261602
+      ],
+      "baseline_upper_m": 0.9015424049284603,
+      "goal_time_s": 0.4059860704404651,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042013,
+      "keeper": "ppo-s0",
+      "registered": "impossible",
+      "lower_m": 1.024884595441533,
+      "upper_m": 1.0313714467496289,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.8439332604047514,
+        -0.5364481820107194,
+        0.24481143568449298
+      ],
+      "baseline_upper_m": 1.107414971599484,
+      "goal_time_s": 0.4059860704404651,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042013,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 1.242076738176134,
+      "upper_m": 1.3410885115749673,
+      "constant_command": null,
+      "baseline_witness": [
+        0.06014931069504284,
+        -0.9981893910590871,
+        0.28263835467631176
+      ],
+      "baseline_upper_m": 1.366536535921361,
+      "goal_time_s": 0.4059860704404651,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042013,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 1.2903668311831964,
+      "upper_m": 1.3762459457554403,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.0341937878673735,
+        -0.9994152214526658,
+        0.2853782538192503
+      ],
+      "baseline_upper_m": 1.4107955713795632,
+      "goal_time_s": 0.4059860704404651,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042013,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 1.9064736506802717,
+      "upper_m": 2.017139918850655,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.6352065416330379,
+        -0.7723423136580022,
+        0.3536518947766457
+      ],
+      "baseline_upper_m": 2.0985947594557137,
+      "goal_time_s": 0.4059860704404651,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042013,
+      "keeper": "sac-s1",
+      "registered": "impossible",
+      "lower_m": 1.0695372019135,
+      "upper_m": 1.0828956038809159,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.9009844794630768,
+        -0.4338513198857977,
+        0.15770338619302032
+      ],
+      "baseline_upper_m": 1.0965588370929311,
+      "goal_time_s": 0.4059860704404651,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042013,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 2.23272274099267,
+      "upper_m": 2.3576890074167753,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.617304892118335,
+        -0.7867240114339785,
+        0.3424151782241895
+      ],
+      "baseline_upper_m": 2.3750976322548802,
+      "goal_time_s": 0.4059860704404651,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042014,
+      "keeper": "sac-s2",
+      "registered": "unresolved",
+      "lower_m": 0.6924022638362244,
+      "upper_m": 0.6980188044672962,
+      "constant_command": {
+        "command": [
+          -0.5555702447891235,
+          -0.8314695954322815
+        ],
+        "time_s": 0.22826128588859396,
+        "segment_minimum_m": 0.6980188044672962
+      },
+      "baseline_witness": [
+        -0.6751375495770584,
+        -0.737691865992221,
+        0.22888707378761752
+      ],
+      "baseline_upper_m": 0.701306264849457,
+      "goal_time_s": 0.4445913110285407,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042016,
+      "keeper": "ppo-s1",
+      "registered": "feasible",
+      "lower_m": 0.4588199844779499,
+      "upper_m": 0.46308936065837997,
+      "constant_command": {
+        "command": [
+          -0.5555702447891235,
+          -0.8314695954322815
+        ],
+        "time_s": 0.25511461218452447,
+        "segment_minimum_m": 0.5339227290944852
+      },
+      "baseline_witness": [
+        0.7601391593091303,
+        -0.6497603084867593,
+        0.30907324241729617
+      ],
+      "baseline_upper_m": 0.5542365839919163,
+      "goal_time_s": 0.4520642732285759,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042016,
+      "keeper": "ppo-s2",
+      "registered": "feasible",
+      "lower_m": 0.5165759499741895,
+      "upper_m": 0.523768932638761,
+      "constant_command": {
+        "command": [
+          -0.5555702447891235,
+          -0.8314695954322815
+        ],
+        "time_s": 0.25796701669821803,
+        "segment_minimum_m": 0.6032032857340012
+      },
+      "baseline_witness": [
+        0.6976350429831628,
+        -0.7164533109713993,
+        0.3062414527204603
+      ],
+      "baseline_upper_m": 0.6055904531260744,
+      "goal_time_s": 0.4520642732285759,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042016,
+      "keeper": "sac-s0",
+      "registered": "unresolved",
+      "lower_m": 0.4650472340200794,
+      "upper_m": 0.49465380893956795,
+      "constant_command": {
+        "command": [
+          -0.3826834261417389,
+          -0.9238795042037964
+        ],
+        "time_s": 0.39757682998278954,
+        "segment_minimum_m": 0.6821579786842562
+      },
+      "baseline_witness": [
+        -0.7129723046879101,
+        -0.7011921938726998,
+        0.4021567703031909
+      ],
+      "baseline_upper_m": 0.8297146642974236,
+      "goal_time_s": 0.4520642732285759,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042016,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 1.1937090403348938,
+      "upper_m": 1.197968135857788,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.18095090625207474,
+        -0.9834921298752486,
+        0.23547574330580265
+      ],
+      "baseline_upper_m": 1.1979900984953222,
+      "goal_time_s": 0.4520642732285759,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042017,
+      "keeper": "rush",
+      "registered": "unresolved",
+      "lower_m": 0.7055312257229964,
+      "upper_m": 0.7098058453820802,
+      "constant_command": null,
+      "baseline_witness": [
+        0.2986549229285486,
+        -0.9543611669648671,
+        0.07428393325918779
+      ],
+      "baseline_upper_m": 0.7324914274759303,
+      "goal_time_s": 0.5624779621210735,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042017,
+      "keeper": "ppo-s1",
+      "registered": "unresolved",
+      "lower_m": 0.5850069277064486,
+      "upper_m": 0.7437731607662402,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.81048971149723,
+        -0.5857528724275596,
+        0.2980931356939645
+      ],
+      "baseline_upper_m": 0.7743438306263384,
+      "goal_time_s": 0.5624779621210735,
+      "refined": "unresolved"
+    },
+    {
+      "sid": 950042017,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 0.8824528961429076,
+      "upper_m": 1.0479712818471687,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.7754752308231406,
+        -0.6313779900976886,
+        0.30645716796333805
+      ],
+      "baseline_upper_m": 1.0742162931221682,
+      "goal_time_s": 0.5624779621210735,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042017,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 1.9546363167182568,
+      "upper_m": 2.21507418286568,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.5252907582960122,
+        -0.850922804518013,
+        0.44600664781729943
+      ],
+      "baseline_upper_m": 2.2269199479695687,
+      "goal_time_s": 0.5624779621210735,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042017,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 1.911623216956836,
+      "upper_m": 2.1712020688420486,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.5284313735836706,
+        -0.8489760205167605,
+        0.4468587060620634
+      ],
+      "baseline_upper_m": 2.1850619901728696,
+      "goal_time_s": 0.5624779621210735,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042018,
+      "keeper": "ppo-s0",
+      "registered": "feasible",
+      "lower_m": 0.5778791550853448,
+      "upper_m": 0.5849929376548421,
+      "constant_command": {
+        "command": [
+          -0.3826834261417389,
+          0.9238795042037964
+        ],
+        "time_s": 0.2775535950725664,
+        "segment_minimum_m": 0.6232514198717208
+      },
+      "baseline_witness": [
+        0.43828869816587857,
+        0.898834254498603,
+        0.30373644842220376
+      ],
+      "baseline_upper_m": 0.6241842091206133,
+      "goal_time_s": 0.42615688824280507,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042018,
+      "keeper": "ppo-s1",
+      "registered": "feasible",
+      "lower_m": 0.43977657223809796,
+      "upper_m": 0.4490614924369716,
+      "constant_command": {
+        "command": [
+          -0.5555702447891235,
+          0.8314695954322815
+        ],
+        "time_s": 0.2905123225239657,
+        "segment_minimum_m": 0.595957841599475
+      },
+      "baseline_witness": [
+        0.038737706555069244,
+        0.9992494133552712,
+        0.3172399731525306
+      ],
+      "baseline_upper_m": 0.4490614924369716,
+      "goal_time_s": 0.42615688824280507,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042018,
+      "keeper": "ppo-s2",
+      "registered": "feasible",
+      "lower_m": 0.4142786885943206,
+      "upper_m": 0.42270526600742986,
+      "constant_command": {
+        "command": [
+          -0.5555702447891235,
+          0.8314695954322815
+        ],
+        "time_s": 0.28761425012433306,
+        "segment_minimum_m": 0.5599781689046788
+      },
+      "baseline_witness": [
+        0.07096139143778178,
+        0.9974790629006774,
+        0.3162365421667843
+      ],
+      "baseline_upper_m": 0.42270526600742986,
+      "goal_time_s": 0.42615688824280507,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042019,
+      "keeper": "ppo-s0",
+      "registered": "impossible",
+      "lower_m": 0.9091242253863845,
+      "upper_m": 0.9154280029609244,
+      "constant_command": null,
+      "baseline_witness": [
+        0.30780181922146227,
+        -0.9514504927130777,
+        0.28823721548137904
+      ],
+      "baseline_upper_m": 0.9209063490965881,
+      "goal_time_s": 0.39336170289185624,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042019,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 1.0568224278895506,
+      "upper_m": 1.0650033439166695,
+      "constant_command": null,
+      "baseline_witness": [
+        0.1390176815848826,
+        -0.9902898990733794,
+        0.28971498848199595
+      ],
+      "baseline_upper_m": 1.0675963566179572,
+      "goal_time_s": 0.39336170289185624,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042019,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 1.0295642035523827,
+      "upper_m": 1.0347983598170232,
+      "constant_command": null,
+      "baseline_witness": [
+        0.1324853109425775,
+        -0.9911849688047375,
+        0.28321591346311603
+      ],
+      "baseline_upper_m": 1.0576123742201815,
+      "goal_time_s": 0.39336170289185624,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042019,
+      "keeper": "sac-s0",
+      "registered": "unresolved",
+      "lower_m": 0.4153138603914943,
+      "upper_m": 0.44025724779710734,
+      "constant_command": {
+        "command": [
+          -0.3826834261417389,
+          -0.9238795042037964
+        ],
+        "time_s": 0.3507327440608331,
+        "segment_minimum_m": 0.5602236092004985
+      },
+      "baseline_witness": [
+        -0.7947719063977485,
+        -0.6069082441365321,
+        0.3575030379169831
+      ],
+      "baseline_upper_m": 0.8329855024057081,
+      "goal_time_s": 0.39336170289185624,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042020,
+      "keeper": "ppo-s0",
+      "registered": "impossible",
+      "lower_m": 2.1709341627511645,
+      "upper_m": 2.182387160977813,
+      "constant_command": null,
+      "baseline_witness": [
+        0.4121522950515012,
+        -0.9111149684226356,
+        0.32414981594493
+      ],
+      "baseline_upper_m": 2.190291219754861,
+      "goal_time_s": 0.446427564134761,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042020,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 2.261918582969651,
+      "upper_m": 2.2694581259629008,
+      "constant_command": null,
+      "baseline_witness": [
+        0.3197806406625094,
+        -0.9474916051646449,
+        0.33489149853952466
+      ],
+      "baseline_upper_m": 2.2719687767606533,
+      "goal_time_s": 0.446427564134761,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042020,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 2.7863576358848903,
+      "upper_m": 2.791474192702514,
+      "constant_command": null,
+      "baseline_witness": [
+        0.3227078784487342,
+        -0.9464986134100339,
+        0.3355869290545461
+      ],
+      "baseline_upper_m": 2.7931589958932075,
+      "goal_time_s": 0.446427564134761,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042020,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 2.0428508203208873,
+      "upper_m": 2.0623258473071555,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.4093488090456984,
+        -0.9123779658304273,
+        0.4440697532188667
+      ],
+      "baseline_upper_m": 2.2171947731968755,
+      "goal_time_s": 0.446427564134761,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042020,
+      "keeper": "sac-s1",
+      "registered": "feasible",
+      "lower_m": 0.6257640783996301,
+      "upper_m": 0.6303908098660106,
+      "constant_command": {
+        "command": [
+          -0.7071067690849304,
+          -0.7071067690849304
+        ],
+        "time_s": 0.09184995719893779,
+        "segment_minimum_m": 0.6463518873585576
+      },
+      "baseline_witness": [
+        -0.06374144931127013,
+        -0.9979664461492175,
+        0.10859977520114487
+      ],
+      "baseline_upper_m": 0.6390869255105699,
+      "goal_time_s": 0.446427564134761,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042020,
+      "keeper": "sac-s2",
+      "registered": "unresolved",
+      "lower_m": 0.5853165386229688,
+      "upper_m": 0.6255297258597895,
+      "constant_command": {
+        "command": [
+          0.0,
+          -1.0
+        ],
+        "time_s": 0.41602029348270425,
+        "segment_minimum_m": 0.6255297258597895
+      },
+      "baseline_witness": [
+        -0.5616683659057939,
+        -0.8273624639423252,
+        0.40988254888787634
+      ],
+      "baseline_upper_m": 0.9773951702828141,
+      "goal_time_s": 0.446427564134761,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042022,
+      "keeper": "ppo-s0",
+      "registered": "impossible",
+      "lower_m": 1.6001087903930635,
+      "upper_m": 1.6098141777276422,
+      "constant_command": null,
+      "baseline_witness": [
+        0.4467531089682143,
+        -0.8946572861309713,
+        0.2745388423883277
+      ],
+      "baseline_upper_m": 1.6257451488150918,
+      "goal_time_s": 0.3897779782715971,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042022,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 1.6405930636491846,
+      "upper_m": 1.6513407047346582,
+      "constant_command": null,
+      "baseline_witness": [
+        0.36626453411300997,
+        -0.9305107689065074,
+        0.28058298597060877
+      ],
+      "baseline_upper_m": 1.660255613261535,
+      "goal_time_s": 0.3897779782715971,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042022,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 2.0934292237833887,
+      "upper_m": 2.106749025737803,
+      "constant_command": null,
+      "baseline_witness": [
+        0.3480198643105799,
+        -0.9374871594028611,
+        0.2815335011231078
+      ],
+      "baseline_upper_m": 2.1131265781538375,
+      "goal_time_s": 0.3897779782715971,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042022,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 1.2733668779311165,
+      "upper_m": 1.3069885572629598,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.5514753980028889,
+        -0.8341911563889629,
+        0.3714621753186359
+      ],
+      "baseline_upper_m": 1.5038294131879086,
+      "goal_time_s": 0.3897779782715971,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042023,
+      "keeper": "ppo-s0",
+      "registered": "feasible",
+      "lower_m": 0.0007075490964378872,
+      "upper_m": 0.008357703666091851,
+      "constant_command": {
+        "command": [
+          -0.5555702447891235,
+          -0.8314695954322815
+        ],
+        "time_s": 0.3936359122233063,
+        "segment_minimum_m": 0.6096831807678178
+      },
+      "baseline_witness": [
+        0.5814267401755928,
+        -0.8135987621725979,
+        0.4850371922302541
+      ],
+      "baseline_upper_m": 0.04081163680786635,
+      "goal_time_s": 0.6707916702737035,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042023,
+      "keeper": "ppo-s1",
+      "registered": "feasible",
+      "lower_m": 0.0,
+      "upper_m": 0.018214591741153148,
+      "constant_command": {
+        "command": [
+          -0.5555702447891235,
+          -0.8314695954322815
+        ],
+        "time_s": 0.42046972317888803,
+        "segment_minimum_m": 0.36778471073031527
+      },
+      "baseline_witness": [
+        0.23189412859626943,
+        -0.9727410308620568,
+        0.4903962674275329
+      ],
+      "baseline_upper_m": 0.048338669435960734,
+      "goal_time_s": 0.6707916702737035,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042023,
+      "keeper": "ppo-s2",
+      "registered": "feasible",
+      "lower_m": 0.34515501860507136,
+      "upper_m": 0.35384819467568884,
+      "constant_command": {
+        "command": [
+          -0.19509032368659973,
+          -0.9807852506637573
+        ],
+        "time_s": 0.44793535670364737,
+        "segment_minimum_m": 0.6762139160317266
+      },
+      "baseline_witness": [
+        0.2063287741344958,
+        -0.9784827218526426,
+        0.49702122705898344
+      ],
+      "baseline_upper_m": 0.3736413918016108,
+      "goal_time_s": 0.6707916702737035,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042024,
+      "keeper": "ppo-s0",
+      "registered": "impossible",
+      "lower_m": 1.526911146374898,
+      "upper_m": 1.5371756156606418,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.09360080577433158,
+        -0.9956098076849162,
+        0.15819438060237742
+      ],
+      "baseline_upper_m": 1.54909984848984,
+      "goal_time_s": 0.36077257475695546,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042024,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 1.9675303534397228,
+      "upper_m": 1.9758372021943023,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.3244928405376454,
+        -0.9458881521828099,
+        0.17372877794156377
+      ],
+      "baseline_upper_m": 1.9781428005167763,
+      "goal_time_s": 0.36077257475695546,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042024,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 2.0419111358453144,
+      "upper_m": 2.0508875803904596,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.26906105368816696,
+        -0.9631231226526613,
+        0.16777146327966633
+      ],
+      "baseline_upper_m": 2.055330026641323,
+      "goal_time_s": 0.36077257475695546,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042024,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 3.0915943459135495,
+      "upper_m": 3.243237993007524,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.4048433080461443,
+        -0.9143860759713343,
+        0.2776089399828402
+      ],
+      "baseline_upper_m": 3.243237993007524,
+      "goal_time_s": 0.36077257475695546,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042024,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 3.114612064764792,
+      "upper_m": 3.2636012378938832,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.3846838531993427,
+        -0.9230483915200255,
+        0.28051946752930107
+      ],
+      "baseline_upper_m": 3.2639327766323625,
+      "goal_time_s": 0.36077257475695546,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042025,
+      "keeper": "ppo-s0",
+      "registered": "impossible",
+      "lower_m": 1.6687579720632089,
+      "upper_m": 1.6856304128043726,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.15827764744997916,
+        -0.9873946456800847,
+        0.414132438966492
+      ],
+      "baseline_upper_m": 1.7265454406151093,
+      "goal_time_s": 0.5089133223990581,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042025,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 2.1806357644295895,
+      "upper_m": 2.196284117637446,
+      "constant_command": null,
+      "baseline_witness": [
+        0.008077917675204705,
+        -0.9999673730907589,
+        0.3960470195452259
+      ],
+      "baseline_upper_m": 2.196284117637446,
+      "goal_time_s": 0.5089133223990581,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042025,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 1.5708040787611646,
+      "upper_m": 1.585002525633533,
+      "constant_command": null,
+      "baseline_witness": [
+        0.259571956729035,
+        -0.965723769656655,
+        0.36217013368795925
+      ],
+      "baseline_upper_m": 1.6137508727279206,
+      "goal_time_s": 0.5089133223990581,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042025,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 0.9793053923225147,
+      "upper_m": 1.0106662591229405,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.6513242046669282,
+        -0.758799565376123,
+        0.46545421485224686
+      ],
+      "baseline_upper_m": 1.4187647347424446,
+      "goal_time_s": 0.5089133223990581,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042025,
+      "keeper": "sac-s2",
+      "registered": "unresolved",
+      "lower_m": 0.42018362322703007,
+      "upper_m": 0.5156888653249672,
+      "constant_command": {
+        "command": [
+          0.3826834261417389,
+          -0.9238795042037964
+        ],
+        "time_s": 0.4669702314215561,
+        "segment_minimum_m": 0.5156888653249672
+      },
+      "baseline_witness": [
+        -0.5003047930676241,
+        -0.8658493598967212,
+        0.47387796011202443
+      ],
+      "baseline_upper_m": 1.0245921996820462,
+      "goal_time_s": 0.5089133223990581,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042026,
+      "keeper": "rush",
+      "registered": "unresolved",
+      "lower_m": 0.7610080088891031,
+      "upper_m": 0.7667966600966241,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.8245808926911204,
+        0.5657440688232753,
+        0.12332113927461905
+      ],
+      "baseline_upper_m": 0.7761467946254742,
+      "goal_time_s": 0.5196899006490298,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042026,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 0.8872079027700479,
+      "upper_m": 1.182070576090009,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.825538535318867,
+        0.564345751028197,
+        0.4258754600258445
+      ],
+      "baseline_upper_m": 1.3060114099339868,
+      "goal_time_s": 0.5196899006490298,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042028,
+      "keeper": "sac-s2",
+      "registered": "feasible",
+      "lower_m": 0.5320840861666039,
+      "upper_m": 0.5359469845172032,
+      "constant_command": {
+        "command": [
+          -0.19134171307086945,
+          -0.4619397521018982
+        ],
+        "time_s": 0.19089325387833694,
+        "segment_minimum_m": 0.6077459402517569
+      },
+      "baseline_witness": [
+        -0.259748744171468,
+        -0.9656762345120362,
+        0.20932505715439514
+      ],
+      "baseline_upper_m": 0.5683220896749537,
+      "goal_time_s": 0.3883627791396326,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042029,
+      "keeper": "rush",
+      "registered": "impossible",
+      "lower_m": 1.8488431694512855,
+      "upper_m": 1.857602829011263,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.998944157176992,
+        -0.045940949510745316,
+        0.22771144777933927
+      ],
+      "baseline_upper_m": 1.8601310386966963,
+      "goal_time_s": 0.5601247101575682,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042029,
+      "keeper": "ppo-s0",
+      "registered": "impossible",
+      "lower_m": 0.849389081306216,
+      "upper_m": 1.056167483190008,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.920274451937338,
+        -0.39127347611540464,
+        0.3133002744217405
+      ],
+      "baseline_upper_m": 1.1012720381728187,
+      "goal_time_s": 0.5601247101575682,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042029,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 0.9936965783025891,
+      "upper_m": 1.2287066804407687,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.9589420168563536,
+        -0.2836022008156295,
+        0.33245079221752344
+      ],
+      "baseline_upper_m": 1.3202736293594388,
+      "goal_time_s": 0.5601247101575682,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042029,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 1.6506115510350894,
+      "upper_m": 1.8932497283602434,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.9178245029117674,
+        -0.39698637489814026,
+        0.3400586710019145
+      ],
+      "baseline_upper_m": 1.9470066237135613,
+      "goal_time_s": 0.5601247101575682,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042029,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 2.837007567227422,
+      "upper_m": 3.159285090265025,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.5509170004006835,
+        -0.8345600389843222,
+        0.4286310786547641
+      ],
+      "baseline_upper_m": 3.1593237121202273,
+      "goal_time_s": 0.5601247101575682,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042029,
+      "keeper": "sac-s1",
+      "registered": "impossible",
+      "lower_m": 1.9341357301897344,
+      "upper_m": 2.1233059779408174,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.7418816954787779,
+        -0.670530797140246,
+        0.2775455043331951
+      ],
+      "baseline_upper_m": 2.133706565443073,
+      "goal_time_s": 0.5601247101575682,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042029,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 2.512161200178414,
+      "upper_m": 3.106468019019236,
+      "constant_command": null,
+      "baseline_witness": [
+        0.0,
+        0.0,
+        0.2
+      ],
+      "baseline_upper_m": 5.644525407183524,
+      "goal_time_s": 0.5601247101575682,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042030,
+      "keeper": "ppo-s0",
+      "registered": "feasible",
+      "lower_m": 0.65112522262653,
+      "upper_m": 0.6551264775834742,
+      "constant_command": {
+        "command": [
+          -0.41573479771614075,
+          0.27778512239456177
+        ],
+        "time_s": 0.1983346394265429,
+        "segment_minimum_m": 0.6912438420628738
+      },
+      "baseline_witness": [
+        -0.2754033802503619,
+        0.9613287565378842,
+        0.21416476399541906
+      ],
+      "baseline_upper_m": 0.6570267468019192,
+      "goal_time_s": 0.43995181126197047,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042030,
+      "keeper": "ppo-s1",
+      "registered": "feasible",
+      "lower_m": 0.5801048984290422,
+      "upper_m": 0.5852184536295969,
+      "constant_command": {
+        "command": [
+          -0.7071067690849304,
+          0.7071067690849304
+        ],
+        "time_s": 0.21865593694770855,
+        "segment_minimum_m": 0.6191016163095431
+      },
+      "baseline_witness": [
+        -0.6803265351717257,
+        0.7329091386667481,
+        0.23530110802755536
+      ],
+      "baseline_upper_m": 0.6137678818989194,
+      "goal_time_s": 0.43995181126197047,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042030,
+      "keeper": "sac-s0",
+      "registered": "unresolved",
+      "lower_m": 0.5130281092425648,
+      "upper_m": 0.5926566057299031,
+      "constant_command": {
+        "command": [
+          -0.3826834261417389,
+          0.9238795042037964
+        ],
+        "time_s": 0.37819353609087336,
+        "segment_minimum_m": 0.6671832770128624
+      },
+      "baseline_witness": [
+        -0.7151514571312716,
+        0.6989695224850787,
+        0.37434686746786494
+      ],
+      "baseline_upper_m": 0.8830397607021544,
+      "goal_time_s": 0.43995181126197047,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042031,
+      "keeper": "ppo-s1",
+      "registered": "feasible",
+      "lower_m": 0.4831219743102082,
+      "upper_m": 0.4925939727669266,
+      "constant_command": {
+        "command": [
+          -0.8314695954322815,
+          0.5555702447891235
+        ],
+        "time_s": 0.270562178236157,
+        "segment_minimum_m": 0.5507132171549223
+      },
+      "baseline_witness": [
+        0.3544556910502742,
+        0.9350728116473458,
+        0.315788732746143
+      ],
+      "baseline_upper_m": 0.650675009663123,
+      "goal_time_s": 0.4793882063389626,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042031,
+      "keeper": "sac-s0",
+      "registered": "unresolved",
+      "lower_m": 0.5869095618228137,
+      "upper_m": 0.8324783038065792,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.8680853309952226,
+        0.49641500592842175,
+        0.3981614787154341
+      ],
+      "baseline_upper_m": 1.0299066727830488,
+      "goal_time_s": 0.4793882063389626,
+      "refined": "unresolved"
+    },
+    {
+      "sid": 950042031,
+      "keeper": "sac-s1",
+      "registered": "impossible",
+      "lower_m": 0.7908514894573457,
+      "upper_m": 0.7954878593865862,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.8460540935065911,
+        0.5330970557607128,
+        0.12168450322648
+      ],
+      "baseline_upper_m": 0.8026012613208751,
+      "goal_time_s": 0.4793882063389626,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042031,
+      "keeper": "sac-s2",
+      "registered": "unresolved",
+      "lower_m": 0.6416136274654884,
+      "upper_m": 0.8374366658374017,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.5857481039587732,
+        0.8104931577186216,
+        0.3613837526725661
+      ],
+      "baseline_upper_m": 0.8375798977187038,
+      "goal_time_s": 0.4793882063389626,
+      "refined": "unresolved"
+    },
+    {
+      "sid": 950042032,
+      "keeper": "ppo-s0",
+      "registered": "impossible",
+      "lower_m": 1.5733704829484356,
+      "upper_m": 1.581146681818771,
+      "constant_command": null,
+      "baseline_witness": [
+        0.27347502175067334,
+        -0.9618791049183203,
+        0.1514585270773514
+      ],
+      "baseline_upper_m": 1.5927163983543438,
+      "goal_time_s": 0.354474934369582,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042032,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 1.9866223595223431,
+      "upper_m": 1.9894120477657868,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.14038686159458344,
+        -0.9900967271391333,
+        0.18784140798040888
+      ],
+      "baseline_upper_m": 1.989546711532059,
+      "goal_time_s": 0.354474934369582,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042032,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 2.2416642313085893,
+      "upper_m": 2.244481629288229,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.007750142559257793,
+        -0.999969967194171,
+        0.17410542510022325
+      ],
+      "baseline_upper_m": 2.2452524635331153,
+      "goal_time_s": 0.354474934369582,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042032,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 2.330691361707259,
+      "upper_m": 2.346956293666893,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.4293870342474669,
+        -0.9031205760141692,
+        0.324899129454587
+      ],
+      "baseline_upper_m": 2.40323698565159,
+      "goal_time_s": 0.354474934369582,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042032,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 2.0402412230144815,
+      "upper_m": 2.049281934152037,
+      "constant_command": null,
+      "baseline_witness": [
+        0.49705249528535655,
+        -0.8677204716558212,
+        0.22534986573278498
+      ],
+      "baseline_upper_m": 2.049281934152037,
+      "goal_time_s": 0.354474934369582,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042033,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 1.0554578251648008,
+      "upper_m": 1.3460008111047153,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.7248420241945897,
+        0.6889151181107073,
+        0.43476324179634895
+      ],
+      "baseline_upper_m": 1.4006354920827158,
+      "goal_time_s": 0.5419113774057698,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042034,
+      "keeper": "ppo-s0",
+      "registered": "impossible",
+      "lower_m": 2.331024611267896,
+      "upper_m": 2.348481713442909,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.2578205999127644,
+        -0.9661928059453881,
+        0.30738890852111656
+      ],
+      "baseline_upper_m": 2.3791487696339115,
+      "goal_time_s": 0.4957206449161221,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042034,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 2.010747218917775,
+      "upper_m": 2.0247200877198743,
+      "constant_command": null,
+      "baseline_witness": [
+        0.391384721858434,
+        -0.9202271455981921,
+        0.3423236245318195
+      ],
+      "baseline_upper_m": 2.0532116770149647,
+      "goal_time_s": 0.4957206449161221,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042034,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 2.776773328629555,
+      "upper_m": 2.7924781857815812,
+      "constant_command": null,
+      "baseline_witness": [
+        0.3723535042819553,
+        -0.9280909803725861,
+        0.33864292454369505
+      ],
+      "baseline_upper_m": 2.8158327164097114,
+      "goal_time_s": 0.4957206449161221,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042034,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 2.0493940288095467,
+      "upper_m": 2.072473896095383,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.5154459155233075,
+        -0.8569221132462036,
+        0.4712495903654608
+      ],
+      "baseline_upper_m": 2.3016474443063526,
+      "goal_time_s": 0.4957206449161221,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042034,
+      "keeper": "sac-s1",
+      "registered": "impossible",
+      "lower_m": 0.8214075964660417,
+      "upper_m": 0.8256612624697488,
+      "constant_command": null,
+      "baseline_witness": [
+        0.762948501984887,
+        -0.6464592665582393,
+        0.06637842114229173
+      ],
+      "baseline_upper_m": 0.845728076623843,
+      "goal_time_s": 0.4957206449161221,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042034,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 0.7481126514212036,
+      "upper_m": 0.8119017414301536,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.4818700535062547,
+        -0.8762426898604514,
+        0.45098031576957887
+      ],
+      "baseline_upper_m": 1.2360510712862256,
+      "goal_time_s": 0.4957206449161221,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042035,
+      "keeper": "sac-s2",
+      "registered": "unresolved",
+      "lower_m": 0.5218030007394474,
+      "upper_m": 0.7803481789235273,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.9061158269710137,
+        0.42302967757905113,
+        0.42772328351658506
+      ],
+      "baseline_upper_m": 1.0997671212548126,
+      "goal_time_s": 0.506925043749163,
+      "refined": "unresolved"
+    },
+    {
+      "sid": 950042036,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 0.7500226423900316,
+      "upper_m": 0.9080853802555141,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.8737155987639054,
+        -0.4864371002263604,
+        0.382611606027748
+      ],
+      "baseline_upper_m": 1.0784185262592343,
+      "goal_time_s": 0.4527267520688456,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042036,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 1.2010963006191833,
+      "upper_m": 1.3359104290482404,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.6901798085938853,
+        -0.7236379148505887,
+        0.365428461315858
+      ],
+      "baseline_upper_m": 1.3577011644138246,
+      "goal_time_s": 0.4527267520688456,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042037,
+      "keeper": "ppo-s1",
+      "registered": "unresolved",
+      "lower_m": 0.6956478943686664,
+      "upper_m": 0.7043890734605267,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.7631592092938309,
+        0.6462105084800269,
+        0.2954023666419995
+      ],
+      "baseline_upper_m": 0.7413513272686765,
+      "goal_time_s": 0.5576750629346602,
+      "refined": "unresolved"
+    },
+    {
+      "sid": 950042037,
+      "keeper": "ppo-s2",
+      "registered": "feasible",
+      "lower_m": 0.15343220189700002,
+      "upper_m": 0.16331483733887356,
+      "constant_command": {
+        "command": [
+          -0.9238795042037964,
+          0.3826834261417389
+        ],
+        "time_s": 0.25610613670627097,
+        "segment_minimum_m": 0.34012017340334516
+      },
+      "baseline_witness": [
+        -0.777683447491777,
+        0.6286560709142198,
+        0.2919257346148176
+      ],
+      "baseline_upper_m": 0.2531130313436972,
+      "goal_time_s": 0.5576750629346602,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042037,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 0.9263802591411026,
+      "upper_m": 1.1720347100310176,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.6271411330769356,
+        0.7789056420407913,
+        0.45795653458708707
+      ],
+      "baseline_upper_m": 1.3508271210628602,
+      "goal_time_s": 0.5576750629346602,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042037,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 0.9172582156962923,
+      "upper_m": 1.1637147282681926,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.654556711123329,
+        0.7560129046011126,
+        0.45867677374324306
+      ],
+      "baseline_upper_m": 1.3422252779261303,
+      "goal_time_s": 0.5576750629346602,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042038,
+      "keeper": "rush",
+      "registered": "impossible",
+      "lower_m": 0.9417014761668767,
+      "upper_m": 0.9459819739989047,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.9874640504803897,
+        -0.15784406548509358,
+        0.22801484684297904
+      ],
+      "baseline_upper_m": 0.946008765672354,
+      "goal_time_s": 0.4972000872249394,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042038,
+      "keeper": "sac-s1",
+      "registered": "impossible",
+      "lower_m": 0.944157134674354,
+      "upper_m": 0.9499294064848816,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.9928936009417245,
+        -0.1190054503330644,
+        0.2300581559295244
+      ],
+      "baseline_upper_m": 0.9544521786621415,
+      "goal_time_s": 0.4972000872249394,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042038,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 0.8488002666886462,
+      "upper_m": 1.180670951356512,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.7432208637404006,
+        0.6690461476617087,
+        0.40243073554348824
+      ],
+      "baseline_upper_m": 1.2667839032442683,
+      "goal_time_s": 0.4972000872249394,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042039,
+      "keeper": "rush",
+      "registered": "impossible",
+      "lower_m": 0.8339651393010646,
+      "upper_m": 0.8463620108332716,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.5368435349231614,
+        0.8436818233263085,
+        0.10863513026618173
+      ],
+      "baseline_upper_m": 0.8585171237648913,
+      "goal_time_s": 0.41826733948289846,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042039,
+      "keeper": "ppo-s0",
+      "registered": "unresolved",
+      "lower_m": 0.6688761978150728,
+      "upper_m": 0.6727457233441996,
+      "constant_command": {
+        "command": [
+          -0.7071067690849304,
+          0.7071067690849304
+        ],
+        "time_s": 0.23227921454299097,
+        "segment_minimum_m": 0.6769648927160612
+      },
+      "baseline_witness": [
+        -0.8967049539511012,
+        0.44262876720741245,
+        0.23501117138536926
+      ],
+      "baseline_upper_m": 0.7170519875574582,
+      "goal_time_s": 0.41826733948289846,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042039,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 0.892795552460544,
+      "upper_m": 0.8974309516908772,
+      "constant_command": null,
+      "baseline_witness": [
+        0.2907776233203998,
+        0.9567906635080318,
+        0.28323068058868617
+      ],
+      "baseline_upper_m": 0.9651226212695604,
+      "goal_time_s": 0.41826733948289846,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042039,
+      "keeper": "ppo-s2",
+      "registered": "feasible",
+      "lower_m": 0.11107254536145961,
+      "upper_m": 0.11972007367325398,
+      "constant_command": {
+        "command": [
+          -0.8314695954322815,
+          0.5555702447891235
+        ],
+        "time_s": 0.2546306088806812,
+        "segment_minimum_m": 0.3043456954535108
+      },
+      "baseline_witness": [
+        0.37985757023346256,
+        0.9250449861149078,
+        0.305778914545641
+      ],
+      "baseline_upper_m": 0.1924095129012652,
+      "goal_time_s": 0.41826733948289846,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042039,
+      "keeper": "sac-s0",
+      "registered": "unresolved",
+      "lower_m": 0.5506836853261314,
+      "upper_m": 0.6488506445744983,
+      "constant_command": {
+        "command": [
+          -0.19509032368659973,
+          0.9807852506637573
+        ],
+        "time_s": 0.3737564839576998,
+        "segment_minimum_m": 0.6574298005943522
+      },
+      "baseline_witness": [
+        -0.7896327821952959,
+        0.6135797171374852,
+        0.3629335459026444
+      ],
+      "baseline_upper_m": 0.9999700702641351,
+      "goal_time_s": 0.41826733948289846,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042039,
+      "keeper": "sac-s1",
+      "registered": "unresolved",
+      "lower_m": 0.6920188061602102,
+      "upper_m": 0.6988096811235112,
+      "constant_command": {
+        "command": [
+          -0.8314695954322815,
+          0.5555702447891235
+        ],
+        "time_s": 0.14517519304831963,
+        "segment_minimum_m": 0.6988096811235112
+      },
+      "baseline_witness": [
+        -0.9152244174019146,
+        0.4029444946780213,
+        0.144135288175642
+      ],
+      "baseline_upper_m": 0.7342488184603106,
+      "goal_time_s": 0.41826733948289846,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042039,
+      "keeper": "sac-s2",
+      "registered": "unresolved",
+      "lower_m": 0.6599112923297007,
+      "upper_m": 0.7753620514771863,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.8457425218908305,
+        0.5335912168183975,
+        0.3628268526818974
+      ],
+      "baseline_upper_m": 1.0417381308014928,
+      "goal_time_s": 0.41826733948289846,
+      "refined": "unresolved"
+    },
+    {
+      "sid": 950042040,
+      "keeper": "ppo-s0",
+      "registered": "unresolved",
+      "lower_m": 0.7838663970635498,
+      "upper_m": 0.7887138869796337,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.6915454955762089,
+        0.7223329063169249,
+        0.2622182637240739
+      ],
+      "baseline_upper_m": 0.8185058620813865,
+      "goal_time_s": 0.4915233286985544,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042040,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 1.0461904022947164,
+      "upper_m": 1.0550990489859275,
+      "constant_command": null,
+      "baseline_witness": [
+        0.2948236360376018,
+        0.9555516854851795,
+        0.3331736949930096
+      ],
+      "baseline_upper_m": 1.1434407256205843,
+      "goal_time_s": 0.4915233286985544,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042040,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 0.8221091743198476,
+      "upper_m": 0.8277681165852196,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.9029096135394958,
+        0.4298304663212672,
+        0.2890679899261007
+      ],
+      "baseline_upper_m": 0.9567582029243263,
+      "goal_time_s": 0.4915233286985544,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042040,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 3.905729381907692,
+      "upper_m": 4.048568157414065,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.42413546413857717,
+        0.9055987566576896,
+        0.4228267603193349
+      ],
+      "baseline_upper_m": 4.092967342726854,
+      "goal_time_s": 0.4915233286985544,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042040,
+      "keeper": "sac-s2",
+      "registered": "feasible",
+      "lower_m": 0.44291929596268304,
+      "upper_m": 0.6554924296951928,
+      "constant_command": {
+        "command": [
+          -0.19509032368659973,
+          0.9807852506637573
+        ],
+        "time_s": 0.3666361825067588,
+        "segment_minimum_m": 0.6773988033964656
+      },
+      "baseline_witness": [
+        -0.05796941842059717,
+        0.9983183593062775,
+        0.3784788175176346
+      ],
+      "baseline_upper_m": 0.6599999734400838,
+      "goal_time_s": 0.4915233286985544,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042041,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 0.8973106678797024,
+      "upper_m": 0.9942435549458184,
+      "constant_command": null,
+      "baseline_witness": [
+        0.7459326504507818,
+        -0.6660213817825009,
+        0.3916201578879681
+      ],
+      "baseline_upper_m": 1.1119162357904804,
+      "goal_time_s": 0.4352466424710654,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042042,
+      "keeper": "ppo-s1",
+      "registered": "unresolved",
+      "lower_m": 0.7247445776096404,
+      "upper_m": 0.7306948722425134,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.645081445810116,
+        -0.7641138189245962,
+        0.24456873893585765
+      ],
+      "baseline_upper_m": 0.7849493871162064,
+      "goal_time_s": 0.43324792166103393,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042042,
+      "keeper": "ppo-s2",
+      "registered": "feasible",
+      "lower_m": 0.659354740841081,
+      "upper_m": 0.6656546500366006,
+      "constant_command": {
+        "command": [
+          -0.3826834261417389,
+          -0.9238795042037964
+        ],
+        "time_s": 0.22121328533937357,
+        "segment_minimum_m": 0.6790560911690671
+      },
+      "baseline_witness": [
+        -0.4215904751998245,
+        -0.9067863426523286,
+        0.22942846858423271
+      ],
+      "baseline_upper_m": 0.6825671414677031,
+      "goal_time_s": 0.43324792166103393,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042042,
+      "keeper": "sac-s2",
+      "registered": "unresolved",
+      "lower_m": 0.6676543617572336,
+      "upper_m": 0.6818381327400928,
+      "constant_command": {
+        "command": [
+          0.0,
+          -1.0
+        ],
+        "time_s": 0.4034774499352302,
+        "segment_minimum_m": 0.6818381327400928
+      },
+      "baseline_witness": [
+        -0.7391916528397519,
+        -0.6734951376008856,
+        0.3835871298988623
+      ],
+      "baseline_upper_m": 0.9641401022078041,
+      "goal_time_s": 0.43324792166103393,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042043,
+      "keeper": "ppo-s0",
+      "registered": "impossible",
+      "lower_m": 1.1442599457444196,
+      "upper_m": 1.1545439951068448,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.1992477785363078,
+        0.979949142939748,
+        0.27957555446907967
+      ],
+      "baseline_upper_m": 1.2213526697525192,
+      "goal_time_s": 0.47000128045398554,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042043,
+      "keeper": "ppo-s1",
+      "registered": "unresolved",
+      "lower_m": 0.8576482000554062,
+      "upper_m": 0.8675684229531455,
+      "constant_command": null,
+      "baseline_witness": [
+        0.5727229900448139,
+        0.8197489717432576,
+        0.33234897673414815
+      ],
+      "baseline_upper_m": 0.9033005171053652,
+      "goal_time_s": 0.47000128045398554,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042043,
+      "keeper": "ppo-s2",
+      "registered": "feasible",
+      "lower_m": 0.19238475987864234,
+      "upper_m": 0.1994042768410277,
+      "constant_command": {
+        "command": [
+          -0.7071067690849304,
+          0.7071067690849304
+        ],
+        "time_s": 0.28319270530823704,
+        "segment_minimum_m": 0.4695141026894591
+      },
+      "baseline_witness": [
+        0.54506801969306,
+        0.8383918260025475,
+        0.3365632023266419
+      ],
+      "baseline_upper_m": 0.22376182606688114,
+      "goal_time_s": 0.47000128045398554,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042044,
+      "keeper": "rush",
+      "registered": "impossible",
+      "lower_m": 1.1537022221003408,
+      "upper_m": 1.1559688304143563,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.8005344333940297,
+        0.5992867601995724,
+        0.1199000182576723
+      ],
+      "baseline_upper_m": 1.1683409270393772,
+      "goal_time_s": 0.4937167233139612,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042044,
+      "keeper": "sac-s0",
+      "registered": "unresolved",
+      "lower_m": 0.5469591479657828,
+      "upper_m": 0.8418406080978382,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.810555290736417,
+        0.5856621215847946,
+        0.39820266666800047
+      ],
+      "baseline_upper_m": 0.9653028253491978,
+      "goal_time_s": 0.4937167233139612,
+      "refined": "unresolved"
+    },
+    {
+      "sid": 950042044,
+      "keeper": "sac-s1",
+      "registered": "unresolved",
+      "lower_m": 0.7689351284505435,
+      "upper_m": 0.7786359048931724,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.8543391391929368,
+        0.5197159178272991,
+        0.12452605510554912
+      ],
+      "baseline_upper_m": 0.7900850242385898,
+      "goal_time_s": 0.4937167233139612,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042044,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 0.9968924732726503,
+      "upper_m": 1.4105680501194602,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.12866970333403066,
+        0.9916875049348624,
+        0.35724475973134256
+      ],
+      "baseline_upper_m": 1.4138821831466637,
+      "goal_time_s": 0.4937167233139612,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042046,
+      "keeper": "ppo-s0",
+      "registered": "unresolved",
+      "lower_m": 0.8456133876182772,
+      "upper_m": 0.8543339800238834,
+      "constant_command": null,
+      "baseline_witness": [
+        0.6309782073094596,
+        0.7758005554912556,
+        0.36328689731169644
+      ],
+      "baseline_upper_m": 0.9387196397449143,
+      "goal_time_s": 0.5281539109418122,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042046,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 0.9844315221428239,
+      "upper_m": 0.9934201500779637,
+      "constant_command": null,
+      "baseline_witness": [
+        0.45217806500334806,
+        0.8919276862671255,
+        0.3767607839934638
+      ],
+      "baseline_upper_m": 1.030527988388564,
+      "goal_time_s": 0.5281539109418122,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042046,
+      "keeper": "ppo-s2",
+      "registered": "unresolved",
+      "lower_m": 0.7749245157329057,
+      "upper_m": 0.7827144387761259,
+      "constant_command": null,
+      "baseline_witness": [
+        0.4855172810105361,
+        0.8742270699538742,
+        0.3762904520715443
+      ],
+      "baseline_upper_m": 0.8249194169429219,
+      "goal_time_s": 0.5281539109418122,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042046,
+      "keeper": "sac-s2",
+      "registered": "feasible",
+      "lower_m": 0.5801263452678436,
+      "upper_m": 0.5891923971682288,
+      "constant_command": {
+        "command": [
+          -0.8314695954322815,
+          0.5555702447891235
+        ],
+        "time_s": 0.18110547561654286,
+        "segment_minimum_m": 0.5953894038136618
+      },
+      "baseline_witness": [
+        -0.8224286664184333,
+        0.5688682524567505,
+        0.1965546275143476
+      ],
+      "baseline_upper_m": 0.5922516336979899,
+      "goal_time_s": 0.5281539109418122,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042047,
+      "keeper": "rush",
+      "registered": "impossible",
+      "lower_m": 0.8780452046630995,
+      "upper_m": 0.8836766280631695,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.717642999154636,
+        -0.6964111757893744,
+        0.15059835386015724
+      ],
+      "baseline_upper_m": 0.8913876617917741,
+      "goal_time_s": 0.5108126838798799,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042047,
+      "keeper": "ppo-s0",
+      "registered": "impossible",
+      "lower_m": 1.0404039685195574,
+      "upper_m": 1.049966723820522,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.7098235340152712,
+        -0.7043795500708914,
+        0.3032469062053892
+      ],
+      "baseline_upper_m": 1.1445841232824958,
+      "goal_time_s": 0.5108126838798799,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042047,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 0.9064033691878335,
+      "upper_m": 0.9174897623759977,
+      "constant_command": null,
+      "baseline_witness": [
+        0.2520738073789653,
+        -0.9677080115579658,
+        0.362370898681405
+      ],
+      "baseline_upper_m": 0.9521390808257391,
+      "goal_time_s": 0.5108126838798799,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042047,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 1.5691904965187362,
+      "upper_m": 1.5839052897299462,
+      "constant_command": null,
+      "baseline_witness": [
+        0.058848993550490496,
+        -0.9982668961545778,
+        0.3721429571985819
+      ],
+      "baseline_upper_m": 1.5933441530331531,
+      "goal_time_s": 0.5108126838798799,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042047,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 1.7279358409328414,
+      "upper_m": 1.742317904547312,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.7132879044066978,
+        -0.7008711475207847,
+        0.45799577921099455
+      ],
+      "baseline_upper_m": 1.9396621902088482,
+      "goal_time_s": 0.5108126838798799,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042047,
+      "keeper": "sac-s1",
+      "registered": "impossible",
+      "lower_m": 0.7712575899967122,
+      "upper_m": 0.7745778376463216,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.9319717303879335,
+        -0.36253095558548004,
+        0.19539175890904764
+      ],
+      "baseline_upper_m": 0.7791524511545679,
+      "goal_time_s": 0.5108126838798799,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042047,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 1.7375825768655921,
+      "upper_m": 1.7496757146673003,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.7708981515185699,
+        -0.6369584287732224,
+        0.45530317987019897
+      ],
+      "baseline_upper_m": 1.9273015154107425,
+      "goal_time_s": 0.5108126838798799,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042048,
+      "keeper": "ppo-s0",
+      "registered": "impossible",
+      "lower_m": 1.6234801550881626,
+      "upper_m": 1.6281794826317584,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.4157563963293977,
+        0.9094760133786887,
+        0.255131944288744
+      ],
+      "baseline_upper_m": 1.6338089686368513,
+      "goal_time_s": 0.451889120315581,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042048,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 1.4075691622684516,
+      "upper_m": 1.4153807979820556,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.5452535255729855,
+        0.8382711929025292,
+        0.270575392879196
+      ],
+      "baseline_upper_m": 1.453480830416967,
+      "goal_time_s": 0.451889120315581,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042048,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 1.2955075052477676,
+      "upper_m": 1.3029029267435028,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.5671167639655552,
+        0.8236374056763308,
+        0.2698570319591712
+      ],
+      "baseline_upper_m": 1.3477070826272852,
+      "goal_time_s": 0.451889120315581,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042048,
+      "keeper": "sac-s0",
+      "registered": "unresolved",
+      "lower_m": 0.572010929368874,
+      "upper_m": 0.5902343764189955,
+      "constant_command": {
+        "command": [
+          -0.19509032368659973,
+          0.9807852506637573
+        ],
+        "time_s": 0.4004833474840684,
+        "segment_minimum_m": 0.6321402563603736
+      },
+      "baseline_witness": [
+        -0.6992679444506139,
+        0.714859665853245,
+        0.39296983714550143
+      ],
+      "baseline_upper_m": 0.922095823609427,
+      "goal_time_s": 0.451889120315581,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042048,
+      "keeper": "sac-s1",
+      "registered": "impossible",
+      "lower_m": 0.9073354576621995,
+      "upper_m": 0.9143749940443494,
+      "constant_command": null,
+      "baseline_witness": [
+        0.19202807383227952,
+        0.9813894328248419,
+        0.07932619845562293
+      ],
+      "baseline_upper_m": 0.9323103649583016,
+      "goal_time_s": 0.451889120315581,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042048,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 0.8009527377251153,
+      "upper_m": 0.8175466752007388,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.6928798746201372,
+        0.7210530350441521,
+        0.3946389378455324
+      ],
+      "baseline_upper_m": 1.0828060384895322,
+      "goal_time_s": 0.451889120315581,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042049,
+      "keeper": "ppo-s0",
+      "registered": "impossible",
+      "lower_m": 0.9211713594056459,
+      "upper_m": 0.9280990032297523,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.32682106788865434,
+        0.9450862339406493,
+        0.3021739576951277
+      ],
+      "baseline_upper_m": 0.9837049747045171,
+      "goal_time_s": 0.5413527165312044,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042049,
+      "keeper": "ppo-s1",
+      "registered": "unresolved",
+      "lower_m": 0.6357820631279196,
+      "upper_m": 0.641839473123253,
+      "constant_command": {
+        "command": [
+          -0.19509032368659973,
+          0.9807852506637573
+        ],
+        "time_s": 0.3139638452395672,
+        "segment_minimum_m": 0.6569716843507087
+      },
+      "baseline_witness": [
+        0.6125313218533297,
+        0.790446316803749,
+        0.3579408627064963
+      ],
+      "baseline_upper_m": 0.7722273209046624,
+      "goal_time_s": 0.5413527165312044,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042049,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 1.0514590549925185,
+      "upper_m": 1.0613866366223643,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.5625153632858289,
+        0.8267868323016593,
+        0.3070503159040537
+      ],
+      "baseline_upper_m": 1.1033404083311824,
+      "goal_time_s": 0.5413527165312044,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042049,
+      "keeper": "sac-s1",
+      "registered": "impossible",
+      "lower_m": 0.8067576671549439,
+      "upper_m": 0.8119167579776803,
+      "constant_command": null,
+      "baseline_witness": [
+        0.8527113054696304,
+        0.5223824552224919,
+        0.04010625225648055
+      ],
+      "baseline_upper_m": 0.8218413103702833,
+      "goal_time_s": 0.5413527165312044,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042051,
+      "keeper": "ppo-s0",
+      "registered": "impossible",
+      "lower_m": 1.1081248570120241,
+      "upper_m": 1.11094509672231,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.005767714299531238,
+        0.9999833665975445,
+        0.1869412583253836
+      ],
+      "baseline_upper_m": 1.1110512054665702,
+      "goal_time_s": 0.3539752515317204,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042051,
+      "keeper": "ppo-s1",
+      "registered": "unresolved",
+      "lower_m": 0.71242468124316,
+      "upper_m": 0.718575383914031,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.3583744582456482,
+        0.9335779280151915,
+        0.20441308188529167
+      ],
+      "baseline_upper_m": 0.7665759476518135,
+      "goal_time_s": 0.3539752515317204,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042051,
+      "keeper": "ppo-s2",
+      "registered": "unresolved",
+      "lower_m": 0.7536423336354616,
+      "upper_m": 0.762841336061523,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.30477123803675416,
+        0.9524255836891111,
+        0.20918192164217403
+      ],
+      "baseline_upper_m": 0.8329746199605101,
+      "goal_time_s": 0.3539752515317204,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042051,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 1.1563427320685875,
+      "upper_m": 1.159617570828117,
+      "constant_command": null,
+      "baseline_witness": [
+        0.9317239379047044,
+        0.3631673216787963,
+        0.024411517739961544
+      ],
+      "baseline_upper_m": 1.1666596833172174,
+      "goal_time_s": 0.3539752515317204,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042053,
+      "keeper": "ppo-s0",
+      "registered": "impossible",
+      "lower_m": 1.8678229985198054,
+      "upper_m": 1.8805553558346004,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.5637721785573474,
+        -0.8259303425136421,
+        0.2518015532963044
+      ],
+      "baseline_upper_m": 1.8874700322701252,
+      "goal_time_s": 0.46025085115943115,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042053,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 1.9185876135301076,
+      "upper_m": 1.9325998771527406,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.7546618233745833,
+        -0.6561139629218,
+        0.2721579018656685
+      ],
+      "baseline_upper_m": 1.9560256386695851,
+      "goal_time_s": 0.46025085115943115,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042053,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 1.712185779033522,
+      "upper_m": 1.7248789678083842,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.6944223790877969,
+        -0.7195676197704036,
+        0.26512127720580503
+      ],
+      "baseline_upper_m": 1.743563114365935,
+      "goal_time_s": 0.46025085115943115,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042053,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 2.265815618908007,
+      "upper_m": 2.4751913081959107,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.7066239138181536,
+        -0.7075893190405818,
+        0.38811967780946033
+      ],
+      "baseline_upper_m": 2.5112003622286454,
+      "goal_time_s": 0.46025085115943115,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042053,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 3.1818247863588973,
+      "upper_m": 3.367118846143084,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.512807603933481,
+        -0.8585035593100369,
+        0.3865001158788173
+      ],
+      "baseline_upper_m": 3.3933565365598954,
+      "goal_time_s": 0.46025085115943115,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042055,
+      "keeper": "ppo-s1",
+      "registered": "feasible",
+      "lower_m": 0.5461430926807712,
+      "upper_m": 0.552248868859812,
+      "constant_command": {
+        "command": [
+          -0.4619397521018982,
+          -0.19134171307086945
+        ],
+        "time_s": 0.2699512849406078,
+        "segment_minimum_m": 0.6152913255838517
+      },
+      "baseline_witness": [
+        -0.9560821714964786,
+        -0.2930987569857266,
+        0.28116421233374705
+      ],
+      "baseline_upper_m": 0.690165691395887,
+      "goal_time_s": 0.4781288002979767,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042055,
+      "keeper": "sac-s0",
+      "registered": "unresolved",
+      "lower_m": 0.4852033366087751,
+      "upper_m": 0.5364778649116392,
+      "constant_command": {
+        "command": [
+          -0.5555702447891235,
+          -0.8314695954322815
+        ],
+        "time_s": 0.4121053377414491,
+        "segment_minimum_m": 0.6478249717641964
+      },
+      "baseline_witness": [
+        -0.8658958079914983,
+        -0.500224399347683,
+        0.4107489156348696
+      ],
+      "baseline_upper_m": 0.8724313369640446,
+      "goal_time_s": 0.4781288002979767,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042055,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 0.9263515631915352,
+      "upper_m": 1.017691754980748,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.7451683076141048,
+        -0.6668764453236679,
+        0.15000000000000002
+      ],
+      "baseline_upper_m": 5.560423012550631,
+      "goal_time_s": 0.4781288002979767,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042056,
+      "keeper": "ppo-s0",
+      "registered": "unresolved",
+      "lower_m": 0.7858384956288127,
+      "upper_m": 0.7927083040319391,
+      "constant_command": null,
+      "baseline_witness": [
+        0.9176275690552256,
+        0.3974413724183696,
+        0.18221070335041525
+      ],
+      "baseline_upper_m": 0.8413002069910628,
+      "goal_time_s": 0.46097094952512335,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042056,
+      "keeper": "ppo-s2",
+      "registered": "feasible",
+      "lower_m": 0.649495259424933,
+      "upper_m": 0.6563846553135667,
+      "constant_command": {
+        "command": [
+          0.0,
+          0.5
+        ],
+        "time_s": 0.201888271140071,
+        "segment_minimum_m": 0.6634594087776245
+      },
+      "baseline_witness": [
+        0.5872439593702522,
+        0.8094099901676217,
+        0.22024010897902258
+      ],
+      "baseline_upper_m": 0.6631618050780282,
+      "goal_time_s": 0.46097094952512335,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042056,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 4.057383401871693,
+      "upper_m": 4.05985402697284,
+      "constant_command": null,
+      "baseline_witness": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "baseline_upper_m": 4.05985402697284,
+      "goal_time_s": 0.46097094952512335,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042057,
+      "keeper": "ppo-s0",
+      "registered": "impossible",
+      "lower_m": 1.9853069316592862,
+      "upper_m": 1.998235463329302,
+      "constant_command": null,
+      "baseline_witness": [
+        0.15082258265640858,
+        -0.9885608471717108,
+        0.20883722185168022
+      ],
+      "baseline_upper_m": 1.999353171786289,
+      "goal_time_s": 0.3971016018741376,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042057,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 2.3922911943425706,
+      "upper_m": 2.3989874546406624,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.08955004913674039,
+        -0.9959823234875242,
+        0.22787634432930204
+      ],
+      "baseline_upper_m": 2.404032251186998,
+      "goal_time_s": 0.3971016018741376,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042057,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 2.254787289017351,
+      "upper_m": 2.2645640640859535,
+      "constant_command": null,
+      "baseline_witness": [
+        0.14577117723370817,
+        -0.9893183329383414,
+        0.19679736064014297
+      ],
+      "baseline_upper_m": 2.269577805074629,
+      "goal_time_s": 0.3971016018741376,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042057,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 1.9176765392281165,
+      "upper_m": 1.9378860426675042,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.4771249330657612,
+        -0.8788354784867262,
+        0.37989974669941906
+      ],
+      "baseline_upper_m": 2.0844862773639146,
+      "goal_time_s": 0.3971016018741376,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042057,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 0.875949896378077,
+      "upper_m": 0.9113432642001044,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.5752531169518064,
+        -0.8179754589455794,
+        0.3653607357656419
+      ],
+      "baseline_upper_m": 1.19777860953801,
+      "goal_time_s": 0.3971016018741376,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042058,
+      "keeper": "ppo-s0",
+      "registered": "unresolved",
+      "lower_m": 0.6582728685614736,
+      "upper_m": 0.6638284321730877,
+      "constant_command": {
+        "command": [
+          -0.8314695954322815,
+          -0.5555702447891235
+        ],
+        "time_s": 0.18764767401760604,
+        "segment_minimum_m": 0.6762226163622372
+      },
+      "baseline_witness": [
+        0.2046689734237857,
+        -0.9788312476201675,
+        0.20786764666520519
+      ],
+      "baseline_upper_m": 0.7234226041968276,
+      "goal_time_s": 0.49600977746990604,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042058,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 0.9843208672645929,
+      "upper_m": 0.993259873786736,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.2634288560291471,
+        -0.9646788262479772,
+        0.2284905820209795
+      ],
+      "baseline_upper_m": 1.0091057915471975,
+      "goal_time_s": 0.49600977746990604,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042058,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 0.8590337649294959,
+      "upper_m": 0.8653626736276661,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.1945880913875364,
+        -0.9808850466237907,
+        0.2287904396090324
+      ],
+      "baseline_upper_m": 0.8846501060245909,
+      "goal_time_s": 0.49600977746990604,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042058,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 2.1533994914350165,
+      "upper_m": 2.408788094756738,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.5097262442416405,
+        -0.8603366526722612,
+        0.38562351841497927
+      ],
+      "baseline_upper_m": 2.4102037282686966,
+      "goal_time_s": 0.49600977746990604,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042058,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 2.0255689465329163,
+      "upper_m": 2.1712077433842847,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.5855157627914547,
+        -0.8106610213416832,
+        0.24895542611143753
+      ],
+      "baseline_upper_m": 2.189824651710042,
+      "goal_time_s": 0.49600977746990604,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042059,
+      "keeper": "ppo-s0",
+      "registered": "impossible",
+      "lower_m": 1.5485803897456467,
+      "upper_m": 1.5615723553009748,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.41408271027525234,
+        0.910239259234132,
+        0.34204261338821806
+      ],
+      "baseline_upper_m": 1.6062149244644879,
+      "goal_time_s": 0.5753360105808872,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042059,
+      "keeper": "ppo-s1",
+      "registered": "unresolved",
+      "lower_m": 0.9515987355968036,
+      "upper_m": 0.9680077096684275,
+      "constant_command": null,
+      "baseline_witness": [
+        0.22717884632335744,
+        0.9738530545124292,
+        0.42730222227690906
+      ],
+      "baseline_upper_m": 0.9706784780232195,
+      "goal_time_s": 0.5753360105808872,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042059,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 1.2094145028026002,
+      "upper_m": 1.2257793882502555,
+      "constant_command": null,
+      "baseline_witness": [
+        0.25300699790478465,
+        0.9674644484482147,
+        0.4271099445203123
+      ],
+      "baseline_upper_m": 1.2290044802595448,
+      "goal_time_s": 0.5753360105808872,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042059,
+      "keeper": "sac-s0",
+      "registered": "unresolved",
+      "lower_m": 0.29038698004425845,
+      "upper_m": 0.30547484273764464,
+      "constant_command": {
+        "command": [
+          -0.3826834261417389,
+          0.9238795042037964
+        ],
+        "time_s": 0.49802651170920886,
+        "segment_minimum_m": 0.6790541880452803
+      },
+      "baseline_witness": [
+        -0.6843244067059682,
+        0.7291776919150261,
+        0.5028337517621192
+      ],
+      "baseline_upper_m": 0.903450283475868,
+      "goal_time_s": 0.5753360105808872,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042059,
+      "keeper": "sac-s1",
+      "registered": "feasible",
+      "lower_m": 0.6596821760376308,
+      "upper_m": 0.6717704273146303,
+      "constant_command": {
+        "command": [
+          -0.8314695954322815,
+          0.5555702447891235
+        ],
+        "time_s": 0.10676780505431316,
+        "segment_minimum_m": 0.673801471194065
+      },
+      "baseline_witness": [
+        0.09523804918404169,
+        0.9954545263283592,
+        0.1180370423608294
+      ],
+      "baseline_upper_m": 0.6935301276879842,
+      "goal_time_s": 0.5753360105808872,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042060,
+      "keeper": "ppo-s0",
+      "registered": "impossible",
+      "lower_m": 1.1726035063237443,
+      "upper_m": 1.1821276093031843,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.1614158411420079,
+        0.9868864809229166,
+        0.21529755080568597
+      ],
+      "baseline_upper_m": 1.1890760510820844,
+      "goal_time_s": 0.39311084838256094,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042060,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 0.9268206646576953,
+      "upper_m": 0.9373684717494967,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.5085683603879798,
+        0.8610216157636705,
+        0.23715305071423234
+      ],
+      "baseline_upper_m": 1.0102325584455183,
+      "goal_time_s": 0.39311084838256094,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042060,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 1.1151501092045084,
+      "upper_m": 1.1245999047536288,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.45904768217233005,
+        0.8884116306601413,
+        0.23600632897574714
+      ],
+      "baseline_upper_m": 1.1736585821911376,
+      "goal_time_s": 0.39311084838256094,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042060,
+      "keeper": "sac-s2",
+      "registered": "feasible",
+      "lower_m": 0.672863335516027,
+      "upper_m": 0.6756100175517796,
+      "constant_command": {
+        "command": [
+          -0.8314695954322815,
+          0.5555702447891235
+        ],
+        "time_s": 0.06910034573044666,
+        "segment_minimum_m": 0.6756100175517796
+      },
+      "baseline_witness": [
+        0.42135808758663684,
+        0.9068943499798264,
+        0.07712518700599579
+      ],
+      "baseline_upper_m": 0.6919335377717422,
+      "goal_time_s": 0.39311084838256094,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042061,
+      "keeper": "ppo-s0",
+      "registered": "impossible",
+      "lower_m": 2.454022750836142,
+      "upper_m": 2.469991898268794,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.3630261343957868,
+        -0.9317789575568081,
+        0.23323576425388676
+      ],
+      "baseline_upper_m": 2.479038113813102,
+      "goal_time_s": 0.3827379334757031,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042061,
+      "keeper": "ppo-s1",
+      "registered": "impossible",
+      "lower_m": 2.6640187429776168,
+      "upper_m": 2.6788752564551235,
+      "constant_command": null,
+      "baseline_witness": [
+        0.1642547783248755,
+        -0.9864179478281234,
+        0.272983251101752
+      ],
+      "baseline_upper_m": 2.68415195350267,
+      "goal_time_s": 0.3827379334757031,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042061,
+      "keeper": "ppo-s2",
+      "registered": "impossible",
+      "lower_m": 2.8447201326173275,
+      "upper_m": 2.8627174478274466,
+      "constant_command": null,
+      "baseline_witness": [
+        0.24795951331966876,
+        -0.968770395787502,
+        0.2593952980898283
+      ],
+      "baseline_upper_m": 2.878263192172538,
+      "goal_time_s": 0.3827379334757031,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042061,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 2.586816271893323,
+      "upper_m": 2.599925342155831,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.5025667428169514,
+        -0.8645384138454232,
+        0.36004650824940954
+      ],
+      "baseline_upper_m": 2.7147800722793956,
+      "goal_time_s": 0.3827379334757031,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042061,
+      "keeper": "sac-s1",
+      "registered": "impossible",
+      "lower_m": 1.0789602905392819,
+      "upper_m": 1.0851783779491528,
+      "constant_command": null,
+      "baseline_witness": [
+        0.18008477138180357,
+        -0.9836510941977158,
+        0.07683520694545065
+      ],
+      "baseline_upper_m": 1.1002600692450855,
+      "goal_time_s": 0.3827379334757031,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042061,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 1.8485215823197165,
+      "upper_m": 1.8691611950408136,
+      "constant_command": null,
+      "baseline_witness": [
+        0.40540388198004973,
+        -0.91413767698061,
+        0.35000000000000003
+      ],
+      "baseline_upper_m": 1.9413671568931579,
+      "goal_time_s": 0.3827379334757031,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042062,
+      "keeper": "ppo-s0",
+      "registered": "feasible",
+      "lower_m": 0.6243843856749844,
+      "upper_m": 0.6281850073067512,
+      "constant_command": {
+        "command": [
+          -0.19134171307086945,
+          0.4619397521018982
+        ],
+        "time_s": 0.1729396972791873,
+        "segment_minimum_m": 0.6385080563071006
+      },
+      "baseline_witness": [
+        0.29120541938962996,
+        0.956660547800582,
+        0.19330710793603983
+      ],
+      "baseline_upper_m": 0.6331759613461158,
+      "goal_time_s": 0.4040750501204317,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042063,
+      "keeper": "ppo-s1",
+      "registered": "feasible",
+      "lower_m": 0.6713867271902565,
+      "upper_m": 0.6742323333528847,
+      "constant_command": {
+        "command": [
+          -0.5555702447891235,
+          -0.8314695954322815
+        ],
+        "time_s": 0.19740271941614876,
+        "segment_minimum_m": 0.688142081982401
+      },
+      "baseline_witness": [
+        -0.7542264631761125,
+        -0.6566143786461368,
+        0.2027211973810755
+      ],
+      "baseline_upper_m": 0.6939481201413272,
+      "goal_time_s": 0.37742344610906825,
+      "refined": "feasible"
+    },
+    {
+      "sid": 950042063,
+      "keeper": "ppo-s2",
+      "registered": "unresolved",
+      "lower_m": 0.723321272847544,
+      "upper_m": 0.7296156057571962,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.6016574697514493,
+        -0.7987542106882967,
+        0.19857640149938374
+      ],
+      "baseline_upper_m": 0.7363737089831787,
+      "goal_time_s": 0.37742344610906825,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042063,
+      "keeper": "sac-s0",
+      "registered": "impossible",
+      "lower_m": 1.573680044410805,
+      "upper_m": 1.6692186021362367,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.6764782136776323,
+        -0.7364626442797486,
+        0.3279501940951528
+      ],
+      "baseline_upper_m": 1.7379762110841817,
+      "goal_time_s": 0.37742344610906825,
+      "refined": "impossible"
+    },
+    {
+      "sid": 950042063,
+      "keeper": "sac-s2",
+      "registered": "impossible",
+      "lower_m": 1.6964858626248966,
+      "upper_m": 1.794313614712396,
+      "constant_command": null,
+      "baseline_witness": [
+        -0.6664168250525674,
+        -0.7455793822839093,
+        0.3273107053440311
+      ],
+      "baseline_upper_m": 1.8508055568507138,
+      "goal_time_s": 0.37742344610906825,
+      "refined": "impossible"
+    }
+  ]
+}
