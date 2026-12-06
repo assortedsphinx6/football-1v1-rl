@@ -1,0 +1,269 @@
+{
+  "schema": "football-wave2-holds/v1",
+  "status": "planning-only",
+  "namespace_audit": {
+    "ranges": [
+      [
+        2102000000,
+        2102900000
+      ],
+      [
+        2103000000,
+        2103900000
+      ],
+      [
+        2104000000,
+        2104900000
+      ],
+      [
+        2105000000,
+        2105900000
+      ]
+    ],
+    "inspected": {
+      "git_blobs": 965,
+      "zip_members": 965,
+      "local_files": 7808
+    },
+    "distinct_texts": 2704,
+    "matches": {}
+  },
+  "holds": [
+    {
+      "job": "r2-prefit",
+      "package": "R2",
+      "physical_ids": {
+        "balanced": [
+          2102000000,
+          2102000064
+        ]
+      },
+      "rng_domains": {
+        "innovations": [
+          2102500000,
+          2102500064
+        ],
+        "bootstrap": [
+          2102500100,
+          2102500101
+        ]
+      },
+      "cap_s": 420,
+      "notes": "Pair three policies and coupled native/half trajectories by physical ID and draw."
+    },
+    {
+      "job": "r2-ppo",
+      "package": "R2",
+      "physical_ids": {
+        "train": [
+          2102001000,
+          2102246760
+        ],
+        "diagnostic": [
+          2102250000,
+          2102250064
+        ],
+        "iid": [
+          2102251000,
+          2102251200
+        ],
+        "adaptive": [
+          2102252000,
+          2102252100
+        ]
+      },
+      "rng_domains": {
+        "initial": [
+          2102510000,
+          2102510003
+        ],
+        "reset": [
+          2102510100,
+          2102510103
+        ],
+        "fit": [
+          2102510200,
+          2102510203
+        ],
+        "online": [
+          2102510300,
+          2102510303
+        ],
+        "bootstrap": [
+          2102510400,
+          2102510403
+        ]
+      },
+      "cap_s": 1100,
+      "notes": "Pair three seeds by index across treatment and control."
+    },
+    {
+      "job": "joint-ranking",
+      "package": "R2",
+      "physical_ids": {
+        "prefix": [
+          2102300000,
+          2102300128
+        ]
+      },
+      "rng_domains": {
+        "prefix_sim": [
+          2102530000,
+          2102530128
+        ],
+        "continuation": [
+          2102531000,
+          2102531004
+        ],
+        "bootstrap": [
+          2102532000,
+          2102532003
+        ]
+      },
+      "cap_s": 760,
+      "notes": "R2 producer. Up to 128 prefixes; retain up to 64 for R5, prespecified subset of 48 for SAC. Pair commands and innovations by state. R5 can replay only authenticated commands under an explicit dependent receipt."
+    },
+    {
+      "job": "r3-strategy",
+      "package": "R3",
+      "physical_ids": {
+        "actual": [
+          2103000000,
+          2103000256
+        ],
+        "risk": [
+          2103001000,
+          2103001064
+        ],
+        "steering": [
+          2103002000,
+          2103002128
+        ],
+        "mechanical_fixture": [
+          2103003000,
+          2103003016
+        ]
+      },
+      "rng_domains": {
+        "nested_noise": [
+          2103500000,
+          2103500008
+        ],
+        "bootstrap": [
+          2103501000,
+          2103501003
+        ]
+      },
+      "cap_s": 3000,
+      "notes": "Pair arms/controllers by physical ID; risk innovations indexed by (ID, draw tag); bootstrap whole IDs. Fixture IDs mechanical only."
+    },
+    {
+      "job": "r4-cross",
+      "package": "R4",
+      "physical_ids": {
+        "cross": [
+          2104000000,
+          2104000064
+        ],
+        "information": [
+          2104001000,
+          2104001128
+        ],
+        "mechanical_fixture": [
+          2104002000,
+          2104002016
+        ]
+      },
+      "rng_domains": {
+        "bootstrap": [
+          2104500000,
+          2104500002
+        ]
+      },
+      "cap_s": 900,
+      "notes": "One combined grant. Pair controllers by physical ID inside each panel; information and cross panels disjoint. Fixture IDs mechanical only."
+    },
+    {
+      "job": "r5-offline",
+      "package": "R5",
+      "physical_ids": {
+        "iid": [
+          2105000000,
+          2105000200
+        ],
+        "adaptive": [
+          2105001000,
+          2105001100
+        ]
+      },
+      "rng_domains": {
+        "actor": [
+          2105500000,
+          2105500003
+        ],
+        "critic": [
+          2105500100,
+          2105500103
+        ],
+        "rows": [
+          2105500200,
+          2105500203
+        ],
+        "cross_actor": [
+          2105500300,
+          2105500303
+        ],
+        "cross_rows": [
+          2105500400,
+          2105500403
+        ],
+        "actor_replacement": [
+          2105500500,
+          2105500503
+        ],
+        "bootstrap": [
+          2105500600,
+          2105500603
+        ],
+        "continuation": [
+          2105500700,
+          2105500703
+        ]
+      },
+      "cap_s": 3600,
+      "notes": "Pair 48 endpoints by panel ID. Fixed critic and fully crossed actor/row seeds by index. Joint-prefix replay requires R2 manifest, agreed debit and a separate dependent scientific review before execution."
+    },
+    {
+      "job": "r2-sac-long",
+      "package": "R2",
+      "physical_ids": {
+        "train": [
+          2102320000,
+          2102500000
+        ],
+        "diagnostic": [
+          2102255000,
+          2102255064
+        ],
+        "iid": [
+          2102256000,
+          2102256200
+        ],
+        "adaptive": [
+          2102257000,
+          2102257100
+        ]
+      },
+      "rng_domains": {
+        "planning": [
+          2102540000,
+          2102540064
+        ]
+      },
+      "cap_s": null,
+      "notes": "Preparation only. No short-window release. Confirm recycled-vs-unique training starts and required size before sealing."
+    }
+  ],
+  "r2c": "Existing 9cb45cc proposal retains its own 2031 ranges. Preparation only; excluded from all short-wave dispatches.",
+  "unknown": "Off-host/private reservations beyond locally available evidence are unknown. No final benchmark banks assigned."
+}

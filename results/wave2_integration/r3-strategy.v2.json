@@ -1,0 +1,14 @@
+{
+  "job": "r3-strategy",
+  "revision": 2,
+  "status": "planning-only",
+  "supersedes_role": "actual",
+  "physical_ids": {
+    "actual_candidates": [
+      2103005000,
+      2103006024
+    ]
+  },
+  "cap_s": 600,
+  "notes": "Retain the unused original 256-ID block. Preselect first 64 in each of four registered strata without resets; bind selected IDs and stratum rule in the registration."
+}

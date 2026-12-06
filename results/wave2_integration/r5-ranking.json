@@ -1,0 +1,19 @@
+{
+  "job": "r5-ranking",
+  "package": "R5",
+  "physical_ids": {},
+  "rng_domains": {
+    "bootstrap": [
+      2105550000,
+      2105550001
+    ],
+    "continuation": [
+      2105550100,
+      2105550102
+    ]
+  },
+  "replay_from": "joint-ranking",
+  "status": "planning-only",
+  "cap_s": 600,
+  "notes": "Dependent replay only. Bind producer reservation and separately authenticated 64-state command manifest; maximum 64 resets, 20480 prefix steps, 512 restores and suffixes, 81920 suffix steps. No new starts."
+}
