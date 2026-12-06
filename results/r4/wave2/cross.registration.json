@@ -1,0 +1,44 @@
+{
+  "experiment": "cross",
+  "ids": [
+    2104000000,
+    2104000064
+  ],
+  "opponents": [
+    "direct",
+    "dribbling"
+  ],
+  "cells": [
+    "AA",
+    "ppo-s0.LL",
+    "ppo-s0.LA",
+    "ppo-s0.AL",
+    "ppo-s1.LL",
+    "ppo-s1.LA",
+    "ppo-s1.AL",
+    "ppo-s2.LL",
+    "ppo-s2.LA",
+    "ppo-s2.AL",
+    "sac-s0.LL",
+    "sac-s0.LA",
+    "sac-s0.AL",
+    "sac-s1.LL",
+    "sac-s1.LA",
+    "sac-s1.AL",
+    "sac-s2.LL",
+    "sac-s2.LA",
+    "sac-s2.AL"
+  ],
+  "bootstrap_seed": 2104500000,
+  "bootstrap_replicates": 20000,
+  "assigned": 1216,
+  "max_steps": 194560,
+  "max_per_episode": 160,
+  "updates": 0,
+  "attempts_per_assignment": 1,
+  "common_worker_cap_s": 900,
+  "clock_includes_readback": true,
+  "threads": 1,
+  "source_base": "73c4455",
+  "protocol": "results/r4/wave2/PROTOCOL.md"
+}

@@ -1,0 +1,14 @@
+{
+  "cross": "results/r4/wave2/cross.registration.json",
+  "information": "results/r4/wave2/information.registration.json",
+  "combined_encounters": 1600,
+  "combined_transitions": 256000,
+  "combined_worker_seconds": 900,
+  "runner_args": [
+    "execute"
+  ],
+  "model_reference": "d8dd3475bbd2db2bc8b86228ebff3162c3f2d15c",
+  "phase_switch": "39f7626",
+  "updates": 0,
+  "threads": 1
+}

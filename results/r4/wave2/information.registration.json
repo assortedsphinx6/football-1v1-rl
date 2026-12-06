@@ -1,0 +1,28 @@
+{
+  "experiment": "information",
+  "ids": [
+    2104001000,
+    2104001128
+  ],
+  "opponents": [
+    "direct",
+    "dribbling"
+  ],
+  "cells": [
+    "current",
+    "history",
+    "oracle"
+  ],
+  "bootstrap_seed": 2104500001,
+  "bootstrap_replicates": 20000,
+  "assigned": 384,
+  "max_steps": 61440,
+  "max_per_episode": 160,
+  "updates": 0,
+  "attempts_per_assignment": 1,
+  "common_worker_cap_s": 900,
+  "clock_includes_readback": true,
+  "threads": 1,
+  "source_base": "73c4455",
+  "protocol": "results/r4/wave2/PROTOCOL.md"
+}
