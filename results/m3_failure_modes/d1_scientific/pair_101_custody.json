@@ -1,0 +1,38 @@
+{
+  "seed": 101,
+  "transitions": 81920,
+  "diagnostic_ledgers": 10,
+  "fresh_ledgers": 2,
+  "cells": {
+    "auto": {
+      "trace_bytes": {
+        "insertions.bin": 5898240,
+        "updates.f64": 4853760,
+        "minibatches.bin": 251101184
+      },
+      "driver_snapshot_sha256": {
+        "0": "27cc711d2f0b9c392ffee60b69ed166c0d078c4526b6817a6ec1613ea06153a8",
+        "10240": "59ef6f3a303ce7cbcaad6e5fa5fa4d9c8b2dfcf686bda775b4ced2dba8cf8231",
+        "20480": "98c71baa8207dcb51a0bf39c38d2810c1b0c27f585feeb38672ca781a1d22f8b",
+        "30720": "46651669b772308911e535829abab5e24bf9ee45734d3392e8cbd89988318035",
+        "40960": "bf228e407a0506a7186cf8c1466eb1b324c3bf46583be9d81bcf5211d773ebd7"
+      },
+      "warmup_sha256": "1eef68083c8b97275cbbed6c5106e6e641f6077fbae8a1eb35f1d98a32ff8f1e"
+    },
+    "auto_0.01": {
+      "trace_bytes": {
+        "insertions.bin": 5898240,
+        "updates.f64": 4853760,
+        "minibatches.bin": 251101184
+      },
+      "driver_snapshot_sha256": {
+        "0": "9557eb65b4ff252de3f4e4d7c3008009d8f72dc0c4b5a8d2067c76c6ba393a84",
+        "10240": "13c11aba05c6908ec81f6651360a49bb0e3e98617a2129d07a16959a37a6bca3",
+        "20480": "a6e94617b09e141a71f0ff882d9f8a3947231c4e7e4ef0dd0847fc89a1797292",
+        "30720": "3bd04094ce722c54eedf68a94a7169bed625b3796eeb306c7cc08aa5ec0b8e68",
+        "40960": "1c3bd73f97d65a38d89253c3bea9d22baa86b09bafe56f143cad01a184017f3e"
+      },
+      "warmup_sha256": "1eef68083c8b97275cbbed6c5106e6e641f6077fbae8a1eb35f1d98a32ff8f1e"
+    }
+  }
+}

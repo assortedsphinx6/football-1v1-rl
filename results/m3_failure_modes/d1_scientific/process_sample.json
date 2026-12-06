@@ -1,0 +1,27 @@
+{
+  "latest_monitor_elapsed_seconds": 480.181,
+  "summed_rss_kib": 190128,
+  "processes": [
+    {
+      "pid": 31695,
+      "ppid": 8432,
+      "rss_kib": 9872,
+      "cpu_percent": 0.0,
+      "command": "/Library/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -IB results/m3_failure_modes/d1_scientific/execute.py"
+    },
+    {
+      "pid": 31707,
+      "ppid": 31695,
+      "rss_kib": 57248,
+      "cpu_percent": 0.0,
+      "command": "/Library/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -IB /Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-failure-modes/results/m3_failure_modes/gate_d1/run.py --released-six-cells"
+    },
+    {
+      "pid": 31915,
+      "ppid": 31707,
+      "rss_kib": 123008,
+      "cpu_percent": 96.6,
+      "command": "/Library/Frameworks/Python.framework/Versions/3.11/Resources/Python.app/Contents/MacOS/Python -IB /Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-failure-modes/results/m3_failure_modes/gate_d1/run.py --worker 101 --arm auto_0.01"
+    }
+  ]
+}
