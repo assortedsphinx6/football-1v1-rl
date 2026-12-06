@@ -1,0 +1,19 @@
+{
+  "approved_source": "3bbfe5b607e5d70652565d91a4fd9a86f9e62777",
+  "owner_checklist": "dd9e35a762ef46f5f6aaa48a1088b165de3ec6e7",
+  "registration_sha256": "653b427a978fdc2e84eb73bfd4d6c32f652055d6b53d3a2e3330346a17758e58",
+  "frozen_dataset_sha256": "9cc8b63ce4f3c3d18c28657a900903686f75482de556b328b7c732816217eae2",
+  "registered_files_checked": 35,
+  "eligible_rows": 5194,
+  "scientific_namespace_unused_at_entry": true,
+  "free_disk_bytes": 51829731328,
+  "host_ram_bytes": 17179869184,
+  "system_memory_free_percent": 51,
+  "competing_empirical_workers_observed": 0,
+  "known_reservations_rechecked": true,
+  "central_head": "68691833ab505f67cb516f3ededefe2bac1c0e2a",
+  "c3_head": "ec688b5ebbd12372eac84a74211d97c53e51c2f5",
+  "mohzak_head": "08e4280a5cf782e66bd45d0d0e6045d63b7922d4",
+  "namespace_coverage": "Live remote heads and PR heads, local worktrees and owner checklist delta against the registered inventory. Private unreported machine-local allocations remain unobservable.",
+  "status": "passed; zero encounters or updates during preflight"
+}

@@ -1,0 +1,7 @@
+seed,arm,first_training_interception,first_diagnostic_interception,resolved_training_episodes,unfinished_training_rows,training_goal,training_save,training_interception,training_miss,training_interception_pp,normalized_auc_interception,normalized_auc_prevention,final_minus_initial_interception,final_minus_initial_prevention,adaptive_minus_fresh_interception,adaptive_minus_fresh_prevention
+1843001101,control,,,2316,23,1519,797,0,0,0.0,0.0,29.45,0.0,15.0,0.0,-50.0
+1843001101,demo,28149,0,2433,28,1455,843,135,0,5.548705302096177,9.05,45.4,2.0,7.0,-2.0,-41.0
+1843001102,control,23793,51200,2420,2,1350,948,122,0,5.041322314049586,5.5,48.825,16.0,43.0,-1.0,-32.0
+1843001102,demo,29612,0,2454,0,1322,895,237,0,9.657701711491443,14.375,56.725,-7.0,-5.0,-4.0,-40.0
+1843001103,control,26838,25600,2457,38,1218,1034,205,0,8.343508343508343,10.85,47.375,17.0,33.0,-5.0,-45.0
+1843001103,demo,34298,0,2408,17,1372,897,139,0,5.7724252491694354,4.55,42.125,-7.0,-11.0,2.0,-40.0

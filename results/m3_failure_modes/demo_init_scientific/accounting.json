@@ -1,0 +1,25 @@
+{
+  "raw_files": 138,
+  "raw_bytes": 1046825,
+  "manifest_sha256": "75e0771d64af1dcf26f5151abdee1380ee114fe7fdfd2d0ef655635de14c4ab4",
+  "receipt_sha256": "2aba1e625ede853579ef233b1099d179472b16a0ec1ceb088a0d8698752af82b",
+  "registration_sha256": "653b427a978fdc2e84eb73bfd4d6c32f652055d6b53d3a2e3330346a17758e58",
+  "eval_encounters": {
+    "diagnostic": 3000,
+    "fresh": 600,
+    "adaptive": 600
+  },
+  "eval_transitions": {
+    "diagnostic": 125111,
+    "fresh": 24295,
+    "adaptive": 25681
+  },
+  "supervised_seconds": 3.7172927920000802,
+  "online_seconds": 3502.443181454998,
+  "evaluation_and_snapshot_seconds": 45.161320126001556,
+  "elapsed_s": 3608.7539211250005,
+  "native_replay_draws": 39124992,
+  "initial_warmup_pairs_verified": 3,
+  "actor_snapshots_verified": 30,
+  "fixed_terminal_screen_reproduced": true
+}

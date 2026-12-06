@@ -1,0 +1,113 @@
+{
+  "decision": {
+    "effects": {
+      "1843001101": {
+        "fresh": {
+          "interception": 24.0,
+          "prevention": 21.0
+        },
+        "adaptive": {
+          "interception": 22.0,
+          "prevention": 30.0
+        },
+        "normalized_auc": {
+          "interception": 9.05,
+          "prevention": 15.95
+        },
+        "final_minus_initial": {
+          "interception": 2.0,
+          "prevention": -8.0
+        }
+      },
+      "1843001102": {
+        "fresh": {
+          "interception": 11.0,
+          "prevention": 17.0
+        },
+        "adaptive": {
+          "interception": 8.0,
+          "prevention": 9.0
+        },
+        "normalized_auc": {
+          "interception": 8.875,
+          "prevention": 7.899999999999999
+        },
+        "final_minus_initial": {
+          "interception": -23.0,
+          "prevention": -48.0
+        }
+      },
+      "1843001103": {
+        "fresh": {
+          "interception": -7.0,
+          "prevention": -9.0
+        },
+        "adaptive": {
+          "interception": 0.0,
+          "prevention": -4.0
+        },
+        "normalized_auc": {
+          "interception": -6.3,
+          "prevention": -5.25
+        },
+        "final_minus_initial": {
+          "interception": -24.0,
+          "prevention": -44.0
+        }
+      }
+    },
+    "mean_fresh_interception_pp": 9.333333333333334,
+    "mean_fresh_prevention_pp": 9.666666666666666,
+    "pass_screen": true,
+    "conditional_fresh_ci95_pp": {
+      "pooled": {
+        "interception": [
+          5.0,
+          13.666666666666668
+        ],
+        "prevention": [
+          1.6666666666666656,
+          17.33333333333334
+        ]
+      },
+      "1843001101": {
+        "interception": [
+          16.0,
+          32.0
+        ],
+        "prevention": [
+          9.0,
+          33.0
+        ]
+      },
+      "1843001102": {
+        "interception": [
+          4.0,
+          18.0
+        ],
+        "prevention": [
+          3.0,
+          31.0
+        ]
+      },
+      "1843001103": {
+        "interception": [
+          -12.0,
+          -3.0
+        ],
+        "prevention": [
+          -18.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "training_steps": 614400,
+  "native_updates_each_optimizer": 611328,
+  "supervised_updates": 6000,
+  "supervised_row_draws": 768000,
+  "eval_encounters": 4200,
+  "eval_steps": 175087,
+  "elapsed_s": 3608.7539211250005,
+  "seal": "653b427a978fdc2e84eb73bfd4d6c32f652055d6b53d3a2e3330346a17758e58"
+}

@@ -1,0 +1,89 @@
+[
+  {
+    "seed": "1843001101",
+    "initial": {
+      "policy": "25ac644f822f6fe24a98029e4b4a1e04e7a5894981744705c7ef23b3db03c99e",
+      "rng": {
+        "python": "aa84813045a089ce5eda99d829d79527a3ffd349221eb4e2a61e97be6c30d9cb",
+        "numpy": "90f1e8d416fbc43e96fb565169a39e6c9c2f973a16717b6e087970be7b651dd7",
+        "torch": "a368d2aa98e122fb2b865987f952a08fe3660fedf7e4e35b084b66dda8061574",
+        "scenario": "6c09635decb8153d3c12e3782a69fd2eb097426f912547d351a8647b27d5580a",
+        "action_space": "eab194d17beaee34eb89eae9d6333e3057815bac622cd42c791e7c4ad24ddde0",
+        "queued_seeds": "497a89149e1130b4037db99a618f54b82b04ba9090122ff1ae27c20b58d40744"
+      }
+    },
+    "warmup": {
+      "replay": "8bd591e12c3774dfcf984f90d83ff6ae5c45abc0b8c32f36e877c37b1296681b",
+      "reset_state": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 231562764175544949406382953307556474024,
+          "inc": 298309576339671538432481562504215129821
+        },
+        "has_uint32": 0,
+        "uinteger": 3889652271
+      }
+    },
+    "initial_file_sha256": "d1cdabd130a207ab9648176ed4321c033c3d47f8a476c5f78ac75b5004a8462b",
+    "warmup_file_sha256": "e64087db6e9c72d9d7d8150c9a4f02e09738c19fe1eb60a063af276306cccc93",
+    "critics_targets_log_temperature_sha256": "8cf76b5c06037bb1a68c09b476482ca80f8d97eae576ec776c7f275badc45844"
+  },
+  {
+    "seed": "1843001102",
+    "initial": {
+      "policy": "a48830edab37490c467861d9eac335b2a0790e11a4607eaf7809173b1e68b643",
+      "rng": {
+        "python": "0551cdb47883cb0417b63e42a0445012014d390c70a2193f2e007315ab7cfee0",
+        "numpy": "3dcfba712c4b968b81477b1c78e7d401379bcf41e96abcb2bffdbe89916e992e",
+        "torch": "ea5991b25c03d569d78f144368bcb8c722365ca149cc2eda19a1a7c07897956e",
+        "scenario": "6c09635decb8153d3c12e3782a69fd2eb097426f912547d351a8647b27d5580a",
+        "action_space": "d3a136c72e42111148079a4d56a37bb3c0ad6109e4b6b74aebc5a03eaf0b890b",
+        "queued_seeds": "0cf8a873b2b73a0b019f35108f949c17da92a4156998a6dccfce491b0e60c524"
+      }
+    },
+    "warmup": {
+      "replay": "49aad50618bb5654924094c9b2d25cb6af47a4f4fbbddcdadeef18390adfa902",
+      "reset_state": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 247997335794436778477366664805608535911,
+          "inc": 139049622918132694436675680035148441749
+        },
+        "has_uint32": 1,
+        "uinteger": 133504808
+      }
+    },
+    "initial_file_sha256": "48e64742b3c0478ff7a598ba1e66d4ff2e54e830bf8827eb4b2cf32a1e906dd7",
+    "warmup_file_sha256": "ec1d1453470823a56bc905e8fff23435df73fce9cf45b3b8f682ccec41cb6874",
+    "critics_targets_log_temperature_sha256": "2e7d045d8621cb478e9bf71efcb1e7207f8ab09c0ef6391c96a919fb2de6bdb1"
+  },
+  {
+    "seed": "1843001103",
+    "initial": {
+      "policy": "e6b9b6bbdfd383d2cefd22147474c5de2f59621fa28bb95bf095b4482e086762",
+      "rng": {
+        "python": "9e40b099fae325f716864561cdc7494c62544a422cdda02333e4f4c6812a77cd",
+        "numpy": "fe26ce2bd918b6c778dd8139ed8066d32a5d7e341b954f7f8d3bc427279d1538",
+        "torch": "7a2f1b1632de1d9746f9f73451d941f216edcd0fb1f4554ba0ea4f43750cd468",
+        "scenario": "6c09635decb8153d3c12e3782a69fd2eb097426f912547d351a8647b27d5580a",
+        "action_space": "48f18dac5a0e4164ccbe3f5dc281fa1e750e560324210a8fd5037b49afeb784e",
+        "queued_seeds": "11989d2d4ebc9cb83bc485f3c4798fe71dedddee2628488bb1b4697034ac7b81"
+      }
+    },
+    "warmup": {
+      "replay": "055b13f7b802f2182dea07bfbb104c4b604c841b10280349a42a4fe5db6e0435",
+      "reset_state": {
+        "bit_generator": "PCG64",
+        "state": {
+          "state": 320511012728894776908631854378756351803,
+          "inc": 235859188746067780809749919043476864979
+        },
+        "has_uint32": 1,
+        "uinteger": 2439728273
+      }
+    },
+    "initial_file_sha256": "1dc598678debf526753287d056a5ddc2bcd236748e5fc2dc292bbd1d11e81376",
+    "warmup_file_sha256": "2172418783a6c35e98a485563244dc7a1b8f188122db13a2f854124df48ef107",
+    "critics_targets_log_temperature_sha256": "55fe301899b94b89de20e26ddd1548e9fe4d42874124205fa8173972b2e81989"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "sampling_interval_s": 15,
+  "samples": 198,
+  "first_sample_s": 22.194,
+  "last_sample_s": 2983.06,
+  "max_sampled_rss_kib": 329536,
+  "max_sampled_cpu_percent": 100.0,
+  "last_sampled_process_cpu_s": 2455.67,
+  "min_sampled_free_bytes": 51809755136,
+  "launch_local": "2026-12-06T00:35:01.284846-06:00",
+  "receipt_mtime_local": "2026-12-06T12:09:36.464491-06:00",
+  "launchd_inactive_local": "2026-12-06T12:09:37.439000-06:00",
+  "calendar_seconds_launch_to_inactive": 41676.15415382385,
+  "receipt_elapsed_monotonic_s": 3608.7539211250005,
+  "inactive_after_receipt_wall_s": 0.97450852394104,
+  "monotonic_shutdown_estimate_s": 3609.728429555893,
+  "registered_clock": "Monotonic since submission; launchd inactivity clock is wall time, so final teardown estimate combines clocks.",
+  "coverage": "RSS and CPU samples omit startup before the first sample and the final interval after the last sample. Exact process-lifetime CPU time and peak memory are unavailable.",
+  "sleep_record": "macOS power log showed maintenance sleeps and full wake at 2026-12-06 11:46:04 CST.",
+  "service_exit_code": 0,
+  "service_runs": 1
+}

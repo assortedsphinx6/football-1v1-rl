@@ -1,0 +1,8 @@
+{
+  "components": {
+    "mean_interception": true,
+    "positive_pairs": true,
+    "mean_prevention": true
+  },
+  "pass_screen": true
+}
