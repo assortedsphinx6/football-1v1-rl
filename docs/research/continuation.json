@@ -323,5 +323,44 @@
       "scripts/r5b/mechanics.py": "f251c5e268a4afd3d2e6ad159945cdf9eddfdad86cddc11d138158a3544bfa9a",
       "scripts/r5b/worker.py": "06c9b79a2c9da35b49ef91bc8db6ee891683e9634fb999a246d0ab4580c8f855"
     }
+  },
+  {
+    "study": "r5-wave2-offline",
+    "source": "7dd51616ff0f0a28a88e8bea99fb391cd29d4f96",
+    "checkout": "f3db837e5f3039a95d250f157e6c450c8c730072",
+    "status": "All 48 offline fits completed; independent R6 QA and R7 hash, ledger and custody checks passed",
+    "files": {
+      "results/r5b/README.md": "f4bba417e7010d4977fd7f44dea7456e981a6295143d19d651ada0dcf938922f",
+      "results/r5b/STATIC.md": "dffa10e10a281c1ef2ccde78c71a30c90de4500a9f494d5bfc29cc8c43893485",
+      "results/r5b/assessment.jsonl.gz": "f7ab75e38f0d723c7ba2f2b6e062484e6360eb28d9ba11960858705d9eb29fe5",
+      "results/r5b/comparisons.json": "60d2b8448cd837dc889d38f27f1605b7ee92abfae660f38b96e3c24d6d010782",
+      "results/r5b/competent-gate.json": "3e46ccd6bfc39f4a2b9f4003acffa567b85f3c25993ba5cb67d8b3f1b645e532",
+      "results/r5b/cross-gate.json": "5d9a7e3e28357bb978baaac9a157a340150ab58e3ac91c1f70a4146952c714bd",
+      "results/r5b/endpoints.csv": "06168acd4f971ac3989844819b2cec68a946f36f3f7fa4d734dcd602a64d525b",
+      "results/r5b/episode-gate.json": "6091ca9f78ea8ab34b8e7ea15c6a03640f75c4a1b2ab8609ac1074630b3e23a2",
+      "results/r5b/fitset.json": "fcf2d040f85e532204a8233ded21b90e4bbbb9bb1e6f2bb24eabd34e6051f9bb",
+      "results/r5b/initialization.json": "c926ce84746d33aefd6048a7fd16d62043bb8bc195eb498e23c03fd86c772252",
+      "results/r5b/mixed-gate.json": "b5f864f97ea87d25b0a1636b1516f8bb3ef8ec10600b129bdbec9c87b085710f",
+      "results/r5b/native-gate.json": "5d9a7e3e28357bb978baaac9a157a340150ab58e3ac91c1f70a4146952c714bd",
+      "results/r5b/offline-receipt.json": "c992cffa1ab5895975a3e77948fdf9277a9dc5bc1490edf58788ddb6fca7d66c",
+      "results/r5b/paired.csv": "3fcdf38268cf3bcd34a6c99b571006e0d37b37143e5e402f486799b83f172a4f",
+      "results/r5b/phase-gate.json": "1ce9384c9bc40ba60cc8ce887df974dda8ea177c21b2cc6b3b05c1f0ce2a2411",
+      "results/r5b/r7-offline.json": "11a4b2f0c07b200c2b7f027ffcb6d6d59ffe2a1be1b45b19ef59ed80ff9c726e",
+      "results/r5b/scheduler-offline.json": "4ef7a275e0288b86bdd94b342f15d145ad26314512dd7eba8db82f87bad4facd",
+      "results/r5b/static.json.gz": "85a2fa5dc5fa1dc0071ce85170f620236b58b0a32471589288b5d1791542f001",
+      "results/r5b/validation.csv": "bd0c9392d7061ddf07e20ed3a79078ca4b014624f939375ae3aac0440845758a",
+      "scripts/r5b/report_tables.py": "c5ecde8804c6dea168d01705145c3682e779a83cb0d2d368f9ffd15e5abc33b3",
+      "scripts/r5b/static_analysis.py": "0c4a09783e7c921a5f01f3fc483a7a3b8b4443530af592cff3244bb1aa9aa530",
+      "scripts/r5b/verify.py": "af8dddb12deb624f18dcbfbb1237af9d5c7ee55345714fe67572ce3477de596b"
+    }
+  },
+  {
+    "study": "r6-wave2-offline-qa",
+    "source": "394115c7b70f4b1a9b5c720694e80af399c1412a",
+    "checkout": "394115c7b70f4b1a9b5c720694e80af399c1412a",
+    "status": "Independent saved-evidence QA for completed R5 offline run",
+    "files": {
+      "results/wave2_qa/receipts/r5-offline.json": "436cedd45587ad44f8d9c628d1d4b01b680671d9cd99f7613133df2b0cf32cc6"
+    }
   }
 ]

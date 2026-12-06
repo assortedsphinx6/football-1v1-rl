@@ -88,7 +88,20 @@
     "original_actor_files_matched": 12,
     "prior_records": 10,
     "prior_hashes": 365,
-    "indexed_records": 14,
-    "indexed_hashes": 410
+    "indexed_records": 16,
+    "indexed_hashes": 433
+  },
+  "completed": {
+    "r5-offline": {
+      "result_commit": "f3db837e5f3039a95d250f157e6c450c8c730072",
+      "qa_commit": "394115c7b70f4b1a9b5c720694e80af399c1412a",
+      "qa_sha256": "436cedd45587ad44f8d9c628d1d4b01b680671d9cd99f7613133df2b0cf32cc6",
+      "archive_sha256": "6bef5e363ba6b8f4a8f0da9b7df3fe73549a74531ba0785d773815943adfc598",
+      "archive_members_verified": 156,
+      "checkpoint_count": 48,
+      "assessment_starts": 14400,
+      "assessment_steps": 600255,
+      "scheduler_s": 1051.7848858329999
+    }
   }
 }
