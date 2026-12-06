@@ -1,10 +1,8 @@
 """Verify the append-only resource journal and emit a compact publishable snapshot."""
 
-import argparse
 from datetime import datetime
 import hashlib
 import json
-from pathlib import Path
 import subprocess
 from zoneinfo import ZoneInfo
 
@@ -142,10 +140,8 @@ if __name__ == "__main__":
     with q.transaction():
         rows = q.events()
         head = q.STATE / "events" / f"{len(rows):08}.json"
-        summary = verify(rows)
-        summary.update(
-            events=len(rows),
-            head_sha256=q.digest(head.read_bytes()),
-            as_of=datetime.now(ZoneInfo("America/Chicago")).isoformat(),
-        )
+        head_sha = q.digest(head.read_bytes())
+        as_of = datetime.now(ZoneInfo("America/Chicago")).isoformat()
+    summary = verify(rows)
+    summary.update(events=len(rows), head_sha256=head_sha, as_of=as_of)
     print(json.dumps(summary, indent=2))

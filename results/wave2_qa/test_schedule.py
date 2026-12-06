@@ -48,3 +48,22 @@ def test_ready_order_and_consumption():
     ]
     rows.append(dict(kind="acquire", claim="old", job="r4-cross"))
     assert q.ready(rows)[0]["job"] == "r2-ppo"
+
+
+def test_dependent_ranking_needs_two_saved_verifications():
+    rows = [dict(kind="grant", job="r5-ranking")]
+    assert not q.ready(rows)
+    rows.extend(
+        dict(kind="release", job=job) for job in ("joint-ranking", "r5-offline")
+    )
+    assert not q.ready(rows)
+    rows.append(dict(kind="verified", job="joint-ranking"))
+    assert not q.ready(rows)
+    rows.append(dict(kind="verified", job="r5-offline"))
+    assert q.ready(rows) == rows[:1]
+
+
+def test_long_sac_cannot_use_short_queue():
+    with pytest.raises(ValueError, match="resource envelope"):
+        q.validate({"job": "r2-sac-long"})
+    assert sum(q.SHORT_CAPS.values()) == 7380

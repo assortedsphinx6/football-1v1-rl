@@ -17,9 +17,7 @@
       "order": [
         "ppo",
         "sac"
-      ],
-      "nominal_offset_s": 0.0,
-      "nominal_end_s": 2853.64
+      ]
     },
     {
       "pair": 2,
@@ -29,9 +27,7 @@
       "order": [
         "sac",
         "ppo"
-      ],
-      "nominal_offset_s": 2853.64,
-      "nominal_end_s": 5707.28
+      ]
     },
     {
       "pair": 3,
@@ -41,9 +37,7 @@
       "order": [
         "sac",
         "ppo"
-      ],
-      "nominal_offset_s": 5707.28,
-      "nominal_end_s": 8560.92
+      ]
     },
     {
       "pair": 4,
@@ -53,9 +47,7 @@
       "order": [
         "ppo",
         "sac"
-      ],
-      "nominal_offset_s": 8560.92,
-      "nominal_end_s": 11414.56
+      ]
     }
   ],
   "budget": {
@@ -111,5 +103,225 @@
   "args": [
     "--protected-window"
   ],
-  "native_registration": "results/r2_wave2/long/registration.json"
+  "native_registration": "results/r2_wave2/long/registration.json",
+  "serial_sequence": [
+    {
+      "phase": "training",
+      "pair": 1,
+      "algorithm": "ppo",
+      "start_offset_s": 0,
+      "end_offset_s": 296.814,
+      "transitions": 409600,
+      "checkpoint_steps": [
+        0,
+        102400,
+        204800,
+        307200,
+        409600
+      ]
+    },
+    {
+      "phase": "training",
+      "pair": 1,
+      "algorithm": "sac",
+      "start_offset_s": 296.814,
+      "end_offset_s": 2736.699,
+      "transitions": 409600,
+      "checkpoint_steps": [
+        0,
+        102400,
+        204800,
+        307200,
+        409600
+      ]
+    },
+    {
+      "phase": "training",
+      "pair": 2,
+      "algorithm": "sac",
+      "start_offset_s": 2736.699,
+      "end_offset_s": 5176.584,
+      "transitions": 409600,
+      "checkpoint_steps": [
+        0,
+        102400,
+        204800,
+        307200,
+        409600
+      ]
+    },
+    {
+      "phase": "training",
+      "pair": 2,
+      "algorithm": "ppo",
+      "start_offset_s": 5176.584,
+      "end_offset_s": 5473.399,
+      "transitions": 409600,
+      "checkpoint_steps": [
+        0,
+        102400,
+        204800,
+        307200,
+        409600
+      ]
+    },
+    {
+      "phase": "training",
+      "pair": 3,
+      "algorithm": "sac",
+      "start_offset_s": 5473.399,
+      "end_offset_s": 7913.284,
+      "transitions": 409600,
+      "checkpoint_steps": [
+        0,
+        102400,
+        204800,
+        307200,
+        409600
+      ]
+    },
+    {
+      "phase": "training",
+      "pair": 3,
+      "algorithm": "ppo",
+      "start_offset_s": 7913.284,
+      "end_offset_s": 8210.098,
+      "transitions": 409600,
+      "checkpoint_steps": [
+        0,
+        102400,
+        204800,
+        307200,
+        409600
+      ]
+    },
+    {
+      "phase": "training",
+      "pair": 4,
+      "algorithm": "ppo",
+      "start_offset_s": 8210.098,
+      "end_offset_s": 8506.912,
+      "transitions": 409600,
+      "checkpoint_steps": [
+        0,
+        102400,
+        204800,
+        307200,
+        409600
+      ]
+    },
+    {
+      "phase": "training",
+      "pair": 4,
+      "algorithm": "sac",
+      "start_offset_s": 8506.912,
+      "end_offset_s": 10946.797,
+      "transitions": 409600,
+      "checkpoint_steps": [
+        0,
+        102400,
+        204800,
+        307200,
+        409600
+      ]
+    },
+    {
+      "phase": "post_training_assessment",
+      "pair": 1,
+      "algorithm": "ppo",
+      "start_offset_s": 10946.797,
+      "end_offset_s": 11001.256,
+      "diagnostic": 500,
+      "iid": 400,
+      "adaptive": 200,
+      "max_eval_transitions": 176000
+    },
+    {
+      "phase": "post_training_assessment",
+      "pair": 1,
+      "algorithm": "sac",
+      "start_offset_s": 11001.256,
+      "end_offset_s": 11063.739,
+      "diagnostic": 500,
+      "iid": 400,
+      "adaptive": 200,
+      "max_eval_transitions": 176000
+    },
+    {
+      "phase": "post_training_assessment",
+      "pair": 2,
+      "algorithm": "sac",
+      "start_offset_s": 11063.739,
+      "end_offset_s": 11126.223,
+      "diagnostic": 500,
+      "iid": 400,
+      "adaptive": 200,
+      "max_eval_transitions": 176000
+    },
+    {
+      "phase": "post_training_assessment",
+      "pair": 2,
+      "algorithm": "ppo",
+      "start_offset_s": 11126.223,
+      "end_offset_s": 11180.681,
+      "diagnostic": 500,
+      "iid": 400,
+      "adaptive": 200,
+      "max_eval_transitions": 176000
+    },
+    {
+      "phase": "post_training_assessment",
+      "pair": 3,
+      "algorithm": "sac",
+      "start_offset_s": 11180.681,
+      "end_offset_s": 11243.165,
+      "diagnostic": 500,
+      "iid": 400,
+      "adaptive": 200,
+      "max_eval_transitions": 176000
+    },
+    {
+      "phase": "post_training_assessment",
+      "pair": 3,
+      "algorithm": "ppo",
+      "start_offset_s": 11243.165,
+      "end_offset_s": 11297.623,
+      "diagnostic": 500,
+      "iid": 400,
+      "adaptive": 200,
+      "max_eval_transitions": 176000
+    },
+    {
+      "phase": "post_training_assessment",
+      "pair": 4,
+      "algorithm": "ppo",
+      "start_offset_s": 11297.623,
+      "end_offset_s": 11352.081,
+      "diagnostic": 500,
+      "iid": 400,
+      "adaptive": 200,
+      "max_eval_transitions": 176000
+    },
+    {
+      "phase": "post_training_assessment",
+      "pair": 4,
+      "algorithm": "sac",
+      "start_offset_s": 11352.081,
+      "end_offset_s": 11414.565,
+      "diagnostic": 500,
+      "iid": 400,
+      "adaptive": 200,
+      "max_eval_transitions": 176000
+    }
+  ],
+  "clock_reference": "seconds from protected acquisition; training and checkpoint work first, then all frozen assessments in the same crossed order; estimates include 50 percent allowance",
+  "runner_commit": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+  "native_seal_sha256": "58733c24eafb3422c1997698680d9691dd8ef633682ea12b332da971e7a7b33a",
+  "runner_sha256": "8c680690f00004278598a95fb609db263c64da1848d6df89d56c82b98bc53f49",
+  "plan_sha256": "8a5abf89b31fb0042ef521a8599e39707fae68cc84533dacd16912ffd7c1539f",
+  "comparison_plan_sha256": "8a5abf89b31fb0042ef521a8599e39707fae68cc84533dacd16912ffd7c1539f",
+  "verified_sealed_inputs": 34,
+  "raw_plan_matches_original": true,
+  "native_receipt_path": "artifacts/r2c-long-v1/complete.json",
+  "r7_prepared_sha256": "9cf380ee3a09fc1e228f09d9470b1e7b6b4080cea7e891a46f67737788f1b0ae"
 }

@@ -153,7 +153,11 @@ def inventory(exempt=()):
             ):
                 continue
             # All project Python processes except identified scheduler calls and known static checks.
-            if str(HERE / "schedule.py") in args or any(
+            if any(
+                Path(a).name == "schedule.py"
+                and (Path(p.cwd()) / a).resolve() == HERE / "schedule.py"
+                for a in args
+            ) or any(
                 Path(a).name in ("pytest", "verify_published.py", "verify_evidence.py")
                 for a in args
             ):
@@ -467,6 +471,42 @@ def run(job):
     return rc or int(status != "finished")
 
 
+def dispatch_short():
+    """Wait behind an identified active claimant and dispatch only reviewed short grants."""
+    while True:
+        with transaction():
+            rows = events()
+            window = next(
+                e for e in rows if e["kind"] == "window" and e["lane"] == "short"
+            )
+            if time.time() >= window["end"]:
+                return
+            claims = active(rows)
+            if claims:
+                require(len(claims) == 1, "ambiguous active claims")
+                acq = next(
+                    e for e in rows if e["kind"] == "acquire" and e["claim"] in claims
+                )
+                require(
+                    ident(acq["owner"][0]) == acq["owner"]
+                    and time.time() < acq["end_unix"],
+                    "uncertain active supervisor",
+                )
+                job = None
+            else:
+                eligible = ready(rows)
+                if not eligible or eligible[0]["job"] not in SHORT_CAPS:
+                    return
+                job = eligible[0]["job"]
+        if job:
+            try:
+                rc = run(job)
+                print(f"Released {job} with exit {rc}", flush=True)
+            except CapacityUnavailable:
+                pass
+        time.sleep(3)
+
+
 def main():
     a = sys.argv[1:]
     if a[0] == "inspect":
@@ -477,6 +517,8 @@ def main():
         grant(read(Path(a[1])))
     elif a[0] == "run":
         return run(a[1])
+    elif a == ["dispatch-short"]:
+        dispatch_short()
     elif a[0] == "wait-run":
         # Recheck only a pre-claim resource block. All other outcomes end this invocation.
         while True:
