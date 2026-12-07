@@ -2,6 +2,7 @@
 
 from collections import Counter
 from dataclasses import asdict
+import gzip
 import hashlib
 import io
 import json
@@ -18,7 +19,7 @@ from .claims import require
 
 
 def jsonlines(path):
-    with path.open("rb") as stream:
+    with gzip.open(path, "rb") if path.suffix == ".gz" else path.open("rb") as stream:
         for raw in stream:
             require(raw.endswith(b"\n"), "partial journal line")
             yield json.loads(raw)
@@ -152,48 +153,94 @@ def offline_stream(report, inputs, root):
     view = json.loads(
         Artifact(**inputs["dataset_view"]).verified_path(root).read_bytes()
     )
-    manifest = json.loads(
-        Artifact(**view["collection"]).verified_path(root).read_bytes()
-    )
-    episodes = manifest["episodes"]
-    dtype = np.dtype([tuple(v) for v in manifest["row_dtype"]])
-    data = Artifact(**manifest["data"]).verified_path(root)
-    require(not dtype.hasobject and dtype.itemsize > 0, "invalid dataset dtype")
-    raw = np.memmap(data, dtype=dtype, mode="r")
-    offsets = np.cumsum([0] + [e["length"] for e in episodes])
-    require(offsets[-1] == len(raw), "dataset length")
-    indices = [i for i in view["episodes"] if episodes[i]["split"] == "train"]
-    require(
-        len(set(indices)) == len(indices)
-        and all(0 <= i < len(episodes) for i in indices),
-        "training view episode identity",
-    )
-    training = np.concatenate([raw[offsets[i] : offsets[i + 1]] for i in indices])
-    arrays = {
-        n: np.ascontiguousarray(training[n], dtype=dtype[n].base) for n in dtype.names
-    }
-    require(
-        array_hash(arrays)
-        == report["expanded_training_sha256"]
-        == view["splits"]["train"]["expanded_sha256"],
-        "expanded training view",
-    )
-    _, inverse, freq = np.unique(
-        training["episode"], return_counts=True, return_inverse=True
-    )
-    improved = view["recipe"] == "improved"
-    require(
-        view["recipe"] == report["recipe"] and view["version"] == report["version"],
-        "selected recipe",
-    )
-    p = (
-        1.0 / (len(freq) * freq[inverse])
-        if improved
-        else np.full(len(training), 1.0 / len(training))
-    )
-    require(
-        array_hash({"p": p}) == view["probabilities_sha256"], "sampling probabilities"
-    )
+    if view["schema"] == "football-f2-pilot-view/v1":
+        from football_rl.offline_data import SCHEMA
+
+        require(
+            report["scope"] == "f1-pilot"
+            and report["data_source_version"] == "v1"
+            and view["source_version"] == "v1"
+            and view["source_commit"] == "27527610ce9f31cf62d5ba95ccd2f526e74a1114"
+            and view["source_npz_sha256"]
+            == "9cc8b63ce4f3c3d18c28657a900903686f75482de556b328b7c732816217eae2",
+            "timing view scope and historical origin",
+        )
+        with np.load(
+            Artifact(**view["data"]).verified_path(root), allow_pickle=False
+        ) as archive:
+            require(
+                set(archive.files) == set(SCHEMA) | {"source_row"},
+                "compact view columns",
+            )
+            arrays = dict(archive)
+        require(
+            array_hash(arrays)
+            == view["expanded_sha256"]
+            == report["expanded_training_sha256"]
+            == "90adc261293b8c895466efd99164bf9a004aecc3ea01afef46496a996458336e"
+            and len(arrays["episode"]) == view["rows"]
+            and np.all(arrays["split"] == 0)
+            and np.all(np.diff(arrays["source_row"]) > 0),
+            "compact timing rows",
+        )
+        _, inverse, freq = np.unique(
+            arrays["episode"], return_counts=True, return_inverse=True
+        )
+        require(
+            len(freq) == 8
+            and report["recipe"] == "improved"
+            and report["batches"] == 8,
+            "pilot episode sampling",
+        )
+        p = 1.0 / (len(freq) * freq[inverse])
+        improved = True
+        n_rows = len(arrays["episode"])
+    else:
+        manifest = json.loads(
+            Artifact(**view["collection"]).verified_path(root).read_bytes()
+        )
+        episodes = manifest["episodes"]
+        dtype = np.dtype([tuple(v) for v in manifest["row_dtype"]])
+        data = Artifact(**manifest["data"]).verified_path(root)
+        require(not dtype.hasobject and dtype.itemsize > 0, "invalid dataset dtype")
+        raw = np.memmap(data, dtype=dtype, mode="r")
+        offsets = np.cumsum([0] + [e["length"] for e in episodes])
+        require(offsets[-1] == len(raw), "dataset length")
+        indices = [i for i in view["episodes"] if episodes[i]["split"] == "train"]
+        require(
+            len(set(indices)) == len(indices)
+            and all(0 <= i < len(episodes) for i in indices),
+            "training view episode identity",
+        )
+        training = np.concatenate([raw[offsets[i] : offsets[i + 1]] for i in indices])
+        arrays = {
+            n: np.ascontiguousarray(training[n], dtype=dtype[n].base)
+            for n in dtype.names
+        }
+        require(
+            array_hash(arrays)
+            == report["expanded_training_sha256"]
+            == view["splits"]["train"]["expanded_sha256"],
+            "expanded training view",
+        )
+        _, inverse, freq = np.unique(
+            training["episode"], return_counts=True, return_inverse=True
+        )
+        improved = view["recipe"] == "improved"
+        require(
+            view["recipe"] == report["recipe"] and view["version"] == report["version"],
+            "selected recipe",
+        )
+        p = (
+            1.0 / (len(freq) * freq[inverse])
+            if improved
+            else np.full(len(training), 1.0 / len(training))
+        )
+        require(
+            array_hash({"p": p}) == view["probabilities_sha256"],
+            "sampling probabilities",
+        )
+        n_rows = len(training)
     rng = np.random.default_rng(report["seeds"]["offline_row"])
     require(rng.bit_generator.state == report["initial_row_rng"], "initial sampler")
     stream = hashlib.sha256()
@@ -202,7 +249,7 @@ def offline_stream(report, inputs, root):
     )
     for expected in report["batch_indices_sha256"]:
         rows = (
-            rng.choice(len(training), 128, replace=True, p=p if improved else None)
+            rng.choice(n_rows, 128, replace=True, p=p if improved else None)
             .astype("<i8")
             .tobytes()
         )
@@ -236,9 +283,16 @@ def offline_stream(report, inputs, root):
         )
 
 
-def offline(outputs, inputs, root, cell, counts):
+def offline(outputs, inputs, root, cell, counts, scope):
     payload = torch.load(outputs["checkpoint"], weights_only=True, map_location="cpu")
     report = json.loads(outputs["fit"].read_bytes())
+    if scope in ("f1-pilot", "f1-production"):
+        expected_batches = 8 if scope == "f1-pilot" else 5000
+        require(
+            report["scope"] == payload["scope"] == scope
+            and report["batches"] == expected_batches,
+            "native offline endpoint scope or dose",
+        )
     fit = report["fit"]
     method = cell["algorithm"]
     require(
@@ -340,6 +394,97 @@ def collection(outputs, inputs, root, schedule):
             n += size
         require(not f.read(1), "trailing collection bytes")
     return n
+
+
+def assessment(outputs, inputs, root, cell, counts, finished):
+    """Read the two native ledgers in lockstep, including compressed terminal records."""
+    from itertools import zip_longest
+    from football_rl.research.final_contract import Assessment
+    from football_rl.research.final_assessment import assignment
+    from football_rl.research.final_controllers import terminal_witness
+
+    rows, terminals = outputs.get("rows"), outputs.get("terminals")
+    if rows is None or terminals is None:
+        require(
+            not finished
+            and not counts["completed_episodes"]
+            and rows is terminals is None,
+            "missing assessment ledgers",
+        )
+        return
+    cases = cell["cases"]
+    require(len(cases) == len(cell["schedule"]), "assessment schedule size")
+    binding = json.loads(Artifact(**inputs["binding"]).verified_path(root).read_bytes())
+    total = number = 0
+    seen = set()
+    for row, witness in zip_longest(jsonlines(rows), jsonlines(terminals)):
+        require(
+            row is not None and witness is not None and number < len(cases),
+            "incomplete assessment ledger pair",
+        )
+        label = cases[number]
+        case = Assessment(**label)
+        require(
+            row["case"] == witness["case"] == label
+            and case not in seen
+            and case.version == cell["version"],
+            "assessment case or order",
+        )
+        seen.add(case)
+        episode = assignment(case, binding)
+        sched = cell["schedule"][number]
+        info = witness["info"]
+        trace = info["final_terminal"]
+        reset = trace["raw_prefix"]["reset"]
+        require(
+            reset["episode"] == asdict(episode)
+            and episode.physical_id == sched["physical_id"]
+            and episode.opponent == sched["opponent"]
+            and reset["scenario_sha256"] == sched["latent_sha256"]
+            and row["assignment_sha256"] == digest(canonical(asdict(episode))),
+            "assessment physical assignment",
+        )
+        require(
+            row["actor_sha256"]
+            == binding["policies"][f"{case.actor}@{case.checkpoint}"]
+            == inputs["actor"]["sha256"]
+            and row["factory_sha256"] == binding["environments"][case.version],
+            "assessment policy or environment",
+        )
+        outcome, prefix, flight = terminal_witness(
+            info, trace["terminated"], trace["truncated"]
+        )
+        steps = trace["state"]["steps"]
+        integer(steps, 1)
+        require(
+            steps <= 160
+            and steps == row["steps"]
+            and row["outcome"] == outcome
+            and row["possession_prefix"] == prefix
+            and row["observed_flight"] is flight
+            and row["terminated"] is trace["terminated"]
+            and row["truncated"] is trace["truncated"]
+            and row["sparse_return"]
+            == (-1 if outcome == "goal" else 0 if outcome == "truncated" else 1),
+            "assessment terminal outcome, steps or return",
+        )
+        total += steps
+        number += 1
+    step_count = (
+        counts["diagnostic_steps"]
+        if cell["stage"] == "diagnostic"
+        else counts["assessment_steps"]
+    )
+    require(
+        number <= counts["completed_episodes"] and total <= step_count,
+        "assessment work exceeds debits",
+    )
+    if finished:
+        require(
+            number == counts["completed_episodes"] == len(cases)
+            and total == step_count,
+            "assessment endpoint census",
+        )
 
 
 def online(outputs, inputs, root, cell, counts, source):

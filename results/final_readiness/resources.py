@@ -6,11 +6,14 @@ inputs use F1_CUSTODY_ROOT (or cwd); the R6 supervisor pin is supplied separatel
 
 from collections import Counter
 from dataclasses import asdict
+import hashlib
 import json
 import math
 import os
 from pathlib import Path
 import subprocess
+import sys
+import tempfile
 import tomllib
 
 from football_rl.research.benchmark import sha
@@ -86,11 +89,30 @@ def checked_source(root, commit, files):
         == commit,
         "full source pin",
     )
+    # Registrations can pin the whole scientific tree. Verify all Git identities
+    # with one tree read, then stream each working file once.
+    raw_tree = subprocess.check_output(["git", "-C", root, "ls-tree", "-rz", commit])
+    tree = {}
+    for entry in raw_tree.split(b"\0"):
+        if entry:
+            head, name = entry.split(b"\t", 1)
+            mode, kind, oid = head.decode().split()
+            if kind == "blob" and mode in ("100644", "100755"):
+                tree[name.decode()] = oid
     for name, expected in files.items():
-        local = Artifact(name, expected).verified_path(root)
-        raw = subprocess.check_output(["git", "-C", root, "show", commit + ":" + name])
+        path = safe_path(root, Artifact(name, expected).path)
+        oid = tree.get(name)
+        require(oid is not None, "missing Git file: " + name)
+        git_hash = hashlib.new("sha1" if len(oid) == 40 else "sha256")
+        git_hash.update(f"blob {path.stat().st_size}\0".encode())
+        raw = hashlib.sha256()
+        with path.open("rb") as f:
+            for block in iter(lambda: f.read(1024 * 1024), b""):
+                raw.update(block)
+                git_hash.update(block)
         require(
-            file_digest(local) == digest(raw), "source differs from pinned Git blob"
+            raw.hexdigest() == expected and git_hash.hexdigest() == oid,
+            "source differs from pinned Git blob: " + name,
         )
 
 
@@ -344,6 +366,166 @@ def verify_resources(plan: Artifact, runtime: Artifact, *, checkout: str) -> Art
     )
 
 
+def _fresh_inventory(source_root, host_id):
+    """A short-lived probe keeps Torch thread setup out of the host supervisor."""
+    with tempfile.TemporaryDirectory() as directory:
+        target = Path(directory) / "inventory.json"
+        subprocess.run(
+            [
+                sys.executable,
+                "-B",
+                str(source_root / "results/final_readiness/inventory.py"),
+                "--host",
+                host_id,
+                "--output",
+                str(target),
+            ],
+            check=True,
+            timeout=120,
+        )
+        return json.loads(target.read_bytes())
+
+
+def preflight(root, reg_ref, registry_id, host_root):
+    """F2 terminal resource review. This writes a review; it never issues a grant."""
+    import psutil
+    import shutil
+    from .claims import machine_binding
+
+    root = Path(root).resolve(strict=True)
+    source = Path(
+        os.environ.get("F1_SOURCE_CHECKOUT", Path(__file__).resolve().parents[2])
+    ).resolve(strict=True)
+    host_root = Path(host_root).resolve(strict=True)
+    spec = read(reg_ref, root)
+    require(
+        spec["schema"] == "football-f1-host-registration/v1"
+        and spec["status"] == "registered"
+        and spec["scope"] in ("f1-pilot", "f1-production"),
+        "unissued F2 registration",
+    )
+    require(
+        host_root.is_dir() and spec["host_id"] in ("A", "B"), "unknown worker entry"
+    )
+    head = subprocess.check_output(
+        ["git", "-C", source, "rev-parse", "HEAD"], text=True
+    ).strip()
+    require(head == spec["source_commit"], "F2 source checkout HEAD")
+    guarded = ["src", "configs", "pyproject.toml", "results/final_readiness"]
+    require(
+        not subprocess.check_output(
+            [
+                "git",
+                "-C",
+                source,
+                "status",
+                "--porcelain",
+                "--untracked-files=all",
+                "--",
+                *guarded,
+            ]
+        ),
+        "F2 source checkout changes",
+    )
+    checked_source(source, head, spec["source_files"])
+    checked_inputs = set()
+    for cell in spec["cells"].values():
+        for ref in cell["inputs"].values():
+            a = Artifact(**ref)
+            if a not in checked_inputs:
+                a.verified_path(root)
+                checked_inputs.add(a)
+        require(
+            cell["inputs"]["driver"]["sha256"] in spec["source_files"].values(),
+            "cell driver outside source registration",
+        )
+    runtime_ref = Artifact(**spec["runtime"])
+    require(
+        runtime_ref.sha256 == spec["runtime_sha256"], "prepared runtime registration"
+    )
+    prepared = read(runtime_ref, root)
+    live = _fresh_inventory(source, spec["host_id"])
+    snapshot = publish(root, "live-runtime", live)
+    reasons = []
+    stable = (
+        "schema",
+        "host_id",
+        "os",
+        "arch",
+        "cpu",
+        "gpu",
+        "python",
+        "packages",
+        "backend",
+        "imports",
+        "runtime_hashes",
+        "thread_environment",
+    )
+    if (
+        any(prepared.get(k) != live[k] for k in stable)
+        or live["host_id"] != spec["host_id"]
+    ):
+        reasons.append("prepared runtime differs")
+    project = tomllib.loads((source / "pyproject.toml").read_text())
+    for dep in project["project"]["dependencies"] + project["build-system"]["requires"]:
+        name, version = dep.split("==")
+        if (live["packages"].get(name) or {}).get("version", "").split("+")[
+            0
+        ] != version:
+            reasons.append("dependency " + name)
+    if (
+        live["python"].split(".")[:2] != ["3", "11"]
+        or live["imports"].get("gym_sb3_numpy") is not True
+        or live["backend"].get("torch_threads") != 1
+        or live["backend"].get("interop_threads") != 1
+    ):
+        reasons.append("scientific runtime")
+    if (
+        live["ac_power"] is not True
+        or (live["available_ram_bytes"] or 0) < 3 * 2**30
+        or min(
+            live["disk_free_bytes"],
+            shutil.disk_usage(root).free,
+            shutil.disk_usage(host_root).free,
+        )
+        < 8 * 2**30
+    ):
+        reasons.append("live power, RAM or free disk")
+    caller = {"pid": os.getpid(), "start_unix": psutil.Process().create_time()}
+    if (
+        any(p != caller for p in live["other_python"])
+        or live["imports"].get("psutil")
+        or (live["os"].startswith("macOS") and live["historical_services"] is None)
+        or any(pid != "-" for pid in (live["historical_services"] or {}).values())
+    ):
+        reasons.append("unknown or historical worker")
+    if (host_root / "worker.lock").exists() or (
+        host_root / (spec["allocation"] + ".spent.json")
+    ).exists():
+        reasons.append("occupied or spent")
+    return publish(
+        root,
+        "preflight",
+        dict(
+            schema="football-f1-resource-readback/v1",
+            registration_sha256=reg_ref.sha256,
+            plan=asdict(reg_ref),
+            runtime=asdict(runtime_ref),
+            live_runtime=asdict(snapshot),
+            host_id=spec["host_id"],
+            registry_id=sha(registry_id),
+            host_root=str(host_root),
+            host_binding_sha256=machine_binding(registry_id),
+            reviewed_checkout_head=head,
+            snapshot_pass=not reasons,
+            resource_blockers=reasons,
+            join_blockers=[],
+            allocation_issued=False,
+            worker_granted=False,
+        ),
+    )
+
+
 def schedule_check(schedule, version, stage, domains):
     ids = []
     for ordinal, item in enumerate(schedule):
@@ -587,7 +769,17 @@ def verify_receipt(receipt: Artifact, registration: Artifact) -> Artifact:
         and cell["stage"] == "training"
     ):
         require("dataset_view" in r["inputs"], "missing frozen view")
-    checked_spans(reg["namespace"])
+    if reg["scope"] == "f1-production":
+        from .claims import validate_pools
+
+        def parent(pin):
+            ref = Artifact(**(reg.get("pool_owners") or sup["pool_owners"])[pin])
+            require(ref.sha256 == pin, "pool owner custody")
+            return read(ref, root)
+
+        validate_pools(reg, parent)
+    else:
+        checked_spans(reg["namespace"])
     for assignment in cell["schedule"]:
         require(
             any(
@@ -597,7 +789,8 @@ def verify_receipt(receipt: Artifact, registration: Artifact) -> Artifact:
             "outside physical allocation",
         )
     require(
-        all(v in reg["namespace"].values() for v in reg["physical_ids"].values()),
+        reg["scope"] == "f1-production"
+        or all(v in reg["namespace"].values() for v in reg["physical_ids"].values()),
         "unknown physical bank",
     )
 
@@ -679,7 +872,9 @@ def verify_receipt(receipt: Artifact, registration: Artifact) -> Artifact:
                 cell["stage"] == "training" and open_episode
             )
         if finished and cell["stage"] == "offline":
-            initial_witness = native.offline(outputs, r["inputs"], root, cell, actual)
+            initial_witness = native.offline(
+                outputs, r["inputs"], root, cell, actual, reg["scope"]
+            )
         elif finished and cell["stage"] == "training":
             initial_witness = native.online(
                 outputs, r["inputs"], root, cell, actual, r["source_commit"]
@@ -690,6 +885,10 @@ def verify_receipt(receipt: Artifact, registration: Artifact) -> Artifact:
                 == actual["collection_steps"],
                 "native collection dose",
             )
+        if cell["stage"] in ("assessment", "diagnostic") and (
+            "cases" in cell or reg["scope"] != "manufactured"
+        ):
+            native.assessment(outputs, r["inputs"], root, cell, actual, finished)
         actual = dict(actual)
     else:
         raise ValueError("unsupported native evidence format")
