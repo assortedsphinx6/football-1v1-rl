@@ -1,5 +1,5 @@
 {
-  "scope": "Scientific registrations and mechanical acceptance only; consult R6 releases and native result receipts for execution.",
+  "scope": "Scientific registrations, saved-evidence verification and final R6 worker debits.",
   "base": "73c4455399a949ce6bada0c50b1c430b59c55baa",
   "registry": {
     "joint-ranking": {
@@ -61,6 +61,26 @@
       "cells": 48,
       "cap_s": 3000,
       "receipt_path": "artifacts/r5b-v1/receipt.json"
+    },
+    "r5-ranking": {
+      "issued_sha256": "0c582092b4c34d23474e071a9b7d13cdadd1cd06cdf36b69ad26ce96c4dfe55b",
+      "source": "bd4f4534afc08a3f564f7b279ffdb490012a6a38",
+      "checkout": "football-1v1-rl-r5-wave2",
+      "registration": "results/r5b/RANKING.md",
+      "runner": "scripts/r5b/rank.py",
+      "cells": 4,
+      "cap_s": 600,
+      "receipt_path": "artifacts/r5b-ranking-v1/receipt.json",
+      "parent": {
+        "manifest": "shared-prefix-manifest.json",
+        "manifest_sha256": "7007d2bee9d23c3c7e9c06efceab2759657eb36da1f40a626fb49bc7e7787298",
+        "physical_ids": [
+          2102300000,
+          2102300128
+        ],
+        "producer_receipt_sha256": "2b074a7dcaa5ba8408a9120d158fd004479d02a80b8cfbf9e4f74ea6b68de47b",
+        "reservation_sha256": "e05d99aeb7edb31dd3cfbc5ba23879e0b9a05e478c307bda8418aab3c05847ae"
+      }
     }
   },
   "native_parity": {
@@ -68,11 +88,13 @@
     "r4_saved_frame_receipt_sha256": "dbd95bb7943f178bb0b2e75f9c998c98b7f56de9691bc35f739b1c9578322dd0",
     "r2_native_tests": 9,
     "r5_mechanical": "Native, actor-only, phase, episode and failed-coverage fixtures passed",
-    "r7_protocol_variants_wave2_tests": 56
+    "r7_protocol_variants_wave2_tests": 56,
+    "r5_ranking_fixture": 1
   },
   "protected": {
     "r2-sac-long.prepared.json": "6e79832146dbb279ad7f6dd6f2a1cedd55ea1b4bc653a9c8b3ab9ce10fb30141",
-    "r2c.prepared.json": "9cf380ee3a09fc1e228f09d9470b1e7b6b4080cea7e891a46f67737788f1b0ae"
+    "r2c.prepared.json": "9cf380ee3a09fc1e228f09d9470b1e7b6b4080cea7e891a46f67737788f1b0ae",
+    "r2c.checkout.prepared.json": "a80e7f8a1a4d8b36cdac15b060f87e026829e813dec73832803afac3a2153be3"
   },
   "restored_audit": {
     "counts": {
@@ -88,8 +110,10 @@
     "original_actor_files_matched": 12,
     "prior_records": 10,
     "prior_hashes": 365,
-    "indexed_records": 18,
-    "indexed_hashes": 450
+    "indexed_records": 22,
+    "indexed_hashes": 545,
+    "r6_final_qa_commit": "de400d0fd813b550c7b6ef8fc72641b6d80f6b2f",
+    "r6_intervals_matched": 274
   },
   "completed": {
     "r5-offline": {
@@ -101,7 +125,9 @@
       "checkpoint_count": 48,
       "assessment_starts": 14400,
       "assessment_steps": 600255,
-      "scheduler_s": 1051.7848858329999
+      "scheduler_s": 1051.7848858329999,
+      "source": "7dd51616ff0f0a28a88e8bea99fb391cd29d4f96",
+      "native_receipt_sha256": "c992cffa1ab5895975a3e77948fdf9277a9dc5bc1490edf58788ddb6fca7d66c"
     },
     "r4-cross": {
       "qa_commit": "d09a297e9659430b10570f1ed06c7f30f9697867",
@@ -123,7 +149,84 @@
       "scheduler_s": 14.735828708002373,
       "assessment_starts": 1344,
       "assessment_steps": 55588,
+      "updates": 0,
+      "result_commit": "e835772b2c93e643cba434ad57ff0aca00d33b7c"
+    },
+    "r2-ppo": {
+      "source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+      "scheduler_s": 168.75967108400073,
+      "qa_commit": "23e080690ef147b48ef051f39daad7586e85d087",
+      "qa_sha256": "1f76a3ff823e712fc7ad09f283e5538c5c756a82e653956e9bd84f758500a76b",
+      "native_receipt_sha256": "30d83f37b87934bd688a5eaf042511760bae6835dbd74d59d0b2d2ea0deeb3b6",
+      "result_commit": "e835772b2c93e643cba434ad57ff0aca00d33b7c",
+      "supervised_updates": 6000,
+      "supervised_rows": 768000,
+      "train_steps": 245760,
+      "eval_steps": 150473,
+      "eval_encounters": 3720,
+      "native_adam": 9600,
+      "native_rows": 2457600,
+      "checkpoints": 30
+    },
+    "joint-ranking": {
+      "source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+      "scheduler_s": 35.90074258399909,
+      "qa_commit": "23e080690ef147b48ef051f39daad7586e85d087",
+      "qa_sha256": "72f825b4e450bf4394c08220d4fb7be770532281fa1b568b30788d1753436143",
+      "native_receipt_sha256": "2b074a7dcaa5ba8408a9120d158fd004479d02a80b8cfbf9e4f74ea6b68de47b",
+      "result_commit": "e835772b2c93e643cba434ad57ff0aca00d33b7c",
+      "prefix_attempts": 71,
+      "prefix_steps": 1514,
+      "suffix_steps": 47290,
+      "branch_restores": 2304,
+      "accepted_prefixes": 64,
+      "scored_prefixes": 48,
+      "manifest_sha256": "7007d2bee9d23c3c7e9c06efceab2759657eb36da1f40a626fb49bc7e7787298",
+      "updates": 0
+    },
+    "r5-ranking": {
+      "source": "bd4f4534afc08a3f564f7b279ffdb490012a6a38",
+      "scheduler_s": 13.63299249999909,
+      "qa_commit": "23e080690ef147b48ef051f39daad7586e85d087",
+      "qa_sha256": "287d886832cd1d609b0c39ae713f2ff51b2b39d11e358ee8fb53b9b7ebb2b190",
+      "native_receipt_sha256": "17a104f3f2fbfc13d2fbf30357b26d494a12dfc07675c09ddb5bea0ab7badf90",
+      "result_commit": "8067a9ba12ff698fb7ceda60d6a82df246195d8b",
+      "archive_sha256": "e5ac67b34ecad8d9288c9ca1a694f54ce7304e716dbb55947a64ace86085f5d7",
+      "archive_members_verified": 6,
+      "prefix_replays": 64,
+      "prefix_steps": 1212,
+      "suffix_restores": 512,
+      "suffix_steps": 9799,
+      "checked_statistics": 132,
       "updates": 0
     }
+  },
+  "reconciled_after_stop": {
+    "r3-strategy": {
+      "result_commit": "7927c6192d1ddb8b590e3dab32c30c59677e449c",
+      "native_status": "failed",
+      "scheduler_s": 71.72577291699781,
+      "retained_partial_bytes": 589,
+      "saved_assignments": 7680,
+      "saved_transitions": 323565,
+      "offline_summary_sha256": "7f655731fe1f5ca97bc66c9a37ac93de7f119b8d3c915c7ac800b0e779e3569a",
+      "readback_sha256": "24f21abf1d01370631e21ef24ee49c8743cecbb86cab8590a9dad331796e6029",
+      "retries": 0,
+      "source": "7b9f01436d455f8b40e245c001a6b55d31a02447",
+      "qa_commit": "23e080690ef147b48ef051f39daad7586e85d087",
+      "qa_sha256": "50fd95b5ee15e6156789ca786f5a4b6fdd2bd7bc379ec35d9419364a0d534722",
+      "native_receipt_sha256": "bdbfcba6a85c84b00331698764386140eb2f51f92d4a12f7ce2e933ae7060924"
+    }
+  },
+  "short_wave": {
+    "native_successes": 6,
+    "native_failures": 1,
+    "reconciled_from_saved_ledgers_after_failure": 1,
+    "charged_worker_s": 1384.7936709179994,
+    "cap_worker_s": 10800,
+    "open_claim": null,
+    "qa_queue_commit": "23e080690ef147b48ef051f39daad7586e85d087",
+    "qa_queue_sha256": "b200a31b3d0baa8b7118605a0d41dc673a9dc9379c2994fa98c771ddc349cc6e",
+    "final_benchmark_ids_allocated": 0
   }
 }

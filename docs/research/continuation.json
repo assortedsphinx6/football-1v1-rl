@@ -395,5 +395,94 @@
       "results/r4/wave2_saved/motion.py": "3a5a4d07140955ac22150ad583ab782ac07ea08bf94d1210211c25228ad8821c",
       "results/r4/wave2_saved/refine.py": "f73e8ef59d19b8191eb3a91b9ceadd56b9d47f42d50b44f50e811d4ccc42732b"
     }
+  },
+  {
+    "study": "r3-wave2-stop-and-reconciliation",
+    "source": "7b9f01436d455f8b40e245c001a6b55d31a02447",
+    "checkout": "7927c6192d1ddb8b590e3dab32c30c59677e449c",
+    "status": "Native summary failed after complete collection; failed release and partial bytes preserved. Independent saved-ledger readback and reconstructed summary matched byte-for-byte; zero retries.",
+    "files": {
+      "configs/r3_wave2_v2_candidate.json": "220ed714f8771a17189ed43d2c93ec4581001891d07ee0136eb317adf6d095bc",
+      "results/r3_wave2/CELLS.md": "7122ffe97b228ddbf6a48797512b6f43b5005c766ae51db74b555f1cb4190103",
+      "results/r3_wave2/HANDOFF.md": "ada14e1ec5e0c3466cf247558df7025f369f866223b44218b0c5fb13806b2c39",
+      "results/r3_wave2/V2.md": "5733331b2c2389eb802b58c1416c375e49ecab1b40b3764d0988c42cfc2a4dde",
+      "results/r3_wave2/evidence/attempts.jsonl.gz": "cc4c57c834cf21fc8b0c3dab8efebba2c86a9fc9a49849a757048bd5e4569279",
+      "results/r3_wave2/evidence/entry.json": "e635c9340dafe2f2ed74f21256488ec6c5a0a62d7a7631cd37ffde0629340f19",
+      "results/r3_wave2/evidence/geometry.jsonl.gz": "fd8124427d4753366c68310e00f7417a98fa6a3f9fe7e39d48f8c9ddc8e8d52b",
+      "results/r3_wave2/evidence/native-sha256.json": "cc5bc11ba22c7e23493e2cd4243a9e54b3bd89d8807ffee8cd8fd8470fae9562",
+      "results/r3_wave2/evidence/native-summary.partial": "44c6579cf9bb1c776cf87e395a34b532f6fd1556259cbbc56646472b8ea0b3c5",
+      "results/r3_wave2/evidence/r6-acquire.json": "0753f4ed8afcf823b5823dba5048f38870fd26da7f247320a9fad138a5f122f9",
+      "results/r3_wave2/evidence/r6-enter.json": "70616f5b5622f040522b782d80ac94bf2feb7dd2abf25a3007f92ea343898be3",
+      "results/r3_wave2/evidence/r6-grant.json": "d761137cbbc6d4e082faa28ae153c7acdc081d8061be1b3d719f2591fe3960d8",
+      "results/r3_wave2/evidence/r6-release.json": "2a5d51e691dcab333ccadf423901beef47889a18af54579979919e727e13009c",
+      "results/r3_wave2/evidence/r7.json": "04e42a917bc5637b53d7ae22213a9ec0789f4a82bba3b7e39a7f4d54434c0378",
+      "results/r3_wave2/evidence/readback.json": "24f21abf1d01370631e21ef24ee49c8743cecbb86cab8590a9dad331796e6029",
+      "results/r3_wave2/evidence/risk.jsonl.gz": "7ec3bb26f0150cb49212435a0d739abbe0b843c91d9bb642243891e11298da3f",
+      "results/r3_wave2/evidence/steering.jsonl.gz": "55ffafe08a04e84eab88659d98f2256a82f2823233fcf40cbd45c0ce3156c225",
+      "results/r3_wave2/evidence/stopped.json": "bdbfcba6a85c84b00331698764386140eb2f51f92d4a12f7ce2e933ae7060924",
+      "results/r3_wave2/evidence/summary.json": "7f655731fe1f5ca97bc66c9a37ac93de7f119b8d3c915c7ac800b0e779e3569a",
+      "results/r3_wave2/reconcile.py": "7931f387388a47e80da748160c7e4c8fd3674f840e06a8450aa4951a58c7a693",
+      "results/r3_wave2/verify.py": "6954d41645ae6b12ea79c0af56f04481115b338fdf8c5891a1d3e20c14e271ca"
+    }
+  },
+  {
+    "study": "r2-wave2-completed",
+    "source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+    "checkout": "55aff05f7b431ad7ab833d195c6b5f3b8652c3a4",
+    "status": "Three consumed jobs. Native results at e835772b2c93e643cba434ad57ff0aca00d33b7c; updated handoff includes the R5 replay and the control population mismatch.",
+    "files": {
+      "results/r2_wave2/DISPOSITION.md": "5b5d20610b8937dbab3d86bcc70f92e09efe64d5a0fa0a0adc02aeb88177dcd7",
+      "results/r2_wave2/SAVED.md": "70037e6beb808552401b715c77f8c2f2fe6b3ff9e4f03596d7712022373b0604",
+      "results/r2_wave2/authenticate.py": "f6f67c1453cd3be34ee99df436b02b8b4bb0258a2585555dde380c9dfd507bfe",
+      "results/r2_wave2/evidence.sha256": "6c7796b467b2d92d1a32d41b86ef0de5763999f57cd5a82b0284eb0a4edd7dbb"
+    },
+    "checksum_file": "results/r2_wave2/evidence.sha256"
+  },
+  {
+    "study": "r5-wave2-ranking-completed",
+    "source": "bd4f4534afc08a3f564f7b279ffdb490012a6a38",
+    "checkout": "8067a9ba12ff698fb7ceda60d6a82df246195d8b",
+    "status": "Dependent common-continuation ranking, including reconstructed prefixes and suffix costs.",
+    "files": {
+      "results/r5b/RANKING.md": "1b3ce49447e7b984a65937250ebdc2ad678e041aa5ef490ec98c95811a0aae11",
+      "results/r5b/README.md": "0cb4bf2b0bae484f07bdfe123d32e30922d5d9f24c82f96744ad12dfdc7556cc",
+      "results/r5b/r7-ranking.json": "0c582092b4c34d23474e071a9b7d13cdadd1cd06cdf36b69ad26ce96c4dfe55b",
+      "results/r5b/rank-panel.jsonl.gz": "2e4672b79effaf115dd8d4b60566bcd65f8463dec392391e15a597bc66898cc2",
+      "results/r5b/rank_config.json": "169ed295df75c157e3b5cc8b669a1bb50d4bb1c9d897711a4cd51aa2ef69db43",
+      "results/r5b/ranking-extraction.json": "90a6b547eb4e8181eda0abe319c0c009b8faae152623d061a668e23c482c4a00",
+      "results/r5b/ranking-receipt.json": "17a104f3f2fbfc13d2fbf30357b26d494a12dfc07675c09ddb5bea0ab7badf90",
+      "results/r5b/ranking-statistics.json": "a93721d665a6a6a27b421f30b2062595591b5fc07e667fd4d6a3d6f0c4aa89ab",
+      "results/r5b/ranking.csv": "3cb13a95cf51f46992520edcb480db6a34e22c45259c4f11539443766f6b01fa",
+      "results/r5b/scheduler-ranking.json": "1e599222c63d42242860a3bc741d1c7fcc80a4e3b8ded178d4cb54e74b1c2fc2",
+      "scripts/r5b/rank.py": "46a8133b96f63e3820442246332a9adedb74a9594674ede839bd926e5f166bc7",
+      "scripts/r5b/test_ranking.py": "6b03b51e36766aa972368c7b9d66fbe78708f8b8af153ad957915ec3211ecc8d",
+      "scripts/r5b/verify_rank.py": "accf079a9c2d16ab53829b8195cabaa05164b4aed686d47d60e064c0385a2c76"
+    }
+  },
+  {
+    "study": "r6-wave2-all-dispositions",
+    "source": "23e080690ef147b48ef051f39daad7586e85d087",
+    "checkout": "de400d0fd813b550c7b6ef8fc72641b6d80f6b2f",
+    "status": "Seven independently reconciled allocations including the failed native R3 invocation.",
+    "files": {
+      "results/wave2_qa/HANDOFF.md": "6a7979247bf2c204eb4ebd5f3d39f7157c7023cf05a83e89e41ff2dba8afcb72",
+      "results/wave2_qa/intervals.py": "2cb2a6e508ab4f4f262bd057884ef57bd09a8e14a294a420dc5b531b88370ba6",
+      "results/wave2_qa/r2c.json": "998a0f77c647c701ee120c8482f82d89ab39f02894cf58630a73c43ec4e38e41",
+      "results/wave2_qa/receipts/counters.json": "497c927474ceb32280284ee8cac46aa14ab513c9377d4befb84cfa4613616079",
+      "results/wave2_qa/receipts/intervals.json": "b2ae977ab6859ab851da8533907a75e1181fe2a63b2c3b1b8a76c8214e3a9375",
+      "results/wave2_qa/receipts/joint-ranking.json": "72f825b4e450bf4394c08220d4fb7be770532281fa1b568b30788d1753436143",
+      "results/wave2_qa/receipts/queue.json": "b200a31b3d0baa8b7118605a0d41dc673a9dc9379c2994fa98c771ddc349cc6e",
+      "results/wave2_qa/receipts/r2-ppo.json": "1f76a3ff823e712fc7ad09f283e5538c5c756a82e653956e9bd84f758500a76b",
+      "results/wave2_qa/receipts/r2-prefit.json": "c04ee1fb4fe9888afc8f5f3260f17a9eaca792e1cad0001f8e61ad159016d857",
+      "results/wave2_qa/receipts/r2-publication.json": "69d1605380e73b216b3e037874422a65c1d8497a888d280ff24208a53dd6e524",
+      "results/wave2_qa/receipts/r3-stopped-files.json": "cc5bc11ba22c7e23493e2cd4243a9e54b3bd89d8807ffee8cd8fd8470fae9562",
+      "results/wave2_qa/receipts/r3-strategy-stopped.json": "50fd95b5ee15e6156789ca786f5a4b6fdd2bd7bc379ec35d9419364a0d534722",
+      "results/wave2_qa/receipts/r4-cross-publication.json": "d48c45099db9d5de9dbb1bcb2d1fffc8412baa730bb5c5e4a2d3a60da0923ce4",
+      "results/wave2_qa/receipts/r4-cross.json": "c618720104369756555edf1452e5b1c1d2f7185b6b29b595caa95263dd957099",
+      "results/wave2_qa/receipts/r5-offline-publication.json": "5898b1a261eb6edddd2c53cf68154f3514847d1d003929520dcc3be6d278151f",
+      "results/wave2_qa/receipts/r5-offline.json": "436cedd45587ad44f8d9c628d1d4b01b680671d9cd99f7613133df2b0cf32cc6",
+      "results/wave2_qa/receipts/r5-ranking-publication.json": "4f008c6e1a4c273fa46ec78383ff780ffe30c256b27f0eff877726073c277595",
+      "results/wave2_qa/receipts/r5-ranking.json": "287d886832cd1d609b0c39ae713f2ff51b2b39d11e358ee8fb53b9b7ebb2b190"
+    }
   }
 ]
