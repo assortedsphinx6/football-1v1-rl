@@ -55,7 +55,10 @@ def validate_pools(spec, load_parent):
     for role, ref in shared.items():
         parent = load_parent(sha(ref["registration_sha256"]))
         require(
-            parent["scope"] == "f1-production" and ref["role"] in parent["namespace"],
+            parent["schema"] == "football-f1-host-registration/v1"
+            and parent["status"] == "registered"
+            and parent["scope"] == "f1-production"
+            and ref["role"] in parent["namespace"],
             "borrowed pool is not an original production allocation",
         )
         span = parent["namespace"][ref["role"]]
@@ -220,6 +223,8 @@ class Registry:
                             {
                                 k: spec[k]
                                 for k in (
+                                    "schema",
+                                    "status",
                                     "scope",
                                     "namespace",
                                     "physical_ids",
@@ -442,17 +447,36 @@ class Registry:
                 )
             elif grant["scope"] == "f1-production":
                 integer(evidence["new_bytes"])
-                within = (
-                    evidence["external_wall_seconds"]
-                    <= grant["end_unix"] - grant["start_unix"]
-                    and evidence["new_bytes"] <= grant["output_bytes_max"]
+                actual = evidence["host_actual"]
+                seconds = evidence["external_wall_seconds"]
+                written = evidence["new_bytes"]
+                require(
+                    actual["new_bytes"] == written
+                    and actual["external_wall_seconds"] == seconds,
+                    "production host debit disagreement",
+                )
+                over = [
+                    k
+                    for k, amount, limit in (
+                        (
+                            "external_wall_seconds",
+                            seconds,
+                            grant["end_unix"] - grant["start_unix"],
+                        ),
+                        ("new_bytes", written, grant["output_bytes_max"]),
+                    )
+                    if amount > limit
+                ]
+                require(
+                    sorted(evidence["overruns"]) == sorted(over),
+                    "production overrun reporting",
                 )
                 require(
                     evidence["status"] != "completed"
                     or (
-                        within
+                        not over
                         and evidence["exit_code"] == 0
-                        and not evidence["overruns"]
+                        and not evidence["errors"]
                     ),
                     "production stage exceeded envelope or failed",
                 )

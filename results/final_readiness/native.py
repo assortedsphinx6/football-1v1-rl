@@ -146,6 +146,40 @@ def role_hashes(method, initial):
     }
 
 
+COMPACT_SOURCE_SHA = "9cc8b63ce4f3c3d18c28657a900903686f75482de556b328b7c732816217eae2"
+COMPACT_EXPANDED_SHA = (
+    "90adc261293b8c895466efd99164bf9a004aecc3ea01afef46496a996458336e"
+)
+
+
+def compact_episodes(root, view):
+    """Authenticate the compact historical input without constructing a learner."""
+    from football_rl.offline_data import SCHEMA
+
+    require(
+        view["schema"] == "football-f2-pilot-view/v1"
+        and view["source_version"] == "v1"
+        and view["source_commit"] == "27527610ce9f31cf62d5ba95ccd2f526e74a1114"
+        and view["source_npz_sha256"] == COMPACT_SOURCE_SHA,
+        "compact timing historical origin",
+    )
+    with np.load(
+        Artifact(**view["data"]).verified_path(root), allow_pickle=False
+    ) as archive:
+        require(
+            set(archive.files) == set(SCHEMA) | {"source_row"}, "compact view columns"
+        )
+        arrays = dict(archive)
+    require(
+        array_hash(arrays) == view["expanded_sha256"] == COMPACT_EXPANDED_SHA
+        and len(arrays["episode"]) == view["rows"]
+        and np.all(arrays["split"] == 0)
+        and np.all(np.diff(arrays["source_row"]) > 0),
+        "compact timing rows",
+    )
+    return arrays["episode"]
+
+
 def offline_stream(report, inputs, root):
     from football_rl import offline_learning
     from football_rl.offline_data import config
@@ -154,37 +188,15 @@ def offline_stream(report, inputs, root):
         Artifact(**inputs["dataset_view"]).verified_path(root).read_bytes()
     )
     if view["schema"] == "football-f2-pilot-view/v1":
-        from football_rl.offline_data import SCHEMA
-
         require(
             report["scope"] == "f1-pilot"
             and report["data_source_version"] == "v1"
-            and view["source_version"] == "v1"
-            and view["source_commit"] == "27527610ce9f31cf62d5ba95ccd2f526e74a1114"
-            and view["source_npz_sha256"]
-            == "9cc8b63ce4f3c3d18c28657a900903686f75482de556b328b7c732816217eae2",
-            "timing view scope and historical origin",
+            and report["expanded_training_sha256"] == view["expanded_sha256"],
+            "pilot timing fit identity",
         )
-        with np.load(
-            Artifact(**view["data"]).verified_path(root), allow_pickle=False
-        ) as archive:
-            require(
-                set(archive.files) == set(SCHEMA) | {"source_row"},
-                "compact view columns",
-            )
-            arrays = dict(archive)
-        require(
-            array_hash(arrays)
-            == view["expanded_sha256"]
-            == report["expanded_training_sha256"]
-            == "90adc261293b8c895466efd99164bf9a004aecc3ea01afef46496a996458336e"
-            and len(arrays["episode"]) == view["rows"]
-            and np.all(arrays["split"] == 0)
-            and np.all(np.diff(arrays["source_row"]) > 0),
-            "compact timing rows",
-        )
+        episode_ids = compact_episodes(root, view)
         _, inverse, freq = np.unique(
-            arrays["episode"], return_counts=True, return_inverse=True
+            episode_ids, return_counts=True, return_inverse=True
         )
         require(
             len(freq) == 8
@@ -194,7 +206,7 @@ def offline_stream(report, inputs, root):
         )
         p = 1.0 / (len(freq) * freq[inverse])
         improved = True
-        n_rows = len(arrays["episode"])
+        n_rows = len(episode_ids)
     else:
         manifest = json.loads(
             Artifact(**view["collection"]).verified_path(root).read_bytes()
@@ -404,20 +416,44 @@ def assessment(outputs, inputs, root, cell, counts, finished):
     from football_rl.research.final_controllers import terminal_witness
 
     rows, terminals = outputs.get("rows"), outputs.get("terminals")
-    if rows is None or terminals is None:
-        require(
-            not finished
-            and not counts["completed_episodes"]
-            and rows is terminals is None,
-            "missing assessment ledgers",
-        )
-        return
+    if finished:
+        require(rows and terminals, "missing assessment ledgers")
+    partial_files = []
+
+    def records(path):
+        if path is None:
+            return
+        try:
+            with (
+                gzip.open(path, "rb") if path.suffix == ".gz" else path.open("rb")
+            ) as f:
+                for line in f:
+                    if not line.endswith(b"\n") and not finished:
+                        partial_files.append(path.name)
+                        return
+                    require(line.endswith(b"\n"), "partial successful record")
+                    yield json.loads(line)
+        except EOFError:
+            if finished:
+                raise
+            partial_files.append(path.name)
+
     cases = cell["cases"]
     require(len(cases) == len(cell["schedule"]), "assessment schedule size")
     binding = json.loads(Artifact(**inputs["binding"]).verified_path(root).read_bytes())
     total = number = 0
     seen = set()
-    for row, witness in zip_longest(jsonlines(rows), jsonlines(terminals)):
+    unmatched = 0
+    for row, witness in zip_longest(records(rows), records(terminals)):
+        if row is None or witness is None:
+            require(
+                not finished
+                and number + unmatched < len(cases)
+                and (row or witness)["case"] == cases[number + unmatched],
+                "unmatched assessment endpoint",
+            )
+            unmatched += 1
+            continue
         require(
             row is not None and witness is not None and number < len(cases),
             "incomplete assessment ledger pair",
@@ -425,7 +461,7 @@ def assessment(outputs, inputs, root, cell, counts, finished):
         label = cases[number]
         case = Assessment(**label)
         require(
-            row["case"] == witness["case"] == label
+            canonical(row["case"]) == canonical(witness["case"]) == canonical(label)
             and case not in seen
             and case.version == cell["version"],
             "assessment case or order",
@@ -456,8 +492,10 @@ def assessment(outputs, inputs, root, cell, counts, finished):
         )
         steps = trace["state"]["steps"]
         integer(steps, 1)
+        integer(row["steps"], 1)
         require(
-            steps <= 160
+            type(row["sparse_return"]) in (int, float)
+            and steps <= 160
             and steps == row["steps"]
             and row["outcome"] == outcome
             and row["possession_prefix"] == prefix
@@ -479,15 +517,26 @@ def assessment(outputs, inputs, root, cell, counts, finished):
         number <= counts["completed_episodes"] and total <= step_count,
         "assessment work exceeds debits",
     )
+    require(
+        number + unmatched <= counts["completed_episodes"],
+        "unmatched assessment exceeds terminal debit",
+    )
     if finished:
         require(
             number == counts["completed_episodes"] == len(cases)
             and total == step_count,
             "assessment endpoint census",
         )
+    return dict(
+        verified_encounters=number,
+        verified_steps=total,
+        unpaired_records=unmatched,
+        partial_files=partial_files,
+        debited_terminals_without_verified_pair=counts["completed_episodes"] - number,
+    )
 
 
-def online(outputs, inputs, root, cell, counts, source):
+def online(outputs, inputs, root, cell, counts, source, scope):
     method = cell["algorithm"]
     checkpoints = sorted(
         (
@@ -504,6 +553,17 @@ def online(outputs, inputs, root, cell, counts, source):
     for ck in checkpoints:
         dose = ck["train_steps"]
         identity = ck["identity"]
+        if scope in ("f1-pilot", "f1-production"):
+            require(identity["scope"] == scope, "native online scope")
+            if scope == "f1-pilot":
+                require(
+                    cell["snapshots"] == [0, 2048]
+                    and counts["supervised_updates"] == 8
+                    and cell["condition"] in ("B", "D")
+                    and cell["block"] == 0,
+                    "registered online timing dose",
+                )
+
         require(
             identity["source"] == source
             and identity["native_config"] == inputs["config"]["sha256"]

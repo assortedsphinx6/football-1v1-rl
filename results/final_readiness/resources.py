@@ -837,6 +837,7 @@ def verify_receipt(receipt: Artifact, registration: Artifact) -> Artifact:
     fields(r["resources"], schema["resources"])
     native_format = cell.get("format", "fixture-events")
     initial_witness = None
+    assessment_witness = None
     if native_format == "fixture-events":
         require(reg["scope"] == "manufactured", "fixture adapter on empirical evidence")
         actual = reconstruct(
@@ -877,7 +878,13 @@ def verify_receipt(receipt: Artifact, registration: Artifact) -> Artifact:
             )
         elif finished and cell["stage"] == "training":
             initial_witness = native.online(
-                outputs, r["inputs"], root, cell, actual, r["source_commit"]
+                outputs,
+                r["inputs"],
+                root,
+                cell,
+                actual,
+                r["source_commit"],
+                reg["scope"],
             )
         elif finished and cell["stage"] == "collection":
             require(
@@ -888,7 +895,21 @@ def verify_receipt(receipt: Artifact, registration: Artifact) -> Artifact:
         if cell["stage"] in ("assessment", "diagnostic") and (
             "cases" in cell or reg["scope"] != "manufactured"
         ):
-            native.assessment(outputs, r["inputs"], root, cell, actual, finished)
+            assessment_files = dict(outputs)
+            if not finished:
+                folder = receipt.verified_path(root).parent
+                for key, name in (
+                    ("rows", "rows.jsonl"),
+                    ("terminals", "terminals.jsonl.gz"),
+                ):
+                    if key not in outputs and name in sup["native_files"]:
+                        path = (folder / name).relative_to(root).as_posix()
+                        assessment_files[key] = Artifact(
+                            path, sup["native_files"][name]
+                        ).verified_path(root)
+            assessment_witness = native.assessment(
+                assessment_files, r["inputs"], root, cell, actual, finished
+            )
         actual = dict(actual)
     else:
         raise ValueError("unsupported native evidence format")
@@ -1037,6 +1058,11 @@ def verify_receipt(receipt: Artifact, registration: Artifact) -> Artifact:
             supervisor_sha256=os.environ["F1_SUPERVISOR_SHA256"],
             status=r["status"],
             native_initial=initial_witness,
+            **(
+                {"assessment_witness": assessment_witness}
+                if assessment_witness is not None
+                else {}
+            ),
             initial_tensors=(
                 native.role_hashes(cell["algorithm"], initial_witness)
                 if initial_witness is not None
