@@ -1,0 +1,7 @@
+{
+  "job": "r5-offline",
+  "revision": 2,
+  "cap_s": 3000,
+  "status": "planning-only",
+  "notes": "Dependent ranking has its own 600 second envelope."
+}

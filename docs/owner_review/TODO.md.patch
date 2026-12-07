@@ -1,0 +1,42 @@
+--- a/TODO.md
++++ b/TODO.md
+@@ -1,2 +1,35 @@
+ # Project TODO — The Art of the Finish
++
++**Owner checkpoint proposed for adoption.** Frozen M0–M4, Gate E, both research waves, local consolidation and the protected auxiliary SAC study are complete at their published evidence levels. The [current numerical reference](docs/CURRENT_RESULTS.md) and [evidence index](docs/EVIDENCE.md) supersede earlier status dashboards. This checklist allocates no scientific work.
++
++## Remaining final delivery
++
++- [ ] **Mandatory owner decision.** Review PR #6, preserve its source refs, decide the final V2 specification and sign off on the owner scope amendment. Confirm training and held-out opponents, observable inputs, reward, endpoint and outcome definitions.
++- [ ] **Mandatory design and integration.** Seal versioned V1/V2 factories and actual-driver parity. Select original/improved recipes, version-specific prefit and offline collections, splits, controls, seeds, budgets and terminal assessment populations. Check hooks, release timing, custody and coverage before requesting compute.
++- [ ] **Mandatory execution after separate owner release.** R7 registers disjoint namespaces and intentional pairs. R6 verifies hardware, resource caps and the exclusive window. Collect approved demonstrations, train fresh PPO/SAC/BC/IQL, freeze endpoints, then evaluate the registered historical actors, heuristics and fresh actors on common IID and held-out banks. Keep transfer, adaptation and backward retention separate. Charge all actual work.
++- [ ] **Mandatory scientific closeout.** Independently verify ledgers, failures, checkpoints, optimization/data exposure, scenario uncertainty and training-seed dispersion. Update the canonical reference and read-only notebook evidence. Reconcile claims, permissions, teammate credit and custody. The local backup and restored copy share a disk.
++- [ ] **Owner-gated course delivery.** Final synthesis, figures, demonstration, speakers, rehearsal and submission follow scientific review and a separate presentation release. Public release and additional device work require separate decisions.
++
++## Research dispositions
++
++The entries below retire the previous dispatch queue. “Failed” applies to a registered intervention or a native invocation. “Inconclusive” describes unresolved inference. Deferred work has no allocation. Any optional subaction in the historical crosswalk without an explicit final-delivery role is deferred.
++
++| Existing actions and hypotheses | Disposition for final delivery |
++|---|---|
++| A01–A05, A34 · H12 | **Completed.** Original checkpoints, manifests, backup/restore, integrated QA, portable collection inventory, local fast-forward and reversible retirement. Keep the historical M4 ZIP, necessary runtime paths and frozen evidence. Missing original early replay/checkpoints remain unavailable. |
++| A06, A09, A21 · H1, H4 | **Failed screens, incomplete evidence.** D1 temperature rescue failed. The seed-102 fresh intervention ledger is missing. R2a froze early updates, stopped at native serialization and has an accepted offline result below threshold. Protected auxiliary imitation completed normally and failed its threshold. **Deferred:** more entropy variants, replay resets, matched buffers, critic-only warm-up and reconstruction of unrecorded histories. |
++| A07–A08, A22 · H2, H3 | **Completed diagnostics.** B1/B2, stochastic prefit and fixed deployment isolate action or endpoint effects. C3 failed its physical screen. Retire unchanged E1. D2 is held without signed-gradient evidence, E2 without validated native history-likelihood integration. **Deferred:** other exploration scales, gSDE, signed clipping and optimizer variants. |
++| A10, A12, A15–A17, A20 · H5, H7, H10, H13 | **Completed** bounded opportunities, information panel, crossed possession/flight, saved cautious trajectories, aim, risk and timing studies. R4c has zero unresolved on its own first-flight panel. C1 v1 stopped and was followed by separately sealed studies. R3 retains its native stop and saved-ledger reconciliation. **Inconclusive:** standalone feint scoring, timing-by-steering benefit, learned robustness and global control optimality. **Deferred:** new thresholds, richer history, symmetry, pursuit planners, action representations and attacker objectives. Only the selected V2 recipe belongs in final parity. |
++| A11, A13–A14, A19, A26 · H6, H9, H11 | **Completed:** reference fixtures, empirical calibration review, archived reward/discount checks. Retain the original physical constants and sparse reward. **Deferred:** causal reward/discount retraining, new tracking or intended-aim calibration, independent extraction, full IITK training/Smurve, other algorithms, frameworks, sports, self-play and richer physics or rendering. |
++| A18, A23 · H8, H12 | **Completed:** Mac and hosted Windows numerical checks, local CPU/MPS readiness, single-worker accounting and protected SAC readback. **Deferred:** independent training replication, physical Windows/GPU/CUDA runs and standalone R2c. R2c is prepared, unexecuted and requires its own release. Future control reuse requires exact training and assessment compatibility. Whole matched blocks must stay together if multiple devices are approved. |
++| A24–A25, A29–A33 · H4, H14 | **Completed:** matched demo-initialized PPO/SAC, offline size/composition, phase/episode weighting and crossed actor/row streams under their actual controls. **Failed adoption screens:** continuing SAC imitation and actor-only weighting. **Inconclusive:** sparse-return critic rankings and independent dataset generalization. **Deferred:** new critic seeds/objectives, data sources, expert relabeling, mirror/sequence imitation and architecture changes. **Mandatory:** register the final original/improved recipe controls and version-specific data. |
++| A27–A28 · H15 | **Completed:** historical synthesis, evidence navigation and teammate work products. **Mandatory after release:** final claims, access/attribution review and course delivery. Superseded Project uploads, old meeting briefs and old slide assets are historical. |
++
++**Retired reviewer routing (RC01–RC19 and companion proposals).** RC01/05/08/11/13/14/16/17 and the possession × flight panel have measured or mechanically verified outcomes at their registered scope. RC02/07/12 have saved-data or analytical answers with the missing replay, causal discount and human aim limitations. RC03 shared rankings and the steering × timing contrast remain inconclusive. RC09 treatments missed adoption. RC10 crossed actor/row draws with critic held fixed in IQL. RC15's eight original unknowns are resolved by bounds, with new time-indexed pursuit deferred. RC04/06/18/19 (same-replay restart, relative representation, symmetry, expert relabel) and untested variants of the other proposals are deferred. The R5a coverage check is retrospective, R5b prospective. Full cross-device retraining was never established.
++
++## Retired historical record
++
++<details>
++<summary>Original owner dashboards, full A01–A34 and H1–H15 crosswalks, reviewer alternatives, 53-line routing, milestones and dated closure queues</summary>
++
+
+@@ -1140 +1173,3 @@
+ The queue identifies priorities and candidate budgets, not empirical authorization. The original A01–A34, H1–H15 and reviewer alternatives remain the full backlog; the historical checkboxes are not extra live obligations. Close the unchanged E1 run proposal following the failed predecessor gate and retain the exploration hypothesis; do not launch D2 without signed-gradient evidence. Further algorithms, self-play, richer physics and alternate platforms require an explicit scope decision, not automatic implementation.
++
++</details>

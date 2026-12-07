@@ -1,0 +1,16 @@
+{
+  "schema": "football-wave2-protected-checkout-binding/v1",
+  "job": "r2c",
+  "status": "prepared-only",
+  "checkout": "football-1v1-rl-r2c-protected",
+  "source_commit": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+  "parent_preparation": "r2c.prepared.json",
+  "parent_preparation_sha256": "9cf380ee3a09fc1e228f09d9470b1e7b6b4080cea7e891a46f67737788f1b0ae",
+  "registration": "results/r2_wave2/long/registration.json",
+  "registration_sha256": "58733c24eafb3422c1997698680d9691dd8ef633682ea12b332da971e7a7b33a",
+  "verified_native_inputs": 34,
+  "short_window_worker_seconds": 0,
+  "issued_worker_seconds": 0,
+  "new_allocations": 0,
+  "receipt_path": "artifacts/r2c-long-v1/complete.json"
+}

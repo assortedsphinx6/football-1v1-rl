@@ -246,5 +246,305 @@
       "sha256"
     ],
     "checkout": "5ab07ed7010577276c51a5401fb209e67b022bfc"
+  },
+  {
+    "study": "r2-wave2-registration",
+    "status": "R7 authenticated prospective registration and mechanical verification; empirical evidence has a separate intake",
+    "source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+    "checkout": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+    "files": {
+      "results/r2_wave2/DISPOSITION.md": "5b5d20610b8937dbab3d86bcc70f92e09efe64d5a0fa0a0adc02aeb88177dcd7",
+      "results/r2_wave2/MECHANICS.md": "54c189a0a4c8e0d3ee022610d816344c853b49bfd8cd7e20e3136fc369f0590e",
+      "results/r2_wave2/PPO.md": "8aa7f24d10d7100eefcebc4dca02381102b2e5ab136ef93e66942113873d0604",
+      "results/r2_wave2/SAVED.md": "70037e6beb808552401b715c77f8c2f2fe6b3ff9e4f03596d7712022373b0604",
+      "results/r2_wave2/auxiliary/registration.json": "16e87e03db5c3d819a83f275432ee41cf9a1948bc70310084361de918ff83128",
+      "results/r2_wave2/execute.py": "0547db9d7b648e374f5a55b14cdbf2faccb2075b4bea93760e180860e4f345cd",
+      "results/r2_wave2/joint-ranking.allowlist.json": "1bb10b36f26d590294dd732166ea871dd8259f4f66d95e2c96d32d2b5e27132b",
+      "results/r2_wave2/joint-ranking.json": "b942777fef6d9906e0db1477a825c39de59ce64ebdbc19effce8922dbf0e1186",
+      "results/r2_wave2/long/registration.json": "58733c24eafb3422c1997698680d9691dd8ef633682ea12b332da971e7a7b33a",
+      "results/r2_wave2/panel_mechanical.json": "432d74e0af78ac705964e64fa9382dfb333345079c09dc65c9e855149bcb9869",
+      "results/r2_wave2/ppo_mechanical.json": "979d20c720e6efbdb77010f81d21ad5b8eb323118454d5b4e13320755e423c6c",
+      "results/r2_wave2/ppo_plan.json": "bb9a004a97e6334b57b3a7c9bf6da3d105cc8a68e237b7edcc803ccf1466d92f",
+      "results/r2_wave2/r2-ppo.allowlist.json": "88d38b4db753e6c84d1f7166082f298ef74eb3f02ecc6eeab97e2f12b2dd413d",
+      "results/r2_wave2/r2-prefit.allowlist.json": "8f2f82740d08bbc27ec34624d0b31f522d48157a35c6a68b1ef8f0778a149bd0",
+      "results/r2_wave2/r2-prefit.json": "a1427b35f906776c2462c082da7c547aa1c6f287b12a73e1e48dddc47379b9f5",
+      "results/r2_wave2/ranking.py": "de51ee6df467dd5f7fb88968241e22f71df0f08c28a15835ead34a2ab0890d9d",
+      "results/r2_wave2/test_rank_readback.py": "4bd3085f9c814fbd3d62ed2cf96e4e196712190e013d12da4d516cd17d867c31"
+    }
+  },
+  {
+    "study": "r3-wave2-parity",
+    "status": "R7 authenticated prospective registration and mechanical verification; empirical evidence has a separate intake",
+    "source": "7b9f01436d455f8b40e245c001a6b55d31a02447",
+    "checkout": "7b9f01436d455f8b40e245c001a6b55d31a02447",
+    "files": {
+      "configs/r3_wave2.json": "1e0f71ff331dca91505dd336780ba1f7ee695c4e3661bbed27ebb8ba08d6395d",
+      "results/r3_wave2/PROTOCOL.md": "c754a9e9414bb31f28a1ed292b81f5aadc5fb5235a96baa01e427bbe3bffc527",
+      "results/r3_wave2/UNCERTAINTY.md": "06aca770285f8fd2f91c3b5e2785e9f5c9d6293c53d400186a95dd1c1eaf9bf6",
+      "results/r3_wave2/allowlist.json": "0daa8b5c0c8a93d328492c099f9e5791086ef838b4e8113d103d14ec54822318",
+      "results/r3_wave2/analytical.json": "200211b909f9f95416acf34b92da7339436f02481ed58d8dc98ac45cd58a3af3",
+      "results/r3_wave2/plan.py": "e76da47ec9351f79f3a41d99c341de0903d5e3fcaf2d861d2468a37e30b41a7f",
+      "results/r3_wave2/test_driver.py": "08297bb86f82de2c62804e04739e28fbc303e6ad4a1a6cc879491dedaec9d9f3",
+      "results/r3_wave2/validation.json": "9b8eea6663b2c3539494cd1131af946114f513b96eb4c5935bea455a1b06fc79",
+      "results/r3_wave2/worker.py": "5f702fa7c263d0fe72153dcbbdd402d86ebc70a64d48215ac0112a3072963b0b",
+      "src/football_rl/research/strategic.py": "b1bfb12a572a3fd226d8bc661438cf894161f9a669fe9ade24bce5e89a6e40c7",
+      "src/football_rl/research/strategic_forecast.py": "e373c55d6e02a2ff07485db3244fa2bca3f0dbc1d7fe769640ff68fd7faaab2d"
+    }
+  },
+  {
+    "study": "r4-wave2-parity",
+    "status": "R7 authenticated prospective registration and mechanical verification; empirical evidence has a separate intake",
+    "source": "7a10757f97eea0ad47b2dde93466cae9414f1723",
+    "checkout": "7a10757f97eea0ad47b2dde93466cae9414f1723",
+    "files": {
+      "configs/m3_official.json": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644",
+      "results/r4/wave2/PROTOCOL.md": "95eaeeab28347867a9e9eb883a4d93ffc3d03fd5aad34e7de0b3ae5656e52bab",
+      "results/r4/wave2/allowlist.json": "566ff204baf225d794a28a14a1889cb15ea22d278422cda77f5e2332b5e246aa",
+      "results/r4/wave2/analysis.py": "426df77ab76078aa54859b621121c620a2e4451400fce750a28e3a1033cd82e5",
+      "results/r4/wave2/cross.registration.json": "c364ca3e3364c77a1eb86201ed14cb8cb9f14efd4f3fea99e48f1f1a02ba3e8c",
+      "results/r4/wave2/driver.py": "7d1b577e3b977e383fb093ea5068200e66277cb03fcce17125dfef71a25551c8",
+      "results/r4/wave2/information.registration.json": "bc6e3855d5083fc644375012f4233a717622b19af4a61931c9e82c33d0476f92",
+      "results/r4/wave2/parity.json": "dbd95bb7943f178bb0b2e75f9c998c98b7f56de9691bc35f739b1c9578322dd0",
+      "results/r4/wave2/parity.py": "6019e7ba3dc7dd9b919dbdbb718b04a9cb190b1e2a2f94ae6d10da022e3e59a9",
+      "results/r4/wave2/registration.json": "531964a2099ab1460f2e3b6607fcf2bd464c94b28e49960ceee89af107d0fc5c"
+    }
+  },
+  {
+    "study": "r5-wave2-registration",
+    "status": "R7 authenticated prospective registration and mechanical verification; empirical evidence has a separate intake",
+    "source": "7dd51616ff0f0a28a88e8bea99fb391cd29d4f96",
+    "checkout": "7dd51616ff0f0a28a88e8bea99fb391cd29d4f96",
+    "files": {
+      "results/r5b/PROTOCOL.md": "b707b4f966b44c458ade53ba794b48606a775a99732d6120648614670a360aad",
+      "results/r5b/allowlist.json": "cb695aa8628cec421add8fc6dfd9aaac9fa6a76d27c7fcf3f94a3a9a7297c3f4",
+      "results/r5b/config.json": "63162e92e48e2bb1fc3e3003c0586e19f8451fa18f70a681514f99efd3c66c97",
+      "results/r5b/registration.json": "0d41081db58601cc9edae259b986303493e0d08b983c71fed1cb2eb8c532e9c3",
+      "scripts/r5b/fit.py": "a8f9ef90f965f0d416fff309e002bde95c8048b4c970573bcc17477068116b81",
+      "scripts/r5b/mechanics.py": "f251c5e268a4afd3d2e6ad159945cdf9eddfdad86cddc11d138158a3544bfa9a",
+      "scripts/r5b/worker.py": "06c9b79a2c9da35b49ef91bc8db6ee891683e9634fb999a246d0ab4580c8f855"
+    }
+  },
+  {
+    "study": "r5-wave2-offline",
+    "source": "7dd51616ff0f0a28a88e8bea99fb391cd29d4f96",
+    "checkout": "f3db837e5f3039a95d250f157e6c450c8c730072",
+    "status": "All 48 offline fits completed; independent R6 QA and R7 hash, ledger and custody checks passed",
+    "files": {
+      "results/r5b/README.md": "f4bba417e7010d4977fd7f44dea7456e981a6295143d19d651ada0dcf938922f",
+      "results/r5b/STATIC.md": "dffa10e10a281c1ef2ccde78c71a30c90de4500a9f494d5bfc29cc8c43893485",
+      "results/r5b/assessment.jsonl.gz": "f7ab75e38f0d723c7ba2f2b6e062484e6360eb28d9ba11960858705d9eb29fe5",
+      "results/r5b/comparisons.json": "60d2b8448cd837dc889d38f27f1605b7ee92abfae660f38b96e3c24d6d010782",
+      "results/r5b/competent-gate.json": "3e46ccd6bfc39f4a2b9f4003acffa567b85f3c25993ba5cb67d8b3f1b645e532",
+      "results/r5b/cross-gate.json": "5d9a7e3e28357bb978baaac9a157a340150ab58e3ac91c1f70a4146952c714bd",
+      "results/r5b/endpoints.csv": "06168acd4f971ac3989844819b2cec68a946f36f3f7fa4d734dcd602a64d525b",
+      "results/r5b/episode-gate.json": "6091ca9f78ea8ab34b8e7ea15c6a03640f75c4a1b2ab8609ac1074630b3e23a2",
+      "results/r5b/fitset.json": "fcf2d040f85e532204a8233ded21b90e4bbbb9bb1e6f2bb24eabd34e6051f9bb",
+      "results/r5b/initialization.json": "c926ce84746d33aefd6048a7fd16d62043bb8bc195eb498e23c03fd86c772252",
+      "results/r5b/mixed-gate.json": "b5f864f97ea87d25b0a1636b1516f8bb3ef8ec10600b129bdbec9c87b085710f",
+      "results/r5b/native-gate.json": "5d9a7e3e28357bb978baaac9a157a340150ab58e3ac91c1f70a4146952c714bd",
+      "results/r5b/offline-receipt.json": "c992cffa1ab5895975a3e77948fdf9277a9dc5bc1490edf58788ddb6fca7d66c",
+      "results/r5b/paired.csv": "3fcdf38268cf3bcd34a6c99b571006e0d37b37143e5e402f486799b83f172a4f",
+      "results/r5b/phase-gate.json": "1ce9384c9bc40ba60cc8ce887df974dda8ea177c21b2cc6b3b05c1f0ce2a2411",
+      "results/r5b/r7-offline.json": "11a4b2f0c07b200c2b7f027ffcb6d6d59ffe2a1be1b45b19ef59ed80ff9c726e",
+      "results/r5b/scheduler-offline.json": "4ef7a275e0288b86bdd94b342f15d145ad26314512dd7eba8db82f87bad4facd",
+      "results/r5b/static.json.gz": "85a2fa5dc5fa1dc0071ce85170f620236b58b0a32471589288b5d1791542f001",
+      "results/r5b/validation.csv": "bd0c9392d7061ddf07e20ed3a79078ca4b014624f939375ae3aac0440845758a",
+      "scripts/r5b/report_tables.py": "c5ecde8804c6dea168d01705145c3682e779a83cb0d2d368f9ffd15e5abc33b3",
+      "scripts/r5b/static_analysis.py": "0c4a09783e7c921a5f01f3fc483a7a3b8b4443530af592cff3244bb1aa9aa530",
+      "scripts/r5b/verify.py": "af8dddb12deb624f18dcbfbb1237af9d5c7ee55345714fe67572ce3477de596b"
+    }
+  },
+  {
+    "study": "r6-wave2-offline-qa",
+    "source": "394115c7b70f4b1a9b5c720694e80af399c1412a",
+    "checkout": "394115c7b70f4b1a9b5c720694e80af399c1412a",
+    "status": "Independent saved-evidence QA for completed R5 offline run",
+    "files": {
+      "results/wave2_qa/receipts/r5-offline.json": "436cedd45587ad44f8d9c628d1d4b01b680671d9cd99f7613133df2b0cf32cc6"
+    }
+  },
+  {
+    "study": "r6-wave2-r4-prefit-qa",
+    "status": "Independent R6 readbacks, both native receipts matched by R7",
+    "source": "d09a297e9659430b10570f1ed06c7f30f9697867",
+    "checkout": "d09a297e9659430b10570f1ed06c7f30f9697867",
+    "files": {
+      "results/wave2_qa/receipts/r4-cross.json": "c618720104369756555edf1452e5b1c1d2f7185b6b29b595caa95263dd957099",
+      "results/wave2_qa/receipts/r2-prefit.json": "c04ee1fb4fe9888afc8f5f3260f17a9eaca792e1cad0001f8e61ad159016d857"
+    }
+  },
+  {
+    "study": "r4-wave2-completed",
+    "source": "7a10757f97eea0ad47b2dde93466cae9414f1723",
+    "checkout": "dd40a6477dc2e4895b2641a439f725542df29e94",
+    "status": "Both panels completed; R7 replayed the saved publication verifier including 768 exact prefix comparisons",
+    "files": {
+      "results/r4/wave2_evidence/README.md": "0ddb018aa5fa37484961829701fe9f91b3a9128ede1f692161dff27b49262ed6",
+      "results/r4/wave2_evidence/cells.csv": "2a18e4f8d80b1c596c62f069b789a27f8d810a8eeea6a2d163d0cde5f6af9ec0",
+      "results/r4/wave2_evidence/completed.json": "d41724cd4bdaa4b1954ef8034c57e922e3db35e292b618db0e903c5fb3d6fbc0",
+      "results/r4/wave2_evidence/contrasts.csv": "becb0903ce6cac00debebeb38bcd4d3345a75135d8a30838eb9ee14f03ecfde9",
+      "results/r4/wave2_evidence/cross.tar.xz": "ab6112683da58f61ff00813e88150eca7ed500d6c591b37f2e0c4802c3cc7d8e",
+      "results/r4/wave2_evidence/information.tar.xz": "bb0bcce2a924f1e8d889524bf9f7c49a3e71d58daf84fbf15753d57b9b361d00",
+      "results/r4/wave2_evidence/r4-cross.registered.json": "a6477ddb177a8d266b928213994017bbb54fa2e49c7e5dd59d0a69422b1fbf20",
+      "results/r4/wave2_evidence/r6_readback.json": "c618720104369756555edf1452e5b1c1d2f7185b6b29b595caa95263dd957099",
+      "results/r4/wave2_evidence/receipt.json": "579e15c065c66f5fd3b78ac49371976fcdc556d944fd2e68505d01ef5785e7c4",
+      "results/r4/wave2_evidence/verify_publication.py": "f20634966109a55d3bc2bd22154bc110d7269607f528b6738cc1e21c574b71cd",
+      "results/r4/wave2_saved/README.md": "5f242716d36e9fd58366ef55ae84e10710fdd4d159585ea8a3152c64abca9ddd",
+      "results/r4/wave2_saved/eight.json": "bca7da7bda8e5a78dae7743f80c245a267c16a627dbb167c782e95f6e688b648",
+      "results/r4/wave2_saved/motion.json": "ecb91c27d64ed735bc72dde76b2378ecd1cefebb654ef999e24e55243948966b",
+      "results/r4/wave2_saved/motion.py": "3a5a4d07140955ac22150ad583ab782ac07ea08bf94d1210211c25228ad8821c",
+      "results/r4/wave2_saved/refine.py": "f73e8ef59d19b8191eb3a91b9ceadd56b9d47f42d50b44f50e811d4ccc42732b"
+    }
+  },
+  {
+    "study": "r3-wave2-stop-and-reconciliation",
+    "source": "7b9f01436d455f8b40e245c001a6b55d31a02447",
+    "checkout": "7927c6192d1ddb8b590e3dab32c30c59677e449c",
+    "status": "Native summary failed after complete collection; failed release and partial bytes preserved. Independent saved-ledger readback and reconstructed summary matched byte-for-byte; zero retries.",
+    "files": {
+      "configs/r3_wave2_v2_candidate.json": "220ed714f8771a17189ed43d2c93ec4581001891d07ee0136eb317adf6d095bc",
+      "results/r3_wave2/CELLS.md": "7122ffe97b228ddbf6a48797512b6f43b5005c766ae51db74b555f1cb4190103",
+      "results/r3_wave2/HANDOFF.md": "ada14e1ec5e0c3466cf247558df7025f369f866223b44218b0c5fb13806b2c39",
+      "results/r3_wave2/V2.md": "5733331b2c2389eb802b58c1416c375e49ecab1b40b3764d0988c42cfc2a4dde",
+      "results/r3_wave2/evidence/attempts.jsonl.gz": "cc4c57c834cf21fc8b0c3dab8efebba2c86a9fc9a49849a757048bd5e4569279",
+      "results/r3_wave2/evidence/entry.json": "e635c9340dafe2f2ed74f21256488ec6c5a0a62d7a7631cd37ffde0629340f19",
+      "results/r3_wave2/evidence/geometry.jsonl.gz": "fd8124427d4753366c68310e00f7417a98fa6a3f9fe7e39d48f8c9ddc8e8d52b",
+      "results/r3_wave2/evidence/native-sha256.json": "cc5bc11ba22c7e23493e2cd4243a9e54b3bd89d8807ffee8cd8fd8470fae9562",
+      "results/r3_wave2/evidence/native-summary.partial": "44c6579cf9bb1c776cf87e395a34b532f6fd1556259cbbc56646472b8ea0b3c5",
+      "results/r3_wave2/evidence/r6-acquire.json": "0753f4ed8afcf823b5823dba5048f38870fd26da7f247320a9fad138a5f122f9",
+      "results/r3_wave2/evidence/r6-enter.json": "70616f5b5622f040522b782d80ac94bf2feb7dd2abf25a3007f92ea343898be3",
+      "results/r3_wave2/evidence/r6-grant.json": "d761137cbbc6d4e082faa28ae153c7acdc081d8061be1b3d719f2591fe3960d8",
+      "results/r3_wave2/evidence/r6-release.json": "2a5d51e691dcab333ccadf423901beef47889a18af54579979919e727e13009c",
+      "results/r3_wave2/evidence/r7.json": "04e42a917bc5637b53d7ae22213a9ec0789f4a82bba3b7e39a7f4d54434c0378",
+      "results/r3_wave2/evidence/readback.json": "24f21abf1d01370631e21ef24ee49c8743cecbb86cab8590a9dad331796e6029",
+      "results/r3_wave2/evidence/risk.jsonl.gz": "7ec3bb26f0150cb49212435a0d739abbe0b843c91d9bb642243891e11298da3f",
+      "results/r3_wave2/evidence/steering.jsonl.gz": "55ffafe08a04e84eab88659d98f2256a82f2823233fcf40cbd45c0ce3156c225",
+      "results/r3_wave2/evidence/stopped.json": "bdbfcba6a85c84b00331698764386140eb2f51f92d4a12f7ce2e933ae7060924",
+      "results/r3_wave2/evidence/summary.json": "7f655731fe1f5ca97bc66c9a37ac93de7f119b8d3c915c7ac800b0e779e3569a",
+      "results/r3_wave2/reconcile.py": "7931f387388a47e80da748160c7e4c8fd3674f840e06a8450aa4951a58c7a693",
+      "results/r3_wave2/verify.py": "6954d41645ae6b12ea79c0af56f04481115b338fdf8c5891a1d3e20c14e271ca"
+    }
+  },
+  {
+    "study": "r2-wave2-completed",
+    "source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+    "checkout": "55aff05f7b431ad7ab833d195c6b5f3b8652c3a4",
+    "status": "Three consumed jobs. Native results at e835772b2c93e643cba434ad57ff0aca00d33b7c; updated handoff includes the R5 replay and the control population mismatch.",
+    "files": {
+      "results/r2_wave2/DISPOSITION.md": "5b5d20610b8937dbab3d86bcc70f92e09efe64d5a0fa0a0adc02aeb88177dcd7",
+      "results/r2_wave2/SAVED.md": "70037e6beb808552401b715c77f8c2f2fe6b3ff9e4f03596d7712022373b0604",
+      "results/r2_wave2/authenticate.py": "f6f67c1453cd3be34ee99df436b02b8b4bb0258a2585555dde380c9dfd507bfe",
+      "results/r2_wave2/evidence.sha256": "6c7796b467b2d92d1a32d41b86ef0de5763999f57cd5a82b0284eb0a4edd7dbb"
+    },
+    "checksum_file": "results/r2_wave2/evidence.sha256"
+  },
+  {
+    "study": "r5-wave2-ranking-completed",
+    "source": "bd4f4534afc08a3f564f7b279ffdb490012a6a38",
+    "checkout": "8067a9ba12ff698fb7ceda60d6a82df246195d8b",
+    "status": "Dependent common-continuation ranking, including reconstructed prefixes and suffix costs.",
+    "files": {
+      "results/r5b/RANKING.md": "1b3ce49447e7b984a65937250ebdc2ad678e041aa5ef490ec98c95811a0aae11",
+      "results/r5b/README.md": "0cb4bf2b0bae484f07bdfe123d32e30922d5d9f24c82f96744ad12dfdc7556cc",
+      "results/r5b/r7-ranking.json": "0c582092b4c34d23474e071a9b7d13cdadd1cd06cdf36b69ad26ce96c4dfe55b",
+      "results/r5b/rank-panel.jsonl.gz": "2e4672b79effaf115dd8d4b60566bcd65f8463dec392391e15a597bc66898cc2",
+      "results/r5b/rank_config.json": "169ed295df75c157e3b5cc8b669a1bb50d4bb1c9d897711a4cd51aa2ef69db43",
+      "results/r5b/ranking-extraction.json": "90a6b547eb4e8181eda0abe319c0c009b8faae152623d061a668e23c482c4a00",
+      "results/r5b/ranking-receipt.json": "17a104f3f2fbfc13d2fbf30357b26d494a12dfc07675c09ddb5bea0ab7badf90",
+      "results/r5b/ranking-statistics.json": "a93721d665a6a6a27b421f30b2062595591b5fc07e667fd4d6a3d6f0c4aa89ab",
+      "results/r5b/ranking.csv": "3cb13a95cf51f46992520edcb480db6a34e22c45259c4f11539443766f6b01fa",
+      "results/r5b/scheduler-ranking.json": "1e599222c63d42242860a3bc741d1c7fcc80a4e3b8ded178d4cb54e74b1c2fc2",
+      "scripts/r5b/rank.py": "46a8133b96f63e3820442246332a9adedb74a9594674ede839bd926e5f166bc7",
+      "scripts/r5b/test_ranking.py": "6b03b51e36766aa972368c7b9d66fbe78708f8b8af153ad957915ec3211ecc8d",
+      "scripts/r5b/verify_rank.py": "accf079a9c2d16ab53829b8195cabaa05164b4aed686d47d60e064c0385a2c76"
+    }
+  },
+  {
+    "study": "r6-wave2-all-dispositions",
+    "source": "23e080690ef147b48ef051f39daad7586e85d087",
+    "checkout": "de400d0fd813b550c7b6ef8fc72641b6d80f6b2f",
+    "status": "Seven independently reconciled allocations including the failed native R3 invocation.",
+    "files": {
+      "results/wave2_qa/HANDOFF.md": "6a7979247bf2c204eb4ebd5f3d39f7157c7023cf05a83e89e41ff2dba8afcb72",
+      "results/wave2_qa/intervals.py": "2cb2a6e508ab4f4f262bd057884ef57bd09a8e14a294a420dc5b531b88370ba6",
+      "results/wave2_qa/r2c.json": "998a0f77c647c701ee120c8482f82d89ab39f02894cf58630a73c43ec4e38e41",
+      "results/wave2_qa/receipts/counters.json": "497c927474ceb32280284ee8cac46aa14ab513c9377d4befb84cfa4613616079",
+      "results/wave2_qa/receipts/intervals.json": "b2ae977ab6859ab851da8533907a75e1181fe2a63b2c3b1b8a76c8214e3a9375",
+      "results/wave2_qa/receipts/joint-ranking.json": "72f825b4e450bf4394c08220d4fb7be770532281fa1b568b30788d1753436143",
+      "results/wave2_qa/receipts/queue.json": "b200a31b3d0baa8b7118605a0d41dc673a9dc9379c2994fa98c771ddc349cc6e",
+      "results/wave2_qa/receipts/r2-ppo.json": "1f76a3ff823e712fc7ad09f283e5538c5c756a82e653956e9bd84f758500a76b",
+      "results/wave2_qa/receipts/r2-prefit.json": "c04ee1fb4fe9888afc8f5f3260f17a9eaca792e1cad0001f8e61ad159016d857",
+      "results/wave2_qa/receipts/r2-publication.json": "69d1605380e73b216b3e037874422a65c1d8497a888d280ff24208a53dd6e524",
+      "results/wave2_qa/receipts/r3-stopped-files.json": "cc5bc11ba22c7e23493e2cd4243a9e54b3bd89d8807ffee8cd8fd8470fae9562",
+      "results/wave2_qa/receipts/r3-strategy-stopped.json": "50fd95b5ee15e6156789ca786f5a4b6fdd2bd7bc379ec35d9419364a0d534722",
+      "results/wave2_qa/receipts/r4-cross-publication.json": "d48c45099db9d5de9dbb1bcb2d1fffc8412baa730bb5c5e4a2d3a60da0923ce4",
+      "results/wave2_qa/receipts/r4-cross.json": "c618720104369756555edf1452e5b1c1d2f7185b6b29b595caa95263dd957099",
+      "results/wave2_qa/receipts/r5-offline-publication.json": "5898b1a261eb6edddd2c53cf68154f3514847d1d003929520dcc3be6d278151f",
+      "results/wave2_qa/receipts/r5-offline.json": "436cedd45587ad44f8d9c628d1d4b01b680671d9cd99f7613133df2b0cf32cc6",
+      "results/wave2_qa/receipts/r5-ranking-publication.json": "4f008c6e1a4c273fa46ec78383ff780ffe30c256b27f0eff877726073c277595",
+      "results/wave2_qa/receipts/r5-ranking.json": "287d886832cd1d609b0c39ae713f2ff51b2b39d11e358ee8fb53b9b7ebb2b190"
+    }
+  },
+  {
+    "study": "r2-protected-sac-completed",
+    "source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+    "checkout": "4c09ccda1ebed0e8109a7f62277eb05543e39ed7",
+    "status": "One completed protected run. The fixed 0.10 auxiliary imitation term missed its prospective fresh interception threshold. No retry.",
+    "files": {
+      "results/r2_wave2/auxiliary/empirical/00000019-allocation-plan.json": "d9e942ac627be0713a44e45339af5abc21f6b618f9b761ab75d1e1a0ec1fc9ba",
+      "results/r2_wave2/auxiliary/empirical/00000058-grant.json": "c4a97123874ef1cb2fd07b0903fa7f1f7b0fcae7a7564efec59c364d25208872",
+      "results/r2_wave2/auxiliary/empirical/00000059-window.json": "a2daac4d87274c359b80815fa7d6a4b532bedf50af25d0ec21ff5594ff4a391e",
+      "results/r2_wave2/auxiliary/empirical/00000060-acquire.json": "8d98b47e1be0a70976c2cb0f0bb9556036e8988745e98da29c78a1634acdab38",
+      "results/r2_wave2/auxiliary/empirical/00000061-enter.json": "49dc049aaa8257da63b01bd881ba087ba263ccc09e4f5a29669fbbdc06b24fc2",
+      "results/r2_wave2/auxiliary/empirical/00000062-release.json": "14b59b9d89cef1847374fd557356f00606b464550fe134c822c8715c8a3a0fc5",
+      "results/r2_wave2/auxiliary/empirical/00000063-verified.json": "2a9e4021db4cc7df46829fc5bd7812f5424972386966e3bf1440df965d8a47fc",
+      "results/r2_wave2/auxiliary/empirical/HANDOFF.md": "827ce770a6b798acb0c7a2d105e41cf4a8dc1058cff50c82f8edb1a1a71be9c0",
+      "results/r2_wave2/auxiliary/empirical/NUMERICAL.md": "154a21076c5885dca51590a2d6b64ed87d7756836d0b4b2d77973430e89865a6",
+      "results/r2_wave2/auxiliary/empirical/complete.json": "9d0840d7e33e3017410fb40d78efb0a448e8c1ed8148345c48dfe88b89da258c",
+      "results/r2_wave2/auxiliary/empirical/custody.json": "c0e74f144ce038bd99fc664b78546e7640b8215fcbefb50ceb2a1973eec73efa",
+      "results/r2_wave2/auxiliary/empirical/entry.json": "5fb8b7569205c75bf4ad750195e320b80da19dca924ba2e303d94e65b3fd591b",
+      "results/r2_wave2/auxiliary/empirical/evidence.sha256": "8e1adb093bfb51bf434ab1a0dedd6cdff056aeee92c796eccb2e6841c98a7ce2",
+      "results/r2_wave2/auxiliary/empirical/native_evidence.zip": "17a9e59c50f25fb6887e42ef49b6cd0ca524638872af6544d1a105833f6a7a45",
+      "results/r2_wave2/auxiliary/empirical/preflight.json": "b5cd41654d82a5b7e498fed40168ce69d8515582b3f0a768aedc04fceb7410ee",
+      "results/r2_wave2/auxiliary/empirical/preflight.py": "795b784412d2d4d8674ff61e0ff519335bba1d328fc43fd4875ff2bdb220357e",
+      "results/r2_wave2/auxiliary/empirical/r6-qa.json": "441a18dd186b6da62ab4e16761620ce3cde07aaf64c1bca3d948a698258c6717",
+      "results/r2_wave2/auxiliary/empirical/r7-registration.json": "8f787b3b27249b12af014e09f6fb3385006b40495b3506c79f1cdee35df6250c",
+      "results/r2_wave2/auxiliary/empirical/readback.json": "1305abafb62363d84ae06b2b8d1a24e1b2b416998076604ea9ba382022bb7e1a",
+      "results/r2_wave2/auxiliary/empirical/readback.py": "fc1bfd7523d6aac83517e2df779689f9c2f4307cd41072e9415394aa6c00eef0",
+      "results/r2_wave2/auxiliary/empirical/tables.py": "776c1e9a20caa1e40d0b78cc7b9bad0255b28d4c5420bd382727144c3d68495e"
+    }
+  },
+  {
+    "study": "r6-protected-sac-verification",
+    "source": "a1179302a50ae6c952d3e10b8271e79d56d68cef",
+    "checkout": "8e1b0816dc2be03d6ef7172e02a5efbdee480798",
+    "status": "Independent validation of all six native cells and 24 paired intervals. Separate protected-lane debit.",
+    "files": {
+      "results/protected_sac_qa/HANDOFF.md": "a3b5ef11bd7445163cf4ac4b53a09a87ad816aeeef1831bc8b65b212d76149d7",
+      "results/protected_sac_qa/publication.json": "09c20bfb8478521fe56a4c9b5e77e81a932d6514222747097819aa336d49337b",
+      "results/protected_sac_qa/publication.py": "3b4bba1a36c8fe58ecb1087b93ce7fe1014a898e3184dc332efcca48d72b66a8",
+      "results/protected_sac_qa/readback.py": "1cfa5bbd0b4c707b5f59828b559173f53347a26f3e4b63d35c99dc7e1510080c",
+      "results/protected_sac_qa/test_readback.py": "31373ae3ebd4ade2b88ff9f1ce3204290c90cc5243446eb285f04b30a293356b",
+      "results/wave2_qa/receipts/r2-sac-long.json": "441a18dd186b6da62ab4e16761620ce3cde07aaf64c1bca3d948a698258c6717"
+    }
+  },
+  {
+    "study": "r4-wave2-follow-up",
+    "source": "dd40a6477dc2e4895b2641a439f725542df29e94",
+    "checkout": "a84fea5842995c49d892b8e6c326ef8dcdc49ae1",
+    "status": "Interpretation of completed phase and timing comparisons. Native R3 stop and saved-ledger disposition preserved.",
+    "files": {
+      "results/r4/wave2_evidence/README.md": "252990b3b1cb6c751a24fea3c9450e458f5468a791c09541cae70f057e06a68a"
+    }
+  },
+  {
+    "study": "r5-wave2-v2-proposal",
+    "source": "8067a9ba12ff698fb7ceda60d6a82df246195d8b",
+    "checkout": "dd76f140c4e514dd71ccb29c4c4d07e1adfa9ab0",
+    "status": "Matched offline outcomes accepted. Fresh V1/V2 collector and fitting design proposed and unexecuted.",
+    "files": {
+      "results/r5b/README.md": "7dfec860fea74c37a48f8d1edfb82dc7790efb66499c4ee3c2bb43c7961080ad",
+      "results/r5b/V2.md": "4a20624ed052917ef14968d0c80a80b15ac292c5ab6072ae9dbd8c5d25b4e5f3"
+    }
   }
 ]
