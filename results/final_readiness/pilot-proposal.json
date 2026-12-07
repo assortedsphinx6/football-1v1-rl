@@ -1,0 +1,448 @@
+{
+  "assessment_per_opponent_version": 16,
+  "batch_size": 128,
+  "combined_max": {
+    "assessment_encounters": 192,
+    "assessment_steps": 30720,
+    "simulator_steps": 47104,
+    "train_reset_attempts": 16392,
+    "train_steps": 16384
+  },
+  "contract": "869b892b5d899cfd1c017a08e38fdb2bc75be09c",
+  "hosts": {
+    "A": {
+      "physical": {
+        "held-out": [
+          2130006100,
+          2130006116
+        ],
+        "iid": [
+          2130006000,
+          2130006032
+        ],
+        "train-ppo": [
+          2130000000,
+          2130002050
+        ],
+        "train-sac": [
+          2130003000,
+          2130005050
+        ]
+      },
+      "rng": {
+        "assessment/actor_init": [
+          2130007204,
+          2130007205
+        ],
+        "assessment/analysis": [
+          2130007210,
+          2130007211
+        ],
+        "assessment/critic_init": [
+          2130007205,
+          2130007206
+        ],
+        "assessment/episode_shot": [
+          2130007202,
+          2130007203
+        ],
+        "assessment/offline_row": [
+          2130007208,
+          2130007209
+        ],
+        "assessment/online_sampling": [
+          2130007206,
+          2130007207
+        ],
+        "assessment/physical": [
+          2130007200,
+          2130007201
+        ],
+        "assessment/policy_action": [
+          2130007203,
+          2130007204
+        ],
+        "assessment/prefit_row": [
+          2130007207,
+          2130007208
+        ],
+        "assessment/reset_order": [
+          2130007201,
+          2130007202
+        ],
+        "assessment/split_assignment": [
+          2130007209,
+          2130007210
+        ],
+        "offline/actor_init": [
+          2130007304,
+          2130007305
+        ],
+        "offline/analysis": [
+          2130007310,
+          2130007311
+        ],
+        "offline/critic_init": [
+          2130007305,
+          2130007306
+        ],
+        "offline/episode_shot": [
+          2130007302,
+          2130007303
+        ],
+        "offline/offline_row": [
+          2130007308,
+          2130007309
+        ],
+        "offline/online_sampling": [
+          2130007306,
+          2130007307
+        ],
+        "offline/physical": [
+          2130007300,
+          2130007301
+        ],
+        "offline/policy_action": [
+          2130007303,
+          2130007304
+        ],
+        "offline/prefit_row": [
+          2130007307,
+          2130007308
+        ],
+        "offline/reset_order": [
+          2130007301,
+          2130007302
+        ],
+        "offline/split_assignment": [
+          2130007309,
+          2130007310
+        ],
+        "ppo/actor_init": [
+          2130007004,
+          2130007005
+        ],
+        "ppo/analysis": [
+          2130007010,
+          2130007011
+        ],
+        "ppo/critic_init": [
+          2130007005,
+          2130007006
+        ],
+        "ppo/episode_shot": [
+          2130007002,
+          2130007003
+        ],
+        "ppo/offline_row": [
+          2130007008,
+          2130007009
+        ],
+        "ppo/online_sampling": [
+          2130007006,
+          2130007007
+        ],
+        "ppo/physical": [
+          2130007000,
+          2130007001
+        ],
+        "ppo/policy_action": [
+          2130007003,
+          2130007004
+        ],
+        "ppo/prefit_row": [
+          2130007007,
+          2130007008
+        ],
+        "ppo/reset_order": [
+          2130007001,
+          2130007002
+        ],
+        "ppo/split_assignment": [
+          2130007009,
+          2130007010
+        ],
+        "sac/actor_init": [
+          2130007104,
+          2130007105
+        ],
+        "sac/analysis": [
+          2130007110,
+          2130007111
+        ],
+        "sac/critic_init": [
+          2130007105,
+          2130007106
+        ],
+        "sac/episode_shot": [
+          2130007102,
+          2130007103
+        ],
+        "sac/offline_row": [
+          2130007108,
+          2130007109
+        ],
+        "sac/online_sampling": [
+          2130007106,
+          2130007107
+        ],
+        "sac/physical": [
+          2130007100,
+          2130007101
+        ],
+        "sac/policy_action": [
+          2130007103,
+          2130007104
+        ],
+        "sac/prefit_row": [
+          2130007107,
+          2130007108
+        ],
+        "sac/reset_order": [
+          2130007101,
+          2130007102
+        ],
+        "sac/split_assignment": [
+          2130007109,
+          2130007110
+        ]
+      },
+      "scope": "f1-pilot"
+    },
+    "B": {
+      "physical": {
+        "held-out": [
+          2130106100,
+          2130106116
+        ],
+        "iid": [
+          2130106000,
+          2130106032
+        ],
+        "train-ppo": [
+          2130100000,
+          2130102050
+        ],
+        "train-sac": [
+          2130103000,
+          2130105050
+        ]
+      },
+      "rng": {
+        "assessment/actor_init": [
+          2130107204,
+          2130107205
+        ],
+        "assessment/analysis": [
+          2130107210,
+          2130107211
+        ],
+        "assessment/critic_init": [
+          2130107205,
+          2130107206
+        ],
+        "assessment/episode_shot": [
+          2130107202,
+          2130107203
+        ],
+        "assessment/offline_row": [
+          2130107208,
+          2130107209
+        ],
+        "assessment/online_sampling": [
+          2130107206,
+          2130107207
+        ],
+        "assessment/physical": [
+          2130107200,
+          2130107201
+        ],
+        "assessment/policy_action": [
+          2130107203,
+          2130107204
+        ],
+        "assessment/prefit_row": [
+          2130107207,
+          2130107208
+        ],
+        "assessment/reset_order": [
+          2130107201,
+          2130107202
+        ],
+        "assessment/split_assignment": [
+          2130107209,
+          2130107210
+        ],
+        "offline/actor_init": [
+          2130107304,
+          2130107305
+        ],
+        "offline/analysis": [
+          2130107310,
+          2130107311
+        ],
+        "offline/critic_init": [
+          2130107305,
+          2130107306
+        ],
+        "offline/episode_shot": [
+          2130107302,
+          2130107303
+        ],
+        "offline/offline_row": [
+          2130107308,
+          2130107309
+        ],
+        "offline/online_sampling": [
+          2130107306,
+          2130107307
+        ],
+        "offline/physical": [
+          2130107300,
+          2130107301
+        ],
+        "offline/policy_action": [
+          2130107303,
+          2130107304
+        ],
+        "offline/prefit_row": [
+          2130107307,
+          2130107308
+        ],
+        "offline/reset_order": [
+          2130107301,
+          2130107302
+        ],
+        "offline/split_assignment": [
+          2130107309,
+          2130107310
+        ],
+        "ppo/actor_init": [
+          2130107004,
+          2130107005
+        ],
+        "ppo/analysis": [
+          2130107010,
+          2130107011
+        ],
+        "ppo/critic_init": [
+          2130107005,
+          2130107006
+        ],
+        "ppo/episode_shot": [
+          2130107002,
+          2130107003
+        ],
+        "ppo/offline_row": [
+          2130107008,
+          2130107009
+        ],
+        "ppo/online_sampling": [
+          2130107006,
+          2130107007
+        ],
+        "ppo/physical": [
+          2130107000,
+          2130107001
+        ],
+        "ppo/policy_action": [
+          2130107003,
+          2130107004
+        ],
+        "ppo/prefit_row": [
+          2130107007,
+          2130107008
+        ],
+        "ppo/reset_order": [
+          2130107001,
+          2130107002
+        ],
+        "ppo/split_assignment": [
+          2130107009,
+          2130107010
+        ],
+        "sac/actor_init": [
+          2130107104,
+          2130107105
+        ],
+        "sac/analysis": [
+          2130107110,
+          2130107111
+        ],
+        "sac/critic_init": [
+          2130107105,
+          2130107106
+        ],
+        "sac/episode_shot": [
+          2130107102,
+          2130107103
+        ],
+        "sac/offline_row": [
+          2130107108,
+          2130107109
+        ],
+        "sac/online_sampling": [
+          2130107106,
+          2130107107
+        ],
+        "sac/physical": [
+          2130107100,
+          2130107101
+        ],
+        "sac/policy_action": [
+          2130107103,
+          2130107104
+        ],
+        "sac/prefit_row": [
+          2130107107,
+          2130107108
+        ],
+        "sac/reset_order": [
+          2130107101,
+          2130107102
+        ],
+        "sac/split_assignment": [
+          2130107109,
+          2130107110
+        ]
+      },
+      "scope": "f1-pilot"
+    }
+  },
+  "issuance": null,
+  "offline_batches_by_cell": {
+    "bc.v1": 8,
+    "bc.v2": 8,
+    "iql.v1": 8,
+    "iql.v2": 8
+  },
+  "owner_release": null,
+  "per_host": {
+    "artifact_bytes_max": 1073741824,
+    "assessment_resets_max": 96,
+    "assessment_steps_max": 15360,
+    "hosts_max": 2,
+    "min_available_ram_bytes": 3221225472,
+    "min_free_disk_bytes": 8589934592,
+    "numerical_threads": 1,
+    "offline_updates_max": 32,
+    "retries": 0,
+    "supervised_updates_max": 32,
+    "train_resets_max": 8196,
+    "train_steps_max": 8192,
+    "worker_seconds": 900,
+    "workers": 1
+  },
+  "per_online_cell_max": 2048,
+  "pilot_inputs": "Only separately authenticated pilot-compatible views. No authority to collect demos, use production populations, reuse pilot endpoints or substitute released research numbers.",
+  "placement": null,
+  "schedule": "For each algorithm, use a PCG64 permutation of its 2050 IDs within each parity, then interleave even/odd strata. Consume by reset-attempt ordinal, using the same schedule prefix for V1/V2. Use first 2049 at most per cell. Shared 32 IID IDs by parity and 16 held-out IDs across versions. Bind native scenario fields on each reset.",
+  "schema": "football-f1-pilot-proposal/v1",
+  "status": "proposal-only",
+  "supervised_batches_by_cell": {
+    "ppo.v1": 8,
+    "ppo.v2": 8,
+    "sac.v1": 8,
+    "sac.v2": 8
+  }
+}

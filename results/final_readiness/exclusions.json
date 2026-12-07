@@ -1,0 +1,244 @@
+{
+  "candidate_matches": [],
+  "inspected_git_json_blobs": 46,
+  "ranges": [
+    [
+      2031000000,
+      2031100000
+    ],
+    [
+      2031200000,
+      2031200100
+    ],
+    [
+      2031210000,
+      2031210200
+    ],
+    [
+      2031220000,
+      2031220100
+    ],
+    [
+      2031230000,
+      2031230016
+    ],
+    [
+      2102000000,
+      2102000064
+    ],
+    [
+      2102000000,
+      2102900000
+    ],
+    [
+      2102001000,
+      2102246760
+    ],
+    [
+      2102250000,
+      2102250064
+    ],
+    [
+      2102251000,
+      2102251200
+    ],
+    [
+      2102252000,
+      2102252100
+    ],
+    [
+      2102255000,
+      2102255064
+    ],
+    [
+      2102256000,
+      2102256200
+    ],
+    [
+      2102257000,
+      2102257100
+    ],
+    [
+      2102300000,
+      2102300128
+    ],
+    [
+      2102320000,
+      2102500000
+    ],
+    [
+      2102500000,
+      2102500064
+    ],
+    [
+      2102500100,
+      2102500101
+    ],
+    [
+      2102510000,
+      2102510003
+    ],
+    [
+      2102510100,
+      2102510103
+    ],
+    [
+      2102510200,
+      2102510203
+    ],
+    [
+      2102510300,
+      2102510303
+    ],
+    [
+      2102510400,
+      2102510403
+    ],
+    [
+      2102530000,
+      2102530128
+    ],
+    [
+      2102531000,
+      2102531004
+    ],
+    [
+      2102532000,
+      2102532003
+    ],
+    [
+      2102540000,
+      2102540064
+    ],
+    [
+      2103000000,
+      2103000256
+    ],
+    [
+      2103000000,
+      2103900000
+    ],
+    [
+      2103001000,
+      2103001064
+    ],
+    [
+      2103002000,
+      2103002128
+    ],
+    [
+      2103003000,
+      2103003016
+    ],
+    [
+      2103005000,
+      2103006024
+    ],
+    [
+      2103500000,
+      2103500008
+    ],
+    [
+      2103501000,
+      2103501003
+    ],
+    [
+      2104000000,
+      2104000064
+    ],
+    [
+      2104000000,
+      2104900000
+    ],
+    [
+      2104001000,
+      2104001128
+    ],
+    [
+      2104002000,
+      2104002016
+    ],
+    [
+      2104500000,
+      2104500002
+    ],
+    [
+      2105000000,
+      2105000200
+    ],
+    [
+      2105000000,
+      2105900000
+    ],
+    [
+      2105001000,
+      2105001100
+    ],
+    [
+      2105500000,
+      2105500003
+    ],
+    [
+      2105500100,
+      2105500103
+    ],
+    [
+      2105500200,
+      2105500203
+    ],
+    [
+      2105500300,
+      2105500303
+    ],
+    [
+      2105500400,
+      2105500403
+    ],
+    [
+      2105500500,
+      2105500503
+    ],
+    [
+      2105500600,
+      2105500603
+    ],
+    [
+      2105500700,
+      2105500703
+    ],
+    [
+      2105550000,
+      2105550001
+    ],
+    [
+      2105550100,
+      2105550102
+    ]
+  ],
+  "registry_metadata_digest": "666ddb1994e14403c407a782a96c2b70da4b575c2bda1d917d165b77f4c8836b",
+  "reservation_files": {
+    "coordination/wave2/reservations/holds/joint-ranking.json": "92be331d8d591cba38215c617226546c87de650e8daeed80396446413b4cdd32",
+    "coordination/wave2/reservations/holds/r2-ppo.json": "10ab9db77edece701e5f73afa7e9b2b2c2096bbc7359d1b223bde7cf2089be30",
+    "coordination/wave2/reservations/holds/r2-prefit.json": "ac8325df7f3d319188243d25ad91716db1446b6bc0d1389df376cc065342aa6c",
+    "coordination/wave2/reservations/holds/r2-sac-long.json": "1046e9fdb780e4aa0fad980f235c4d8d56169d5a5f10fb34ce24b629b7def10d",
+    "coordination/wave2/reservations/holds/r2-sac-long.prepared.json": "6e79832146dbb279ad7f6dd6f2a1cedd55ea1b4bc653a9c8b3ab9ce10fb30141",
+    "coordination/wave2/reservations/holds/r2c.checkout.prepared.json": "a80e7f8a1a4d8b36cdac15b060f87e026829e813dec73832803afac3a2153be3",
+    "coordination/wave2/reservations/holds/r2c.prepared.json": "9cf380ee3a09fc1e228f09d9470b1e7b6b4080cea7e891a46f67737788f1b0ae",
+    "coordination/wave2/reservations/holds/r3-strategy.json": "40e8b02f59dfb926aa0e072abd0a2f97e02bd04f18d833809ebe504cbfab5300",
+    "coordination/wave2/reservations/holds/r3-strategy.v2.json": "caefc530e24b87aed9f28de9e4dc797599e7da95e94a0ccb268fd377f693bb0d",
+    "coordination/wave2/reservations/holds/r4-cross.json": "cddf4186016ea8732ebcd20964c2cb6ca459fd55e439df9323f4554f5b054f14",
+    "coordination/wave2/reservations/holds/r5-offline.json": "4f9d663c8d0a96edf8d0acbdb36b4a5cc6d3cd390ce748d00ac758190487aef3",
+    "coordination/wave2/reservations/holds/r5-offline.v2.json": "cf91ccc256b883a087114fe0f4690945e452c8440110f520037dd36f3641e2f0",
+    "coordination/wave2/reservations/holds/r5-ranking.json": "5b40d1973d3a934c5e9f1e28c095a2a9da287fdd982942bb1dbc98b7853890e0",
+    "coordination/wave2/reservations/joint-ranking.registered.json": "e05d99aeb7edb31dd3cfbc5ba23879e0b9a05e478c307bda8418aab3c05847ae",
+    "coordination/wave2/reservations/r2-ppo.registered.json": "cc550b22f14e352d83b0394818544672974e1717067d233e03cba87e729a0bbc",
+    "coordination/wave2/reservations/r2-prefit.registered.json": "defd2c77d66a40b074fe28006bf0858ed7f38c6041227a1639790671e8142c1d",
+    "coordination/wave2/reservations/r2-sac-long.registered.json": "8f787b3b27249b12af014e09f6fb3385006b40495b3506c79f1cdee35df6250c",
+    "coordination/wave2/reservations/r3-strategy.registered.json": "04e42a917bc5637b53d7ae22213a9ec0789f4a82bba3b7e39a7f4d54434c0378",
+    "coordination/wave2/reservations/r4-cross.registered.json": "a6477ddb177a8d266b928213994017bbb54fa2e49c7e5dd59d0a69422b1fbf20",
+    "coordination/wave2/reservations/r5-offline.registered.json": "11a4b2f0c07b200c2b7f027ffcb6d6d59ffe2a1be1b45b19ef59ed80ff9c726e",
+    "coordination/wave2/reservations/r5-ranking.registered.json": "0c582092b4c34d23474e071a9b7d13cdadd1cd06cdf36b69ad26ce96c4dfe55b",
+    "football-1v1-rl-r6/results/wave2_integration/namespaces.json": "5b1b4a2e3df58c4c7502686921b54e64ce97aeade8aed0690b6807d39510c67e"
+  },
+  "scope": "central Wave 2 holds and registrations; F1A PROTECTED and RESERVED_SEEDS checked by resources.py; all locally reachable named historical Git allocation/registration/namespace JSON; off-device reservations unknown until R7 review"
+}

@@ -1,0 +1,46 @@
+{
+  "contract": "869b892b5d899cfd1c017a08e38fdb2bc75be09c",
+  "contract_files": {
+    "AGENTS.md": "bffdd2f64b972ade95cdb813fd4d40d788aeba2c03ced6a673dc13b17d4537fb",
+    "PROJECT_SCOPE.md": "7f5044a63861b4a1c24cc86bb0a10195d5733549dfe8b1eab89b859eba445381",
+    "TODO.md": "8513ab63041996d35cb9262571f5c87b6cb9e96dd5067d4cfb148df78babdb13",
+    "configs/final_integration_v1.json": "d7dbf8ae46098563765aea7682472fd40cabc46de74235b953a2d72e2501132c",
+    "configs/m3_official.json": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644",
+    "docs/research/final_integration_contract.md": "6f8919fb6bb78d3df01c8cf61990b25c1e42753ff5f9c35575ff410aaa5d5512",
+    "pyproject.toml": "0373f640ff62670bb9377fb1bd219a4736a53c710494e21a8aaae52ef857ab10",
+    "src/football_rl/research/final_assessment.py": "8946d58eaf0f790aebc389b4f2021f1e9b106af56d4e5231de1632a008a85ed8",
+    "src/football_rl/research/final_contract.py": "f55300e897fe50bad6ae80bef73827d5c7057337dbbc9e7c098132aa437ddebe",
+    "src/football_rl/research/lifecycle.py": "57a437e8709bb0ab93724ebeeb0fb6136ada564f41079c5b16fdb2dd3b0f19c3",
+    "src/football_rl/research/protocol.py": "e424176e3306244134f187bbcb63bbd17744f9c0871ea947cd04e4b84b73a2a7",
+    "src/football_rl/research/reservations.py": "e5fd18ae3fae5d6f9c56c5a9a304d2b3d34f862f1fc19c36bd72cf635aa2e364"
+  },
+  "exclusions": {
+    "path": "results/final_readiness/exclusions.json",
+    "sha256": "441a69aa80db1dc344a7f686c067b87f9205b39e9f73eae21d835ea62f39d654"
+  },
+  "host_id": "A",
+  "join_blockers": [
+    "R7 integrated counted factory and signed namespace",
+    "native adapter integration, paired actual initialization and loader parity",
+    "four frozen version-specific views and coverage",
+    "runtime refreshed under an exclusive slot",
+    "unconfirmed teammate host and mutual transfer consent",
+    "owner pilot release and protected calendar window"
+  ],
+  "pilot": {
+    "path": "results/final_readiness/pilot-proposal.json",
+    "sha256": "e39c1c2e4108dc16d62dd094186d014d1ef9d49b741984814cb6c241638bef3a"
+  },
+  "review_inputs": {
+    "historical_custody": {
+      "path": "results/final_readiness/custody.json",
+      "sha256": "40e2f7c75c550fcd4bf417984f44ff9791dcf373ee0ddf1f9263051a6dbdbb57"
+    },
+    "inventory_probe": {
+      "path": "results/final_readiness/inventory.py",
+      "sha256": "fe0b7485f965a4504fddd4bf848a5a5ac9fed27e77be962fe2549273f7a13902"
+    }
+  },
+  "runtime_sha256": "51c19e47b6588373b841a53965ed4dc299e559ede55ac5ac9fa9afc320612921",
+  "schema": "football-f1-resource-review/v1"
+}
