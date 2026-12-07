@@ -6,6 +6,11 @@ using the F1A Loader signature. Synthetic archives require manufactured=True.
 Assessment uses separately loaded frozen snapshots. read_online_fit() verifies the
 saved raw census and returns all checkpoint references without an environment.
 
+Pilot plans add scope="f1-pilot", checkpoints=[0,2048], train_steps=2048 and
+prefit_batches=8. These must agree with the registered Execution scope and limits.
+Use online_custody(root, pilot=True) for pilot ZIPs. Full plans may omit these
+fields. Their fixed checkpoints and 2,000-batch improved dose apply by default.
+
 The prospective native plan binds cell, version, device, config and driver Artifacts,
 environment/rng/view SHA-256 and the ordered reset schedule Artifact. R7 separately
 pins that plan in Execution._spec and supplies post-claim metadata in final_context.
@@ -51,6 +56,9 @@ ROOT = Path(__file__).resolve().parents[3]
 CONFIG = ROOT / "configs/m3_official.json"
 CONFIG_SHA = "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644"
 CHECKPOINTS = (0, 10240, 20480, 51200, 102400)
+PILOT_SCOPE = "f1-pilot"
+PRODUCTION_SCOPE = "f1-production"
+PILOT_CHECKPOINTS = (0, 2048)
 PREFIT_SOURCE = {
     "ppo": "a109dde447affe57011562c3dc05c3c6fe88ed00",
     "sac": "98ef9303d850f331d132d80269579497581eab3b",
@@ -79,11 +87,11 @@ def config():
 
 
 @contextmanager
-def online_custody(root, *, manufactured=False):
+def online_custody(root, *, manufactured=False, pilot=False):
     require(Path(root).is_absolute(), "An absolute custody root is required")
     directory = Path(root).resolve(strict=True)
     require(directory.is_dir(), "Invalid online artifact root")
-    token = CUSTODY.set((directory, manufactured))
+    token = CUSTODY.set((directory, manufactured, pilot))
     try:
         yield
     finally:
@@ -231,7 +239,58 @@ def _start_state(model):
     return witness
 
 
-def _prefit(model, algorithm, rows, seed, debit, optimizer_path=None):
+def _dose(plan, condition, block):
+    """F1B plans omit the production defaults. A pilot must seal its entire dose."""
+    scope = plan.get("scope", PRODUCTION_SCOPE)
+    require(scope in (PRODUCTION_SCOPE, PILOT_SCOPE), "Unknown native training scope")
+    pilot = scope == PILOT_SCOPE
+    checkpoints = PILOT_CHECKPOINTS if pilot else CHECKPOINTS
+    batches = (8 if pilot else 2000) if condition in ("B", "D") else 0
+    if pilot:
+        require(
+            condition in ("B", "D") and block == 0 and plan["device"] == "cpu",
+            "Pilot requires an improved block-zero CPU fit",
+        )
+    expected = dict(
+        checkpoints=list(checkpoints),
+        train_steps=checkpoints[-1],
+        prefit_batches=batches,
+    )
+    for key, value in expected.items():
+        if pilot or key in plan:
+            require(
+                canonical(plan.get(key)) == canonical(value),
+                "Wrong registered native dose: " + key,
+            )
+    return checkpoints, batches
+
+
+def _check_prefit(algorithm, before, after, batches):
+    if batches != 8:
+        return check_prefit(algorithm, before, after, batches)
+    protected = [
+        "critic",
+        "native_optimizer",
+        "native_rng",
+        "scale_parameters",
+        "fixed_obs",
+        "critic_outputs",
+    ]
+    protected += (
+        ["target_critic", "temperature", "replay"]
+        if algorithm == "sac"
+        else ["scale_outputs"]
+    )
+    require(
+        all(sha(before[k]) == sha(after[k]) for k in protected)
+        and sha(before["actor_mean"]) != sha(after["actor_mean"])
+        and after["supervised_updates"] == 8
+        and after["supervised_rows"] == 1024,
+        "Pilot prefit isolation or dose mismatch",
+    )
+
+
+def _prefit(model, algorithm, rows, seed, debit, optimizer_path=None, *, batches=2000):
     """Seeded uniform training-row sampler and separate native-source Adam."""
     before = _start_state(model)
     opts = _optimizers(model)
@@ -262,7 +321,7 @@ def _prefit(model, algorithm, rows, seed, debit, optimizer_path=None):
             model.actor.parameters() if algorithm == "sac" else params.values(),
             lr=0.0003,
         )
-        for _ in range(2000):
+        for _ in range(batches):
             with debit(supervised_updates=1, supervised_rows=128):
                 idx = rng.integers(len(obs), size=128)
                 draw_hash.update(idx.astype("<i8", copy=False).tobytes())
@@ -285,13 +344,13 @@ def _prefit(model, algorithm, rows, seed, debit, optimizer_path=None):
                 torch.save(opt.state_dict(), f)
         slots = _clock(opt)
         require(
-            slots == 2000 and set(opt.state) == set(params.values()),
+            slots == batches and set(opt.state) == set(params.values()),
             "Supervised gradient ownership",
         )
         opt.zero_grad(set_to_none=True)
     after = _start_state(model)
     after.update(supervised_updates=slots, supervised_rows=128 * slots)
-    check_prefit(algorithm, before, after, slots)
+    _check_prefit(algorithm, before, after, slots)
     require(
         before["critic_outputs"] == after["critic_outputs"],
         "Fixed-input critic output changed",
@@ -552,7 +611,7 @@ def _on_device(actual, requested):
 def _load(actor, algorithm, device):
     require(algorithm in MODELS, "Unknown online algorithm")
     try:
-        root, manufactured = CUSTODY.get()
+        root, manufactured, pilot = CUSTODY.get()
     except LookupError as error:
         raise ValueError("Bind online_custody(root) before loading") from error
     raw = actor.verified_path(root).read_bytes()
@@ -589,13 +648,29 @@ def _load(actor, algorithm, device):
             "Unrecognized historical endpoint",
         )
     else:
+        archived_pilot = meta.get("scope", PRODUCTION_SCOPE) == PILOT_SCOPE
+        require(
+            meta.get("scope", PRODUCTION_SCOPE) in (PILOT_SCOPE, PRODUCTION_SCOPE)
+            and archived_pilot == pilot,
+            "Actor scope differs from the requested deployment",
+        )
+        doses = PILOT_CHECKPOINTS if archived_pilot else CHECKPOINTS
+        require(
+            not archived_pilot
+            or (
+                meta["dose"] in doses
+                and meta["block"] == 0
+                and meta["condition"] in ("B", "D")
+            ),
+            "Unexpected pilot checkpoint identity",
+        )
         require(
             meta["schema"] == "football-final-online-actor/v1"
             and meta["algorithm"] == algorithm
             and meta["dose"] == data["num_timesteps"]
             and type(meta["dose"]) is int
             and (
-                (meta["kind"] == "study" and meta["dose"] in CHECKPOINTS)
+                (meta["kind"] == "study" and meta["dose"] in doses)
                 or (
                     meta["kind"] == "fixture"
                     and manufactured
@@ -743,6 +818,7 @@ def _snapshot(model, fit, root, folder, plan, seeds, work, env, source_commit, k
         cell=plan["cell"],
         algorithm=fit.algorithm,
         kind=kind,
+        scope=plan.get("scope", PRODUCTION_SCOPE),
         condition=fit.condition,
         block=fit.block,
         version=plan["version"],
@@ -759,7 +835,9 @@ def _snapshot(model, fit, root, folder, plan, seeds, work, env, source_commit, k
     with path.open("xb") as f:
         model.save(f)
     ref = _reference(root, path)
-    with online_custody(root, manufactured=kind == "fixture"):
+    with online_custody(
+        root, manufactured=kind == "fixture", pilot=plan.get("scope") == PILOT_SCOPE
+    ):
         restored = _load(ref, fit.algorithm, str(model.device))
     require(
         _witness(restored) == witness
@@ -868,6 +946,26 @@ def fit_online(
         and sha(rng["shot_domain"]) != sha(rng["policy_domain"]),
         "RNG fit binding mismatch",
     )
+    scope = plan.get("scope", PRODUCTION_SCOPE)
+    require(
+        run._spec.get("scope", PRODUCTION_SCOPE) == scope,
+        "Native plan and host scope differ",
+    )
+    checkpoints, batches = _dose(plan, fit.condition, fit.block)
+    pilot = scope == PILOT_SCOPE
+    if pilot:
+        require(
+            torch.get_num_threads() == 1, "Pilot requires one native numerical thread"
+        )
+        cell_spec = run._spec["cells"][cell]
+        caps = cell_spec["limits"]
+        require(
+            caps["train_steps"] == checkpoints[-1]
+            and caps["supervised_updates"] == batches
+            and caps["supervised_rows"] == 128 * batches
+            and cell_spec.get("snapshots", list(checkpoints)) == list(checkpoints),
+            "Host registration differs from the native pilot dose",
+        )
     seeds = rng["seeds"]
     roles = {
         "actor_init",
@@ -980,7 +1078,14 @@ def fit_online(
             rows = None
             if fit.dataset_view is not None:
                 fit.dataset_view.verified_path(root)
-                rows = _rows(fit.dataset_view, version, root)
+                if pilot:
+                    from .final_data import pilot_prefit_rows
+
+                    rows = pilot_prefit_rows(
+                        fit.dataset_view, version=version, output_root=str(root)
+                    )
+                else:
+                    rows = _rows(fit.dataset_view, version, root)
             witness = _prefit(
                 model,
                 fit.algorithm,
@@ -988,13 +1093,22 @@ def fit_online(
                 seeds["prefit_row"],
                 debit,
                 folder / "prefit-adam.pt",
+                batches=batches,
+            )
+            require(
+                witness["after"]["supervised_updates"] == batches,
+                "Missing registered supervised dose",
             )
             witness.update(
                 view=plan["view_sha256"],
                 version=version,
                 rng=asdict(fit.rng_manifest),
                 support=(
-                    "version-specific improved train-only greedy/Rush rows"
+                    (
+                        "historical V1 training rows for pilot timing"
+                        if pilot
+                        else "version-specific improved train-only greedy/Rush rows"
+                    )
                     if rows is not None
                     else None
                 ),
@@ -1006,7 +1120,7 @@ def fit_online(
                 torch.save(
                     dict(native=_initial_rng(model), online_torch=work.sampling_rng), f
                 )
-            for step in CHECKPOINTS:
+            for step in checkpoints:
                 stage = "native-learning"
                 if isinstance(model, SAC) and model.num_timesteps < 512 < step:
                     work.learn(512 - model.num_timesteps)
@@ -1132,9 +1246,12 @@ def fit_online(
 
 def read_online_fit(receipt: Artifact, *, output_root: str, manufactured=False):
     """Authenticate saved endpoint, schedule, exposure and partial/complete disposition with zero fitting."""
-    with online_custody(output_root, manufactured=manufactured):
-        root = Path(output_root).resolve(strict=True)
-        record = _json(receipt, root)
+    require(Path(output_root).is_absolute(), "An absolute custody root is required")
+    root = Path(output_root).resolve(strict=True)
+    record = _json(receipt, root)
+    plan = _json(Artifact(**record["inputs"]["plan"]), root)
+    pilot = plan.get("scope") == PILOT_SCOPE
+    with online_custody(root, manufactured=manufactured, pilot=pilot):
         require(record["schema"] == "football-final-receipt/v1", "Unexpected receipt")
         for ref in record["inputs"].values():
             Artifact(**ref).verified_path(root)
@@ -1142,8 +1259,8 @@ def read_online_fit(receipt: Artifact, *, output_root: str, manufactured=False):
         for ref in outputs.values():
             ref.verified_path(root)
         cell = record["cell"]
-        algo, _, condition = cell.split(".")
-        plan = _json(Artifact(**record["inputs"]["plan"]), root)
+        algo, block, condition = cell.split(".")
+        doses, batches = _dose(plan, condition, int(block))
         require(
             plan["cell"] == cell and algo in MODELS, "Checkpoint receipt cell mismatch"
         )
@@ -1257,7 +1374,7 @@ def read_online_fit(receipt: Artifact, *, output_root: str, manufactured=False):
         require(
             0 in checkpoints
             and max(checkpoints) == dose
-            and (manufactured or sorted(checkpoints) == list(CHECKPOINTS)),
+            and ((manufactured and not pilot) or sorted(checkpoints) == list(doses)),
             "Incomplete checkpoint schedule",
         )
         for key, value in checkpoints[dose]["native_optimizer_clocks"].items():
@@ -1274,9 +1391,7 @@ def read_online_fit(receipt: Artifact, *, output_root: str, manufactured=False):
             and all(not opt["state"] for opt in initial["optimizers"].values()),
             "Raw initial tensor or empty optimizer mismatch",
         )
-        check_prefit(
-            algo, pre["before"], pre["after"], 2000 if condition in ("B", "D") else 0
-        )
+        _check_prefit(algo, pre["before"], pre["after"], batches)
         require(
             pre["view"] == plan["view_sha256"]
             and pre["after"]["supervised_updates"] == counts["supervised_updates"]
@@ -1291,7 +1406,7 @@ def read_online_fit(receipt: Artifact, *, output_root: str, manufactured=False):
             )
             require(
                 len(adam["state"]) == len(pre["trainable"])
-                and {int(s["step"]) for s in adam["state"].values()} == {2000},
+                and {int(s["step"]) for s in adam["state"].values()} == {batches},
                 "Saved supervised Adam",
             )
         require(
