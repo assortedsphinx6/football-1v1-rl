@@ -374,7 +374,7 @@ def launch(args, root, db, reg, ref, host_root):
         live_review=current,
         root=root,
     )
-    return supervise(root, db, reg, ref, grant)
+    return supervise(root, db, reg, ref, grant, live_review=current)
 
 
 def status(root, db, job):
@@ -444,6 +444,27 @@ def stage_readback(root, db, job):
             and claim["release_sha256"] == saved["release_sha256"],
             "unverified grant",
         )
+    release = read(
+        Artifact(
+            f"plans/{job}/releases/{claim['release_sha256']}.json",
+            claim["release_sha256"],
+        ),
+        root,
+    )
+    original = Artifact(**release["review"])
+    require(
+        original.sha256 == release["resource_review_sha256"], "owner review differs"
+    )
+    for review_ref in (original, Artifact(**saved["dispatch_review"])):
+        review = read(review_ref, root)
+        require(
+            review["registration_sha256"] == claim["registration_sha256"]
+            and review["runtime"]["sha256"] == claim["runtime_sha256"]
+            and review["snapshot_pass"]
+            and not review["join_blockers"],
+            "unverified resource review",
+        )
+        Artifact(**review["live_runtime"]).verified_path(root)
     Artifact(**saved["worker_log"]).verified_path(root)
     regref = Artifact(**saved["registration"])
     reg = read(regref, root)

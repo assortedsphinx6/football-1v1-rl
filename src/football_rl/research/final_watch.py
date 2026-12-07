@@ -271,7 +271,7 @@ def replay(root, reg, receipt, sup):
     return verify_receipt(receipt, reg)
 
 
-def supervise(root, db, reg, ref, grant):
+def supervise(root, db, reg, ref, grant, *, live_review):
     folder = safe_path(root, "work/" + reg["allocation"])
     folder.mkdir(parents=True, exist_ok=False)
     started = time.monotonic()
@@ -348,6 +348,7 @@ def supervise(root, db, reg, ref, grant):
     closure = dict(
         **ext,
         grant=asdict(grant_ref),
+        dispatch_review=asdict(live_review),
         worker_log=asdict(reference(root, folder / "worker.log")),
         claim_id=grant["claim_id"],
         host_id=grant["host_id"],
