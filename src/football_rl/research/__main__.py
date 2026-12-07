@@ -14,6 +14,8 @@ def main():
     commands = parser.add_subparsers(dest="operation", required=True)
     plan = commands.add_parser("plan")
     plan.add_argument("manifest", type=Path)
+    final = commands.add_parser("final-design")
+    final.add_argument("manifest", type=Path)
     verify = commands.add_parser("readback")
     verify.add_argument("directory", type=Path)
     verify.add_argument("--receipt-sha256", required=True)
@@ -24,6 +26,14 @@ def main():
     args = parser.parse_args()
     if args.operation == "plan":
         print(Plan.from_dict(json.loads(args.manifest.read_bytes())).seal)
+    elif args.operation == "final-design":
+        from .final_contract import inventory
+
+        design = json.loads(args.manifest.read_bytes())
+        calculated = inventory(design)
+        if calculated != design["inventory"]:
+            raise ValueError("Final design and inventory disagree")
+        print(json.dumps(calculated, indent=2))
     elif args.operation == "offline-inventory":
         print(json.dumps(offline_inventory(), sort_keys=True))
     elif args.operation == "evidence":

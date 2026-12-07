@@ -1,0 +1,57 @@
+{
+  "schema": "football-final-design/v1",
+  "status": "readiness-only",
+  "base": "1458c683836c58e168a7596b32b1d2b22664bd8a",
+  "versions": ["v1", "v2"],
+  "candidate": "r3-balanced-release-v2",
+  "sources": {
+    "v1": "27527610ce9f31cf62d5ba95ccd2f526e74a1114",
+    "v2_driver": "7b9f01436d455f8b40e245c001a6b55d31a02447",
+    "v2_design": "7927c6192d1ddb8b590e3dab32c30c59677e449c",
+    "ppo": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+    "sac_prefit": "98ef9303d850f331d132d80269579497581eab3b",
+    "phase": "7a10757f97eea0ad47b2dde93466cae9414f1723",
+    "offline": "7dd51616ff0f0a28a88e8bea99fb391cd29d4f96",
+    "resource_qa": "8e1b0816dc2be03d6ef7172e02a5efbdee480798"
+  },
+  "conditions": {"A":["v1","original"],"B":["v1","improved"],"C":["v2","original"],"D":["v2","improved"]},
+  "blocks": {"ppo":4,"sac":4,"bc":3,"iql":3},
+  "heuristics": ["stationary","random","greedy","rush","angle"],
+  "online_transitions_per_fit": 102400,
+  "online_diagnostics": [0,10240,20480,51200,102400],
+  "prefit_batches": 2000,
+  "offline_batches": 5000,
+  "batch_size": 128,
+  "original_pairs_per_opponent_train_validation": {
+    "greedy/rush":[80,20],"greedy/angle":[80,20],"greedy/random":[80,20],
+    "rush/angle":[20,5],"rush/random":[20,5],"angle/random":[20,5]
+  },
+  "improved_pair": ["greedy","rush"],
+  "coverage": {"endings_per_sign_per_opponent_train_validation":[10,2],"interceptions_pooled_train_validation":[10,2],"episodes_per_controller_opponent_train_validation":[60,15],"rows_per_phase_per_controller_opponent_each_split":10,"proposed_v2_active_defenses_per_opponent_train_validation":[10,2]},
+  "panel_sizes": {"iid":256,"held_out":256,"diagnostic":64,"hybrid_iid_subset":64},
+  "max_steps_per_episode": 160,
+  "primary": {"train":"v2","deploy":"v2","bank":"iid","metric":"active_defense","contrast":"D-C"},
+  "rng_roles": ["physical","reset_order","episode_shot","policy_action","actor_init","critic_init","online_sampling","prefit_row","offline_row","split_assignment","analysis"],
+  "inventory": {"online_fits":32,"offline_fits":24,"fresh_actors":56,"historical_actors":12,"heuristics":5,"endpoint_encounters":74752,"diagnostic_encounters":10240,"hybrid_encounters":4096,"assessment_encounters":89088,"demo_episodes":4200,"demo_steps_max":672000,"assessment_steps_max":14254080,"online_steps":3276800,"combined_steps_max":18202880,"supervised_row_draws":4096000,"offline_row_draws":15360000},
+  "placement_proposed": {
+    "host_A": {"online_blocks":[0,2],"offline_blocks":[0,2]},
+    "host_B": {"online_blocks":[1,3],"offline_blocks":[1]},
+    "fallback": "Move whole unstarted blocks only after independent re-estimation and owner release."
+  },
+  "v2": {
+    "horizon_steps":160,"public_observations":14,"submitted_commands":2,"steering":"A0",
+    "aim_targets":5,"error_degrees":4,"standardized_error_bounds":[-3,3],
+    "train_iid":["fixed_actual","pressure_actual"],"held_out":"fixed_risk",
+    "pressure":{"depth_m_max":14,"disc_radius_m":0.7,"lookahead_s":0.5,"state":"incoming"}
+  },
+  "receipt_schema": {
+    "id":"football-final-receipt/v1",
+    "counts":["attempted_resets","completed_episodes","open_training_episodes","branch_restores","train_steps","diagnostic_steps","assessment_steps","collection_steps","supervised_updates","supervised_rows","offline_rows","replay_rows","ppo_joint_updates","actor_updates","joint_critic_updates","value_updates","temperature_updates"],
+    "resources":["wall_seconds","cpu_seconds","peak_rss_bytes","output_bytes"]
+  },
+  "readiness_gates": ["source_and_custody","native_factory_and_training_driver_parity","coverage_and_sampler","prefit_isolation","hybrid_prefix","runtime_and_device","resource_freeze","owner_release"],
+  "allocations": [],
+  "readiness_proposal_per_host": {"hosts_max":2,"worker_seconds":900,"workers":1,"numerical_threads":1,"retries":0,"train_resets_max":8196,"train_steps_max":8192,"assessment_resets_max":96,"assessment_steps_max":15360,"offline_updates_max":32,"supervised_updates_max":32,"artifact_bytes_max":1073741824,"min_free_disk_bytes":8589934592,"min_available_ram_bytes":3221225472},
+  "course_cutoff_proposed": "2026-12-07T10:00:00-06:00",
+  "presentation_deadline": "2026-12-07T15:00:00-06:00"
+}

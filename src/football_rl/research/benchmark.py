@@ -269,10 +269,16 @@ def paired_effect(
             for left, right in pairs
         ]
     )
+    return paired_summary(
+        effects, groups.values(), np.random.default_rng(seed), resamples
+    )
+
+
+def paired_summary(effects, strata_indices, rng, resamples):
+    """Conditional intervals and between-fit spread for an aligned block-by-start matrix."""
     per_seed = effects.mean(axis=1)
     per_id = effects.mean(axis=0)
-    rng = np.random.default_rng(seed)
-    panels = [per_id[indices] for indices in groups.values()]
+    panels = [per_id[indices] for indices in strata_indices]
     boot = [
         sum(rng.choice(v, size=len(v), replace=True).sum() for v in panels)
         / len(per_id)
