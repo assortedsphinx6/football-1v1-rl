@@ -11,6 +11,9 @@ import shutil
 import json
 import os
 import sqlite3
+import subprocess
+import sys
+import plistlib
 import uuid
 import time
 import math
@@ -43,6 +46,32 @@ def checked_spans(groups):
     return seen
 
 
+def machine_binding(registry_id):
+    """Local attestation for trusted custodians. Publish only the per-registry digest."""
+    if sys.platform == "darwin":
+        raw = subprocess.check_output(
+            ["ioreg", "-rd1", "-c", "IOPlatformExpertDevice", "-a"], timeout=10
+        )
+        identity = plistlib.loads(raw)[0]["IOPlatformUUID"]
+    elif sys.platform == "win32":
+        import winreg
+
+        with winreg.OpenKey(
+            winreg.HKEY_LOCAL_MACHINE,
+            r"SOFTWARE\Microsoft\Cryptography",
+            0,
+            winreg.KEY_READ | winreg.KEY_WOW64_64KEY,
+        ) as k:
+            identity = winreg.QueryValueEx(k, "MachineGuid")[0]
+    else:
+        identity = Path("/etc/machine-id").read_text().strip()
+    require(
+        isinstance(identity, str) and len(identity) >= 16,
+        "missing persistent machine identity",
+    )
+    return digest(canonical([sha(registry_id), identity]))
+
+
 class Registry:
     """Trusted operator supplies the independently provisioned store identity."""
 
@@ -67,9 +96,10 @@ class Registry:
                 db.executescript(
                     """
                 CREATE TABLE identity(value TEXT PRIMARY KEY);
+                CREATE TABLE hosts(host TEXT PRIMARY KEY, binding TEXT UNIQUE, folder TEXT);
                 CREATE TABLE issues(allocation TEXT PRIMARY KEY, record TEXT UNIQUE, host TEXT, runtime TEXT, scope TEXT);
                 CREATE TABLE spans(allocation TEXT, lo INTEGER, hi INTEGER);
-                CREATE TABLE claims(allocation TEXT PRIMARY KEY, claim_id TEXT UNIQUE, host TEXT, release TEXT);
+                CREATE TABLE claims(allocation TEXT PRIMARY KEY, claim_id TEXT UNIQUE, host TEXT, release TEXT, grant_sha TEXT);
                 CREATE TABLE live(host TEXT PRIMARY KEY, claim_id TEXT UNIQUE);
                 CREATE TABLE dead(claim_id TEXT PRIMARY KEY, supervisor_sha TEXT, elapsed REAL);
                 """
@@ -183,9 +213,27 @@ class Registry:
                 == (release["registration_sha256"], host, release["runtime_sha256"]),
                 "registration and owner binding",
             )
+            binding = folder = None
             if issue[3] == "f1-pilot":
                 from football_rl.research.final_contract import Artifact
 
+                binding = sha(release["host_binding_sha256"])
+                folder = release["host_root"]
+                require(
+                    folder
+                    and qa["host_binding_sha256"] == binding
+                    and qa["host_root"] == folder,
+                    "host enrollment",
+                )
+                existing = db.execute(
+                    "select binding,folder from hosts where host=?", (host,)
+                ).fetchone()
+                if existing is None:
+                    db.execute(
+                        "insert into hosts values(?,?,?)", (host, binding, folder)
+                    )
+                else:
+                    require(existing == (binding, folder), "host enrollment changed")
                 runtime = json.loads(
                     Artifact(**qa["runtime"]).verified_path(root).read_bytes()
                 )
@@ -201,22 +249,26 @@ class Registry:
                 )
             token = uuid.uuid4().hex
             db.execute("insert into live values(?,?)", (host, token))
-            db.execute(
-                "insert into claims values(?,?,?,?)",
-                (allocation, token, host, owner_sha256),
+            grant = dict(
+                claim_id=token,
+                host_id=host,
+                allocation=allocation,
+                registration_sha256=release["registration_sha256"],
+                release_sha256=owner_sha256,
+                registry_id=self.identity,
+                scope=issue[3],
+                host_binding_sha256=binding,
+                host_root=folder,
+                start_unix=now,
+                end_unix=now + seconds,
+                runtime_sha256=release["runtime_sha256"],
             )
-        return dict(
-            claim_id=token,
-            host_id=host,
-            allocation=allocation,
-            registration_sha256=release["registration_sha256"],
-            release_sha256=owner_sha256,
-            registry_id=self.identity,
-            scope=issue[3],
-            start_unix=now,
-            end_unix=now + seconds,
-            runtime_sha256=release["runtime_sha256"],
-        )
+
+            db.execute(
+                "insert into claims values(?,?,?,?,?)",
+                (allocation, token, host, owner_sha256, digest(canonical(grant))),
+            )
+        return grant
 
     def close(self, grant, supervisor, root):
         evidence = json.loads(supervisor.verified_path(root).read_bytes())
@@ -240,6 +292,30 @@ class Registry:
                 == (grant["claim_id"],),
                 "claim is not active",
             )
+            require(
+                db.execute(
+                    "select grant_sha from claims where claim_id=?",
+                    (grant["claim_id"],),
+                ).fetchone()
+                == (digest(canonical(grant)),),
+                "modified grant at closure",
+            )
+            if grant["scope"] == "f1-pilot":
+                from .pilot import host_overruns
+
+                limits = json.loads(
+                    Path(__file__).with_name("pilot-proposal.json").read_bytes()
+                )["per_host"]
+                actual = evidence["host_actual"]
+                require(
+                    actual["external_wall_seconds"] == evidence["external_wall_seconds"]
+                    and host_overruns(actual, limits) == evidence["overruns"],
+                    "missing host-level reconciliation",
+                )
+                require(
+                    evidence["status"] != "completed" or not evidence["overruns"],
+                    "pilot exceeded released envelope",
+                )
             db.execute(
                 "insert into dead values(?,?,?)",
                 (
@@ -260,8 +336,17 @@ def enter_worker(host_root, grant, *, host_id, grant_sha256):
     require(time.time() < grant["end_unix"], "expired worker grant")
     identifier(grant["allocation"])
     root = Path(host_root).resolve(strict=True)
+    if grant["scope"] == "f1-pilot":
+        require(
+            str(root) == grant["host_root"]
+            and machine_binding(grant["registry_id"]) == grant["host_binding_sha256"],
+            "wrong physical worker or coordination root",
+        )
     lock = root / "worker.lock"
     lock.mkdir()  # Never remove or steal a pre-existing lock, even on PID disappearance.
+    claim = dict(grant, pid=os.getpid(), created=psutil.Process().create_time())
+    write_new(lock / "identity.json", claim)
+    write_new(root / (grant["allocation"] + ".spent.json"), claim)
     if grant["scope"] == "f1-pilot":
         # A fresh failure after acquisition consumes the claim and leaves the
         # uncertain lock in place for supervisor reconciliation.
@@ -283,9 +368,6 @@ def enter_worker(host_root, grant, *, host_id, grant_sha256):
             and all(os.environ.get(k) == "1" for k in THREADS),
             "worker thread configuration",
         )
-    claim = dict(grant, pid=os.getpid(), created=psutil.Process().create_time())
-    write_new(lock / "identity.json", claim)
-    write_new(root / (grant["allocation"] + ".spent.json"), claim)
     return claim
 
 

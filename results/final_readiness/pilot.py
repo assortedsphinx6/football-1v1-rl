@@ -45,6 +45,7 @@ def check_issue(reg):
     )
     expected = projection(proposal, host)
     seen = set()
+    coupled = {}
     for cell in reg["cells"].values():
         stage = cell["stage"]
         alg = cell.get("algorithm")
@@ -78,7 +79,10 @@ def check_issue(reg):
             require(alg in ("ppo", "sac"), "pilot learner")
             episodes = schedule_check(cell["schedule"], version, stage, cell["domains"])
             require(
-                [e.physical_id for e in episodes] == expected["training"][alg],
+                [e.physical_id for e in episodes] == expected["training"][alg]
+                and all(
+                    row["stratum"] == row["physical_id"] % 2 for row in cell["schedule"]
+                ),
                 "pilot reset order",
             )
             ceilings.update(
@@ -112,6 +116,7 @@ def check_issue(reg):
                 else ("fixed_actual", "pressure_actual", "fixed_risk")
             )
             opponent = cell["opponent"]
+            schedule_check(cell["schedule"], version, stage, cell["domains"])
             idx = names.index(opponent)
             ids = expected["iid"][idx::2] if idx < 2 else expected["held"]
             require(
@@ -121,6 +126,18 @@ def check_issue(reg):
             )
             ceilings.update(
                 attempted_resets=16, completed_episodes=16, assessment_steps=2560
+            )
+        # The versions may consume unequal prefixes. Full prospective latent
+        # assignments agree wherever the physical start is shared.
+        for row in cell["schedule"]:
+            key = (
+                stage,
+                alg if stage == "training" else "assessment",
+                row["physical_id"],
+            )
+            require(
+                coupled.setdefault(key, row["latent_sha256"]) == row["latent_sha256"],
+                "cross-version physical latent mismatch",
             )
         require(
             all(v <= ceilings.get(k, 0) for k, v in limits.items()),
@@ -137,3 +154,34 @@ if __name__ == "__main__":
             indent=2,
         )
     )
+
+
+def host_overruns(samples, envelope):
+    """Whole-host cumulative debit, including stopped work and pending reset attempts.
+
+    Supervisor samples use a monotonic grant clock and the entire new output tree.
+    Per-cell checks further restrict individual registrations and optimizer roles.
+    """
+    from .claims import require
+    import math
+
+    keys = {
+        "train_steps": "train_steps_max",
+        "train_reset_attempts": "train_resets_max",
+        "supervised_batches": "supervised_updates_max",
+        "offline_batches": "offline_updates_max",
+        "assessment_attempts": "assessment_resets_max",
+        "assessment_steps": "assessment_steps_max",
+        "new_bytes": "artifact_bytes_max",
+        "external_wall_seconds": "worker_seconds",
+    }
+    require(set(samples) == set(keys), "incomplete external debit")
+    for key, val in samples.items():
+        if key == "external_wall_seconds":
+            require(
+                type(val) in (int, float) and math.isfinite(val) and val >= 0,
+                "invalid host clock",
+            )
+        else:
+            integer(val)
+    return sorted(key for key, val in samples.items() if val > envelope[keys[key]])

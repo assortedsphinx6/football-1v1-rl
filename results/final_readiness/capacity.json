@@ -1,0 +1,182 @@
+{
+  "margin_fraction": 0.5,
+  "one_host_seconds_with_margin": 25360.891565731166,
+  "parallel_lane_s": {
+    "A": 8403.700521910388,
+    "B": 8081.060521910388
+  },
+  "risk_episodes": 18688,
+  "risk_if_only_2_eps_per_s_extra_worker_s": 7008.0,
+  "schema": "football-final-capacity-scenario/v1",
+  "shared_collection_freeze_s": 422.5,
+  "slot_frozen": false,
+  "stages": [
+    {
+      "A_s": 262.5,
+      "A_units": 4200,
+      "B_s": 0.0,
+      "B_units": 0,
+      "assumed_rate_per_s": 16,
+      "stage": "collection both versions",
+      "unit": "episodes"
+    },
+    {
+      "A_s": 160.0,
+      "A_units": 4,
+      "B_s": 0.0,
+      "B_units": 0,
+      "assumed_rate_per_s": 0.025,
+      "stage": "freeze four views and verify coverage",
+      "unit": "views"
+    },
+    {
+      "A_s": 2016.7405219103891,
+      "A_units": 409600,
+      "B_s": 2016.7405219103891,
+      "B_units": 409600,
+      "assumed_rate_per_s": 203.1,
+      "stage": "SAC V1",
+      "unit": "training transitions"
+    },
+    {
+      "A_s": 2730.6666666666665,
+      "A_units": 409600,
+      "B_s": 2730.6666666666665,
+      "B_units": 409600,
+      "assumed_rate_per_s": 150,
+      "stage": "SAC V2",
+      "unit": "training transitions"
+    },
+    {
+      "A_s": 256.0,
+      "A_units": 409600,
+      "B_s": 256.0,
+      "B_units": 409600,
+      "assumed_rate_per_s": 1600,
+      "stage": "PPO V1",
+      "unit": "training transitions"
+    },
+    {
+      "A_s": 341.3333333333333,
+      "A_units": 409600,
+      "B_s": 341.3333333333333,
+      "B_units": 409600,
+      "assumed_rate_per_s": 1200,
+      "stage": "PPO V2",
+      "unit": "training transitions"
+    },
+    {
+      "A_s": 100.0,
+      "A_units": 16000,
+      "B_s": 100.0,
+      "B_units": 16000,
+      "assumed_rate_per_s": 160,
+      "stage": "improved prefit",
+      "unit": "minibatches"
+    },
+    {
+      "A_s": 144.0,
+      "A_units": 8,
+      "B_s": 72.0,
+      "B_units": 4,
+      "assumed_rate_per_s": 0.05555555555555555,
+      "stage": "BC",
+      "unit": "5000-batch fits"
+    },
+    {
+      "A_s": 344.0,
+      "A_units": 8,
+      "B_s": 172.0,
+      "B_units": 4,
+      "assumed_rate_per_s": 0.023255813953488372,
+      "stage": "IQL",
+      "unit": "5000-batch fits"
+    },
+    {
+      "A_s": 378.88,
+      "A_units": 18944,
+      "B_s": 368.64,
+      "B_units": 18432,
+      "assumed_rate_per_s": 50,
+      "stage": "V1 endpoints IID and held",
+      "unit": "encounters"
+    },
+    {
+      "A_s": 236.8,
+      "A_units": 9472,
+      "B_s": 230.4,
+      "B_units": 9216,
+      "assumed_rate_per_s": 40,
+      "stage": "V2 static IID endpoints",
+      "unit": "encounters"
+    },
+    {
+      "A_s": 1184.0,
+      "A_units": 9472,
+      "B_s": 1152.0,
+      "B_units": 9216,
+      "assumed_rate_per_s": 8,
+      "stage": "V2 risk held-out endpoints",
+      "unit": "encounters"
+    },
+    {
+      "A_s": 51.2,
+      "A_units": 2560,
+      "B_s": 51.2,
+      "B_units": 2560,
+      "assumed_rate_per_s": 50,
+      "stage": "V1 paired diagnostics",
+      "unit": "encounters"
+    },
+    {
+      "A_s": 64.0,
+      "A_units": 2560,
+      "B_s": 64.0,
+      "B_units": 2560,
+      "assumed_rate_per_s": 40,
+      "stage": "V2 static paired diagnostics",
+      "unit": "encounters"
+    },
+    {
+      "A_s": 20.48,
+      "A_units": 1024,
+      "B_s": 20.48,
+      "B_units": 1024,
+      "assumed_rate_per_s": 50,
+      "stage": "V1 LA",
+      "unit": "encounters"
+    },
+    {
+      "A_s": 25.6,
+      "A_units": 1024,
+      "B_s": 25.6,
+      "B_units": 1024,
+      "assumed_rate_per_s": 40,
+      "stage": "V2 static LA",
+      "unit": "encounters"
+    },
+    {
+      "A_s": 288.0,
+      "A_units": 96,
+      "B_s": 264.0,
+      "B_units": 88,
+      "assumed_rate_per_s": 0.3333333333333333,
+      "stage": "native checkpoint save/reload",
+      "unit": "snapshots"
+    },
+    {
+      "A_s": 222.0,
+      "A_units": 37,
+      "B_s": 216.0,
+      "B_units": 36,
+      "assumed_rate_per_s": 0.16666666666666666,
+      "stage": "endpoint and source verification",
+      "unit": "actor/reference bundles"
+    }
+  ],
+  "status": "conditional estimates; zero measured final rates",
+  "transfer_staging_allowance_s": 600,
+  "two_equal_hosts_seconds_with_margin": 14139.300782865583,
+  "two_hosts_B_half_speed_seconds_with_margin": 25776.931565731167,
+  "worker_seconds_throughput_includes_native_online_updates": true
+}

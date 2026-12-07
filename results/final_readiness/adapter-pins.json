@@ -1,0 +1,59 @@
+{
+  "F1A": {
+    "commit": "869b892b5d899cfd1c017a08e38fdb2bc75be09c",
+    "files": {
+      "configs/final_integration_v1.json": "d7dbf8ae46098563765aea7682472fd40cabc46de74235b953a2d72e2501132c",
+      "docs/research/final_integration_contract.md": "6f8919fb6bb78d3df01c8cf61990b25c1e42753ff5f9c35575ff410aaa5d5512",
+      "src/football_rl/research/final_assessment.py": "8946d58eaf0f790aebc389b4f2021f1e9b106af56d4e5231de1632a008a85ed8",
+      "src/football_rl/research/final_contract.py": "f55300e897fe50bad6ae80bef73827d5c7057337dbbc9e7c098132aa437ddebe"
+    }
+  },
+  "R2": {
+    "commit": "39684eda979698a06b5e650851ea443c9e9086e1",
+    "files": {
+      "src/football_rl/research/final_online.py": "3b85e6327f2c4d87668ced58489b399aa530babca0b5a3c43d3d8bc88a358b6b",
+      "tests/test_final_online.py": "0b080cafe1da0897c2d6cc3184a593e1038939742738acb2d5d20a0bfacd8d5f"
+    }
+  },
+  "R3": {
+    "commit": "9ab565f92ad4a62b64ca6f46d95afd2fd357b9e8",
+    "files": {
+      "src/football_rl/research/final_env.py": "d98b7d442e34615fa5051c034b5aaa04fbe34bea937764182a5c27b4e726ee16",
+      "tests/test_final_env.py": "24b1edbf6140c67a0e60406497243dc371dda4427d70e1058a28cac36a6fff44"
+    }
+  },
+  "R4": {
+    "commit": "bdfa422bae460bbb2d3ed3b64f4b1ef1919fdeaf",
+    "files": {
+      "src/football_rl/research/final_controllers.py": "7350491ef79f9adf7d1abe2e56de642177b05ec7e480fda3ccc40cab1c32a166",
+      "tests/test_final_controllers.py": "2eddfc70035987a2fade6a64d02b0e51b5efe89a7db38fb0829df8521dbba04a"
+    }
+  },
+  "R4_saved_prefixes": {
+    "manufactured_receipt": "e17ea94edc9ffdb96cac0c132ff5775c865e06fe5389aaf5cc4b2d684b883b9e",
+    "paired_prefixes": {
+      "early_interception": "88589563091cfae7fb687b78d422d161aaca7edec07ffba4bccb071d5618717a",
+      "observed_flight": "2eefde449025b7728830bf81ddf8d8ba6809be0158b166e2812a83348adfbc2a",
+      "release_contact": "dea5947b76beb4a2e5ab1da3fd3c4ca6fa82fa82eb46a2489c79613adcbb734c"
+    },
+    "resets": 0,
+    "steps": 0,
+    "terminal_records": 6
+  },
+  "R5": {
+    "commit": "f1d3fd0c15a2768596f23822e0b9d7016f1a707d",
+    "files": {
+      "src/football_rl/research/final_data.py": "fafb26b7393e29bdeb1db8fc4ec4e22a0ac3a56ca398b3f2d785cc5f23a36601",
+      "src/football_rl/research/final_offline.py": "6ee20c92c268fdc858a890aee474d09d8c50aeebf4ffec8a430e40c6495ddf9a",
+      "tests/test_final_data.py": "13ca933393d26c6c2f215a59ad47cdc0224d624d5a3e4c7e30a23a42d4691a5c",
+      "tests/test_final_offline.py": "0e42a0907e6c8e768e38cb9cf4d9ead7c65a9e792c6d2d6958231dacfd380333"
+    }
+  },
+  "R7_fixture_join": {
+    "commit": "809374f6d0db49196d1f760b5b2b63a6675a7586",
+    "files": {
+      "src/football_rl/research/final_join.py": "f1a576690a1562ebf7595949caa7168c490363cf944eede46853e797bb87e142",
+      "src/football_rl/research/lifecycle.py": "c91a56b17b18063ec724b18178684738b29f4184b56baafd28172c335741f573"
+    }
+  }
+}
