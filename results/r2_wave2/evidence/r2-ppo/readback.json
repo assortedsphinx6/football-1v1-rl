@@ -1,0 +1,25 @@
+{
+  "scientific_status": "complete",
+  "scheduler": {
+    "claim": "e8da92a153784903879920ba8bd37501",
+    "elapsed_s": 168.75967108400073,
+    "exit_code": 0,
+    "job": "r2-ppo",
+    "kind": "release",
+    "lane": "short",
+    "previous": "892f2c51b2dd55fc3981551dfee6382600f71f3a4e2f7d00d36b97767d7f0083",
+    "status": "finished",
+    "unix": 1796601696.8739789,
+    "worker_pid": 72634
+  },
+  "registered_source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+  "reservation_sha256": "cc550b22f14e352d83b0394818544672974e1717067d233e03cba87e729a0bbc",
+  "job": "r2-ppo",
+  "source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+  "claim": "e8da92a153784903879920ba8bd37501",
+  "authenticated_files": 122,
+  "receipt_sha256": "30d83f37b87934bd688a5eaf042511760bae6835dbd74d59d0b2d2ea0deeb3b6",
+  "registration_sha256": "cc550b22f14e352d83b0394818544672974e1717067d233e03cba87e729a0bbc",
+  "archive_sha256": "a8d3441231303536ab12d6601127504f38d497edd956f2155abb65318b45b0df",
+  "archive_bytes": 11253281
+}

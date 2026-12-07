@@ -1,0 +1,26 @@
+{
+  "source_commit": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+  "training_transitions": 245760,
+  "supervised_updates": 6000,
+  "supervised_rows": 768000,
+  "joint_ppo_adam_updates": 9600,
+  "native_optimizer_rows": 2457600,
+  "prefit_encounters": 1344,
+  "prefit_steps": 55588,
+  "ppo_eval_encounters": 3720,
+  "ppo_eval_steps": 150473,
+  "prefix_encounters": 71,
+  "prefix_steps": 1514,
+  "suffixes": 2304,
+  "suffix_steps": 47290,
+  "total_simulator_transitions": 500625,
+  "simulator_limit": 1445120,
+  "serial_worker_seconds": 219.3962423760022,
+  "seconds_by_job": {
+    "r2-prefit": 14.735828708002373,
+    "r2-ppo": 168.75967108400073,
+    "joint-ranking": 35.90074258399909
+  },
+  "worker_limit_seconds": 2400,
+  "protected_training_transitions": 0
+}

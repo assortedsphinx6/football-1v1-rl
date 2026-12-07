@@ -1,0 +1,1 @@
+{"claim": "0873ab6afa5540879fd8c9d4f8eb8cf3", "elapsed_s": 14.735828708002373, "exit_code": 0, "job": "r2-prefit", "kind": "release", "lane": "short", "previous": "c1a82045d72df5e6c6e4647e03f9d915696037159bfeee0552750cfa5b41b873", "status": "finished", "unix": 1796601524.937191, "worker_pid": 72458}

@@ -1,0 +1,1 @@
+{"claim": "a0f7ec510b404525a4b18b42f82c5dcb", "elapsed_s": 35.90074258399909, "exit_code": 0, "job": "joint-ranking", "kind": "release", "lane": "short", "previous": "1ab2119fd6c02d3fbb9f576fa6fe51d9a846c72b6e766988040a4db7ced42594", "status": "finished", "unix": 1796601817.352256, "worker_pid": 75331}

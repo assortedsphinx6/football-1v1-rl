@@ -1,0 +1,25 @@
+{
+  "scientific_status": "complete",
+  "scheduler": {
+    "claim": "0873ab6afa5540879fd8c9d4f8eb8cf3",
+    "elapsed_s": 14.735828708002373,
+    "exit_code": 0,
+    "job": "r2-prefit",
+    "kind": "release",
+    "lane": "short",
+    "previous": "c1a82045d72df5e6c6e4647e03f9d915696037159bfeee0552750cfa5b41b873",
+    "status": "finished",
+    "unix": 1796601524.937191,
+    "worker_pid": 72458
+  },
+  "registered_source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+  "reservation_sha256": "defd2c77d66a40b074fe28006bf0858ed7f38c6041227a1639790671e8142c1d",
+  "job": "r2-prefit",
+  "source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+  "claim": "0873ab6afa5540879fd8c9d4f8eb8cf3",
+  "authenticated_files": 6,
+  "receipt_sha256": "e04c7053f40768eed4da0e0669a5d0b308d5533694c1fb78e599bb5bb39f0c30",
+  "registration_sha256": "defd2c77d66a40b074fe28006bf0858ed7f38c6041227a1639790671e8142c1d",
+  "archive_sha256": "b85adbff7cc8f7672653015b88bed420a7b73d4cb8ab7487ac2925373a498ba0",
+  "archive_bytes": 2184151
+}
