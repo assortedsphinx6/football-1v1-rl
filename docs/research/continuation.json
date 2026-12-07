@@ -527,5 +527,24 @@
       "results/protected_sac_qa/test_readback.py": "31373ae3ebd4ade2b88ff9f1ce3204290c90cc5243446eb285f04b30a293356b",
       "results/wave2_qa/receipts/r2-sac-long.json": "441a18dd186b6da62ab4e16761620ce3cde07aaf64c1bca3d948a698258c6717"
     }
+  },
+  {
+    "study": "r4-wave2-follow-up",
+    "source": "dd40a6477dc2e4895b2641a439f725542df29e94",
+    "checkout": "a84fea5842995c49d892b8e6c326ef8dcdc49ae1",
+    "status": "Interpretation of completed phase and timing comparisons. Native R3 stop and saved-ledger disposition preserved.",
+    "files": {
+      "results/r4/wave2_evidence/README.md": "252990b3b1cb6c751a24fea3c9450e458f5468a791c09541cae70f057e06a68a"
+    }
+  },
+  {
+    "study": "r5-wave2-v2-proposal",
+    "source": "8067a9ba12ff698fb7ceda60d6a82df246195d8b",
+    "checkout": "dd76f140c4e514dd71ccb29c4c4d07e1adfa9ab0",
+    "status": "Matched offline outcomes accepted. Fresh V1/V2 collector and fitting design proposed and unexecuted.",
+    "files": {
+      "results/r5b/README.md": "7dfec860fea74c37a48f8d1edfb82dc7790efb66499c4ee3c2bb43c7961080ad",
+      "results/r5b/V2.md": "4a20624ed052917ef14968d0c80a80b15ac292c5ab6072ae9dbd8c5d25b4e5f3"
+    }
   }
 ]
