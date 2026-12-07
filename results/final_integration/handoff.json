@@ -1,0 +1,191 @@
+{
+  "schema": "football-f1b-joined-checkpoint/v1",
+  "disposition": "joined source and retained-fixture verification complete; empirical release held",
+  "branch": "final-r7-f1b-join",
+  "shared_interface": "869b892b5d899cfd1c017a08e38fdb2bc75be09c",
+  "main_at_review": "1458c683836c58e168a7596b32b1d2b22664bd8a",
+  "tested_source": "0a085007cf9db2ddf5303b51b2df757784b85c76",
+  "sources": {
+    "R2": {
+      "branch": "f1b-r2-final-online",
+      "commit": "39684eda979698a06b5e650851ea443c9e9086e1",
+      "files": {
+        "src/football_rl/research/final_online.py": "3b85e6327f2c4d87668ced58489b399aa530babca0b5a3c43d3d8bc88a358b6b",
+        "tests/test_final_online.py": "0b080cafe1da0897c2d6cc3184a593e1038939742738acb2d5d20a0bfacd8d5f"
+      }
+    },
+    "R3": {
+      "branch": "f1b-r3-final-env",
+      "commit": "9ab565f92ad4a62b64ca6f46d95afd2fd357b9e8",
+      "files": {
+        "src/football_rl/research/final_env.py": "d98b7d442e34615fa5051c034b5aaa04fbe34bea937764182a5c27b4e726ee16",
+        "tests/test_final_env.py": "24b1edbf6140c67a0e60406497243dc371dda4427d70e1058a28cac36a6fff44"
+      }
+    },
+    "R4": {
+      "branch": "f1b-r4-final-controllers",
+      "commit": "bdfa422bae460bbb2d3ed3b64f4b1ef1919fdeaf",
+      "files": {
+        "src/football_rl/research/final_controllers.py": "7350491ef79f9adf7d1abe2e56de642177b05ec7e480fda3ccc40cab1c32a166",
+        "tests/test_final_controllers.py": "2eddfc70035987a2fade6a64d02b0e51b5efe89a7db38fb0829df8521dbba04a"
+      }
+    },
+    "R5": {
+      "branch": "f1b-r5-final-offline",
+      "commit": "f1d3fd0c15a2768596f23822e0b9d7016f1a707d",
+      "files": {
+        "src/football_rl/research/final_data.py": "fafb26b7393e29bdeb1db8fc4ec4e22a0ac3a56ca398b3f2d785cc5f23a36601",
+        "src/football_rl/research/final_offline.py": "6ee20c92c268fdc858a890aee474d09d8c50aeebf4ffec8a430e40c6495ddf9a",
+        "tests/test_final_data.py": "13ca933393d26c6c2f215a59ad47cdc0224d624d5a3e4c7e30a23a42d4691a5c",
+        "tests/test_final_offline.py": "0e42a0907e6c8e768e38cb9cf4d9ead7c65a9e792c6d2d6958231dacfd380333"
+      }
+    },
+    "R6": {
+      "branch": "f1b-r6-final-readiness",
+      "commit": "735fd8597d53d71328bb43e0f53147da53acf974",
+      "files": {
+        "results/final_readiness/HANDOFF.md": "ad0fb274a83baa300aba6d814ab5bd35d26a30714724f0e6a62fe581e8445bdb",
+        "results/final_readiness/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "results/final_readiness/adapter-pins.json": "daf9d9236f806f58599acfbeeae289c309ed28da2715f814fe4e19148964d5b8",
+        "results/final_readiness/capacity.json": "268b04ac555fb19a5c430aef75501499d5625263ad553099ba627ad2a7ad866a",
+        "results/final_readiness/capacity.py": "74174936825e64d9757b2ec685fac7e30a4949d0989b8d16ad6773ff66ae87ea",
+        "results/final_readiness/check_join.py": "334a1e3fad1ffcdaf86692f204cb5a31f3bd6cba6a4b5077034fdcb89478ac57",
+        "results/final_readiness/check_saved.py": "2c22fda9549b29021a556fe45b16babf500411dedce3e7ff4f3963321ac1dbb0",
+        "results/final_readiness/claims.py": "2e6daa93494c1ca3266ca223d8b7124e6774d194bb5450ef5cb2e2838dccd369",
+        "results/final_readiness/custody.json": "40e2f7c75c550fcd4bf417984f44ff9791dcf373ee0ddf1f9263051a6dbdbb57",
+        "results/final_readiness/exclusions.json": "441a69aa80db1dc344a7f686c067b87f9205b39e9f73eae21d835ea62f39d654",
+        "results/final_readiness/host-a-plan.json": "90dbea2d549c4aab5fc684bf02c4f9f168cfd23fe7edf78bf681128ddc9214f3",
+        "results/final_readiness/host-a-readback.json": "b2d24df74dded915cbcda4e166ffddbbaa7e91ef285ba246192ccf8613dc43ad",
+        "results/final_readiness/host-a.json": "51c19e47b6588373b841a53965ed4dc299e559ede55ac5ac9fa9afc320612921",
+        "results/final_readiness/inventory.py": "fe0b7485f965a4504fddd4bf848a5a5ac9fed27e77be962fe2549273f7a13902",
+        "results/final_readiness/joined-host-a-plan.json": "85c48778ffb1c770857a322d1ae03e48fe516a6d7a46f230657be0a4451f731f",
+        "results/final_readiness/joined-source-readback.json": "4594532669cc593ff6f68d3d38e27f17c030cbdc67ffe49fdc12954fe99a973f",
+        "results/final_readiness/local_evidence.py": "cc5ff6b6e2b5a7711fe5040e237b29eb03578dfbd97b610e23446f41e2ac64f4",
+        "results/final_readiness/manufactured-debits.json": "ba5e21d8845cd7a0e490ebd9ac7c5bd5b42d44388e1720f2bfa33c26d2cfb4dc",
+        "results/final_readiness/native.py": "1f5a3cde2ec8cce53f9a4961ae734253371f83ea4ee704deb36a20373c312bf0",
+        "results/final_readiness/pilot-envelope.json": "a86ce10cbe96883ddaf1da6c31b3c161a4e089d0956736ec9e5e3c9d35b0f993",
+        "results/final_readiness/pilot-proposal.json": "e39c1c2e4108dc16d62dd094186d014d1ef9d49b741984814cb6c241638bef3a",
+        "results/final_readiness/pilot.py": "409487bcace9014f73fac1cf165a54db640ba12738c86bd87562e9798fb24fe5",
+        "results/final_readiness/producer-readbacks.json": "db0be2290c9d936e59f7795e3c665ddc89f16f9aeb924cb20bb04f687c58e6d7",
+        "results/final_readiness/replay.py": "c2fb3682548cae8a31a1029e55d233f928856bd6d8b25e5dd308679e6a6f2433",
+        "results/final_readiness/resources.py": "98f937cdd7999f350dc93bc7c30bdc4a925c09ae8ef432b1019d03a1e6488d12",
+        "results/final_readiness/test_resources.py": "d008a8933334666225b6bbfc8344cb4b634c792f43a4e5d3755f9cc811b6fbfe"
+      }
+    }
+  },
+  "changed_files_from_F1A": [
+    "docs/research/final_integration_contract.md",
+    "docs/research/final_integration_join.md",
+    "results/final_integration/handoff.json",
+    "results/final_integration/namespace_readback.json",
+    "results/final_integration/namespace_review.py",
+    "results/final_readiness/HANDOFF.md",
+    "results/final_readiness/__init__.py",
+    "results/final_readiness/adapter-pins.json",
+    "results/final_readiness/capacity.json",
+    "results/final_readiness/capacity.py",
+    "results/final_readiness/check_join.py",
+    "results/final_readiness/check_saved.py",
+    "results/final_readiness/claims.py",
+    "results/final_readiness/custody.json",
+    "results/final_readiness/exclusions.json",
+    "results/final_readiness/host-a-plan.json",
+    "results/final_readiness/host-a-readback.json",
+    "results/final_readiness/host-a.json",
+    "results/final_readiness/inventory.py",
+    "results/final_readiness/joined-host-a-plan.json",
+    "results/final_readiness/joined-source-readback.json",
+    "results/final_readiness/local_evidence.py",
+    "results/final_readiness/manufactured-debits.json",
+    "results/final_readiness/native.py",
+    "results/final_readiness/pilot-envelope.json",
+    "results/final_readiness/pilot-proposal.json",
+    "results/final_readiness/pilot.py",
+    "results/final_readiness/producer-readbacks.json",
+    "results/final_readiness/replay.py",
+    "results/final_readiness/resources.py",
+    "results/final_readiness/test_resources.py",
+    "src/football_rl/research/final_assessment.py",
+    "src/football_rl/research/final_controllers.py",
+    "src/football_rl/research/final_data.py",
+    "src/football_rl/research/final_env.py",
+    "src/football_rl/research/final_join.py",
+    "src/football_rl/research/final_offline.py",
+    "src/football_rl/research/final_online.py",
+    "src/football_rl/research/final_readback.py",
+    "src/football_rl/research/lifecycle.py",
+    "tests/test_final_controllers.py",
+    "tests/test_final_data.py",
+    "tests/test_final_env.py",
+    "tests/test_final_join.py",
+    "tests/test_final_offline.py",
+    "tests/test_final_online.py"
+  ],
+  "custody": {
+    "historical_m3": "primary checkout / artifacts/m3-official-v1/official-01",
+    "historical_m4": "joined checkout / results/m4_fits",
+    "fixture_catalogue": "results/final_readiness/producer-readbacks.json",
+    "fixture_catalogue_sha256": "db0be2290c9d936e59f7795e3c665ddc89f16f9aeb924cb20bb04f687c58e6d7",
+    "fixture_case_roots": "each catalogue local_root relative to R6 checkout",
+    "frozen_manufactured_views": "R6 checkout / artifacts/f1b-readback/r5/views",
+    "external_wall_measurements_from_fixtures": false
+  },
+  "checks": {
+    "environment": {
+      "python": "primary .venv/bin/python",
+      "PYTHONPATH": "src:.",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+      "numerical_threads_per_library": 1,
+      "F1_M3_CUSTODY_ROOT": "absolute primary checkout",
+      "F1_FIXTURE_CUSTODY_ROOT": "absolute R6 checkout",
+      "F1_R5_MANUFACTURED_ROOT": "absolute R6 checkout/artifacts/f1b-readback/r5"
+    },
+    "joined": {
+      "command": "python -B -m pytest -q -p no:cacheprovider tests/test_final_join.py tests/test_final_contract.py tests/test_final_env.py tests/test_final_controllers.py results/final_readiness/test_resources.py",
+      "passed": 181,
+      "skipped": 0,
+      "failed": 0,
+      "notes": [
+        "R7 tested all four native learner types and all twelve historical endpoint files through the explicit loaders.",
+        "The joined suite ingests saved producer work and performs no fitting. Raw physics and reset checks use manufactured states."
+      ]
+    },
+    "joined_host_review": {
+      "command": "python -B -m results.final_readiness.check_join .",
+      "receipt_sha256": "59e365b80294efe54be4d58dc2c1778cc04b293976e9219127a20c1214fadef9",
+      "accepted_scientific_tree": "f315a946a2c4420d545b60ec104a2b08eb092757",
+      "historical_snapshot_pass": true,
+      "allocation_issued": false,
+      "worker_granted": false
+    },
+    "native": {
+      "command": "python -B -c 'import os; from results.final_readiness.check_saved import check; check(os.environ[\"F1_FIXTURE_CUSTODY_ROOT\"])'",
+      "completed": 6,
+      "failed_attempts_retained": 2,
+      "per_case_readbacks_matched": 8
+    },
+    "namespaces": {
+      "command": "python -B results/final_integration/namespace_review.py results/final_readiness/pilot-proposal.json ../coordination/wave2/reservations",
+      "matches": "results/final_integration/namespace_readback.json",
+      "proposed_spans": 96,
+      "historical_sources": 44,
+      "overlaps": 0,
+      "reservations_issued": 0
+    },
+    "design": {
+      "command": "python -B -m football_rl.research final-design configs/final_integration_v1.json",
+      "prospective_assessments": 89088,
+      "prospective_demos": 4200,
+      "prospective_online_steps": 3276800,
+      "prospective_combined_step_ceiling": 18202880
+    }
+  },
+  "held": [
+    "owner decision on pilot and December 7 10 AM America/Chicago cutoff",
+    "fresh exclusive-host capacity, teammate runtime/parity and transfer consent, measured V2 costs",
+    "separate future production schedule, reservations and grants",
+    "real four-view coverage, actual final factorial fits and scientific assessment",
+    "standalone R2c and presentation"
+  ]
+}

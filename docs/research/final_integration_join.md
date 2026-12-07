@@ -4,7 +4,7 @@ The final comparison has four conditions. A and B train in V1, C and D in V2. A 
 
 ## Sources and custody
 
-The branch includes the owners' commits as ancestors. Each native implementation and test remains under its owner's file ownership. The machine handoff records the exact adapter trees, raw file hashes and verification commands. [Handoff](../../results/final_integration/handoff.json)
+The branch includes the owners' commits as ancestors. Each native implementation and test remains under its owner's file ownership. The machine handoff records the exact adapter trees, raw file hashes, tested source commit and verification commands. Its host-review digest binds that tested commit. Repeating the check at a documentation-only descendant records the descendant’s own HEAD. [Handoff](../../results/final_integration/handoff.json)
 
 | Owner | Joined interface | Evidence used at this checkpoint |
 |---|---|---|
@@ -16,6 +16,8 @@ The branch includes the owners' commits as ancestors. Each native implementation
 | R7 | `Execution.final_factory`, `retain_terminal`, `read_attempt_history`, `read_integrated` | Actual adapter joins, benchmark and registry ownership, comparison/readback gates |
 
 An `Artifact` consists of a canonical relative path and the SHA-256 of its raw bytes. The caller supplies absolute custody roots. In `CustodyRoots`, the online root holds the private historical M3 archives, the offline root holds the frozen views and offline models, the heuristics root holds the fixed-policy artifacts, and the evidence root holds the signed-off index and ledgers. The optional per-cell map resolves independently staged native bundles on multiple hosts. Pass the actor name to `roots.load` when using those overrides. Historical M4 checkpoints are under `results/m4_fits`. Every native receipt is read relative to its own custody root. The checked-in fixture index contains digests and relative references. Local fixture directories are disposable and the index alone cannot restore their bytes.
+
+The final combined run passed **181 tests** with all fixture custody roots supplied. R7 reproduced all eight R6 QA digests from saved native bytes. The two failed SAC fixtures preserve different evidence. One stopped after 11 steps with an open episode. The other completed 9 steps and one episode, then failed during its second reset. Both remain outside completed-fit counts. All twelve M3/M4 checkpoint identities passed the native loader and public-action checks. [Independent fixture catalogue](../../results/final_readiness/producer-readbacks.json) · [Device and resource handoff](../../results/final_readiness/HANDOFF.md)
 
 ## From registration to readback
 
@@ -31,6 +33,10 @@ An `Artifact` consists of a canonical relative path and the SHA-256 of its raw b
 Use the pinned CPU Python environment with one numerical thread. Run from the joined repository root. See the machine handoff for the exact verified selections. `F1_M3_CUSTODY_ROOT` points to the primary checkout containing the private M3 archive tree. `F1_R5_MANUFACTURED_ROOT` points to the retained four-view producer fixture. `F1_FIXTURE_CUSTODY_ROOT` points to the R6 checkout holding the eight saved native attempts. Each catalogue entry resolves beneath that root. Supply all three for the full join check. A portable checkout without those inputs can still run the manufactured physics, controller, accounting and failure tests. [Saved fixture references](../../results/final_readiness/producer-readbacks.json) · [Joined tests](../../tests/test_final_join.py)
 
 ```sh
+# Local sibling checkout layout. Set these absolute roots explicitly on another host.
+export F1_M3_CUSTODY_ROOT="$(cd ../football-1v1-rl && pwd)"
+export F1_FIXTURE_CUSTODY_ROOT="$(cd ../football-1v1-rl-r6 && pwd)"
+export F1_R5_MANUFACTURED_ROOT="$F1_FIXTURE_CUSTODY_ROOT/artifacts/f1b-readback/r5"
 export PYTHONPATH=src:. PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONDONTWRITEBYTECODE=1
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
 export NUMEXPR_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 BLIS_NUM_THREADS=1
@@ -40,6 +46,6 @@ python -B -m football_rl.research final-design configs/final_integration_v1.json
 
 ## Decisions before a pilot or final release
 
-The compact pilot is prepared on paper. The read-only R7 audit found zero overlaps across 96 proposed physical/RNG ranges and the historical sources enumerated in its receipt. R7 issued zero reservations. R6's saved host A snapshot had 3,279,568,896 available RAM bytes, roughly 55.6 MiB above the proposed floor. Host placement requires a fresh capacity check. Host B compatibility, private-transfer consent and measured V2 throughput still affect the two-host budget. Manufactured producer timers cannot establish a physical worker's throughput. [Namespace audit](../../results/final_integration/namespace_readback.json) · [Host A snapshot](../../results/final_readiness/host-a.json)
+The compact pilot has a proposed envelope. A runnable pilot still needs pilot-specific native doses, authenticated inputs and supervisor integration. The read-only R7 audit found zero overlaps across 96 proposed physical/RNG ranges and the historical sources enumerated in its receipt. R7 issued zero reservations. R6's saved host A snapshot had 3,279,568,896 available RAM bytes, roughly 55.6 MiB above the proposed floor. Host placement requires a fresh capacity check. Host B compatibility, private-transfer consent and measured V2 throughput still affect the two-host budget. R6 estimates 3.93 hours for two equally fast hosts and 7.04 hours for one host, including its 50% margin. Those planning estimates use assumed rates and require measured V2 throughput before scheduling. Manufactured producer timers cannot establish a physical worker's throughput. [Capacity assumptions](../../results/final_readiness/capacity.json) [Namespace audit](../../results/final_integration/namespace_readback.json) · [Host A snapshot](../../results/final_readiness/host-a.json)
 
 Coordinator 05 needs the owner's decision on pilot execution and the proposed **December 7, 2026, 10 AM America/Chicago** evidence cutoff. Any later final release requires verified capacity and a separate registered schedule, actual version-specific collection and coverage, a complete compute budget and independent QA. Scientific allocations, production views and final checkpoints remain outstanding. Standalone R2c and presentation work remain held.
