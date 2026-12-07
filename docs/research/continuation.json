@@ -362,5 +362,38 @@
     "files": {
       "results/wave2_qa/receipts/r5-offline.json": "436cedd45587ad44f8d9c628d1d4b01b680671d9cd99f7613133df2b0cf32cc6"
     }
+  },
+  {
+    "study": "r6-wave2-r4-prefit-qa",
+    "status": "Independent R6 readbacks, both native receipts matched by R7",
+    "source": "d09a297e9659430b10570f1ed06c7f30f9697867",
+    "checkout": "d09a297e9659430b10570f1ed06c7f30f9697867",
+    "files": {
+      "results/wave2_qa/receipts/r4-cross.json": "c618720104369756555edf1452e5b1c1d2f7185b6b29b595caa95263dd957099",
+      "results/wave2_qa/receipts/r2-prefit.json": "c04ee1fb4fe9888afc8f5f3260f17a9eaca792e1cad0001f8e61ad159016d857"
+    }
+  },
+  {
+    "study": "r4-wave2-completed",
+    "source": "7a10757f97eea0ad47b2dde93466cae9414f1723",
+    "checkout": "dd40a6477dc2e4895b2641a439f725542df29e94",
+    "status": "Both panels completed; R7 replayed the saved publication verifier including 768 exact prefix comparisons",
+    "files": {
+      "results/r4/wave2_evidence/README.md": "0ddb018aa5fa37484961829701fe9f91b3a9128ede1f692161dff27b49262ed6",
+      "results/r4/wave2_evidence/cells.csv": "2a18e4f8d80b1c596c62f069b789a27f8d810a8eeea6a2d163d0cde5f6af9ec0",
+      "results/r4/wave2_evidence/completed.json": "d41724cd4bdaa4b1954ef8034c57e922e3db35e292b618db0e903c5fb3d6fbc0",
+      "results/r4/wave2_evidence/contrasts.csv": "becb0903ce6cac00debebeb38bcd4d3345a75135d8a30838eb9ee14f03ecfde9",
+      "results/r4/wave2_evidence/cross.tar.xz": "ab6112683da58f61ff00813e88150eca7ed500d6c591b37f2e0c4802c3cc7d8e",
+      "results/r4/wave2_evidence/information.tar.xz": "bb0bcce2a924f1e8d889524bf9f7c49a3e71d58daf84fbf15753d57b9b361d00",
+      "results/r4/wave2_evidence/r4-cross.registered.json": "a6477ddb177a8d266b928213994017bbb54fa2e49c7e5dd59d0a69422b1fbf20",
+      "results/r4/wave2_evidence/r6_readback.json": "c618720104369756555edf1452e5b1c1d2f7185b6b29b595caa95263dd957099",
+      "results/r4/wave2_evidence/receipt.json": "579e15c065c66f5fd3b78ac49371976fcdc556d944fd2e68505d01ef5785e7c4",
+      "results/r4/wave2_evidence/verify_publication.py": "f20634966109a55d3bc2bd22154bc110d7269607f528b6738cc1e21c574b71cd",
+      "results/r4/wave2_saved/README.md": "5f242716d36e9fd58366ef55ae84e10710fdd4d159585ea8a3152c64abca9ddd",
+      "results/r4/wave2_saved/eight.json": "bca7da7bda8e5a78dae7743f80c245a267c16a627dbb167c782e95f6e688b648",
+      "results/r4/wave2_saved/motion.json": "ecb91c27d64ed735bc72dde76b2378ecd1cefebb654ef999e24e55243948966b",
+      "results/r4/wave2_saved/motion.py": "3a5a4d07140955ac22150ad583ab782ac07ea08bf94d1210211c25228ad8821c",
+      "results/r4/wave2_saved/refine.py": "f73e8ef59d19b8191eb3a91b9ceadd56b9d47f42d50b44f50e811d4ccc42732b"
+    }
   }
 ]

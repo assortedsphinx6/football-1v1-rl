@@ -88,8 +88,8 @@
     "original_actor_files_matched": 12,
     "prior_records": 10,
     "prior_hashes": 365,
-    "indexed_records": 16,
-    "indexed_hashes": 433
+    "indexed_records": 18,
+    "indexed_hashes": 450
   },
   "completed": {
     "r5-offline": {
@@ -102,6 +102,28 @@
       "assessment_starts": 14400,
       "assessment_steps": 600255,
       "scheduler_s": 1051.7848858329999
+    },
+    "r4-cross": {
+      "qa_commit": "d09a297e9659430b10570f1ed06c7f30f9697867",
+      "qa_sha256": "c618720104369756555edf1452e5b1c1d2f7185b6b29b595caa95263dd957099",
+      "native_receipt_sha256": "d41724cd4bdaa4b1954ef8034c57e922e3db35e292b618db0e903c5fb3d6fbc0",
+      "source": "7a10757f97eea0ad47b2dde93466cae9414f1723",
+      "scheduler_s": 28.25377729200045,
+      "result_commit": "dd40a6477dc2e4895b2641a439f725542df29e94",
+      "assessment_starts": 1600,
+      "assessment_steps": 61426,
+      "prefix_comparisons": 768,
+      "publication_receipt_sha256": "579e15c065c66f5fd3b78ac49371976fcdc556d944fd2e68505d01ef5785e7c4"
+    },
+    "r2-prefit": {
+      "qa_commit": "d09a297e9659430b10570f1ed06c7f30f9697867",
+      "qa_sha256": "c04ee1fb4fe9888afc8f5f3260f17a9eaca792e1cad0001f8e61ad159016d857",
+      "native_receipt_sha256": "e04c7053f40768eed4da0e0669a5d0b308d5533694c1fb78e599bb5bb39f0c30",
+      "source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+      "scheduler_s": 14.735828708002373,
+      "assessment_starts": 1344,
+      "assessment_steps": 55588,
+      "updates": 0
     }
   }
 }
