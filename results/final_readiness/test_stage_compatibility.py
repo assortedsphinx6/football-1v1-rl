@@ -49,6 +49,20 @@ def test_shared_physical_and_rng_roles(tmp_path):
     parent = stage(tmp_path, "collect")
     store.mirror(parent, tmp_path, r7_sha256=parent.sha256)
     child = stage(tmp_path, "fit", parent)
+    child_spec = r.read(child, tmp_path)
+    reads = []
+
+    def load_parent(pin):
+        reads.append(pin)
+        assert pin == parent.sha256
+        return r.read(parent, tmp_path)
+
+    for _ in range(2):
+        assert claims.validate_pools(child_spec, load_parent) == child_spec[
+            "physical_ids"
+        ] | {"rng": [80, 81]}
+    assert reads == [parent.sha256, parent.sha256]
+
     store.mirror(child, tmp_path, r7_sha256=child.sha256)
     with store.transaction() as con:
         assert con.execute("select count(*) from spans").fetchone() == (3,)
