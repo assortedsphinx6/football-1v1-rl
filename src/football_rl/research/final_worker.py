@@ -1,10 +1,11 @@
 """Foreground numerical worker. The terminal supervisor supplies a live R6 claim via stdin."""
 
-from dataclasses import asdict
 import json
 import os
 from pathlib import Path
 import re
+import sqlite3
+from contextlib import closing
 import sys
 import time
 from types import SimpleNamespace
@@ -13,7 +14,7 @@ from .final_contract import Artifact, Fit
 from .final_join import counted_factory
 from .lifecycle import Execution, write_new
 from .protocol import canonical, digest, safe_path
-from results.final_readiness.claims import Registry, enter_worker, leave_worker, require
+from results.final_readiness.claims import enter_worker, leave_worker, require
 from results.final_readiness.resources import read, schedule_check
 
 
@@ -127,8 +128,13 @@ def main():
     payload = json.load(sys.stdin)
     root = Path(payload["root"]).resolve(strict=True)
     grant = payload["grant"]
-    db = Registry(Path(payload["database"]), grant["registry_id"])
-    with db.transaction() as con:
+    uri = Path(payload["database"]).resolve(strict=True).as_uri() + "?mode=ro"
+    with closing(sqlite3.connect(uri, uri=True)) as con:
+        require(
+            con.execute("select value from identity").fetchall()
+            == [(grant["registry_id"],)],
+            "registry identity mismatch",
+        )
         row = con.execute(
             "select c.grant_sha from claims c join live l on c.claim_id=l.claim_id where c.allocation=? and l.host=?",
             (grant["allocation"], grant["host_id"]),
@@ -155,7 +161,9 @@ def main():
             cell = reg["cells"][name]
             marker = job / (name + ".entry.json")
             write_new(marker, dict(cell=name, pid=os.getpid(), unix=time.time()))
+            print("Starting", name, flush=True)
             run_cell(name, cell, reg, grant, root, job / name)
+            print("Completed", name, flush=True)
     finally:
         leave_worker(host_root, claim)
 

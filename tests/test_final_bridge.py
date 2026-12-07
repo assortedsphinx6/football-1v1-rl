@@ -148,3 +148,137 @@ def test_production_collection_and_endpoint_plan(tmp_path, monkeypatch):
         }
         j.evaluation(stage, actors)
         assert sum(len(cell["cases"]) for cell in j.cells.values()) == expected
+
+
+def test_terminal_one_shot_failure(tmp_path, monkeypatch, capsys):
+    """Exercise the real CLI and registry in a temporary namespace, with an inert child."""
+    from datetime import datetime, timedelta, timezone
+    from results.final_readiness import inventory, pilot, resources
+    from football_rl.research import final_prepare, final_watch
+
+    root, control = tmp_path / "rows", tmp_path / "registry"
+    root.mkdir()
+    args = ["--root", str(root), "--control", str(control)]
+
+    def cli(*command, expected=0):
+        code = terminal.main(args + list(command))
+        assert (code or 0) == expected
+        return capsys.readouterr().out.splitlines()[-1]
+
+    cli("init")
+    view = manufactured_pilot_view(root, monkeypatch)
+    monkeypatch.setattr(final_prepare, "prepare_pilot_view", lambda *a, **k: view)
+    monkeypatch.setattr(
+        inventory, "probe", lambda *a: {"host_id": "A", "manufactured": True}
+    )
+    monkeypatch.setattr(jobs, "latent", lambda sid: {"manufactured": sid})
+    spec = dict(
+        physical={
+            "train-ppo": [0, 2050],
+            "train-sac": [3000, 5050],
+            "iid": [6000, 6032],
+            "held-out": [6100, 6116],
+        },
+        rng={
+            key: [7100 + i, 7101 + i]
+            for i, key in enumerate(jobs.PILOT["hosts"]["A"]["rng"])
+        },
+    )
+    monkeypatch.setitem(jobs.PILOT["hosts"], "A", spec)
+    # Scope the independently loaded R6 proposal to the same synthetic fixture.
+    (tmp_path / "pilot-proposal.json").write_text(json.dumps(jobs.PILOT))
+    monkeypatch.setattr(pilot, "__file__", str(tmp_path / "pilot.py"))
+    plan = json.loads(cli("prepare", "pilot-a", "--host", "A"))
+    assert json.loads(cli("prepare", "pilot-a", "--host", "A")) == plan
+    reg = json.loads(
+        cli(
+            "issue",
+            "pilot-a",
+            "--plan-sha",
+            plan["sha256"],
+            "--owner-reference",
+            "manufactured",
+        )
+    )
+
+    def review(custody, ref, identity, host_root):
+        live = (
+            jobs.put(
+                root,
+                "synthetic-live.json",
+                dict(
+                    measured_utc=datetime.now(timezone.utc).isoformat(), ac_power=True
+                ),
+            )
+            if not (root / "synthetic-live.json").exists()
+            else terminal.reference(root, root / "synthetic-live.json")
+        )
+        return jobs.put(
+            root,
+            "synthetic-review.json",
+            dict(
+                schema="football-f1-resource-readback/v1",
+                registration_sha256=ref.sha256,
+                registry_id=identity,
+                plan=asdict(ref),
+                runtime=resources.read(ref, root)["runtime"],
+                live_runtime=asdict(live),
+                host_root=str(host_root),
+                host_id="A",
+                host_binding_sha256=digest(b"manufactured machine"),
+                snapshot_pass=True,
+                join_blockers=[],
+            ),
+        )
+
+    monkeypatch.setattr(resources, "preflight", review)
+    monkeypatch.setattr(
+        terminal, "machine_binding", lambda _: digest(b"manufactured machine")
+    )
+    expires = (datetime.now(timezone.utc) + timedelta(hours=1)).isoformat()
+    release = json.loads(
+        cli(
+            "release",
+            "pilot-a",
+            "--registration-sha",
+            reg["sha256"],
+            "--until",
+            expires,
+            "--owner-reference",
+            "manufactured",
+        )
+    )
+    original = final_watch.watchdog
+
+    def inert_worker(argv, *other):
+        return original(
+            [
+                sys.executable,
+                "-c",
+                "import sys;sys.stdin.read();print('manufactured stop');sys.exit(23)",
+            ],
+            *other,
+        )
+
+    monkeypatch.setattr(final_watch, "watchdog", inert_worker)
+    launch = [
+        "launch",
+        "pilot-a",
+        "--registration-sha",
+        reg["sha256"],
+        "--release-sha",
+        release["sha256"],
+    ]
+    closed = json.loads(cli(*launch, expected=1))
+    saved = resources.read(terminal.Artifact(**closed), root)
+    assert (
+        saved["exit_code"] == 23
+        and saved["process_group_empty"]
+        and saved["status"] == "failed"
+    )
+    assert saved["host_actual"]["train_steps"] == 0 and len(saved["errors"]) == 14
+    assert (root / "work/pilot-a/worker.log").read_text() == "manufactured stop\n"
+    assert json.loads(cli("status", "pilot-a"))["closed_sha256"] == closed["sha256"]
+    cli("readback", "pilot-a", expected=1)
+    with pytest.raises(ValueError, match="preserve original attempt"):
+        cli(*launch)

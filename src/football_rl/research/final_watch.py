@@ -12,7 +12,7 @@ import time
 import psutil
 from results.final_readiness.claims import require
 from results.final_readiness.pilot import host_overruns
-from results.final_readiness.resources import verify_receipt
+from results.final_readiness.resources import read, verify_pairing, verify_receipt
 
 from .final_contract import Artifact
 from .final_join import usage_readback
@@ -207,7 +207,18 @@ def audit_cells(root, reg, reg_ref, grant, ext):
                 )
             }
             require(
-                source["claim_id"] == grant["claim_id"] and source["cell"] == name,
+                source["cell"] == name
+                and current["entered"]
+                and all(
+                    native[k] == grant[k]
+                    for k in (
+                        "claim_id",
+                        "host_id",
+                        "registration_sha256",
+                        "release_sha256",
+                        "runtime_sha256",
+                    )
+                ),
                 "unexpected native worker",
             )
             source.update(
@@ -233,6 +244,20 @@ def audit_cells(root, reg, reg_ref, grant, ext):
                 errors[name] = native["failure"]
         except Exception as exc:
             errors[name] = f"{type(exc).__name__}: {exc}"
+    blocks = {}
+    for name, entry in audits.items():
+        cell = reg["cells"][name]
+        if cell["stage"] in ("training", "offline") and name not in errors:
+            qa = read(Artifact(**entry["qa"]), root)
+            block = blocks.setdefault((cell["algorithm"], cell["block"]), {})
+            block[cell["condition"]] = dict(cell, initial_tensors=qa["initial_tensors"])
+    for key, block in blocks.items():
+        pilot = reg["scope"] == "f1-pilot"
+        if set(block) == set("BD" if pilot else "ABCD"):
+            try:
+                verify_pairing(block, complete_block=not pilot)
+            except ValueError as exc:
+                errors["pairing." + str(key)] = str(exc)
     return audits, retained, sums, errors
 
 
@@ -253,6 +278,7 @@ def supervise(root, db, reg, ref, grant):
     grant_age = max(0, time.time() - grant["start_unix"])
     trees = (root, Path(grant["host_root"]))
     base = total_bytes(*trees)
+    grant_ref = put(root, f"work/{reg['allocation']}/grant.json", grant)
     cap = reg["output_bytes_max"]
 
     def check():
@@ -321,6 +347,8 @@ def supervise(root, db, reg, ref, grant):
     )
     closure = dict(
         **ext,
+        grant=asdict(grant_ref),
+        worker_log=asdict(reference(root, folder / "worker.log")),
         claim_id=grant["claim_id"],
         host_id=grant["host_id"],
         registration_sha256=ref.sha256,

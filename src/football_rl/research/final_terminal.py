@@ -211,6 +211,8 @@ def prepare(args, root):
         source_check(saved)
         return ref
     parent = {}
+    if job != "collect":
+        require(args.base is None, "only collection owns the production namespace")
     if pilot:
         require(args.base is None, "pilot uses accepted namespace proposal")
         physical = PILOT["hosts"][args.host]["physical"]
@@ -237,6 +239,16 @@ def prepare(args, root):
         )
         physical = master["physical_ids"]
         rng = {k: v for k, v in master["namespace"].items() if k not in physical}
+    if pilot or job == "collect":
+        with registry(args.control).transaction() as con:
+            for lo, hi in (*physical.values(), *rng.values()):
+                require(
+                    con.execute(
+                        "select 1 from spans where lo<? and hi>? limit 1", (hi, lo)
+                    ).fetchone()
+                    is None,
+                    "candidate overlaps an existing reservation",
+                )
     runtime = store(root, "runtime", probe(args.host, REPO))
     j = Jobs(
         root, job, args.host, runtime, sec, cap * 2**20, physical, rng, pilot=pilot
@@ -421,6 +433,18 @@ def stage_readback(root, db, job):
     import numpy as np
 
     saved = closure(root, db, job, complete=False)
+    grant_ref = Artifact(**saved["grant"])
+    claim = read(grant_ref, root)
+    with db.transaction() as con:
+        require(
+            con.execute(
+                "select grant_sha from claims where claim_id=?", (saved["claim_id"],)
+            ).fetchone()
+            == (grant_ref.sha256,)
+            and claim["release_sha256"] == saved["release_sha256"],
+            "unverified grant",
+        )
+    Artifact(**saved["worker_log"]).verified_path(root)
     regref = Artifact(**saved["registration"])
     reg = read(regref, root)
     result = dict(
