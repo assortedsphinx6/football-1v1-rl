@@ -684,3 +684,53 @@ def read_view(view: Artifact, *, version, recipe, output_root):
 def prefit_rows(view: Artifact, *, version, output_root):
     """Training rows only. R2 uses uniform indices into obs/action, independent of offline sampling."""
     return read_view(view, version=version, recipe="improved", output_root=output_root)
+
+
+# The historical source is in Git. These two pins authenticate its stored bytes
+# and the expanded, training-only timing sample without reopening the full pool.
+PILOT_SOURCE_COMMIT = "27527610ce9f31cf62d5ba95ccd2f526e74a1114"
+PILOT_SOURCE_NPZ = "9cc8b63ce4f3c3d18c28657a900903686f75482de556b328b7c732816217eae2"
+PILOT_EXPANDED = "90adc261293b8c895466efd99164bf9a004aecc3ea01afef46496a996458336e"
+
+
+def pilot_prefit_rows(view: Artifact, *, version, output_root):
+    """Return the same historical V1 timing rows on either registered pilot deployment."""
+    from io import BytesIO
+    from ..offline_data import SCHEMA
+
+    root = custody_root(output_root)
+    manifest = read_json(root, view)
+    fields(
+        manifest,
+        (
+            "schema",
+            "source_commit",
+            "source_version",
+            "source_npz_sha256",
+            "expanded_sha256",
+            "rows",
+            "data",
+        ),
+    )
+    require(
+        version in OPPONENTS
+        and manifest["schema"] == "football-f2-pilot-view/v1"
+        and manifest["source_commit"] == PILOT_SOURCE_COMMIT
+        and manifest["source_version"] == "v1"
+        and manifest["source_npz_sha256"] == PILOT_SOURCE_NPZ
+        and manifest["expanded_sha256"] == PILOT_EXPANDED,
+        "Unrecognized compact pilot provenance",
+    )
+    with np.load(
+        BytesIO(read_bytes(root, Artifact(**manifest["data"]))), allow_pickle=False
+    ) as archive:
+        fields(dict.fromkeys(archive.files), (*SCHEMA, "source_row"))
+        rows = dict(archive)
+    require(
+        array_hash(rows) == PILOT_EXPANDED
+        and len(rows["obs"]) == manifest["rows"]
+        and (rows["split"] == 0).all()
+        and (np.diff(rows["source_row"]) > 0).all(),
+        "Compact pilot rows differ from the frozen training sample",
+    )
+    return rows
