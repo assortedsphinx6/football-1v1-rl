@@ -64,6 +64,15 @@ def test_dependent_ranking_needs_two_saved_verifications():
 
 
 def test_long_sac_cannot_use_short_queue():
-    with pytest.raises(ValueError, match="resource envelope"):
-        q.validate({"job": "r2-sac-long"})
+    assert "r2-sac-long" not in q.SHORT_CAPS
+    latest = q.SAC_CUTOFF - 10800
+    window = q.sac_window(
+        [dict(kind="release", lane="short", elapsed_s=9000)], latest, "owner"
+    )
+    assert window["budget_s"] == 10800 and window["end"] == q.SAC_CUTOFF
+    assert window["lane"] == "protected-sac"
+    with pytest.raises(ValueError, match="cannot fit"):
+        q.sac_window([], latest + 0.001, "owner")
+    with pytest.raises(ValueError, match="uncertain"):
+        q.sac_window([dict(kind="window", **window)], latest, "owner")
     assert sum(q.SHORT_CAPS.values()) == 7380

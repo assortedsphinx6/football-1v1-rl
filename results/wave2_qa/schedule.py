@@ -32,6 +32,11 @@ JOBS = {
     "r2-sac-long": 2,
 }
 PRIORITY = list(JOBS)
+SAC_SECONDS = 10800
+SAC_SOURCE = "a109dde447affe57011562c3dc05c3c6fe88ed00"
+SAC_SEAL = "16e87e03db5c3d819a83f275432ee41cf9a1948bc70310084361de918ff83128"
+SAC_CUTOFF = datetime.fromisoformat("2026-12-06T23:59:00-06:00").timestamp()
+
 SHORT_CAPS = {
     "r4-cross": 900,
     "r2-prefit": 420,
@@ -205,12 +210,22 @@ def safe_file(root, name):
 
 def validate(g):
     job = g["job"]
-    require(job in SHORT_CAPS or job == "r2c", "no owner-authorized resource envelope")
+    require(job in JOBS, "no owner-authorized resource envelope")
     base_name = f"football-1v1-rl-r{JOBS[job]}"
     checkout = g["reviewed_reservation"]["checkout"]
     allowed_checkouts = {base_name, base_name + "-wave2"}
     if job == "r2c":
         allowed_checkouts.add("football-1v1-rl-r2c-protected")
+    if job == "r2-sac-long":
+        allowed_checkouts = {"football-1v1-rl-r2-sac-protected"}
+        require(
+            g["commit"] == SAC_SOURCE
+            and g["cap_s"] == SAC_SECONDS
+            and g["runner"] == "results/r2_wave2/auxiliary/runner.py"
+            and g["files"].get("results/r2_wave2/auxiliary/registration.json")
+            == SAC_SEAL,
+            "protected SAC source, seal or budget",
+        )
     require(checkout in allowed_checkouts, "unexpected package worktree")
     root = WORKSPACE / checkout
     require(
@@ -241,6 +256,15 @@ def validate(g):
     reservation = safe_file(BASE / "reservations", g["reservation"]).read_bytes()
     require(digest(reservation) == g["reservation_sha256"], "R7 reservation mismatch")
     record = json.loads(reservation)
+    if job == "r2-sac-long":
+        preflight = WORKSPACE / "football-1v1-rl-r2-sac-results/results/r2_wave2/auxiliary/empirical/preflight.json"
+        require(
+            record["lane"] == "protected-sac"
+            and record["argv"] == g["args"] == ["--mode", "execute", "--seal", SAC_SEAL]
+            and record["package_preflight_sha256"] == digest(preflight.read_bytes())
+            and not (root / "artifacts/wave2-r2-auxiliary").exists(),
+            "protected SAC preflight, namespace or arguments changed",
+        )
     require(
         record["schema"] == "football-wave2-reservation/v1"
         and record["status"] == "registered"
@@ -319,7 +343,9 @@ def validate(g):
     )
     require(
         type(g["cap_s"]) is int
-        and 5 <= g["cap_s"] <= (21600 if job == "r2c" else SHORT_CAPS[job]),
+        and 5
+        <= g["cap_s"]
+        <= ({"r2c": 21600, "r2-sac-long": SAC_SECONDS} | SHORT_CAPS)[job],
         "invalid cap",
     )
     return root
@@ -391,6 +417,26 @@ def enter(token):
     runpy.run_path(str(runner), run_name="__main__")
 
 
+def sac_window(rows, wall, authority):
+    require(
+        not any(e.get("lane") == "protected-sac" for e in rows),
+        "spent or uncertain SAC window",
+    )
+    require(
+        wall + SAC_SECONDS <= SAC_CUTOFF,
+        "full protected window cannot fit before cutoff",
+    )
+    return dict(
+        lane="protected-sac",
+        start=wall,
+        end=wall + SAC_SECONDS,
+        budget_s=SAC_SECONDS,
+        hard_cutoff=SAC_CUTOFF,
+        available_calendar_s=SAC_CUTOFF - wall,
+        authority=authority,
+    )
+
+
 def run(job):
     with transaction():
         rows = events()
@@ -404,13 +450,18 @@ def run(job):
         validate(g)
         host = inventory()
         host_ok(host, g["reviewed_reservation"])
-        lane = "long" if job == "r2c" else "short"
-        w = next(e for e in rows if e["kind"] == "window" and e["lane"] == lane)
+        wall = time.time()
+        mono = time.monotonic()
+        if job == "r2-sac-long":
+            w = sac_window(rows, wall, g["owner_release"])
+            lane = w["lane"]
+            append("window", **w)
+        else:
+            lane = "long" if job == "r2c" else "short"
+            w = next(e for e in rows if e["kind"] == "window" and e["lane"] == lane)
         spent = sum(
             e["elapsed_s"] for e in rows if e["kind"] == "release" and e["lane"] == lane
         )
-        wall = time.time()
-        mono = time.monotonic()
         hard_s = min(g["cap_s"], w["end"] - wall, w["budget_s"] - spent)
         minimum = 11415 if job == "r2c" else g["cap_s"]
         require(
@@ -546,6 +597,8 @@ def main():
                 return run(a[1])
             except CapacityUnavailable:
                 rows = events()
+                if a[1] == "r2-sac-long":
+                    sac_window(rows, time.time(), "capacity recheck")
                 require(
                     not any(e["kind"] == "acquire" and e["job"] == a[1] for e in rows),
                     "spent attempt",
