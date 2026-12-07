@@ -1,0 +1,40 @@
+[
+  {
+    "calendar_s": 21228.24585199356,
+    "claim": "8d2b8fe5565543aa8e2a2f702d1a54a5",
+    "end_unix": 1796602511.754148,
+    "job": "r5-ranking",
+    "kind": "acquire",
+    "lane": "short",
+    "owner": [
+      76243,
+      1796601911.453048
+    ],
+    "previous": "6fde40d9b1c3eaeaf6bd17ce77a4204c6c174b5df6e45b3afdc64a92681e30ce",
+    "remaining_worker_s": 9428.839321582,
+    "unix": 1796601911.762182
+  },
+  {
+    "claim": "8d2b8fe5565543aa8e2a2f702d1a54a5",
+    "job": "r5-ranking",
+    "kind": "enter",
+    "previous": "3405fea14168c159259f1f3f325a804b3835bdfe62fc2a536a5504de56cd1a31",
+    "unix": 1796601911.989932,
+    "worker": [
+      76269,
+      1796601911.76444
+    ]
+  },
+  {
+    "claim": "8d2b8fe5565543aa8e2a2f702d1a54a5",
+    "elapsed_s": 13.63299249999909,
+    "exit_code": 0,
+    "job": "r5-ranking",
+    "kind": "release",
+    "lane": "short",
+    "previous": "0c39d32bfdc2fc09025155a96477833d58aa045e43ad68ef8cce4e15125fc4e0",
+    "status": "finished",
+    "unix": 1796601925.397275,
+    "worker_pid": 76269
+  }
+]
