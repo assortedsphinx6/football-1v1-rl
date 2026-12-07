@@ -497,6 +497,23 @@ def verify_receipt(receipt: Artifact, registration: Artifact) -> Artifact:
         "unknown physical bank",
     )
 
+    if reg["scope"] != "manufactured":
+        require(
+            cell.get("format") == "r7-native" and not cell.get("fixture_clock_only"),
+            "empirical evidence requires native custody",
+        )
+        source_root = Path(os.environ["F1_SOURCE_CHECKOUT"]).resolve(strict=True)
+        checked_source(source_root, reg["source_commit"], reg["source_files"])
+        require(
+            r["inputs"]["driver"]["sha256"] in reg["source_files"].values(),
+            "unbound native driver",
+        )
+        require(
+            sup["clock_basis"] == "external-supervisor"
+            and sup["external_wall_seconds"] >= r["resources"]["wall_seconds"]
+            and sup["external_peak_rss_bytes"] >= 0,
+            "missing external resource measurement",
+        )
     for ref in r["inputs"].values():
         Artifact(**ref).verified_path(root)
     outputs = {
@@ -534,8 +551,13 @@ def verify_receipt(receipt: Artifact, registration: Artifact) -> Artifact:
         u = Artifact(**sup["usage"]).verified_path(root)
         if "usage" in outputs:
             require(
-                outputs["usage"] == u, "worker and independent usage custody disagree"
+                file_digest(outputs["usage"]) == file_digest(u),
+                "worker and independent usage custody disagree",
             )
+        require(
+            not cell.get("fixture_clock_only") or reg["scope"] == "manufactured",
+            "fabricated clock scope",
+        )
         actual = native.usage(u, r["cell"], schema["counts"], finished)
         if cell["stage"] != "offline":
             assignments = schedule_check(
@@ -555,7 +577,9 @@ def verify_receipt(receipt: Artifact, registration: Artifact) -> Artifact:
         if finished and cell["stage"] == "offline":
             initial_witness = native.offline(outputs, r["inputs"], root, cell, actual)
         elif finished and cell["stage"] == "training":
-            initial_witness = native.online(outputs, r["inputs"], root, cell, actual)
+            initial_witness = native.online(
+                outputs, r["inputs"], root, cell, actual, r["source_commit"]
+            )
         elif finished and cell["stage"] == "collection":
             require(
                 native.collection(outputs, r["inputs"], root, cell["schedule"])
@@ -566,6 +590,32 @@ def verify_receipt(receipt: Artifact, registration: Artifact) -> Artifact:
     else:
         raise ValueError("unsupported native evidence format")
     require(actual == r["counts"], "actual work differs from saved journal")
+    if cell["stage"] == "offline":
+        require(
+            all(
+                actual[k] == 0
+                for k in (
+                    *STEPS.values(),
+                    "attempted_resets",
+                    "completed_episodes",
+                    "open_training_episodes",
+                    "branch_restores",
+                    "supervised_updates",
+                    "supervised_rows",
+                    "replay_rows",
+                )
+            ),
+            "environment or online work during offline fitting",
+        )
+    else:
+        require(
+            all(
+                actual[role] == 0
+                for stage, role in STEPS.items()
+                if stage != cell["stage"]
+            ),
+            "wrong stage simulator exposure",
+        )
     check_resource_receipt(actual, cell["limits"], completed=finished)
     if finished:
         require(
@@ -656,6 +706,17 @@ def verify_receipt(receipt: Artifact, registration: Artifact) -> Artifact:
             == sup["native_files"],
             "native output inventory",
         )
+        external = set(outputs.values()) - set(charged_files.values())
+        # R2 charges the cell-specific R7 event journal outside its actor folder.
+        # R5 snapshots its own usage in the output folder instead.
+        if external:
+            allowed = {
+                Artifact(**sup[k]).verified_path(root)
+                for k in ("usage", "factory_events")
+                if k in sup
+            }
+            require(external <= allowed, "unverified external charged output")
+            charged_files = {p: p for p in set(charged_files.values()) | external}
     require(
         sum(p.stat().st_size for p in charged_files.values())
         == r["resources"]["output_bytes"],
@@ -673,8 +734,14 @@ def verify_receipt(receipt: Artifact, registration: Artifact) -> Artifact:
             supervisor_sha256=os.environ["F1_SUPERVISOR_SHA256"],
             status=r["status"],
             native_initial=initial_witness,
+            initial_tensors=(
+                native.role_hashes(cell["algorithm"], initial_witness)
+                if initial_witness is not None
+                else None
+            ),
             actual=actual,
             resources=r["resources"],
+            external_wall_seconds=sup.get("external_wall_seconds"),
             overruns=overruns,
             failure=r["failure"],
             relaunch=False,

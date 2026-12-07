@@ -1,0 +1,391 @@
+{
+  "bc.0.A": {
+    "counts": {
+      "actor_updates": 2,
+      "assessment_steps": 0,
+      "attempted_resets": 0,
+      "branch_restores": 0,
+      "collection_steps": 0,
+      "completed_episodes": 0,
+      "diagnostic_steps": 0,
+      "joint_critic_updates": 0,
+      "offline_rows": 256,
+      "open_training_episodes": 0,
+      "ppo_joint_updates": 0,
+      "replay_rows": 0,
+      "supervised_rows": 0,
+      "supervised_updates": 0,
+      "temperature_updates": 0,
+      "train_steps": 0,
+      "value_updates": 0
+    },
+    "factory_events": null,
+    "initial_tensors": {
+      "actor_init": "7a9e61a2fc2348f4ed3eedd45690c67ba5a220fba7c656e1ad3934d85cc23baf"
+    },
+    "local_root": "artifacts/f1b-readback/r5",
+    "original_usage": {
+      "path": "fixture-run-bc.0.A/usage.jsonl",
+      "sha256": "271cd35ae373adcc42ccaa5b3a5a6987934df588d348cc98b8b7ef7532bc63b9"
+    },
+    "qa": {
+      "path": "artifacts/final-readiness/receipt-7594a77088a18083e171183c7b2404531ba07a417e98bc8b54767362e6f6d314.json",
+      "sha256": "7594a77088a18083e171183c7b2404531ba07a417e98bc8b54767362e6f6d314"
+    },
+    "receipt": {
+      "path": "offline/bc.0.A/receipt.json",
+      "sha256": "d460f3dd6cc40d40f620904eff2db2156741123e9a5c874f52c73b70a0bccde2"
+    },
+    "registration": {
+      "path": "fixture-run-bc.0.A/registration.json",
+      "sha256": "a3d6059c1007c156e5246b4bf6322ccf1a1b73b4318d05b6134fd15788b0baab"
+    },
+    "status": "completed",
+    "supervisor": {
+      "path": "artifacts/final-readiness/fixture-supervision-10973942fc340028f546dd90cf9b79da56eba870d1cc8781080e311c6ba425ac.json",
+      "sha256": "10973942fc340028f546dd90cf9b79da56eba870d1cc8781080e311c6ba425ac"
+    }
+  },
+  "demo-v1": {
+    "counts": {
+      "actor_updates": 0,
+      "assessment_steps": 0,
+      "attempted_resets": 2100,
+      "branch_restores": 0,
+      "collection_steps": 4900,
+      "completed_episodes": 2100,
+      "diagnostic_steps": 0,
+      "joint_critic_updates": 0,
+      "offline_rows": 0,
+      "open_training_episodes": 0,
+      "ppo_joint_updates": 0,
+      "replay_rows": 0,
+      "supervised_rows": 0,
+      "supervised_updates": 0,
+      "temperature_updates": 0,
+      "train_steps": 0,
+      "value_updates": 0
+    },
+    "factory_events": {
+      "path": "fixture-run-demo-v1/outputs/final-events-4d71ffe881288c0af83e721766c0909ade050d3385e396a2c531e670b977a016.jsonl",
+      "sha256": "f508393ac618599fbc497f80c13f6539eefc24d9a92737a937993712a9eaaa74"
+    },
+    "initial_tensors": null,
+    "local_root": "artifacts/f1b-readback/r5",
+    "original_usage": {
+      "path": "fixture-run-demo-v1/usage.jsonl",
+      "sha256": "9cc42b76ccbeda5ac6c289764659054ce42fa4fafbd540b64bc5af84e3b513e0"
+    },
+    "qa": {
+      "path": "artifacts/final-readiness/receipt-c2f08954b91003955af0e5aae527cd036820778494169f0e2507167e036e4e79.json",
+      "sha256": "c2f08954b91003955af0e5aae527cd036820778494169f0e2507167e036e4e79"
+    },
+    "receipt": {
+      "path": "collection/v1/receipt.json",
+      "sha256": "cae1f916c74087cbb0b93c95fac0192415bead5ecd8a5fedc3f98ed878f90ad0"
+    },
+    "registration": {
+      "path": "fixture-run-demo-v1/registration.json",
+      "sha256": "ce2918015127e5676e597a3bf3d3d31721ac4cd6af6cc725ff5a084e75e731b9"
+    },
+    "status": "completed",
+    "supervisor": {
+      "path": "artifacts/final-readiness/fixture-supervision-f3eab8331df043a1bbab8f6585910bf83b6f21d34af70f6d723042d0ad7a018d.json",
+      "sha256": "f3eab8331df043a1bbab8f6585910bf83b6f21d34af70f6d723042d0ad7a018d"
+    }
+  },
+  "demo-v2": {
+    "counts": {
+      "actor_updates": 0,
+      "assessment_steps": 0,
+      "attempted_resets": 2100,
+      "branch_restores": 0,
+      "collection_steps": 4900,
+      "completed_episodes": 2100,
+      "diagnostic_steps": 0,
+      "joint_critic_updates": 0,
+      "offline_rows": 0,
+      "open_training_episodes": 0,
+      "ppo_joint_updates": 0,
+      "replay_rows": 0,
+      "supervised_rows": 0,
+      "supervised_updates": 0,
+      "temperature_updates": 0,
+      "train_steps": 0,
+      "value_updates": 0
+    },
+    "factory_events": {
+      "path": "fixture-run-demo-v2/outputs/final-events-0edc2f643608b566dc743c111b7688fb622e23b6f8354330a25fe5df79a26d0b.jsonl",
+      "sha256": "7b6e6a422de2c70cdc330475d6c8636561096c4243bde4924aed744e3f188d13"
+    },
+    "initial_tensors": null,
+    "local_root": "artifacts/f1b-readback/r5",
+    "original_usage": {
+      "path": "fixture-run-demo-v2/usage.jsonl",
+      "sha256": "0ca8787011f9376dbe03b37cdbc4f5e739b3c87bb6671c0087b26a223792a7db"
+    },
+    "qa": {
+      "path": "artifacts/final-readiness/receipt-da279f5eaac5188668bd69cab0c6f021476d4ba48ee6ebad5d9b528269dcc89b.json",
+      "sha256": "da279f5eaac5188668bd69cab0c6f021476d4ba48ee6ebad5d9b528269dcc89b"
+    },
+    "receipt": {
+      "path": "collection/v2/receipt.json",
+      "sha256": "33223ff67330f9120532a063329a4de30db524ef4dfa1ee18bb0a6a508da5c82"
+    },
+    "registration": {
+      "path": "fixture-run-demo-v2/registration.json",
+      "sha256": "5cfea7d16a5c784f67bd983b983e96f2e569225df3235fb97a452365b5e78b9c"
+    },
+    "status": "completed",
+    "supervisor": {
+      "path": "artifacts/final-readiness/fixture-supervision-c16f5fcf8c25a0ffcff69b4b14b1e44e67128af70b943d3f9f321b4fdd9f86ad.json",
+      "sha256": "c16f5fcf8c25a0ffcff69b4b14b1e44e67128af70b943d3f9f321b4fdd9f86ad"
+    }
+  },
+  "iql.0.D": {
+    "counts": {
+      "actor_updates": 2,
+      "assessment_steps": 0,
+      "attempted_resets": 0,
+      "branch_restores": 0,
+      "collection_steps": 0,
+      "completed_episodes": 0,
+      "diagnostic_steps": 0,
+      "joint_critic_updates": 2,
+      "offline_rows": 256,
+      "open_training_episodes": 0,
+      "ppo_joint_updates": 0,
+      "replay_rows": 0,
+      "supervised_rows": 0,
+      "supervised_updates": 0,
+      "temperature_updates": 0,
+      "train_steps": 0,
+      "value_updates": 2
+    },
+    "factory_events": null,
+    "initial_tensors": {
+      "actor_init": "7a9e61a2fc2348f4ed3eedd45690c67ba5a220fba7c656e1ad3934d85cc23baf",
+      "critic_init": "006fce099422879965087a935ce72a49cb7d067836d70045001dc14b3cda0065"
+    },
+    "local_root": "artifacts/f1b-readback/r5",
+    "original_usage": {
+      "path": "fixture-run-iql.0.D/usage.jsonl",
+      "sha256": "8d4d36e0442e980ec81ecca53f6089822ecdef8adae123355f7a220336bc5200"
+    },
+    "qa": {
+      "path": "artifacts/final-readiness/receipt-27af12babf15b5a4dd07a28a5395aeabb36e85760e6bc4f24f33206c9451bae5.json",
+      "sha256": "27af12babf15b5a4dd07a28a5395aeabb36e85760e6bc4f24f33206c9451bae5"
+    },
+    "receipt": {
+      "path": "offline/iql.0.D/receipt.json",
+      "sha256": "30ea5998433e5d69d793ec49b3fb27a4cceb0be35077269b0544c0a08649f443"
+    },
+    "registration": {
+      "path": "fixture-run-iql.0.D/registration.json",
+      "sha256": "f59f7c143744c694ae40d590e9f3ae8c6be1beb6635ac118943a0c4522c3395a"
+    },
+    "status": "completed",
+    "supervisor": {
+      "path": "artifacts/final-readiness/fixture-supervision-aea1ae93c5badface0fca3330395cee018df13225079048de326c35c850ece24.json",
+      "sha256": "aea1ae93c5badface0fca3330395cee018df13225079048de326c35c850ece24"
+    }
+  },
+  "test_failed_automatic_reset_is0": {
+    "counts": {
+      "actor_updates": 0,
+      "assessment_steps": 0,
+      "attempted_resets": 2,
+      "branch_restores": 0,
+      "collection_steps": 0,
+      "completed_episodes": 1,
+      "diagnostic_steps": 0,
+      "joint_critic_updates": 0,
+      "offline_rows": 0,
+      "open_training_episodes": 0,
+      "ppo_joint_updates": 0,
+      "replay_rows": 0,
+      "supervised_rows": 0,
+      "supervised_updates": 0,
+      "temperature_updates": 0,
+      "train_steps": 9,
+      "value_updates": 0
+    },
+    "factory_events": {
+      "path": "claim/outputs/final-events-7ec33acea8afba79d23b29ae5d138d62ece264ce59f35890cda3d04e78571915.jsonl",
+      "sha256": "17f7287b1b8b7507ba73dc88b5c84b0ff2882afb4717ad8313c01705cf7e83ad"
+    },
+    "initial_tensors": null,
+    "local_root": "artifacts/f1b-readback/r2/test_failed_automatic_reset_is0",
+    "original_usage": {
+      "path": "claim/usage.jsonl",
+      "sha256": "beea2172407cee288e4a6d29c17b09b026b4bec24e6f493ece630907d9075595"
+    },
+    "qa": {
+      "path": "artifacts/final-readiness/receipt-423a1a9d85df7bbc50bfdf95934687a1a093dd566e13ec7aa595df7989240e1f.json",
+      "sha256": "423a1a9d85df7bbc50bfdf95934687a1a093dd566e13ec7aa595df7989240e1f"
+    },
+    "receipt": {
+      "path": "claim/outputs/sac.0.A/receipt.json",
+      "sha256": "9681541607b3b6eaa0d9e23d5a481ef4b710675e4ef7a8aa67d4968025965384"
+    },
+    "registration": {
+      "path": "online-registration.json",
+      "sha256": "bafc1286a0e8b8922b16906901ec7710f2259e3cb799eabc20efbf0bee782598"
+    },
+    "status": "failed",
+    "supervisor": {
+      "path": "artifacts/final-readiness/fixture-supervision-f7a0425e79f597e10da2c03f235814e925926e7b2f12f79061f6d85306d0409b.json",
+      "sha256": "f7a0425e79f597e10da2c03f235814e925926e7b2f12f79061f6d85306d0409b"
+    }
+  },
+  "test_failures_preserve_partial0": {
+    "counts": {
+      "actor_updates": 0,
+      "assessment_steps": 0,
+      "attempted_resets": 2,
+      "branch_restores": 0,
+      "collection_steps": 0,
+      "completed_episodes": 1,
+      "diagnostic_steps": 0,
+      "joint_critic_updates": 0,
+      "offline_rows": 0,
+      "open_training_episodes": 1,
+      "ppo_joint_updates": 0,
+      "replay_rows": 0,
+      "supervised_rows": 0,
+      "supervised_updates": 0,
+      "temperature_updates": 0,
+      "train_steps": 11,
+      "value_updates": 0
+    },
+    "factory_events": {
+      "path": "claim/outputs/final-events-7ec33acea8afba79d23b29ae5d138d62ece264ce59f35890cda3d04e78571915.jsonl",
+      "sha256": "f73da6643a793ef5fb9c3619c3892dc7bb1cfe67ade27199d11d4f0760044362"
+    },
+    "initial_tensors": null,
+    "local_root": "artifacts/f1b-readback/r2/test_failures_preserve_partial0",
+    "original_usage": {
+      "path": "claim/usage.jsonl",
+      "sha256": "bc573010c2b2f887d6a9bfd8c6658d3056541e6fa6227cec136550afff77ed62"
+    },
+    "qa": {
+      "path": "artifacts/final-readiness/receipt-ab0cd366963a108c4cc9a0ef144fae2b73bc1aabadd52f770f89da435f5ce4fe.json",
+      "sha256": "ab0cd366963a108c4cc9a0ef144fae2b73bc1aabadd52f770f89da435f5ce4fe"
+    },
+    "receipt": {
+      "path": "claim/outputs/sac.0.A/receipt.json",
+      "sha256": "411cd293a101de5d9e544d2aa35604ae63867bd0a1122c267522465c00a6436f"
+    },
+    "registration": {
+      "path": "online-registration.json",
+      "sha256": "bafc1286a0e8b8922b16906901ec7710f2259e3cb799eabc20efbf0bee782598"
+    },
+    "status": "failed",
+    "supervisor": {
+      "path": "artifacts/final-readiness/fixture-supervision-8ccb7d46ec0a29b9f623dc631ad061c91857ffcf68141e0cf8bddec11206d6da.json",
+      "sha256": "8ccb7d46ec0a29b9f623dc631ad061c91857ffcf68141e0cf8bddec11206d6da"
+    }
+  },
+  "test_public_fit_loader_and_che0": {
+    "counts": {
+      "actor_updates": 4,
+      "assessment_steps": 0,
+      "attempted_resets": 58,
+      "branch_restores": 0,
+      "collection_steps": 0,
+      "completed_episodes": 57,
+      "diagnostic_steps": 0,
+      "joint_critic_updates": 4,
+      "offline_rows": 0,
+      "open_training_episodes": 1,
+      "ppo_joint_updates": 0,
+      "replay_rows": 256,
+      "supervised_rows": 256000,
+      "supervised_updates": 2000,
+      "temperature_updates": 4,
+      "train_steps": 516,
+      "value_updates": 0
+    },
+    "factory_events": {
+      "path": "claim/outputs/final-events-8612cfd21c3e0bf18797212015f677cbcb012defa184541a207784b2afa44f71.jsonl",
+      "sha256": "fe4850c28e0d0cd36cbecdd9952678fc9fe2be763de97f1df97357e3488cef26"
+    },
+    "initial_tensors": {
+      "actor_init": "3a9bc8ac3ad58427a101eb7f2334b4e2774ca27c3112558dbb43c623412f8e1b",
+      "critic_init": "2fa3c1a9ae430a446be8db2f6444a2442a1aa3fd25618c328a990c181f514370"
+    },
+    "local_root": "artifacts/f1b-readback/r2/test_public_fit_loader_and_che0",
+    "original_usage": {
+      "path": "claim/usage.jsonl",
+      "sha256": "2aa8b25bb3f65207488970775f0014a14860cc5ec1a8efd55437058d611f0481"
+    },
+    "qa": {
+      "path": "artifacts/final-readiness/receipt-c5ef88bfab026dc1d1dab4aab4ba3121092f0901e2c5d29433538b811cbde833.json",
+      "sha256": "c5ef88bfab026dc1d1dab4aab4ba3121092f0901e2c5d29433538b811cbde833"
+    },
+    "receipt": {
+      "path": "claim/outputs/sac.0.D/receipt.json",
+      "sha256": "b85651c3ffa03f445cd38bb57d96edd7138366d1ce00f89e6cd061145f164ef5"
+    },
+    "registration": {
+      "path": "online-registration.json",
+      "sha256": "4eb174607f62db97ff05738634c946e4a666df977c47bbc37ef4e9f9ee0a7e7e"
+    },
+    "status": "completed",
+    "supervisor": {
+      "path": "artifacts/final-readiness/fixture-supervision-8aadeea0c83db9a27d46ddf0348ea033f9a45e77f605c3c59a05e840dda7e9e1.json",
+      "sha256": "8aadeea0c83db9a27d46ddf0348ea033f9a45e77f605c3c59a05e840dda7e9e1"
+    }
+  },
+  "test_public_fit_loader_and_che1": {
+    "counts": {
+      "actor_updates": 0,
+      "assessment_steps": 0,
+      "attempted_resets": 228,
+      "branch_restores": 0,
+      "collection_steps": 0,
+      "completed_episodes": 227,
+      "diagnostic_steps": 0,
+      "joint_critic_updates": 0,
+      "offline_rows": 0,
+      "open_training_episodes": 1,
+      "ppo_joint_updates": 80,
+      "replay_rows": 0,
+      "supervised_rows": 0,
+      "supervised_updates": 0,
+      "temperature_updates": 0,
+      "train_steps": 2048,
+      "value_updates": 0
+    },
+    "factory_events": {
+      "path": "claim/outputs/final-events-6df651b7b4d099279e2411bb0d8b148ca89a42c365ef70d0dcd5aa030257ee57.jsonl",
+      "sha256": "a73f7e05af11addc72958e2187b937ea215091260d119442ddf259f0083fd262"
+    },
+    "initial_tensors": {
+      "actor_init": "b0e0052948cbbaad5ed70bfeb265a8da1506b8c2839772eba313eab9197fab6b",
+      "critic_init": "0704b3f10240e235254200f3a0654a4d2a5b83b3753b489de3db45d819eea150"
+    },
+    "local_root": "artifacts/f1b-readback/r2/test_public_fit_loader_and_che1",
+    "original_usage": {
+      "path": "claim/usage.jsonl",
+      "sha256": "810b92808171db1e2666f99a4e86aaf7d2625e43829df7f740b75e6d87e98859"
+    },
+    "qa": {
+      "path": "artifacts/final-readiness/receipt-43cf28299618738fb6186f73cb0cc9acb7adc87df1a283cdeeb357e589360692.json",
+      "sha256": "43cf28299618738fb6186f73cb0cc9acb7adc87df1a283cdeeb357e589360692"
+    },
+    "receipt": {
+      "path": "claim/outputs/ppo.0.A/receipt.json",
+      "sha256": "5c7a7ad8454d2d8c68d08e08a5e967a4554919b9eb104bf3060c180e49cfe737"
+    },
+    "registration": {
+      "path": "online-registration.json",
+      "sha256": "f1d98272f91cba200f5dc23f4d78559ca54c52e6a019afce1631935754698103"
+    },
+    "status": "completed",
+    "supervisor": {
+      "path": "artifacts/final-readiness/fixture-supervision-6977ac984e1232a4159e04eae10868bf5cc5ab1bc4d5419fa4d7e708b4b7ab5f.json",
+      "sha256": "6977ac984e1232a4159e04eae10868bf5cc5ab1bc4d5419fa4d7e708b4b7ab5f"
+    }
+  }
+}

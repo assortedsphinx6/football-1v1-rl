@@ -371,6 +371,9 @@ def test_registry_cross_device_and_crash(tmp_path):
             claim_id=grant["claim_id"],
             host_id="A",
             process_group_empty=True,
+            registration_sha256=reg.sha256,
+            release_sha256=grant["release_sha256"],
+            external_wall_seconds=1.75,
             status="failed",
         ),
     )
@@ -480,6 +483,7 @@ def make_native_fixture(root):
         condition="A",
         block=0,
         format="r7-native",
+        fixture_clock_only=True,
         stage="offline",
         version="v1",
         inputs=inputs,
@@ -511,7 +515,8 @@ def make_native_fixture(root):
         wall_seconds=1.5,
         cpu_seconds=1.0,
         peak_rss_bytes=4096,
-        output_bytes=sum(f.stat().st_size for f in folder.iterdir()),
+        output_bytes=sum(f.stat().st_size for f in folder.iterdir())
+        + (root / "usage.jsonl").stat().st_size,
     )
     receipt = put(
         root,
@@ -551,3 +556,61 @@ def test_native_checkpoint_and_usage(tmp_path, monkeypatch):
     path.write_bytes(path.read_bytes().splitlines(keepends=True)[0])
     with pytest.raises(ValueError, match="pin"):
         readback(tmp_path, monkeypatch, a, b, c)
+
+
+def test_artifact_symlink_escape(tmp_path):
+    root = tmp_path / "root"
+    root.mkdir()
+    outside = tmp_path / "outside"
+    outside.write_bytes(b"authenticated bytes")
+    (root / "data").symlink_to(outside)
+    with pytest.raises(ValueError, match="outside root"):
+        r.Artifact("data", r.file_digest(outside)).verified_path(root)
+
+
+def test_pilot_schedule_and_role_separation():
+    from .pilot import projection
+
+    proposal = json.loads((HERE / "pilot-proposal.json").read_bytes())
+    seen = set()
+    for host in ("A", "B"):
+        schedule = projection(proposal, host)
+        for ids in schedule["training"].values():
+            assert len(ids) == len(set(ids)) == 2049
+            assert all(i % 2 == j % 2 for j, i in enumerate(ids))
+            assert not seen.intersection(ids)
+            seen.update(ids)
+        assert len(set(schedule["domains"].values())) == 44
+
+
+def test_close_requires_supervisor_proof(tmp_path):
+    _, reg, _ = make_fixture(tmp_path)
+    db = Registry.initialize(tmp_path / "db", r.digest(b"db"), [])
+    db.mirror(reg, tmp_path, r7_sha256=reg.sha256)
+    g = dict(
+        claim_id="stopped",
+        host_id="A",
+        registration_sha256=reg.sha256,
+        release_sha256=r.digest(b"ok"),
+    )
+    doc = dict(g, external_wall_seconds=1, process_group_empty=False, status="failed")
+    with pytest.raises(ValueError, match="uncertain"):
+        db.close(g, put(tmp_path, "end.json", doc), tmp_path)
+
+
+def test_registry_rejects_shortened_native_pilot_plan(tmp_path):
+    _, reg, _ = make_fixture(tmp_path)
+    doc = r.read(reg, tmp_path)
+    doc["scope"] = "f1-pilot"
+    reg = put(tmp_path, "bad-issue.json", doc)
+    db = Registry.initialize(tmp_path / "db", r.digest(b"db"), [])
+    with pytest.raises(ValueError, match="pilot namespace"):
+        db.mirror(reg, tmp_path, r7_sha256=reg.sha256)
+
+
+def test_external_usage_bytes_checked_independently(tmp_path, monkeypatch):
+    receipt, reg, sup = make_native_fixture(tmp_path)
+    doc = r.read(sup, tmp_path)
+    doc["native_files"].clear()
+    with pytest.raises(ValueError, match="output inventory"):
+        readback(tmp_path, monkeypatch, receipt, reg, put(tmp_path, "wrong.json", doc))
