@@ -1,0 +1,47 @@
+{
+  "source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+  "seal": "16e87e03db5c3d819a83f275432ee41cf9a1948bc70310084361de918ff83128",
+  "prior": "8b92ab7b4efd2e0abec0f353cd9fbce07a224f86",
+  "prior_files": 50,
+  "native_sources": {
+    "runner.py": "ac2ecb09c2e152d0ce6ab011b798fe2cbcb750a1d7de60875dd09fe3c6aad9a7",
+    "loss.py": "e1706a624f6f6ccc5041bbdf21765d670ec32532db3162d544802cefc32ad41c",
+    "PROTOCOL.md": "29a5498341079f69572687efdac1bf4bcbb3a344a1eb118704673aa7709d6f7b",
+    "test_auxiliary.py": "1d20b17420650dd17369f2188cb63235b950a5a9d94763c1e74a04ee197df5ad"
+  },
+  "dataset_sha256": "9cc8b63ce4f3c3d18c28657a900903686f75482de556b328b7c732816217eae2",
+  "eligible_rows": 5194,
+  "runtime": {
+    "numpy": "2.2.6",
+    "torch": "2.9.1",
+    "stable-baselines3": "2.7.1",
+    "gymnasium": "1.2.2"
+  },
+  "runtime_origins": {
+    "stable_baselines3.sac.sac": "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r6/artifacts/r6-preflight/clean-main/.venv/lib/python3.11/site-packages/stable_baselines3/sac/sac.py",
+    "stable_baselines3.sac.policies": "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r6/artifacts/r6-preflight/clean-main/.venv/lib/python3.11/site-packages/stable_baselines3/sac/policies.py",
+    "stable_baselines3.common.buffers": "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r6/artifacts/r6-preflight/clean-main/.venv/lib/python3.11/site-packages/stable_baselines3/common/buffers.py",
+    "stable_baselines3.common.policies": "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r6/artifacts/r6-preflight/clean-main/.venv/lib/python3.11/site-packages/stable_baselines3/common/policies.py",
+    "stable_baselines3.common.off_policy_algorithm": "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r6/artifacts/r6-preflight/clean-main/.venv/lib/python3.11/site-packages/stable_baselines3/common/off_policy_algorithm.py",
+    "stable_baselines3.common.base_class": "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r6/artifacts/r6-preflight/clean-main/.venv/lib/python3.11/site-packages/stable_baselines3/common/base_class.py",
+    "stable_baselines3.common.vec_env.dummy_vec_env": "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r6/artifacts/r6-preflight/clean-main/.venv/lib/python3.11/site-packages/stable_baselines3/common/vec_env/dummy_vec_env.py",
+    "football_rl.config": "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r2/src/football_rl/config.py",
+    "football_rl.env": "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r2/src/football_rl/env.py",
+    "football_rl.opponents": "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r2/src/football_rl/opponents.py",
+    "football_rl.geometry": "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r2/src/football_rl/geometry.py",
+    "football_rl.official": "/Users/assortedsphinx/Desktop/1V1 Football/football-1v1-rl-r2/src/football_rl/official.py"
+  },
+  "raw_numpy_boolean_json_safe": false,
+  "native_receipts_with_numpy_analysis_serialized": [
+    "pass",
+    "fail"
+  ],
+  "exclusive_namespace_unused": true,
+  "existing_receipt_preserved": true,
+  "scientific_steps": 0,
+  "scientific_updates": 0,
+  "policy_checkpoint": "Prospective paired native initialization and identical prefit",
+  "python": "3.11.4 (v3.11.4:d2340ef257, Jun  6 2023, 19:15:51) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "torch": "2.9.1",
+  "numpy": "2.2.6"
+}

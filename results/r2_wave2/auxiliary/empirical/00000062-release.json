@@ -1,0 +1,1 @@
+{"claim": "d1923aa250474cc291525dcf1dc95da4", "elapsed_s": 3257.08262175, "exit_code": 0, "job": "r2-sac-long", "kind": "release", "lane": "protected-sac", "previous": "49dc049aaa8257da63b01bd881ba087ba263ccc09e4f5a29669fbbdc06b24fc2", "status": "finished", "unix": 1796607047.4728582, "worker_pid": 88185}

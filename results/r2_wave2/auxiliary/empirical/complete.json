@@ -1,0 +1,1013 @@
+{
+  "cells": {
+    "2102540001/ordinary": {
+      "curve": [
+        {
+          "counts": {
+            "goal": 16,
+            "save": 28,
+            "interception": 20,
+            "miss": 0
+          },
+          "interception": 31.25,
+          "prevention": 75.0,
+          "steps": 2516
+        },
+        {
+          "counts": {
+            "goal": 49,
+            "save": 15,
+            "interception": 0,
+            "miss": 0
+          },
+          "interception": 0.0,
+          "prevention": 23.4375,
+          "steps": 3091
+        },
+        {
+          "counts": {
+            "goal": 64,
+            "save": 0,
+            "interception": 0,
+            "miss": 0
+          },
+          "interception": 0.0,
+          "prevention": 0.0,
+          "steps": 3126
+        },
+        {
+          "counts": {
+            "goal": 38,
+            "save": 24,
+            "interception": 2,
+            "miss": 0
+          },
+          "interception": 3.125,
+          "prevention": 40.625,
+          "steps": 2967
+        },
+        {
+          "counts": {
+            "goal": 20,
+            "save": 26,
+            "interception": 18,
+            "miss": 0
+          },
+          "interception": 28.125,
+          "prevention": 68.75,
+          "steps": 2595
+        }
+      ],
+      "first_diagnostic_interception_step": 0,
+      "adaptive_minus_fresh": {
+        "interception": -6.5,
+        "prevention": -50.0
+      },
+      "retention": [
+        {
+          "initial": 20,
+          "retained": 20,
+          "lost": 0,
+          "new_vs_initial": 0,
+          "fraction": 1.0
+        },
+        {
+          "initial": 20,
+          "retained": 0,
+          "lost": 20,
+          "new_vs_initial": 0,
+          "fraction": 0.0
+        },
+        {
+          "initial": 20,
+          "retained": 0,
+          "lost": 20,
+          "new_vs_initial": 0,
+          "fraction": 0.0
+        },
+        {
+          "initial": 20,
+          "retained": 2,
+          "lost": 18,
+          "new_vs_initial": 0,
+          "fraction": 0.1
+        },
+        {
+          "initial": 20,
+          "retained": 16,
+          "lost": 4,
+          "new_vs_initial": 2,
+          "fraction": 0.8
+        }
+      ],
+      "normalized_auc": {
+        "interception": 9.765625,
+        "prevention": 39.1015625
+      },
+      "final_minus_initial": {
+        "interception": -3.125,
+        "prevention": -6.25
+      },
+      "terminal": {
+        "fresh": {
+          "counts": {
+            "goal": 52,
+            "save": 103,
+            "interception": 45,
+            "miss": 0
+          },
+          "interception": 22.5,
+          "prevention": 74.0,
+          "steps": 7512
+        },
+        "adaptive": {
+          "counts": {
+            "goal": 76,
+            "save": 8,
+            "interception": 16,
+            "miss": 0
+          },
+          "interception": 16.0,
+          "prevention": 24.0,
+          "steps": 3908
+        }
+      }
+    },
+    "2102540001/auxiliary": {
+      "curve": [
+        {
+          "counts": {
+            "goal": 16,
+            "save": 28,
+            "interception": 20,
+            "miss": 0
+          },
+          "interception": 31.25,
+          "prevention": 75.0,
+          "steps": 2516
+        },
+        {
+          "counts": {
+            "goal": 52,
+            "save": 11,
+            "interception": 1,
+            "miss": 0
+          },
+          "interception": 1.5625,
+          "prevention": 18.75,
+          "steps": 3102
+        },
+        {
+          "counts": {
+            "goal": 19,
+            "save": 26,
+            "interception": 19,
+            "miss": 0
+          },
+          "interception": 29.6875,
+          "prevention": 70.3125,
+          "steps": 2596
+        },
+        {
+          "counts": {
+            "goal": 14,
+            "save": 27,
+            "interception": 23,
+            "miss": 0
+          },
+          "interception": 35.9375,
+          "prevention": 78.125,
+          "steps": 2476
+        },
+        {
+          "counts": {
+            "goal": 17,
+            "save": 24,
+            "interception": 23,
+            "miss": 0
+          },
+          "interception": 35.9375,
+          "prevention": 73.4375,
+          "steps": 2532
+        }
+      ],
+      "first_diagnostic_interception_step": 0,
+      "adaptive_minus_fresh": {
+        "interception": -11.0,
+        "prevention": -45.5
+      },
+      "retention": [
+        {
+          "initial": 20,
+          "retained": 20,
+          "lost": 0,
+          "new_vs_initial": 0,
+          "fraction": 1.0
+        },
+        {
+          "initial": 20,
+          "retained": 1,
+          "lost": 19,
+          "new_vs_initial": 0,
+          "fraction": 0.05
+        },
+        {
+          "initial": 20,
+          "retained": 17,
+          "lost": 3,
+          "new_vs_initial": 2,
+          "fraction": 0.85
+        },
+        {
+          "initial": 20,
+          "retained": 20,
+          "lost": 0,
+          "new_vs_initial": 3,
+          "fraction": 1.0
+        },
+        {
+          "initial": 20,
+          "retained": 20,
+          "lost": 0,
+          "new_vs_initial": 3,
+          "fraction": 1.0
+        }
+      ],
+      "normalized_auc": {
+        "interception": 30.15625,
+        "prevention": 67.8125
+      },
+      "final_minus_initial": {
+        "interception": 4.6875,
+        "prevention": -1.5625
+      },
+      "terminal": {
+        "fresh": {
+          "counts": {
+            "goal": 59,
+            "save": 91,
+            "interception": 50,
+            "miss": 0
+          },
+          "interception": 25.0,
+          "prevention": 70.5,
+          "steps": 7512
+        },
+        "adaptive": {
+          "counts": {
+            "goal": 75,
+            "save": 11,
+            "interception": 14,
+            "miss": 0
+          },
+          "interception": 14.0,
+          "prevention": 25.0,
+          "steps": 3868
+        }
+      }
+    },
+    "2102540002/ordinary": {
+      "curve": [
+        {
+          "counts": {
+            "goal": 18,
+            "save": 26,
+            "interception": 20,
+            "miss": 0
+          },
+          "interception": 31.25,
+          "prevention": 71.875,
+          "steps": 2558
+        },
+        {
+          "counts": {
+            "goal": 52,
+            "save": 12,
+            "interception": 0,
+            "miss": 0
+          },
+          "interception": 0.0,
+          "prevention": 18.75,
+          "steps": 3113
+        },
+        {
+          "counts": {
+            "goal": 39,
+            "save": 21,
+            "interception": 4,
+            "miss": 0
+          },
+          "interception": 6.25,
+          "prevention": 39.0625,
+          "steps": 2909
+        },
+        {
+          "counts": {
+            "goal": 39,
+            "save": 25,
+            "interception": 0,
+            "miss": 0
+          },
+          "interception": 0.0,
+          "prevention": 39.0625,
+          "steps": 3063
+        },
+        {
+          "counts": {
+            "goal": 44,
+            "save": 14,
+            "interception": 6,
+            "miss": 0
+          },
+          "interception": 9.375,
+          "prevention": 31.25,
+          "steps": 2937
+        }
+      ],
+      "first_diagnostic_interception_step": 0,
+      "adaptive_minus_fresh": {
+        "interception": -5.5,
+        "prevention": -37.0
+      },
+      "retention": [
+        {
+          "initial": 20,
+          "retained": 20,
+          "lost": 0,
+          "new_vs_initial": 0,
+          "fraction": 1.0
+        },
+        {
+          "initial": 20,
+          "retained": 0,
+          "lost": 20,
+          "new_vs_initial": 0,
+          "fraction": 0.0
+        },
+        {
+          "initial": 20,
+          "retained": 4,
+          "lost": 16,
+          "new_vs_initial": 0,
+          "fraction": 0.2
+        },
+        {
+          "initial": 20,
+          "retained": 0,
+          "lost": 20,
+          "new_vs_initial": 0,
+          "fraction": 0.0
+        },
+        {
+          "initial": 20,
+          "retained": 4,
+          "lost": 16,
+          "new_vs_initial": 2,
+          "fraction": 0.2
+        }
+      ],
+      "normalized_auc": {
+        "interception": 5.15625,
+        "prevention": 36.2109375
+      },
+      "final_minus_initial": {
+        "interception": -21.875,
+        "prevention": -40.625
+      },
+      "terminal": {
+        "fresh": {
+          "counts": {
+            "goal": 110,
+            "save": 71,
+            "interception": 19,
+            "miss": 0
+          },
+          "interception": 9.5,
+          "prevention": 45.0,
+          "steps": 8285
+        },
+        "adaptive": {
+          "counts": {
+            "goal": 92,
+            "save": 4,
+            "interception": 4,
+            "miss": 0
+          },
+          "interception": 4.0,
+          "prevention": 8.0,
+          "steps": 4093
+        }
+      }
+    },
+    "2102540002/auxiliary": {
+      "curve": [
+        {
+          "counts": {
+            "goal": 18,
+            "save": 26,
+            "interception": 20,
+            "miss": 0
+          },
+          "interception": 31.25,
+          "prevention": 71.875,
+          "steps": 2558
+        },
+        {
+          "counts": {
+            "goal": 53,
+            "save": 10,
+            "interception": 1,
+            "miss": 0
+          },
+          "interception": 1.5625,
+          "prevention": 17.1875,
+          "steps": 3096
+        },
+        {
+          "counts": {
+            "goal": 40,
+            "save": 19,
+            "interception": 5,
+            "miss": 0
+          },
+          "interception": 7.8125,
+          "prevention": 37.5,
+          "steps": 2892
+        },
+        {
+          "counts": {
+            "goal": 40,
+            "save": 19,
+            "interception": 5,
+            "miss": 0
+          },
+          "interception": 7.8125,
+          "prevention": 37.5,
+          "steps": 2933
+        },
+        {
+          "counts": {
+            "goal": 29,
+            "save": 27,
+            "interception": 8,
+            "miss": 0
+          },
+          "interception": 12.5,
+          "prevention": 54.6875,
+          "steps": 2797
+        }
+      ],
+      "first_diagnostic_interception_step": 0,
+      "adaptive_minus_fresh": {
+        "interception": -4.5,
+        "prevention": -44.0
+      },
+      "retention": [
+        {
+          "initial": 20,
+          "retained": 20,
+          "lost": 0,
+          "new_vs_initial": 0,
+          "fraction": 1.0
+        },
+        {
+          "initial": 20,
+          "retained": 0,
+          "lost": 20,
+          "new_vs_initial": 1,
+          "fraction": 0.0
+        },
+        {
+          "initial": 20,
+          "retained": 4,
+          "lost": 16,
+          "new_vs_initial": 1,
+          "fraction": 0.2
+        },
+        {
+          "initial": 20,
+          "retained": 4,
+          "lost": 16,
+          "new_vs_initial": 1,
+          "fraction": 0.2
+        },
+        {
+          "initial": 20,
+          "retained": 6,
+          "lost": 14,
+          "new_vs_initial": 2,
+          "fraction": 0.3
+        }
+      ],
+      "normalized_auc": {
+        "interception": 9.375,
+        "prevention": 40.9765625
+      },
+      "final_minus_initial": {
+        "interception": -18.75,
+        "prevention": -17.1875
+      },
+      "terminal": {
+        "fresh": {
+          "counts": {
+            "goal": 70,
+            "save": 97,
+            "interception": 33,
+            "miss": 0
+          },
+          "interception": 16.5,
+          "prevention": 65.0,
+          "steps": 7833
+        },
+        "adaptive": {
+          "counts": {
+            "goal": 79,
+            "save": 9,
+            "interception": 12,
+            "miss": 0
+          },
+          "interception": 12.0,
+          "prevention": 21.0,
+          "steps": 3904
+        }
+      }
+    },
+    "2102540003/ordinary": {
+      "curve": [
+        {
+          "counts": {
+            "goal": 21,
+            "save": 24,
+            "interception": 19,
+            "miss": 0
+          },
+          "interception": 29.6875,
+          "prevention": 67.1875,
+          "steps": 2567
+        },
+        {
+          "counts": {
+            "goal": 60,
+            "save": 4,
+            "interception": 0,
+            "miss": 0
+          },
+          "interception": 0.0,
+          "prevention": 6.25,
+          "steps": 3121
+        },
+        {
+          "counts": {
+            "goal": 46,
+            "save": 18,
+            "interception": 0,
+            "miss": 0
+          },
+          "interception": 0.0,
+          "prevention": 28.125,
+          "steps": 3046
+        },
+        {
+          "counts": {
+            "goal": 26,
+            "save": 25,
+            "interception": 13,
+            "miss": 0
+          },
+          "interception": 20.3125,
+          "prevention": 59.375,
+          "steps": 2692
+        },
+        {
+          "counts": {
+            "goal": 17,
+            "save": 27,
+            "interception": 20,
+            "miss": 0
+          },
+          "interception": 31.25,
+          "prevention": 73.4375,
+          "steps": 2587
+        }
+      ],
+      "first_diagnostic_interception_step": 0,
+      "adaptive_minus_fresh": {
+        "interception": -7.5,
+        "prevention": -47.5
+      },
+      "retention": [
+        {
+          "initial": 19,
+          "retained": 19,
+          "lost": 0,
+          "new_vs_initial": 0,
+          "fraction": 1.0
+        },
+        {
+          "initial": 19,
+          "retained": 0,
+          "lost": 19,
+          "new_vs_initial": 0,
+          "fraction": 0.0
+        },
+        {
+          "initial": 19,
+          "retained": 0,
+          "lost": 19,
+          "new_vs_initial": 0,
+          "fraction": 0.0
+        },
+        {
+          "initial": 19,
+          "retained": 13,
+          "lost": 6,
+          "new_vs_initial": 0,
+          "fraction": 0.6842105263157895
+        },
+        {
+          "initial": 19,
+          "retained": 16,
+          "lost": 3,
+          "new_vs_initial": 4,
+          "fraction": 0.8421052631578947
+        }
+      ],
+      "normalized_auc": {
+        "interception": 16.9140625,
+        "prevention": 50.390625
+      },
+      "final_minus_initial": {
+        "interception": 1.5625,
+        "prevention": 6.25
+      },
+      "terminal": {
+        "fresh": {
+          "counts": {
+            "goal": 53,
+            "save": 100,
+            "interception": 47,
+            "miss": 0
+          },
+          "interception": 23.5,
+          "prevention": 73.5,
+          "steps": 7533
+        },
+        "adaptive": {
+          "counts": {
+            "goal": 74,
+            "save": 10,
+            "interception": 16,
+            "miss": 0
+          },
+          "interception": 16.0,
+          "prevention": 26.0,
+          "steps": 3886
+        }
+      }
+    },
+    "2102540003/auxiliary": {
+      "curve": [
+        {
+          "counts": {
+            "goal": 21,
+            "save": 24,
+            "interception": 19,
+            "miss": 0
+          },
+          "interception": 29.6875,
+          "prevention": 67.1875,
+          "steps": 2567
+        },
+        {
+          "counts": {
+            "goal": 60,
+            "save": 4,
+            "interception": 0,
+            "miss": 0
+          },
+          "interception": 0.0,
+          "prevention": 6.25,
+          "steps": 3124
+        },
+        {
+          "counts": {
+            "goal": 17,
+            "save": 32,
+            "interception": 15,
+            "miss": 0
+          },
+          "interception": 23.4375,
+          "prevention": 73.4375,
+          "steps": 2610
+        },
+        {
+          "counts": {
+            "goal": 13,
+            "save": 28,
+            "interception": 23,
+            "miss": 0
+          },
+          "interception": 35.9375,
+          "prevention": 79.6875,
+          "steps": 2469
+        },
+        {
+          "counts": {
+            "goal": 20,
+            "save": 29,
+            "interception": 15,
+            "miss": 0
+          },
+          "interception": 23.4375,
+          "prevention": 68.75,
+          "steps": 2619
+        }
+      ],
+      "first_diagnostic_interception_step": 0,
+      "adaptive_minus_fresh": {
+        "interception": -4.0,
+        "prevention": -49.5
+      },
+      "retention": [
+        {
+          "initial": 19,
+          "retained": 19,
+          "lost": 0,
+          "new_vs_initial": 0,
+          "fraction": 1.0
+        },
+        {
+          "initial": 19,
+          "retained": 0,
+          "lost": 19,
+          "new_vs_initial": 0,
+          "fraction": 0.0
+        },
+        {
+          "initial": 19,
+          "retained": 12,
+          "lost": 7,
+          "new_vs_initial": 3,
+          "fraction": 0.631578947368421
+        },
+        {
+          "initial": 19,
+          "retained": 19,
+          "lost": 0,
+          "new_vs_initial": 4,
+          "fraction": 1.0
+        },
+        {
+          "initial": 19,
+          "retained": 13,
+          "lost": 6,
+          "new_vs_initial": 2,
+          "fraction": 0.6842105263157895
+        }
+      ],
+      "normalized_auc": {
+        "interception": 25.5078125,
+        "prevention": 65.8984375
+      },
+      "final_minus_initial": {
+        "interception": -6.25,
+        "prevention": 1.5625
+      },
+      "terminal": {
+        "fresh": {
+          "counts": {
+            "goal": 57,
+            "save": 107,
+            "interception": 36,
+            "miss": 0
+          },
+          "interception": 18.0,
+          "prevention": 71.5,
+          "steps": 7671
+        },
+        "adaptive": {
+          "counts": {
+            "goal": 78,
+            "save": 8,
+            "interception": 14,
+            "miss": 0
+          },
+          "interception": 14.0,
+          "prevention": 22.0,
+          "steps": 3972
+        }
+      }
+    }
+  },
+  "totals": {
+    "online_steps": 614400,
+    "eval_steps": 153752,
+    "eval_encounters": 3720,
+    "prefit_batches": 12000,
+    "prefit_draws": 1536000,
+    "replay_draws": 39124992,
+    "aux_batches": 305664,
+    "aux_draws": 39124992,
+    "actor": 611328,
+    "critic": 611328,
+    "alpha": 611328
+  },
+  "conditional_intervals": {
+    "fresh": [
+      {
+        "interception": {
+          "effect_pp": 2.5,
+          "ci95": [
+            0.0,
+            5.0
+          ]
+        },
+        "prevention": {
+          "effect_pp": -3.5000000000000004,
+          "ci95": [
+            -10.0,
+            3.0
+          ]
+        },
+        "active_defense": {
+          "effect_pp": -3.5000000000000004,
+          "ci95": [
+            -10.0,
+            3.0
+          ]
+        }
+      },
+      {
+        "interception": {
+          "effect_pp": 7.000000000000001,
+          "ci95": [
+            3.5000000000000004,
+            10.5
+          ]
+        },
+        "prevention": {
+          "effect_pp": 20.0,
+          "ci95": [
+            11.5,
+            28.499999999999996
+          ]
+        },
+        "active_defense": {
+          "effect_pp": 20.0,
+          "ci95": [
+            11.5,
+            28.499999999999996
+          ]
+        }
+      },
+      {
+        "interception": {
+          "effect_pp": -5.5,
+          "ci95": [
+            -9.5,
+            -1.5
+          ]
+        },
+        "prevention": {
+          "effect_pp": -2.0,
+          "ci95": [
+            -9.5,
+            5.0
+          ]
+        },
+        "active_defense": {
+          "effect_pp": -2.0,
+          "ci95": [
+            -9.5,
+            5.0
+          ]
+        }
+      },
+      {
+        "interception": {
+          "effect_pp": 1.3333333333333335,
+          "ci95": [
+            -0.6666666666666667,
+            3.3333333333333335
+          ]
+        },
+        "prevention": {
+          "effect_pp": 4.833333333333333,
+          "ci95": [
+            -0.16666666666666677,
+            9.83333333333333
+          ]
+        },
+        "active_defense": {
+          "effect_pp": 4.833333333333333,
+          "ci95": [
+            -0.16666666666666677,
+            9.83333333333333
+          ]
+        }
+      }
+    ],
+    "adaptive": [
+      {
+        "interception": {
+          "effect_pp": -2.0,
+          "ci95": [
+            -5.0,
+            0.0
+          ]
+        },
+        "prevention": {
+          "effect_pp": 1.0,
+          "ci95": [
+            -5.0,
+            7.000000000000001
+          ]
+        },
+        "active_defense": {
+          "effect_pp": 1.0,
+          "ci95": [
+            -5.0,
+            7.000000000000001
+          ]
+        }
+      },
+      {
+        "interception": {
+          "effect_pp": 8.0,
+          "ci95": [
+            3.0,
+            14.000000000000002
+          ]
+        },
+        "prevention": {
+          "effect_pp": 13.0,
+          "ci95": [
+            7.000000000000001,
+            20.0
+          ]
+        },
+        "active_defense": {
+          "effect_pp": 13.0,
+          "ci95": [
+            7.000000000000001,
+            20.0
+          ]
+        }
+      },
+      {
+        "interception": {
+          "effect_pp": -2.0,
+          "ci95": [
+            -7.000000000000001,
+            3.0
+          ]
+        },
+        "prevention": {
+          "effect_pp": -4.0,
+          "ci95": [
+            -11.0,
+            3.0
+          ]
+        },
+        "active_defense": {
+          "effect_pp": -4.0,
+          "ci95": [
+            -11.0,
+            3.0
+          ]
+        }
+      },
+      {
+        "interception": {
+          "effect_pp": 1.3333333333333333,
+          "ci95": [
+            -1.0,
+            3.6666666666666665
+          ]
+        },
+        "prevention": {
+          "effect_pp": 3.3333333333333335,
+          "ci95": [
+            -0.6666666666666665,
+            7.333333333333333
+          ]
+        },
+        "active_defense": {
+          "effect_pp": 3.3333333333333335,
+          "ci95": [
+            -0.6666666666666665,
+            7.333333333333333
+          ]
+        }
+      }
+    ]
+  },
+  "screen": {
+    "mean_interception": false,
+    "positive_pairs": true,
+    "prevention": true
+  },
+  "passes": false,
+  "seal": "16e87e03db5c3d819a83f275432ee41cf9a1948bc70310084361de918ff83128",
+  "elapsed_s": 3253.333526083996
+}

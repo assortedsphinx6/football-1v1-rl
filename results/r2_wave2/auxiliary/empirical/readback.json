@@ -1,0 +1,3117 @@
+{
+  "native_receipt_sha256": "9d0840d7e33e3017410fb40d78efb0a448e8c1ed8148345c48dfe88b89da258c",
+  "screen": {
+    "mean_interception": false,
+    "positive_pairs": true,
+    "prevention": true
+  },
+  "passes": false,
+  "totals": {
+    "prefit_batches": 12000,
+    "prefit_draws": 1536000,
+    "online_steps": 614400,
+    "replay_draws": 39124992,
+    "aux_batches": 305664,
+    "aux_draws": 39124992,
+    "eval_encounters": 3720,
+    "eval_steps": 153752,
+    "actor": 611328,
+    "critic": 611328,
+    "alpha": 611328
+  },
+  "effects": {
+    "fresh": [
+      {
+        "interception": {
+          "effect_pp": 2.5,
+          "ci95": [
+            0.0,
+            5.0
+          ]
+        },
+        "prevention": {
+          "effect_pp": -3.5000000000000004,
+          "ci95": [
+            -10.0,
+            3.0
+          ]
+        },
+        "active_defense": {
+          "effect_pp": -3.5000000000000004,
+          "ci95": [
+            -10.0,
+            3.0
+          ]
+        }
+      },
+      {
+        "interception": {
+          "effect_pp": 7.000000000000001,
+          "ci95": [
+            3.5,
+            10.5
+          ]
+        },
+        "prevention": {
+          "effect_pp": 20.0,
+          "ci95": [
+            11.5,
+            28.5
+          ]
+        },
+        "active_defense": {
+          "effect_pp": 20.0,
+          "ci95": [
+            11.5,
+            28.5
+          ]
+        }
+      },
+      {
+        "interception": {
+          "effect_pp": -5.5,
+          "ci95": [
+            -9.5,
+            -1.5
+          ]
+        },
+        "prevention": {
+          "effect_pp": -2.0,
+          "ci95": [
+            -9.5,
+            5.0
+          ]
+        },
+        "active_defense": {
+          "effect_pp": -2.0,
+          "ci95": [
+            -9.5,
+            5.0
+          ]
+        }
+      },
+      {
+        "interception": {
+          "effect_pp": 1.3333333333333335,
+          "ci95": [
+            -0.6666666666666667,
+            3.3333333333333335
+          ]
+        },
+        "prevention": {
+          "effect_pp": 4.833333333333333,
+          "ci95": [
+            -0.16666666666666677,
+            9.833333333333332
+          ]
+        },
+        "active_defense": {
+          "effect_pp": 4.833333333333333,
+          "ci95": [
+            -0.16666666666666677,
+            9.833333333333332
+          ]
+        }
+      }
+    ],
+    "adaptive": [
+      {
+        "interception": {
+          "effect_pp": -2.0,
+          "ci95": [
+            -5.0,
+            0.0
+          ]
+        },
+        "prevention": {
+          "effect_pp": 1.0,
+          "ci95": [
+            -5.0,
+            7.0
+          ]
+        },
+        "active_defense": {
+          "effect_pp": 1.0,
+          "ci95": [
+            -5.0,
+            7.0
+          ]
+        }
+      },
+      {
+        "interception": {
+          "effect_pp": 8.0,
+          "ci95": [
+            3.0,
+            14.0
+          ]
+        },
+        "prevention": {
+          "effect_pp": 13.0,
+          "ci95": [
+            7.0,
+            20.0
+          ]
+        },
+        "active_defense": {
+          "effect_pp": 13.0,
+          "ci95": [
+            7.0,
+            20.0
+          ]
+        }
+      },
+      {
+        "interception": {
+          "effect_pp": -2.0,
+          "ci95": [
+            -7.0,
+            3.0
+          ]
+        },
+        "prevention": {
+          "effect_pp": -4.0,
+          "ci95": [
+            -11.0,
+            3.0
+          ]
+        },
+        "active_defense": {
+          "effect_pp": -4.0,
+          "ci95": [
+            -11.0,
+            3.0
+          ]
+        }
+      },
+      {
+        "interception": {
+          "effect_pp": 1.3333333333333333,
+          "ci95": [
+            -1.0,
+            3.6666666666666665
+          ]
+        },
+        "prevention": {
+          "effect_pp": 3.3333333333333335,
+          "ci95": [
+            -0.6666666666666665,
+            7.333333333333333
+          ]
+        },
+        "active_defense": {
+          "effect_pp": 3.3333333333333335,
+          "ci95": [
+            -0.6666666666666665,
+            7.333333333333333
+          ]
+        }
+      }
+    ]
+  },
+  "cells": [
+    {
+      "arm": "ordinary",
+      "seed": 2102540001,
+      "training_ledger": {
+        "episodes": 2397,
+        "steps": 102399,
+        "unfinished_steps": 1,
+        "outcomes": {
+          "goal": 1507,
+          "save": 804,
+          "interception": 86
+        },
+        "wholly_stochastic_online": {
+          "goal": 1496,
+          "save": 801,
+          "interception": 86
+        },
+        "wholly_uniform_warmup": {
+          "goal": 10,
+          "save": 3
+        },
+        "crossing_warmup_boundary": {
+          "goal": 1
+        },
+        "first_interception": 41491
+      },
+      "checkpoints": [
+        {
+          "step": 0,
+          "temperature": 1.0,
+          "native": {
+            "adam": {
+              "actor": 0,
+              "critic": 0,
+              "alpha": 0
+            },
+            "replay_draws": 0,
+            "training_steps": 0
+          },
+          "auxiliary": {
+            "batches": 0,
+            "row_draws": 0
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 0,
+              "sum_l2": 0.0,
+              "max_l2": 0.0
+            },
+            "critic": {
+              "count": 0,
+              "sum_l2": 0.0,
+              "max_l2": 0.0
+            },
+            "alpha": {
+              "count": 0,
+              "sum_l2": 0.0,
+              "max_l2": 0.0
+            }
+          },
+          "interceptions": 0,
+          "sampled_terminals": 0,
+          "sampled_occurrences": 0,
+          "actor_sha256": "0b95f9844e20854470437fa203c74f5255f2c3d1509a845a78dd7a10b9362903",
+          "eval_isolation_state": {
+            "learner": "1f9d6842f9581c4d219d1679a1f7a613b6e740d7e4f07fbc3b2f7aafdfbbc5cf",
+            "rng": {
+              "python": "93d5e13cc7809982a0f2cfbb1c0d844410cd78bed99a6db65947843ad35b1393",
+              "numpy": "efabfe508d6349aa423ec58849877a8e56c3b1d6f7c8e1abf48a5bcef11b1f5d",
+              "torch": "e1919185f5faf8d701aab5554196f47c1409e462b6286c103b07f3848bf50ddc",
+              "scenario": "6c09635decb8153d3c12e3782a69fd2eb097426f912547d351a8647b27d5580a",
+              "action_space": "c491bca9e200325486eca77959ea3fc4cc4999f32c96dc8b5c93accf10189f0d",
+              "queued_seeds": "7c7a7ce602088a9fcc5f4131d077b7cb5f435c97a1459885b1083974dda4f54e"
+            },
+            "replay_pos": 0,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 10240,
+          "temperature": 0.05337215214967728,
+          "native": {
+            "adam": {
+              "actor": 9728,
+              "critic": 9728,
+              "alpha": 9728
+            },
+            "replay_draws": 622592,
+            "training_steps": 10240
+          },
+          "auxiliary": {
+            "batches": 0,
+            "row_draws": 0
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 76,
+              "sum_l2": 14.747492007699549,
+              "max_l2": 1.4798700135729557
+            },
+            "critic": {
+              "count": 76,
+              "sum_l2": 124.04764874727167,
+              "max_l2": 5.3832228713763355
+            },
+            "alpha": {
+              "count": 76,
+              "sum_l2": 253.47932171821594,
+              "max_l2": 3.423245429992676
+            }
+          },
+          "interceptions": 0,
+          "sampled_terminals": 0,
+          "sampled_occurrences": 0,
+          "actor_sha256": "07b631f8df75b480fb465ad1ed0626d0d451834785bc3b22dd8b880cbf1aa401",
+          "eval_isolation_state": {
+            "learner": "2b1e641d3830ff55ba7d0484ac6b19d1cec83847af7ae5f3f7081f6401898ded",
+            "rng": {
+              "python": "5fa8e93262b5d8e2c068dff2be64600a9ff10c173e3cf6a68533cee790853ce3",
+              "numpy": "318b3218d0d55b6080123fcab23ab5dec46de3227314c00c6a6b94b562ee3e9b",
+              "torch": "cd787c06fb1d855716dabae9c393e2be59cacfcdb1777ae038b2e867fd627223",
+              "scenario": "2377ef167bda2ba85605267e1dbf8107f20c3829d73b94b657f3edad023cc806",
+              "action_space": "f16f87f687efa998f00a7446b457a0e144528d9d27bcdff6eaa4c83455983945",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 10240,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 25600,
+          "temperature": 0.0007263929583132267,
+          "native": {
+            "adam": {
+              "actor": 25088,
+              "critic": 25088,
+              "alpha": 25088
+            },
+            "replay_draws": 1605632,
+            "training_steps": 25600
+          },
+          "auxiliary": {
+            "batches": 0,
+            "row_draws": 0
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 196,
+              "sum_l2": 17.47160888120156,
+              "max_l2": 1.4798700135729557
+            },
+            "critic": {
+              "count": 196,
+              "sum_l2": 158.73178750256326,
+              "max_l2": 5.3832228713763355
+            },
+            "alpha": {
+              "count": 196,
+              "sum_l2": 567.6018961071968,
+              "max_l2": 3.423245429992676
+            }
+          },
+          "interceptions": 0,
+          "sampled_terminals": 0,
+          "sampled_occurrences": 0,
+          "actor_sha256": "85f044cb0055c768771fa973ade87da3c2360387ada2e1e12330d082abbc90b8",
+          "eval_isolation_state": {
+            "learner": "a2def4f2800c4964ab81f2ad56aa6ae7dc209a679a708ee79bb21535622cfcd0",
+            "rng": {
+              "python": "5fa8e93262b5d8e2c068dff2be64600a9ff10c173e3cf6a68533cee790853ce3",
+              "numpy": "7524d3c427dc3c8454967f8d26b2ff0740a4dd3cd6dd67e26d3c53c9dc8181fc",
+              "torch": "cc49bddb2300bdcb9bbc631595c8d331808b2e1c194e49491a511cae153d9438",
+              "scenario": "04b64903583fd93fa805e9adecd51328b76fd03aac90918a16157039039c4a79",
+              "action_space": "f16f87f687efa998f00a7446b457a0e144528d9d27bcdff6eaa4c83455983945",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 25600,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 51200,
+          "temperature": 0.0004301497829146683,
+          "native": {
+            "adam": {
+              "actor": 50688,
+              "critic": 50688,
+              "alpha": 50688
+            },
+            "replay_draws": 3244032,
+            "training_steps": 51200
+          },
+          "auxiliary": {
+            "batches": 0,
+            "row_draws": 0
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 396,
+              "sum_l2": 20.682863145020278,
+              "max_l2": 1.4798700135729557
+            },
+            "critic": {
+              "count": 396,
+              "sum_l2": 201.43286333735728,
+              "max_l2": 5.3832228713763355
+            },
+            "alpha": {
+              "count": 396,
+              "sum_l2": 670.6340963877738,
+              "max_l2": 3.423245429992676
+            }
+          },
+          "interceptions": 5,
+          "sampled_terminals": 3,
+          "sampled_occurrences": 23,
+          "actor_sha256": "79cfd4f02dc45573a1107076bc58401cb49469bcd53db34e0fbd61c8e69acb25",
+          "eval_isolation_state": {
+            "learner": "971ce6000943829b984208d60245c2aa46c1b0985fb7b317ba75e06ace4f605a",
+            "rng": {
+              "python": "5fa8e93262b5d8e2c068dff2be64600a9ff10c173e3cf6a68533cee790853ce3",
+              "numpy": "e02bf319eff493a579a9ffe11222e2d1fec066a3a7883a86faa1e4f1dd3edec1",
+              "torch": "1fba085eb78ac43a6084822fa2a0baf0909657d5da3fb07f1c5edd18dcf3efbf",
+              "scenario": "80d0ce4adc9889e850dea381dc91c679c685ea6889102c38d862049cd10dacb7",
+              "action_space": "f16f87f687efa998f00a7446b457a0e144528d9d27bcdff6eaa4c83455983945",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 51200,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 102400,
+          "temperature": 0.0009795799851417542,
+          "native": {
+            "adam": {
+              "actor": 101888,
+              "critic": 101888,
+              "alpha": 101888
+            },
+            "replay_draws": 6520832,
+            "training_steps": 102400
+          },
+          "auxiliary": {
+            "batches": 0,
+            "row_draws": 0
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 796,
+              "sum_l2": 30.584663996119236,
+              "max_l2": 1.4798700135729557
+            },
+            "critic": {
+              "count": 796,
+              "sum_l2": 370.96182240948195,
+              "max_l2": 5.3832228713763355
+            },
+            "alpha": {
+              "count": 796,
+              "sum_l2": 794.5308339037001,
+              "max_l2": 3.423245429992676
+            }
+          },
+          "interceptions": 86,
+          "sampled_terminals": 82,
+          "sampled_occurrences": 1218,
+          "actor_sha256": "95b331aefae29641b72e8990b3eda22c9963ef61e7210662a423a21e6ab5a767",
+          "eval_isolation_state": {
+            "learner": "2a266569641e00f704667d0a40261836bf3fe7d24ccbfda9849514768f41f9e6",
+            "rng": {
+              "python": "5fa8e93262b5d8e2c068dff2be64600a9ff10c173e3cf6a68533cee790853ce3",
+              "numpy": "ae589e6e88c453bbbee71a8c129810e383a08f17cc9fb3181f8c2decbc43248a",
+              "torch": "116ee451cc481d5550d2630f6cd88bd13e25139c9028c6ebbb48d70116ec5f0e",
+              "scenario": "f572805b72da22777d4a6b031c0e62d73efd4135f34876d876e1e6b041ef15aa",
+              "action_space": "f16f87f687efa998f00a7446b457a0e144528d9d27bcdff6eaa4c83455983945",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 2400,
+            "replay_full": true
+          }
+        }
+      ],
+      "assessments": [
+        {
+          "step": 0,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 2516,
+          "counts": {
+            "interception": 20,
+            "save": 28,
+            "miss": 0,
+            "goal": 16
+          },
+          "rates_pct": {
+            "interception": 31.25,
+            "prevention": 75.0,
+            "active_defense": 75.0
+          },
+          "closing_m_s": 3.754228015158906,
+          "wall_fraction": 0.00044268065792692945,
+          "initial": 20,
+          "retained": 20,
+          "lost": 0,
+          "outside_initial": 0,
+          "retained_after_intermediate_loss": 0
+        },
+        {
+          "step": 10240,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 3091,
+          "counts": {
+            "interception": 0,
+            "save": 15,
+            "miss": 0,
+            "goal": 49
+          },
+          "rates_pct": {
+            "interception": 0.0,
+            "prevention": 23.4375,
+            "active_defense": 23.4375
+          },
+          "closing_m_s": 0.03220683135105923,
+          "wall_fraction": 0.006200909466721785,
+          "initial": 20,
+          "retained": 0,
+          "lost": 20,
+          "outside_initial": 0,
+          "retained_after_intermediate_loss": 0
+        },
+        {
+          "step": 25600,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 3126,
+          "counts": {
+            "interception": 0,
+            "save": 0,
+            "miss": 0,
+            "goal": 64
+          },
+          "rates_pct": {
+            "interception": 0.0,
+            "prevention": 0.0,
+            "active_defense": 0.0
+          },
+          "closing_m_s": -0.4970336859989291,
+          "wall_fraction": 0.023976849937990905,
+          "initial": 20,
+          "retained": 0,
+          "lost": 20,
+          "outside_initial": 0,
+          "retained_after_intermediate_loss": 0
+        },
+        {
+          "step": 51200,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 2967,
+          "counts": {
+            "interception": 2,
+            "save": 24,
+            "miss": 0,
+            "goal": 38
+          },
+          "rates_pct": {
+            "interception": 3.125,
+            "prevention": 40.625,
+            "active_defense": 40.625
+          },
+          "closing_m_s": 1.8692329623722062,
+          "wall_fraction": 0.004140906276394833,
+          "initial": 20,
+          "retained": 2,
+          "lost": 18,
+          "outside_initial": 0,
+          "retained_after_intermediate_loss": 2
+        },
+        {
+          "step": 102400,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 2595,
+          "counts": {
+            "interception": 18,
+            "save": 26,
+            "miss": 0,
+            "goal": 20
+          },
+          "rates_pct": {
+            "interception": 28.125,
+            "prevention": 68.75,
+            "active_defense": 68.75
+          },
+          "closing_m_s": 3.4955746613712866,
+          "wall_fraction": 0.0004381536813691367,
+          "initial": 20,
+          "retained": 16,
+          "lost": 4,
+          "outside_initial": 2,
+          "retained_after_intermediate_loss": 16
+        },
+        {
+          "step": 102400,
+          "bank": "fresh",
+          "encounters": 200,
+          "steps": 7512,
+          "counts": {
+            "interception": 45,
+            "save": 103,
+            "miss": 0,
+            "goal": 52
+          },
+          "rates_pct": {
+            "interception": 22.5,
+            "prevention": 74.0,
+            "active_defense": 74.0
+          },
+          "closing_m_s": 3.468485716413477,
+          "wall_fraction": 0.001830758466393708
+        },
+        {
+          "step": 102400,
+          "bank": "adaptive",
+          "encounters": 100,
+          "steps": 3908,
+          "counts": {
+            "interception": 16,
+            "save": 8,
+            "miss": 0,
+            "goal": 76
+          },
+          "rates_pct": {
+            "interception": 16.0,
+            "prevention": 24.0,
+            "active_defense": 24.0
+          },
+          "closing_m_s": 3.504913730931031,
+          "wall_fraction": 0.0
+        }
+      ],
+      "supervision": {
+        "updates": 2000,
+        "rows_drawn": 256000,
+        "elapsed_s": 1.3375879589948454,
+        "last_batch_mse": 0.01243499293923378
+      },
+      "online_s": 528.3346922909986,
+      "eval_s": 6.021410750006908,
+      "final_sha256": "052dd4e7b9ae57eb99e700a40c1c98f3350ae9316dd60915cfc3c8ab5d53ca89"
+    },
+    {
+      "arm": "auxiliary",
+      "seed": 2102540001,
+      "training_ledger": {
+        "episodes": 2501,
+        "steps": 102390,
+        "unfinished_steps": 10,
+        "outcomes": {
+          "goal": 1264,
+          "save": 983,
+          "interception": 254
+        },
+        "wholly_stochastic_online": {
+          "goal": 1253,
+          "save": 980,
+          "interception": 254
+        },
+        "wholly_uniform_warmup": {
+          "goal": 10,
+          "save": 3
+        },
+        "crossing_warmup_boundary": {
+          "goal": 1
+        },
+        "first_interception": 27099
+      },
+      "checkpoints": [
+        {
+          "step": 0,
+          "temperature": 1.0,
+          "native": {
+            "adam": {
+              "actor": 0,
+              "critic": 0,
+              "alpha": 0
+            },
+            "replay_draws": 0,
+            "training_steps": 0
+          },
+          "auxiliary": {
+            "batches": 0,
+            "row_draws": 0,
+            "mean_mse": null,
+            "row_index_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "seconds": 0.0
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 0,
+              "sum_l2": 0.0,
+              "max_l2": 0.0
+            },
+            "critic": {
+              "count": 0,
+              "sum_l2": 0.0,
+              "max_l2": 0.0
+            },
+            "alpha": {
+              "count": 0,
+              "sum_l2": 0.0,
+              "max_l2": 0.0
+            }
+          },
+          "interceptions": 0,
+          "sampled_terminals": 0,
+          "sampled_occurrences": 0,
+          "actor_sha256": "0b95f9844e20854470437fa203c74f5255f2c3d1509a845a78dd7a10b9362903",
+          "eval_isolation_state": {
+            "learner": "1f9d6842f9581c4d219d1679a1f7a613b6e740d7e4f07fbc3b2f7aafdfbbc5cf",
+            "rng": {
+              "python": "93d5e13cc7809982a0f2cfbb1c0d844410cd78bed99a6db65947843ad35b1393",
+              "numpy": "efabfe508d6349aa423ec58849877a8e56c3b1d6f7c8e1abf48a5bcef11b1f5d",
+              "torch": "e1919185f5faf8d701aab5554196f47c1409e462b6286c103b07f3848bf50ddc",
+              "scenario": "6c09635decb8153d3c12e3782a69fd2eb097426f912547d351a8647b27d5580a",
+              "action_space": "c491bca9e200325486eca77959ea3fc4cc4999f32c96dc8b5c93accf10189f0d",
+              "queued_seeds": "7c7a7ce602088a9fcc5f4131d077b7cb5f435c97a1459885b1083974dda4f54e"
+            },
+            "replay_pos": 0,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 10240,
+          "temperature": 0.053492575883865356,
+          "native": {
+            "adam": {
+              "actor": 9728,
+              "critic": 9728,
+              "alpha": 9728
+            },
+            "replay_draws": 622592,
+            "training_steps": 10240
+          },
+          "auxiliary": {
+            "batches": 9728,
+            "row_draws": 1245184,
+            "mean_mse": 0.08152003462821181,
+            "row_index_sha256": "8bedb0e60fd256b638a405ad1baba2bd2f6f0efed675b4a441e9531e11b42bac",
+            "seconds": 5.399023510712141
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 76,
+              "sum_l2": 16.43099635069781,
+              "max_l2": 1.4769562019523
+            },
+            "critic": {
+              "count": 76,
+              "sum_l2": 119.32277856587967,
+              "max_l2": 6.874532225378248
+            },
+            "alpha": {
+              "count": 76,
+              "sum_l2": 251.98136162757874,
+              "max_l2": 3.4202065467834473
+            }
+          },
+          "interceptions": 0,
+          "sampled_terminals": 0,
+          "sampled_occurrences": 0,
+          "actor_sha256": "b24ec28c50a9ba32d90e7409e219490a3b94f4fdf0fa19784a5be36e85074e1a",
+          "eval_isolation_state": {
+            "learner": "24164b793d06103d69bf18a86eb3f5bf6fabe8ef66ea1f6ec2e02d52a63394b0",
+            "rng": {
+              "python": "5fa8e93262b5d8e2c068dff2be64600a9ff10c173e3cf6a68533cee790853ce3",
+              "numpy": "318b3218d0d55b6080123fcab23ab5dec46de3227314c00c6a6b94b562ee3e9b",
+              "torch": "cd787c06fb1d855716dabae9c393e2be59cacfcdb1777ae038b2e867fd627223",
+              "scenario": "2377ef167bda2ba85605267e1dbf8107f20c3829d73b94b657f3edad023cc806",
+              "action_space": "f16f87f687efa998f00a7446b457a0e144528d9d27bcdff6eaa4c83455983945",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 10240,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 25600,
+          "temperature": 0.0006408051704056561,
+          "native": {
+            "adam": {
+              "actor": 25088,
+              "critic": 25088,
+              "alpha": 25088
+            },
+            "replay_draws": 1605632,
+            "training_steps": 25600
+          },
+          "auxiliary": {
+            "batches": 25088,
+            "row_draws": 3211264,
+            "mean_mse": 0.049927381619909283,
+            "row_index_sha256": "9e184a5cfc5d1ac9e2a1cfaadea3884a8e8290c29ed6278c1daed89cb03cd72c",
+            "seconds": 14.87129190134874
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 196,
+              "sum_l2": 21.39192157110221,
+              "max_l2": 1.4769562019523
+            },
+            "critic": {
+              "count": 196,
+              "sum_l2": 150.3507599058882,
+              "max_l2": 6.874532225378248
+            },
+            "alpha": {
+              "count": 196,
+              "sum_l2": 574.4886469841003,
+              "max_l2": 3.4202065467834473
+            }
+          },
+          "interceptions": 0,
+          "sampled_terminals": 0,
+          "sampled_occurrences": 0,
+          "actor_sha256": "f8692c360e4ef54206873abe747b2a5694a698dbf2f7f8a52db5dd19b533bbdb",
+          "eval_isolation_state": {
+            "learner": "9deca516b12400a93614c647c373391ea14a5838984ee568c340388da900db57",
+            "rng": {
+              "python": "5fa8e93262b5d8e2c068dff2be64600a9ff10c173e3cf6a68533cee790853ce3",
+              "numpy": "7524d3c427dc3c8454967f8d26b2ff0740a4dd3cd6dd67e26d3c53c9dc8181fc",
+              "torch": "cc49bddb2300bdcb9bbc631595c8d331808b2e1c194e49491a511cae153d9438",
+              "scenario": "0925b4a5bd99562da35e4a670edfaeeea2dd5dc7e268dead024707eaa916d8ed",
+              "action_space": "f16f87f687efa998f00a7446b457a0e144528d9d27bcdff6eaa4c83455983945",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 25600,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 51200,
+          "temperature": 0.000874419987667352,
+          "native": {
+            "adam": {
+              "actor": 50688,
+              "critic": 50688,
+              "alpha": 50688
+            },
+            "replay_draws": 3244032,
+            "training_steps": 51200
+          },
+          "auxiliary": {
+            "batches": 50688,
+            "row_draws": 6488064,
+            "mean_mse": 0.03011372854907585,
+            "row_index_sha256": "9da0fff2e03db1eb287a0e458efa38f5fd7468c26ecccbb602dfa0420937b9a5",
+            "seconds": 28.36092863000522
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 396,
+              "sum_l2": 29.4767240324723,
+              "max_l2": 1.4769562019523
+            },
+            "critic": {
+              "count": 396,
+              "sum_l2": 193.8079697423164,
+              "max_l2": 6.874532225378248
+            },
+            "alpha": {
+              "count": 396,
+              "sum_l2": 637.1547301858664,
+              "max_l2": 3.4202065467834473
+            }
+          },
+          "interceptions": 68,
+          "sampled_terminals": 64,
+          "sampled_occurrences": 1204,
+          "actor_sha256": "20e85ee87d0ec6018cbb0811c1e02d18962a0314e1a1ed711fffbef8bdd9a342",
+          "eval_isolation_state": {
+            "learner": "ed63ace6e96d212e501f1f93529e1861399f93c2079499af7ab2d7a94b2619f9",
+            "rng": {
+              "python": "5fa8e93262b5d8e2c068dff2be64600a9ff10c173e3cf6a68533cee790853ce3",
+              "numpy": "e02bf319eff493a579a9ffe11222e2d1fec066a3a7883a86faa1e4f1dd3edec1",
+              "torch": "1fba085eb78ac43a6084822fa2a0baf0909657d5da3fb07f1c5edd18dcf3efbf",
+              "scenario": "d607c4fdd5fce5a413ee65238b06783847e64bd695ce6f56e70e19923d4c84b4",
+              "action_space": "f16f87f687efa998f00a7446b457a0e144528d9d27bcdff6eaa4c83455983945",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 51200,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 102400,
+          "temperature": 0.001299630617722869,
+          "native": {
+            "adam": {
+              "actor": 101888,
+              "critic": 101888,
+              "alpha": 101888
+            },
+            "replay_draws": 6520832,
+            "training_steps": 102400
+          },
+          "auxiliary": {
+            "batches": 101888,
+            "row_draws": 13041664,
+            "mean_mse": 0.021702507767772956,
+            "row_index_sha256": "a365c0bfadfed3e353da007515d0bd10803b6e0c2a8170dc3d690885498f74e2",
+            "seconds": 56.485978144512046
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 796,
+              "sum_l2": 55.9567444507388,
+              "max_l2": 1.4769562019523
+            },
+            "critic": {
+              "count": 796,
+              "sum_l2": 359.26345955767044,
+              "max_l2": 6.874532225378248
+            },
+            "alpha": {
+              "count": 796,
+              "sum_l2": 737.4438898433,
+              "max_l2": 3.4202065467834473
+            }
+          },
+          "interceptions": 254,
+          "sampled_terminals": 250,
+          "sampled_occurrences": 8048,
+          "actor_sha256": "59a42ea75418962f5608303773a378fa75647f5c8162907a4809c8ea60c44363",
+          "eval_isolation_state": {
+            "learner": "e10fab97ef761b1e45979eadbc6f0dfd89b893d712d141aba4a168c279b61716",
+            "rng": {
+              "python": "5fa8e93262b5d8e2c068dff2be64600a9ff10c173e3cf6a68533cee790853ce3",
+              "numpy": "ae589e6e88c453bbbee71a8c129810e383a08f17cc9fb3181f8c2decbc43248a",
+              "torch": "116ee451cc481d5550d2630f6cd88bd13e25139c9028c6ebbb48d70116ec5f0e",
+              "scenario": "31ba6209b7884166ffbb22769bed444edb410b201864bbdc0641b19a0cc957e1",
+              "action_space": "f16f87f687efa998f00a7446b457a0e144528d9d27bcdff6eaa4c83455983945",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 2400,
+            "replay_full": true
+          }
+        }
+      ],
+      "assessments": [
+        {
+          "step": 0,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 2516,
+          "counts": {
+            "interception": 20,
+            "save": 28,
+            "miss": 0,
+            "goal": 16
+          },
+          "rates_pct": {
+            "interception": 31.25,
+            "prevention": 75.0,
+            "active_defense": 75.0
+          },
+          "closing_m_s": 3.754228015158906,
+          "wall_fraction": 0.00044268065792692945,
+          "initial": 20,
+          "retained": 20,
+          "lost": 0,
+          "outside_initial": 0,
+          "retained_after_intermediate_loss": 0
+        },
+        {
+          "step": 10240,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 3102,
+          "counts": {
+            "interception": 1,
+            "save": 11,
+            "miss": 0,
+            "goal": 52
+          },
+          "rates_pct": {
+            "interception": 1.5625,
+            "prevention": 18.75,
+            "active_defense": 18.75
+          },
+          "closing_m_s": -0.2308967520981523,
+          "wall_fraction": 0.2951216476823476,
+          "initial": 20,
+          "retained": 1,
+          "lost": 19,
+          "outside_initial": 0,
+          "retained_after_intermediate_loss": 0
+        },
+        {
+          "step": 25600,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 2596,
+          "counts": {
+            "interception": 19,
+            "save": 26,
+            "miss": 0,
+            "goal": 19
+          },
+          "rates_pct": {
+            "interception": 29.6875,
+            "prevention": 70.3125,
+            "active_defense": 70.3125
+          },
+          "closing_m_s": 3.6030839920930853,
+          "wall_fraction": 0.00779898201891026,
+          "initial": 20,
+          "retained": 17,
+          "lost": 3,
+          "outside_initial": 2,
+          "retained_after_intermediate_loss": 16
+        },
+        {
+          "step": 51200,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 2476,
+          "counts": {
+            "interception": 23,
+            "save": 27,
+            "miss": 0,
+            "goal": 14
+          },
+          "rates_pct": {
+            "interception": 35.9375,
+            "prevention": 78.125,
+            "active_defense": 78.125
+          },
+          "closing_m_s": 3.7397592590765663,
+          "wall_fraction": 0.0,
+          "initial": 20,
+          "retained": 20,
+          "lost": 0,
+          "outside_initial": 3,
+          "retained_after_intermediate_loss": 19
+        },
+        {
+          "step": 102400,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 2532,
+          "counts": {
+            "interception": 23,
+            "save": 24,
+            "miss": 0,
+            "goal": 17
+          },
+          "rates_pct": {
+            "interception": 35.9375,
+            "prevention": 73.4375,
+            "active_defense": 73.4375
+          },
+          "closing_m_s": 3.6287879362956557,
+          "wall_fraction": 0.0,
+          "initial": 20,
+          "retained": 20,
+          "lost": 0,
+          "outside_initial": 3,
+          "retained_after_intermediate_loss": 19
+        },
+        {
+          "step": 102400,
+          "bank": "fresh",
+          "encounters": 200,
+          "steps": 7512,
+          "counts": {
+            "interception": 50,
+            "save": 91,
+            "miss": 0,
+            "goal": 59
+          },
+          "rates_pct": {
+            "interception": 25.0,
+            "prevention": 70.5,
+            "active_defense": 70.5
+          },
+          "closing_m_s": 3.5527429691515566,
+          "wall_fraction": 0.0
+        },
+        {
+          "step": 102400,
+          "bank": "adaptive",
+          "encounters": 100,
+          "steps": 3868,
+          "counts": {
+            "interception": 14,
+            "save": 11,
+            "miss": 0,
+            "goal": 75
+          },
+          "rates_pct": {
+            "interception": 14.000000000000002,
+            "prevention": 25.0,
+            "active_defense": 25.0
+          },
+          "closing_m_s": 3.579885485885957,
+          "wall_fraction": 0.0
+        }
+      ],
+      "supervision": {
+        "updates": 2000,
+        "rows_drawn": 256000,
+        "elapsed_s": 1.2515866670000833,
+        "last_batch_mse": 0.01243499293923378
+      },
+      "online_s": 542.3669948330062,
+      "eval_s": 5.557812582992483,
+      "final_sha256": "93a0debd6175732323dbbb340dfa48669677bb1cce795b099e3d5b8028c1ab75"
+    },
+    {
+      "arm": "ordinary",
+      "seed": 2102540002,
+      "training_ledger": {
+        "episodes": 2347,
+        "steps": 102361,
+        "unfinished_steps": 39,
+        "outcomes": {
+          "goal": 1464,
+          "save": 872,
+          "interception": 11
+        },
+        "wholly_stochastic_online": {
+          "goal": 1456,
+          "save": 870,
+          "interception": 11
+        },
+        "wholly_uniform_warmup": {
+          "goal": 7,
+          "save": 2
+        },
+        "crossing_warmup_boundary": {
+          "goal": 1
+        },
+        "first_interception": 49087
+      },
+      "checkpoints": [
+        {
+          "step": 0,
+          "temperature": 1.0,
+          "native": {
+            "adam": {
+              "actor": 0,
+              "critic": 0,
+              "alpha": 0
+            },
+            "replay_draws": 0,
+            "training_steps": 0
+          },
+          "auxiliary": {
+            "batches": 0,
+            "row_draws": 0
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 0,
+              "sum_l2": 0.0,
+              "max_l2": 0.0
+            },
+            "critic": {
+              "count": 0,
+              "sum_l2": 0.0,
+              "max_l2": 0.0
+            },
+            "alpha": {
+              "count": 0,
+              "sum_l2": 0.0,
+              "max_l2": 0.0
+            }
+          },
+          "interceptions": 0,
+          "sampled_terminals": 0,
+          "sampled_occurrences": 0,
+          "actor_sha256": "9a3dfeb2122a39a3045037e4fac6997aae80aecbfa3ca4a9da8ed56e5b7e1898",
+          "eval_isolation_state": {
+            "learner": "a5dfeb93a30f19c8c58f90fc0b6576c88a70636ab7e2c6f4880d6b65ca415d86",
+            "rng": {
+              "python": "7fb0d251647d346098e5fc21276d8aed17f4a2e4326fa91cbbf61ab3b5dd18fc",
+              "numpy": "426320380136cff78dd85ada637bfe5119d0e8278890ddf22f937ad1209f4f3d",
+              "torch": "5acf253509fd03c85947c46a60087b99fca1a2897ba7c562cbad35312470d7f5",
+              "scenario": "6c09635decb8153d3c12e3782a69fd2eb097426f912547d351a8647b27d5580a",
+              "action_space": "872683571e04e1140aa909b96aa9f091e44c58851d15c85e63a32b73dd93492c",
+              "queued_seeds": "d84e28ab453a79e40101aab349259753a86735ab49b12f5f9f63b5424955a368"
+            },
+            "replay_pos": 0,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 10240,
+          "temperature": 0.05376385524868965,
+          "native": {
+            "adam": {
+              "actor": 9728,
+              "critic": 9728,
+              "alpha": 9728
+            },
+            "replay_draws": 622592,
+            "training_steps": 10240
+          },
+          "auxiliary": {
+            "batches": 0,
+            "row_draws": 0
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 76,
+              "sum_l2": 17.35138918238661,
+              "max_l2": 1.0306598519131283
+            },
+            "critic": {
+              "count": 76,
+              "sum_l2": 100.9113370738402,
+              "max_l2": 5.2353530686343035
+            },
+            "alpha": {
+              "count": 76,
+              "sum_l2": 251.61895608901978,
+              "max_l2": 3.4242923259735107
+            }
+          },
+          "interceptions": 0,
+          "sampled_terminals": 0,
+          "sampled_occurrences": 0,
+          "actor_sha256": "8e9ac0f39858754af9b657d999dfbaa370ed3b45b1590b8d480ad39e9118e4f9",
+          "eval_isolation_state": {
+            "learner": "6ba423dfa2861e66394de079f9690dda8c0ba9cbb5863d0071cc0b0407487459",
+            "rng": {
+              "python": "bc17512e0496a4154ac9dfdbdbae0e9bf8f6ae0b3f044ba9b339336877f010fc",
+              "numpy": "4c4e63cc8233049ea85c2e572828d0d33ecae5ddae76597d7af9cdc2e70f692a",
+              "torch": "76a43e6e8e41050c567564d20ac6aa486c5e3e38d5b79cd4cb86cb1a6ffb265a",
+              "scenario": "94f9a15a8493aeacc56865a80047a6388f24548c2e76ab428003ff0c510e72ee",
+              "action_space": "61cc96902b73f4bf5a25900b259b93b49c66b6cb56cd9fd72d19ccec9727a20a",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 10240,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 25600,
+          "temperature": 0.0007797798607498407,
+          "native": {
+            "adam": {
+              "actor": 25088,
+              "critic": 25088,
+              "alpha": 25088
+            },
+            "replay_draws": 1605632,
+            "training_steps": 25600
+          },
+          "auxiliary": {
+            "batches": 0,
+            "row_draws": 0
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 196,
+              "sum_l2": 19.929919071727237,
+              "max_l2": 1.0306598519131283
+            },
+            "critic": {
+              "count": 196,
+              "sum_l2": 125.97436500947425,
+              "max_l2": 5.2353530686343035
+            },
+            "alpha": {
+              "count": 196,
+              "sum_l2": 540.906217455864,
+              "max_l2": 3.4242923259735107
+            }
+          },
+          "interceptions": 0,
+          "sampled_terminals": 0,
+          "sampled_occurrences": 0,
+          "actor_sha256": "1a5dbc2eb0a5d70b4e5e9e7d79febc970fd6f11882f5e419ddda85c87290fe2f",
+          "eval_isolation_state": {
+            "learner": "03e52ebed6cd2f6aed1dbef274e0e010289639093fdcdef26290f752b1055c51",
+            "rng": {
+              "python": "bc17512e0496a4154ac9dfdbdbae0e9bf8f6ae0b3f044ba9b339336877f010fc",
+              "numpy": "9f529861c1a02c53656872d5b83357ab2b442042377bd3445a04dd7d0c381dff",
+              "torch": "0617057205fc7c1d055710ce55f9000faca86d6c5e57fc93977df5fcf72c7aee",
+              "scenario": "fe35763cd8e707b663bb2f61275db8d38b3e935e024afd15364c9840dae57abe",
+              "action_space": "61cc96902b73f4bf5a25900b259b93b49c66b6cb56cd9fd72d19ccec9727a20a",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 25600,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 51200,
+          "temperature": 0.00043999135959893465,
+          "native": {
+            "adam": {
+              "actor": 50688,
+              "critic": 50688,
+              "alpha": 50688
+            },
+            "replay_draws": 3244032,
+            "training_steps": 51200
+          },
+          "auxiliary": {
+            "batches": 0,
+            "row_draws": 0
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 396,
+              "sum_l2": 24.68767083250667,
+              "max_l2": 1.0306598519131283
+            },
+            "critic": {
+              "count": 396,
+              "sum_l2": 170.95872977680543,
+              "max_l2": 5.2353530686343035
+            },
+            "alpha": {
+              "count": 396,
+              "sum_l2": 624.3274056687951,
+              "max_l2": 3.4242923259735107
+            }
+          },
+          "interceptions": 1,
+          "sampled_terminals": 1,
+          "sampled_occurrences": 4,
+          "actor_sha256": "26bfcc6a7c595c49bd02a5319d619df93d365b1717539c6d67987383d880f44c",
+          "eval_isolation_state": {
+            "learner": "8b21d44af3169eae3b5b5106a62e915f04bc7edb4354409173a181b7ed969ab3",
+            "rng": {
+              "python": "bc17512e0496a4154ac9dfdbdbae0e9bf8f6ae0b3f044ba9b339336877f010fc",
+              "numpy": "28de306ed6969aba3f5dada4c02433624399e4a76d46b089367772d78ce87993",
+              "torch": "59cf2b9bb824cc51a3a48e97ebf81c969785cc83b95e770b25ae8b33b34488a9",
+              "scenario": "a5a9d79988d390ba555db6eee370701007414ea4d139bf0ccc8ef7def3bd97a5",
+              "action_space": "61cc96902b73f4bf5a25900b259b93b49c66b6cb56cd9fd72d19ccec9727a20a",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 51200,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 102400,
+          "temperature": 0.0006188963307067752,
+          "native": {
+            "adam": {
+              "actor": 101888,
+              "critic": 101888,
+              "alpha": 101888
+            },
+            "replay_draws": 6520832,
+            "training_steps": 102400
+          },
+          "auxiliary": {
+            "batches": 0,
+            "row_draws": 0
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 796,
+              "sum_l2": 37.630120791226524,
+              "max_l2": 1.0306598519131283
+            },
+            "critic": {
+              "count": 796,
+              "sum_l2": 313.8362508184975,
+              "max_l2": 5.2353530686343035
+            },
+            "alpha": {
+              "count": 796,
+              "sum_l2": 781.2808920554817,
+              "max_l2": 3.4242923259735107
+            }
+          },
+          "interceptions": 11,
+          "sampled_terminals": 9,
+          "sampled_occurrences": 89,
+          "actor_sha256": "debbcc63ebf188aaf95d8a8da6e7a696e39cfc24d54d5a15833d60656b6783d8",
+          "eval_isolation_state": {
+            "learner": "fbd7c459c957c3f7213f924c2328464db34e97102ce4e96e7f81ae4da8a2fafc",
+            "rng": {
+              "python": "bc17512e0496a4154ac9dfdbdbae0e9bf8f6ae0b3f044ba9b339336877f010fc",
+              "numpy": "99a218c0772da15aed4b5d9fdc962ace0ea8d1a039a530f651d3b6edf9da891e",
+              "torch": "374d742a548b787632f818096c7a25a411ed5638cb74eb815b5db008e5794045",
+              "scenario": "7c4ee6ee4c074ead11d5b863c4c9ffca498051f2c010eff2f55530817402108f",
+              "action_space": "61cc96902b73f4bf5a25900b259b93b49c66b6cb56cd9fd72d19ccec9727a20a",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 2400,
+            "replay_full": true
+          }
+        }
+      ],
+      "assessments": [
+        {
+          "step": 0,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 2558,
+          "counts": {
+            "interception": 20,
+            "save": 26,
+            "miss": 0,
+            "goal": 18
+          },
+          "rates_pct": {
+            "interception": 31.25,
+            "prevention": 71.875,
+            "active_defense": 71.875
+          },
+          "closing_m_s": 3.664060651211709,
+          "wall_fraction": 0.004812235998852986,
+          "initial": 20,
+          "retained": 20,
+          "lost": 0,
+          "outside_initial": 0,
+          "retained_after_intermediate_loss": 0
+        },
+        {
+          "step": 10240,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 3113,
+          "counts": {
+            "interception": 0,
+            "save": 12,
+            "miss": 0,
+            "goal": 52
+          },
+          "rates_pct": {
+            "interception": 0.0,
+            "prevention": 18.75,
+            "active_defense": 18.75
+          },
+          "closing_m_s": -0.8269325077717172,
+          "wall_fraction": 0.34022323274080196,
+          "initial": 20,
+          "retained": 0,
+          "lost": 20,
+          "outside_initial": 0,
+          "retained_after_intermediate_loss": 0
+        },
+        {
+          "step": 25600,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 2909,
+          "counts": {
+            "interception": 4,
+            "save": 21,
+            "miss": 0,
+            "goal": 39
+          },
+          "rates_pct": {
+            "interception": 6.25,
+            "prevention": 39.0625,
+            "active_defense": 39.0625
+          },
+          "closing_m_s": 2.7287837867653826,
+          "wall_fraction": 0.0,
+          "initial": 20,
+          "retained": 4,
+          "lost": 16,
+          "outside_initial": 0,
+          "retained_after_intermediate_loss": 4
+        },
+        {
+          "step": 51200,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 3063,
+          "counts": {
+            "interception": 0,
+            "save": 25,
+            "miss": 0,
+            "goal": 39
+          },
+          "rates_pct": {
+            "interception": 0.0,
+            "prevention": 39.0625,
+            "active_defense": 39.0625
+          },
+          "closing_m_s": 0.24361798092769485,
+          "wall_fraction": 0.2170318313352625,
+          "initial": 20,
+          "retained": 0,
+          "lost": 20,
+          "outside_initial": 0,
+          "retained_after_intermediate_loss": 0
+        },
+        {
+          "step": 102400,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 2937,
+          "counts": {
+            "interception": 6,
+            "save": 14,
+            "miss": 0,
+            "goal": 44
+          },
+          "rates_pct": {
+            "interception": 9.375,
+            "prevention": 31.25,
+            "active_defense": 31.25
+          },
+          "closing_m_s": 2.5750768599399305,
+          "wall_fraction": 0.000419302358419658,
+          "initial": 20,
+          "retained": 4,
+          "lost": 16,
+          "outside_initial": 2,
+          "retained_after_intermediate_loss": 4
+        },
+        {
+          "step": 102400,
+          "bank": "fresh",
+          "encounters": 200,
+          "steps": 8285,
+          "counts": {
+            "interception": 19,
+            "save": 71,
+            "miss": 0,
+            "goal": 110
+          },
+          "rates_pct": {
+            "interception": 9.5,
+            "prevention": 45.0,
+            "active_defense": 45.0
+          },
+          "closing_m_s": 2.698626546634845,
+          "wall_fraction": 0.00029857731110976855
+        },
+        {
+          "step": 102400,
+          "bank": "adaptive",
+          "encounters": 100,
+          "steps": 4093,
+          "counts": {
+            "interception": 4,
+            "save": 4,
+            "miss": 0,
+            "goal": 92
+          },
+          "rates_pct": {
+            "interception": 4.0,
+            "prevention": 8.0,
+            "active_defense": 8.0
+          },
+          "closing_m_s": 2.6595611441500164,
+          "wall_fraction": 0.0
+        }
+      ],
+      "supervision": {
+        "updates": 2000,
+        "rows_drawn": 256000,
+        "elapsed_s": 1.3573788749999949,
+        "last_batch_mse": 0.012554504908621311
+      },
+      "online_s": 514.415674626005,
+      "eval_s": 6.811226917998283,
+      "final_sha256": "1bea9778eee4b656faff59a27f75caccb7bc2d8baa5412d0c70e8d907d85782c"
+    },
+    {
+      "arm": "auxiliary",
+      "seed": 2102540002,
+      "training_ledger": {
+        "episodes": 2370,
+        "steps": 102400,
+        "unfinished_steps": 0,
+        "outcomes": {
+          "goal": 1476,
+          "save": 833,
+          "interception": 61
+        },
+        "wholly_stochastic_online": {
+          "goal": 1468,
+          "save": 831,
+          "interception": 61
+        },
+        "wholly_uniform_warmup": {
+          "goal": 7,
+          "save": 2
+        },
+        "crossing_warmup_boundary": {
+          "goal": 1
+        },
+        "first_interception": 27372
+      },
+      "checkpoints": [
+        {
+          "step": 0,
+          "temperature": 1.0,
+          "native": {
+            "adam": {
+              "actor": 0,
+              "critic": 0,
+              "alpha": 0
+            },
+            "replay_draws": 0,
+            "training_steps": 0
+          },
+          "auxiliary": {
+            "batches": 0,
+            "row_draws": 0,
+            "mean_mse": null,
+            "row_index_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "seconds": 0.0
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 0,
+              "sum_l2": 0.0,
+              "max_l2": 0.0
+            },
+            "critic": {
+              "count": 0,
+              "sum_l2": 0.0,
+              "max_l2": 0.0
+            },
+            "alpha": {
+              "count": 0,
+              "sum_l2": 0.0,
+              "max_l2": 0.0
+            }
+          },
+          "interceptions": 0,
+          "sampled_terminals": 0,
+          "sampled_occurrences": 0,
+          "actor_sha256": "9a3dfeb2122a39a3045037e4fac6997aae80aecbfa3ca4a9da8ed56e5b7e1898",
+          "eval_isolation_state": {
+            "learner": "a5dfeb93a30f19c8c58f90fc0b6576c88a70636ab7e2c6f4880d6b65ca415d86",
+            "rng": {
+              "python": "7fb0d251647d346098e5fc21276d8aed17f4a2e4326fa91cbbf61ab3b5dd18fc",
+              "numpy": "426320380136cff78dd85ada637bfe5119d0e8278890ddf22f937ad1209f4f3d",
+              "torch": "5acf253509fd03c85947c46a60087b99fca1a2897ba7c562cbad35312470d7f5",
+              "scenario": "6c09635decb8153d3c12e3782a69fd2eb097426f912547d351a8647b27d5580a",
+              "action_space": "872683571e04e1140aa909b96aa9f091e44c58851d15c85e63a32b73dd93492c",
+              "queued_seeds": "d84e28ab453a79e40101aab349259753a86735ab49b12f5f9f63b5424955a368"
+            },
+            "replay_pos": 0,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 10240,
+          "temperature": 0.053771160542964935,
+          "native": {
+            "adam": {
+              "actor": 9728,
+              "critic": 9728,
+              "alpha": 9728
+            },
+            "replay_draws": 622592,
+            "training_steps": 10240
+          },
+          "auxiliary": {
+            "batches": 9728,
+            "row_draws": 1245184,
+            "mean_mse": 0.08019363122936116,
+            "row_index_sha256": "4a27bbcf485a5d9347832f5bb66b5ccd12cf278c583e125f97511e0fed12572a",
+            "seconds": 5.492412313469686
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 76,
+              "sum_l2": 18.14564202592667,
+              "max_l2": 0.9728738493930762
+            },
+            "critic": {
+              "count": 76,
+              "sum_l2": 119.4415988497458,
+              "max_l2": 5.857867182083738
+            },
+            "alpha": {
+              "count": 76,
+              "sum_l2": 251.3023157119751,
+              "max_l2": 3.4225070476531982
+            }
+          },
+          "interceptions": 0,
+          "sampled_terminals": 0,
+          "sampled_occurrences": 0,
+          "actor_sha256": "3bec14510713e68df6b79bd51c76463646f5aa525202e46c7023fe811af52c1a",
+          "eval_isolation_state": {
+            "learner": "05fd26ced71f755476f4765a5f9415c6b335d5a48a31be83d9bca6839e0c2cc6",
+            "rng": {
+              "python": "bc17512e0496a4154ac9dfdbdbae0e9bf8f6ae0b3f044ba9b339336877f010fc",
+              "numpy": "4c4e63cc8233049ea85c2e572828d0d33ecae5ddae76597d7af9cdc2e70f692a",
+              "torch": "76a43e6e8e41050c567564d20ac6aa486c5e3e38d5b79cd4cb86cb1a6ffb265a",
+              "scenario": "14617cc35142ab04af21673edb9afca3534bd1993d38320adc0835cc8a154a34",
+              "action_space": "61cc96902b73f4bf5a25900b259b93b49c66b6cb56cd9fd72d19ccec9727a20a",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 10240,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 25600,
+          "temperature": 0.0006260492955334485,
+          "native": {
+            "adam": {
+              "actor": 25088,
+              "critic": 25088,
+              "alpha": 25088
+            },
+            "replay_draws": 1605632,
+            "training_steps": 25600
+          },
+          "auxiliary": {
+            "batches": 25088,
+            "row_draws": 3211264,
+            "mean_mse": 0.0471448678478542,
+            "row_index_sha256": "e11435ccd8ac2692a69c6e03f4c85fa4a6863e55c86fc3a758ca5b9e5c1ba2eb",
+            "seconds": 13.47421276748355
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 196,
+              "sum_l2": 23.72351781129114,
+              "max_l2": 0.9728738493930762
+            },
+            "critic": {
+              "count": 196,
+              "sum_l2": 142.36367623427537,
+              "max_l2": 5.857867182083738
+            },
+            "alpha": {
+              "count": 196,
+              "sum_l2": 584.6459914445877,
+              "max_l2": 3.4225070476531982
+            }
+          },
+          "interceptions": 0,
+          "sampled_terminals": 0,
+          "sampled_occurrences": 0,
+          "actor_sha256": "ba0b6dc3db9a54b5c0201dfef5fe372ab4e819226eb6af6940e6a078292d53e8",
+          "eval_isolation_state": {
+            "learner": "f290374252422bebec6e5588e3b6f78f1fabb9ece379c3178f213ee533f8addf",
+            "rng": {
+              "python": "bc17512e0496a4154ac9dfdbdbae0e9bf8f6ae0b3f044ba9b339336877f010fc",
+              "numpy": "9f529861c1a02c53656872d5b83357ab2b442042377bd3445a04dd7d0c381dff",
+              "torch": "0617057205fc7c1d055710ce55f9000faca86d6c5e57fc93977df5fcf72c7aee",
+              "scenario": "1aa128f3ca8d3d20ad1e7fed5f44d197c65acf0eb853ae321eadecc32baa9681",
+              "action_space": "61cc96902b73f4bf5a25900b259b93b49c66b6cb56cd9fd72d19ccec9727a20a",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 25600,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 51200,
+          "temperature": 0.00045370974112302065,
+          "native": {
+            "adam": {
+              "actor": 50688,
+              "critic": 50688,
+              "alpha": 50688
+            },
+            "replay_draws": 3244032,
+            "training_steps": 51200
+          },
+          "auxiliary": {
+            "batches": 50688,
+            "row_draws": 6488064,
+            "mean_mse": 0.02755278198507694,
+            "row_index_sha256": "022c7c2d6651d31fd53c567d3e71fe696a139fe8d10bc3177bb7899098d50caf",
+            "seconds": 28.102440581526025
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 396,
+              "sum_l2": 30.680078083811456,
+              "max_l2": 0.9728738493930762
+            },
+            "critic": {
+              "count": 396,
+              "sum_l2": 183.02066172706262,
+              "max_l2": 5.857867182083738
+            },
+            "alpha": {
+              "count": 396,
+              "sum_l2": 666.9768318533897,
+              "max_l2": 3.4225070476531982
+            }
+          },
+          "interceptions": 5,
+          "sampled_terminals": 4,
+          "sampled_occurrences": 65,
+          "actor_sha256": "21b23438a53a5ec0cb78107c3e65e7daa9e52e419417bcb49c2d9af033423446",
+          "eval_isolation_state": {
+            "learner": "0b86a7b3acf28221171316fb468a365d22f921b05f575e270ade3690cdb715ac",
+            "rng": {
+              "python": "bc17512e0496a4154ac9dfdbdbae0e9bf8f6ae0b3f044ba9b339336877f010fc",
+              "numpy": "28de306ed6969aba3f5dada4c02433624399e4a76d46b089367772d78ce87993",
+              "torch": "59cf2b9bb824cc51a3a48e97ebf81c969785cc83b95e770b25ae8b33b34488a9",
+              "scenario": "670c013245999e5c0ab705167eafe98fb9f339a9d1378df4cc396cf4c78086f8",
+              "action_space": "61cc96902b73f4bf5a25900b259b93b49c66b6cb56cd9fd72d19ccec9727a20a",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 51200,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 102400,
+          "temperature": 0.000484825752209872,
+          "native": {
+            "adam": {
+              "actor": 101888,
+              "critic": 101888,
+              "alpha": 101888
+            },
+            "replay_draws": 6520832,
+            "training_steps": 102400
+          },
+          "auxiliary": {
+            "batches": 101888,
+            "row_draws": 13041664,
+            "mean_mse": 0.017993472834262288,
+            "row_index_sha256": "c498145548daee38cc1f99f8502f92c5be27bd47e81d091dd7500eb2ac5386bb",
+            "seconds": 56.31617419653776
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 796,
+              "sum_l2": 50.99380882031171,
+              "max_l2": 0.9728738493930762
+            },
+            "critic": {
+              "count": 796,
+              "sum_l2": 337.03132291767236,
+              "max_l2": 5.857867182083738
+            },
+            "alpha": {
+              "count": 796,
+              "sum_l2": 778.1970170326531,
+              "max_l2": 3.4225070476531982
+            }
+          },
+          "interceptions": 61,
+          "sampled_terminals": 56,
+          "sampled_occurrences": 1055,
+          "actor_sha256": "6cd2687dcf2669ab340d09e938cce9ef42f1ab8ef296b54bfe12247916dc3650",
+          "eval_isolation_state": {
+            "learner": "4b75955ef570b1b2e7ca060df5a556bf0cddb9791cc99a4e9f35635e0612cf5b",
+            "rng": {
+              "python": "bc17512e0496a4154ac9dfdbdbae0e9bf8f6ae0b3f044ba9b339336877f010fc",
+              "numpy": "99a218c0772da15aed4b5d9fdc962ace0ea8d1a039a530f651d3b6edf9da891e",
+              "torch": "374d742a548b787632f818096c7a25a411ed5638cb74eb815b5db008e5794045",
+              "scenario": "a99b48e1c4e2e178062c406391dbc27b63bc1d022ea3a52198a226a86bdd8f05",
+              "action_space": "61cc96902b73f4bf5a25900b259b93b49c66b6cb56cd9fd72d19ccec9727a20a",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 2400,
+            "replay_full": true
+          }
+        }
+      ],
+      "assessments": [
+        {
+          "step": 0,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 2558,
+          "counts": {
+            "interception": 20,
+            "save": 26,
+            "miss": 0,
+            "goal": 18
+          },
+          "rates_pct": {
+            "interception": 31.25,
+            "prevention": 71.875,
+            "active_defense": 71.875
+          },
+          "closing_m_s": 3.664060651211709,
+          "wall_fraction": 0.004812235998852986,
+          "initial": 20,
+          "retained": 20,
+          "lost": 0,
+          "outside_initial": 0,
+          "retained_after_intermediate_loss": 0
+        },
+        {
+          "step": 10240,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 3096,
+          "counts": {
+            "interception": 1,
+            "save": 10,
+            "miss": 0,
+            "goal": 53
+          },
+          "rates_pct": {
+            "interception": 1.5625,
+            "prevention": 17.1875,
+            "active_defense": 17.1875
+          },
+          "closing_m_s": 1.0064712837988465,
+          "wall_fraction": 0.25353538976659057,
+          "initial": 20,
+          "retained": 0,
+          "lost": 20,
+          "outside_initial": 1,
+          "retained_after_intermediate_loss": 0
+        },
+        {
+          "step": 25600,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 2892,
+          "counts": {
+            "interception": 5,
+            "save": 19,
+            "miss": 0,
+            "goal": 40
+          },
+          "rates_pct": {
+            "interception": 7.8125,
+            "prevention": 37.5,
+            "active_defense": 37.5
+          },
+          "closing_m_s": 3.1074659973288203,
+          "wall_fraction": 0.0,
+          "initial": 20,
+          "retained": 4,
+          "lost": 16,
+          "outside_initial": 1,
+          "retained_after_intermediate_loss": 4
+        },
+        {
+          "step": 51200,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 2933,
+          "counts": {
+            "interception": 5,
+            "save": 19,
+            "miss": 0,
+            "goal": 40
+          },
+          "rates_pct": {
+            "interception": 7.8125,
+            "prevention": 37.5,
+            "active_defense": 37.5
+          },
+          "closing_m_s": 2.2157434932988394,
+          "wall_fraction": 0.0635589163171216,
+          "initial": 20,
+          "retained": 4,
+          "lost": 16,
+          "outside_initial": 1,
+          "retained_after_intermediate_loss": 4
+        },
+        {
+          "step": 102400,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 2797,
+          "counts": {
+            "interception": 8,
+            "save": 27,
+            "miss": 0,
+            "goal": 29
+          },
+          "rates_pct": {
+            "interception": 12.5,
+            "prevention": 54.6875,
+            "active_defense": 54.6875
+          },
+          "closing_m_s": 2.7127689375750705,
+          "wall_fraction": 0.0004221726447310753,
+          "initial": 20,
+          "retained": 6,
+          "lost": 14,
+          "outside_initial": 2,
+          "retained_after_intermediate_loss": 6
+        },
+        {
+          "step": 102400,
+          "bank": "fresh",
+          "encounters": 200,
+          "steps": 7833,
+          "counts": {
+            "interception": 33,
+            "save": 97,
+            "miss": 0,
+            "goal": 70
+          },
+          "rates_pct": {
+            "interception": 16.5,
+            "prevention": 65.0,
+            "active_defense": 65.0
+          },
+          "closing_m_s": 3.021922975082337,
+          "wall_fraction": 0.0
+        },
+        {
+          "step": 102400,
+          "bank": "adaptive",
+          "encounters": 100,
+          "steps": 3904,
+          "counts": {
+            "interception": 12,
+            "save": 9,
+            "miss": 0,
+            "goal": 79
+          },
+          "rates_pct": {
+            "interception": 12.0,
+            "prevention": 21.0,
+            "active_defense": 21.0
+          },
+          "closing_m_s": 2.9837409781478823,
+          "wall_fraction": 0.0
+        }
+      ],
+      "supervision": {
+        "updates": 2000,
+        "rows_drawn": 256000,
+        "elapsed_s": 1.512754583003698,
+        "last_batch_mse": 0.012554504908621311
+      },
+      "online_s": 539.4163784570046,
+      "eval_s": 5.757764541005599,
+      "final_sha256": "30f2d415788e4701d659229beabcaa5cf684b6379187df90944157bf16f8648d"
+    },
+    {
+      "arm": "ordinary",
+      "seed": 2102540003,
+      "training_ledger": {
+        "episodes": 2433,
+        "steps": 102400,
+        "unfinished_steps": 0,
+        "outcomes": {
+          "goal": 1413,
+          "save": 833,
+          "interception": 187
+        },
+        "wholly_stochastic_online": {
+          "save": 830,
+          "goal": 1402,
+          "interception": 187
+        },
+        "wholly_uniform_warmup": {
+          "goal": 10,
+          "save": 3
+        },
+        "crossing_warmup_boundary": {
+          "goal": 1
+        },
+        "first_interception": 40339
+      },
+      "checkpoints": [
+        {
+          "step": 0,
+          "temperature": 1.0,
+          "native": {
+            "adam": {
+              "actor": 0,
+              "critic": 0,
+              "alpha": 0
+            },
+            "replay_draws": 0,
+            "training_steps": 0
+          },
+          "auxiliary": {
+            "batches": 0,
+            "row_draws": 0
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 0,
+              "sum_l2": 0.0,
+              "max_l2": 0.0
+            },
+            "critic": {
+              "count": 0,
+              "sum_l2": 0.0,
+              "max_l2": 0.0
+            },
+            "alpha": {
+              "count": 0,
+              "sum_l2": 0.0,
+              "max_l2": 0.0
+            }
+          },
+          "interceptions": 0,
+          "sampled_terminals": 0,
+          "sampled_occurrences": 0,
+          "actor_sha256": "98b1217a1000f2fa325a79b1c8c7b52511ecc9f963e2611ce1b7e5ec091a86cd",
+          "eval_isolation_state": {
+            "learner": "507173722fc473bf06c0d27ba1f3ce74d5c682516a227714768e899eea9239eb",
+            "rng": {
+              "python": "36e830f174d2330134623da44742630b6cabf39f13f7b72b7ccd40a81f71dd23",
+              "numpy": "47096d508002434f138f87946651cf27822e7f4795425bd155c0c326aa34872b",
+              "torch": "8292c2e8b776d65d90eaa9e39689fe158a3548e4b0726793f226dc49966c1950",
+              "scenario": "6c09635decb8153d3c12e3782a69fd2eb097426f912547d351a8647b27d5580a",
+              "action_space": "d869790452b0c86a8db0c252d86cd44bb0f3cf1455ff3e092d86ae7df1c305f1",
+              "queued_seeds": "dd58b4e5badf18856e520b68a5d6437f412d25d26edf3313d410e19b38bb78ce"
+            },
+            "replay_pos": 0,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 10240,
+          "temperature": 0.05372535064816475,
+          "native": {
+            "adam": {
+              "actor": 9728,
+              "critic": 9728,
+              "alpha": 9728
+            },
+            "replay_draws": 622592,
+            "training_steps": 10240
+          },
+          "auxiliary": {
+            "batches": 0,
+            "row_draws": 0
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 76,
+              "sum_l2": 21.533057493166414,
+              "max_l2": 1.7241431606463253
+            },
+            "critic": {
+              "count": 76,
+              "sum_l2": 99.51008788754694,
+              "max_l2": 4.741069267303989
+            },
+            "alpha": {
+              "count": 76,
+              "sum_l2": 251.23422265052795,
+              "max_l2": 3.4150643348693848
+            }
+          },
+          "interceptions": 0,
+          "sampled_terminals": 0,
+          "sampled_occurrences": 0,
+          "actor_sha256": "0e98b772bb22d9a41f921c3e1600e4ad1456d202720e7cc50c1277ba64fce4b4",
+          "eval_isolation_state": {
+            "learner": "7958f5df49ce707aeeec303b3e5243cd027f73f939d96748ee251248764448ae",
+            "rng": {
+              "python": "4e4a37d1d9b9a76771294ad4738753388469cd0356ea67204201b698d2c92d67",
+              "numpy": "c03dac9338ec31045959f7d21d0660a24ce5b340218566dae1e4710b292dd266",
+              "torch": "5a7b9627ec0e8850a7eec6dd462f9402781c3520f9cbb3fda721e9ca6c5e6738",
+              "scenario": "36c2d4f97bb96a946fdc5aade5a45be0d659731b53d23d9ca5bede1cb9f80768",
+              "action_space": "fdbe796ebe037100ff938470feadc9e73d8350b9ac6d1e36f09d56f5e98a5b65",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 10240,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 25600,
+          "temperature": 0.0006285355193540454,
+          "native": {
+            "adam": {
+              "actor": 25088,
+              "critic": 25088,
+              "alpha": 25088
+            },
+            "replay_draws": 1605632,
+            "training_steps": 25600
+          },
+          "auxiliary": {
+            "batches": 0,
+            "row_draws": 0
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 196,
+              "sum_l2": 24.550724297821798,
+              "max_l2": 1.7241431606463253
+            },
+            "critic": {
+              "count": 196,
+              "sum_l2": 120.60226569850963,
+              "max_l2": 4.741069267303989
+            },
+            "alpha": {
+              "count": 196,
+              "sum_l2": 575.5205079317093,
+              "max_l2": 3.4150643348693848
+            }
+          },
+          "interceptions": 0,
+          "sampled_terminals": 0,
+          "sampled_occurrences": 0,
+          "actor_sha256": "6ef3aa3c52159d993a58cf20dae6fa40954b0a855210edd6adad2b80d346028b",
+          "eval_isolation_state": {
+            "learner": "e381edcf3f0d85ac98dc8352b83fdb1100a5c6a685cea455c39f35db3d2ba972",
+            "rng": {
+              "python": "4e4a37d1d9b9a76771294ad4738753388469cd0356ea67204201b698d2c92d67",
+              "numpy": "a75ba3b099c3816420364d0add32a491d239b00c101fe9e3910e17f9c55b681a",
+              "torch": "640a032504e1ec1652ec4fb29e22ea0975cd79e8edd1a4ffd511ff5435158540",
+              "scenario": "2ff2249b1fe6b5e86819cea5928f3d676148320e09e9fcddab5a763c843e5a6e",
+              "action_space": "fdbe796ebe037100ff938470feadc9e73d8350b9ac6d1e36f09d56f5e98a5b65",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 25600,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 51200,
+          "temperature": 0.0006961309118196368,
+          "native": {
+            "adam": {
+              "actor": 50688,
+              "critic": 50688,
+              "alpha": 50688
+            },
+            "replay_draws": 3244032,
+            "training_steps": 51200
+          },
+          "auxiliary": {
+            "batches": 0,
+            "row_draws": 0
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 396,
+              "sum_l2": 27.9307985879713,
+              "max_l2": 1.7241431606463253
+            },
+            "critic": {
+              "count": 396,
+              "sum_l2": 147.12208959341035,
+              "max_l2": 4.741069267303989
+            },
+            "alpha": {
+              "count": 396,
+              "sum_l2": 674.0445256978273,
+              "max_l2": 3.4150643348693848
+            }
+          },
+          "interceptions": 8,
+          "sampled_terminals": 8,
+          "sampled_occurrences": 47,
+          "actor_sha256": "5879124a9959e8ddb90e9c161c63754b1a02b7a73a795615e2c44b1524400f50",
+          "eval_isolation_state": {
+            "learner": "a782530709259bb3740dd47ba08531dd80cdb9aa648771bd5e22c9c1d8224865",
+            "rng": {
+              "python": "4e4a37d1d9b9a76771294ad4738753388469cd0356ea67204201b698d2c92d67",
+              "numpy": "5923bb26def9a9f86a62aa3cd8ce1b75669288f3971b4f30a2b826ccfa07b287",
+              "torch": "85ab85fb0751134e5f1286cbf49536f10338f65f5202be2de543593f38df32aa",
+              "scenario": "3f337cdc865a54e6ee3853ee01688ddf3890cbb57b128922e8105fcd71e41941",
+              "action_space": "fdbe796ebe037100ff938470feadc9e73d8350b9ac6d1e36f09d56f5e98a5b65",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 51200,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 102400,
+          "temperature": 0.0017686770297586918,
+          "native": {
+            "adam": {
+              "actor": 101888,
+              "critic": 101888,
+              "alpha": 101888
+            },
+            "replay_draws": 6520832,
+            "training_steps": 102400
+          },
+          "auxiliary": {
+            "batches": 0,
+            "row_draws": 0
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 796,
+              "sum_l2": 38.33591794696212,
+              "max_l2": 1.7241431606463253
+            },
+            "critic": {
+              "count": 796,
+              "sum_l2": 251.24072527913918,
+              "max_l2": 4.741069267303989
+            },
+            "alpha": {
+              "count": 796,
+              "sum_l2": 789.3815286438912,
+              "max_l2": 3.4150643348693848
+            }
+          },
+          "interceptions": 187,
+          "sampled_terminals": 181,
+          "sampled_occurrences": 3505,
+          "actor_sha256": "bb5e2ed037c0d89c50a9bf253e5085c6a3397926f6a4c0dd6ff6aa2934a05ab8",
+          "eval_isolation_state": {
+            "learner": "49fbbe518a5acc2a7cb4268f3287ab5a8dc8e26c39a0c399fa018f8f3f1496a5",
+            "rng": {
+              "python": "4e4a37d1d9b9a76771294ad4738753388469cd0356ea67204201b698d2c92d67",
+              "numpy": "f1885219ac5f18b31de34ea401dc401aebfca73c289674a81a2d5685a8432f62",
+              "torch": "1f34b6f069825ab8d80e2e88b0eb036759a2b112a87c04d79ea4241b2053d97f",
+              "scenario": "31531b950ef5f65972c4dc7f4a3c1668c5b86c9a2a7e06db38e6f9edcf25cd7c",
+              "action_space": "fdbe796ebe037100ff938470feadc9e73d8350b9ac6d1e36f09d56f5e98a5b65",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 2400,
+            "replay_full": true
+          }
+        }
+      ],
+      "assessments": [
+        {
+          "step": 0,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 2567,
+          "counts": {
+            "interception": 19,
+            "save": 24,
+            "miss": 0,
+            "goal": 21
+          },
+          "rates_pct": {
+            "interception": 29.6875,
+            "prevention": 67.1875,
+            "active_defense": 67.1875
+          },
+          "closing_m_s": 3.715020117369891,
+          "wall_fraction": 0.0017613866284909717,
+          "initial": 19,
+          "retained": 19,
+          "lost": 0,
+          "outside_initial": 0,
+          "retained_after_intermediate_loss": 0
+        },
+        {
+          "step": 10240,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 3121,
+          "counts": {
+            "interception": 0,
+            "save": 4,
+            "miss": 0,
+            "goal": 60
+          },
+          "rates_pct": {
+            "interception": 0.0,
+            "prevention": 6.25,
+            "active_defense": 6.25
+          },
+          "closing_m_s": -0.7855186744130227,
+          "wall_fraction": 0.48697809011988424,
+          "initial": 19,
+          "retained": 0,
+          "lost": 19,
+          "outside_initial": 0,
+          "retained_after_intermediate_loss": 0
+        },
+        {
+          "step": 25600,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 3046,
+          "counts": {
+            "interception": 0,
+            "save": 18,
+            "miss": 0,
+            "goal": 46
+          },
+          "rates_pct": {
+            "interception": 0.0,
+            "prevention": 28.125,
+            "active_defense": 28.125
+          },
+          "closing_m_s": 0.8435621336823893,
+          "wall_fraction": 0.009921455146754856,
+          "initial": 19,
+          "retained": 0,
+          "lost": 19,
+          "outside_initial": 0,
+          "retained_after_intermediate_loss": 0
+        },
+        {
+          "step": 51200,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 2692,
+          "counts": {
+            "interception": 13,
+            "save": 25,
+            "miss": 0,
+            "goal": 26
+          },
+          "rates_pct": {
+            "interception": 20.3125,
+            "prevention": 59.375,
+            "active_defense": 59.375
+          },
+          "closing_m_s": 3.257261376887357,
+          "wall_fraction": 0.002582930254296466,
+          "initial": 19,
+          "retained": 13,
+          "lost": 6,
+          "outside_initial": 0,
+          "retained_after_intermediate_loss": 13
+        },
+        {
+          "step": 102400,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 2587,
+          "counts": {
+            "interception": 20,
+            "save": 27,
+            "miss": 0,
+            "goal": 17
+          },
+          "rates_pct": {
+            "interception": 31.25,
+            "prevention": 73.4375,
+            "active_defense": 73.4375
+          },
+          "closing_m_s": 3.330170233278072,
+          "wall_fraction": 0.00477681227270069,
+          "initial": 19,
+          "retained": 16,
+          "lost": 3,
+          "outside_initial": 4,
+          "retained_after_intermediate_loss": 16
+        },
+        {
+          "step": 102400,
+          "bank": "fresh",
+          "encounters": 200,
+          "steps": 7533,
+          "counts": {
+            "interception": 47,
+            "save": 100,
+            "miss": 0,
+            "goal": 53
+          },
+          "rates_pct": {
+            "interception": 23.5,
+            "prevention": 73.5,
+            "active_defense": 73.5
+          },
+          "closing_m_s": 3.3459908762994663,
+          "wall_fraction": 0.0001529050906133678
+        },
+        {
+          "step": 102400,
+          "bank": "adaptive",
+          "encounters": 100,
+          "steps": 3886,
+          "counts": {
+            "interception": 16,
+            "save": 10,
+            "miss": 0,
+            "goal": 74
+          },
+          "rates_pct": {
+            "interception": 16.0,
+            "prevention": 26.0,
+            "active_defense": 26.0
+          },
+          "closing_m_s": 3.51462133928078,
+          "wall_fraction": 0.0
+        }
+      ],
+      "supervision": {
+        "updates": 2000,
+        "rows_drawn": 256000,
+        "elapsed_s": 1.3578728749998845,
+        "last_batch_mse": 0.016490792855620384
+      },
+      "online_s": 469.67021404099796,
+      "eval_s": 6.4339243750000605,
+      "final_sha256": "4da3d7f1175dd379f97163a4004a3958e94e87f446144f3a04097a88c89a2ca4"
+    },
+    {
+      "arm": "auxiliary",
+      "seed": 2102540003,
+      "training_ledger": {
+        "episodes": 2446,
+        "steps": 102394,
+        "unfinished_steps": 6,
+        "outcomes": {
+          "goal": 1388,
+          "save": 858,
+          "interception": 200
+        },
+        "wholly_stochastic_online": {
+          "save": 855,
+          "goal": 1377,
+          "interception": 200
+        },
+        "wholly_uniform_warmup": {
+          "goal": 10,
+          "save": 3
+        },
+        "crossing_warmup_boundary": {
+          "goal": 1
+        },
+        "first_interception": 27343
+      },
+      "checkpoints": [
+        {
+          "step": 0,
+          "temperature": 1.0,
+          "native": {
+            "adam": {
+              "actor": 0,
+              "critic": 0,
+              "alpha": 0
+            },
+            "replay_draws": 0,
+            "training_steps": 0
+          },
+          "auxiliary": {
+            "batches": 0,
+            "row_draws": 0,
+            "mean_mse": null,
+            "row_index_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "seconds": 0.0
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 0,
+              "sum_l2": 0.0,
+              "max_l2": 0.0
+            },
+            "critic": {
+              "count": 0,
+              "sum_l2": 0.0,
+              "max_l2": 0.0
+            },
+            "alpha": {
+              "count": 0,
+              "sum_l2": 0.0,
+              "max_l2": 0.0
+            }
+          },
+          "interceptions": 0,
+          "sampled_terminals": 0,
+          "sampled_occurrences": 0,
+          "actor_sha256": "98b1217a1000f2fa325a79b1c8c7b52511ecc9f963e2611ce1b7e5ec091a86cd",
+          "eval_isolation_state": {
+            "learner": "507173722fc473bf06c0d27ba1f3ce74d5c682516a227714768e899eea9239eb",
+            "rng": {
+              "python": "36e830f174d2330134623da44742630b6cabf39f13f7b72b7ccd40a81f71dd23",
+              "numpy": "47096d508002434f138f87946651cf27822e7f4795425bd155c0c326aa34872b",
+              "torch": "8292c2e8b776d65d90eaa9e39689fe158a3548e4b0726793f226dc49966c1950",
+              "scenario": "6c09635decb8153d3c12e3782a69fd2eb097426f912547d351a8647b27d5580a",
+              "action_space": "d869790452b0c86a8db0c252d86cd44bb0f3cf1455ff3e092d86ae7df1c305f1",
+              "queued_seeds": "dd58b4e5badf18856e520b68a5d6437f412d25d26edf3313d410e19b38bb78ce"
+            },
+            "replay_pos": 0,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 10240,
+          "temperature": 0.05376577749848366,
+          "native": {
+            "adam": {
+              "actor": 9728,
+              "critic": 9728,
+              "alpha": 9728
+            },
+            "replay_draws": 622592,
+            "training_steps": 10240
+          },
+          "auxiliary": {
+            "batches": 9728,
+            "row_draws": 1245184,
+            "mean_mse": 0.10442756194219041,
+            "row_index_sha256": "c70e4d640581cebc8dab887d9d3fad284afdf7819d20a66bce6b6cd2c4afe8c1",
+            "seconds": 5.409210731973872
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 76,
+              "sum_l2": 22.33235412017825,
+              "max_l2": 1.7026384914388237
+            },
+            "critic": {
+              "count": 76,
+              "sum_l2": 118.11658883314209,
+              "max_l2": 5.3316898488765965
+            },
+            "alpha": {
+              "count": 76,
+              "sum_l2": 249.78929543495178,
+              "max_l2": 3.4563910961151123
+            }
+          },
+          "interceptions": 0,
+          "sampled_terminals": 0,
+          "sampled_occurrences": 0,
+          "actor_sha256": "bf39be2a7df4e90269bf1179984fb34c65d16be4b33d2cbdd0f6d36f512e4c81",
+          "eval_isolation_state": {
+            "learner": "cbce03f2eaf0723e77312089852e0c7e4487eeb31d9b980d1e6215938315d64b",
+            "rng": {
+              "python": "4e4a37d1d9b9a76771294ad4738753388469cd0356ea67204201b698d2c92d67",
+              "numpy": "c03dac9338ec31045959f7d21d0660a24ce5b340218566dae1e4710b292dd266",
+              "torch": "5a7b9627ec0e8850a7eec6dd462f9402781c3520f9cbb3fda721e9ca6c5e6738",
+              "scenario": "36c2d4f97bb96a946fdc5aade5a45be0d659731b53d23d9ca5bede1cb9f80768",
+              "action_space": "fdbe796ebe037100ff938470feadc9e73d8350b9ac6d1e36f09d56f5e98a5b65",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 10240,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 25600,
+          "temperature": 0.0006228522397577763,
+          "native": {
+            "adam": {
+              "actor": 25088,
+              "critic": 25088,
+              "alpha": 25088
+            },
+            "replay_draws": 1605632,
+            "training_steps": 25600
+          },
+          "auxiliary": {
+            "batches": 25088,
+            "row_draws": 3211264,
+            "mean_mse": 0.06376785904961123,
+            "row_index_sha256": "6eab88491254cacb5b798a11f4c326ded37fba866fd9488fc7216f26535cc8d8",
+            "seconds": 13.938819699164014
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 196,
+              "sum_l2": 27.499715524209314,
+              "max_l2": 1.7026384914388237
+            },
+            "critic": {
+              "count": 196,
+              "sum_l2": 139.04688506526992,
+              "max_l2": 5.3316898488765965
+            },
+            "alpha": {
+              "count": 196,
+              "sum_l2": 561.9771735668182,
+              "max_l2": 3.4563910961151123
+            }
+          },
+          "interceptions": 0,
+          "sampled_terminals": 0,
+          "sampled_occurrences": 0,
+          "actor_sha256": "2795952cc08f37903ce58eea82c8c94a994cfe6799de90733484c2b0c89df1ac",
+          "eval_isolation_state": {
+            "learner": "f577f82b137137bb61d8cd74a7c64a03e578dac869208c7b7e2e660644b9b2e1",
+            "rng": {
+              "python": "4e4a37d1d9b9a76771294ad4738753388469cd0356ea67204201b698d2c92d67",
+              "numpy": "a75ba3b099c3816420364d0add32a491d239b00c101fe9e3910e17f9c55b681a",
+              "torch": "640a032504e1ec1652ec4fb29e22ea0975cd79e8edd1a4ffd511ff5435158540",
+              "scenario": "75991e5a09a84d80606bef7fdc4f7bf40f63e62ce1a239a5b5a8f6efe8983eed",
+              "action_space": "fdbe796ebe037100ff938470feadc9e73d8350b9ac6d1e36f09d56f5e98a5b65",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 25600,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 51200,
+          "temperature": 0.0008179484866559505,
+          "native": {
+            "adam": {
+              "actor": 50688,
+              "critic": 50688,
+              "alpha": 50688
+            },
+            "replay_draws": 3244032,
+            "training_steps": 51200
+          },
+          "auxiliary": {
+            "batches": 50688,
+            "row_draws": 6488064,
+            "mean_mse": 0.03739413180534085,
+            "row_index_sha256": "d9de7af68422961153ce5e55c164611101f89ff374e15f025369bbe8131a3886",
+            "seconds": 31.099443444800272
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 396,
+              "sum_l2": 34.700845166649216,
+              "max_l2": 1.7026384914388237
+            },
+            "critic": {
+              "count": 396,
+              "sum_l2": 168.66440692050085,
+              "max_l2": 5.3316898488765965
+            },
+            "alpha": {
+              "count": 396,
+              "sum_l2": 643.647428393364,
+              "max_l2": 3.4563910961151123
+            }
+          },
+          "interceptions": 70,
+          "sampled_terminals": 66,
+          "sampled_occurrences": 1151,
+          "actor_sha256": "a7d7f7ce0db5fee2ae11ab4185219da3f8aa12fc20b238633c92e6ae1e1b0d59",
+          "eval_isolation_state": {
+            "learner": "4dc851356c3559174a8fef17a3dac9093f487d77d1fbda040fa57deadd3e3447",
+            "rng": {
+              "python": "4e4a37d1d9b9a76771294ad4738753388469cd0356ea67204201b698d2c92d67",
+              "numpy": "5923bb26def9a9f86a62aa3cd8ce1b75669288f3971b4f30a2b826ccfa07b287",
+              "torch": "85ab85fb0751134e5f1286cbf49536f10338f65f5202be2de543593f38df32aa",
+              "scenario": "8583441b7d0d7ea4991e103ccc45804485ac4ed617b82dbc62682be339eab24a",
+              "action_space": "fdbe796ebe037100ff938470feadc9e73d8350b9ac6d1e36f09d56f5e98a5b65",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 51200,
+            "replay_full": false
+          }
+        },
+        {
+          "step": 102400,
+          "temperature": 0.0010053562000393867,
+          "native": {
+            "adam": {
+              "actor": 101888,
+              "critic": 101888,
+              "alpha": 101888
+            },
+            "replay_draws": 6520832,
+            "training_steps": 102400
+          },
+          "auxiliary": {
+            "batches": 101888,
+            "row_draws": 13041664,
+            "mean_mse": 0.025245849135113237,
+            "row_index_sha256": "4ba613b501688db5d315094758065a85878f41fc9ffd325b7c986b64e1d8522b",
+            "seconds": 63.78091356267396
+          },
+          "grad_l2": {
+            "actor": {
+              "count": 796,
+              "sum_l2": 58.251867175785335,
+              "max_l2": 1.7026384914388237
+            },
+            "critic": {
+              "count": 796,
+              "sum_l2": 297.77852311895646,
+              "max_l2": 5.3316898488765965
+            },
+            "alpha": {
+              "count": 796,
+              "sum_l2": 743.8385577145964,
+              "max_l2": 3.4563910961151123
+            }
+          },
+          "interceptions": 200,
+          "sampled_terminals": 197,
+          "sampled_occurrences": 7026,
+          "actor_sha256": "83e151652b20c8c7898fe168e57cea2b19077e298307bccb860f540bb19c73a7",
+          "eval_isolation_state": {
+            "learner": "e72f2420951f91ccb3732a56418f3aa56ab50bf922db6431c70ecfbc3c32b18c",
+            "rng": {
+              "python": "4e4a37d1d9b9a76771294ad4738753388469cd0356ea67204201b698d2c92d67",
+              "numpy": "f1885219ac5f18b31de34ea401dc401aebfca73c289674a81a2d5685a8432f62",
+              "torch": "1f34b6f069825ab8d80e2e88b0eb036759a2b112a87c04d79ea4241b2053d97f",
+              "scenario": "26f193f18eb3946bcf736d39712293e64c45dba5a0ca9643f058bb4c465e07a0",
+              "action_space": "fdbe796ebe037100ff938470feadc9e73d8350b9ac6d1e36f09d56f5e98a5b65",
+              "queued_seeds": "c34471c4a15bfd0b375317adf034586f264c65b773ce0c0a840b210a40079a6d"
+            },
+            "replay_pos": 2400,
+            "replay_full": true
+          }
+        }
+      ],
+      "assessments": [
+        {
+          "step": 0,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 2567,
+          "counts": {
+            "interception": 19,
+            "save": 24,
+            "miss": 0,
+            "goal": 21
+          },
+          "rates_pct": {
+            "interception": 29.6875,
+            "prevention": 67.1875,
+            "active_defense": 67.1875
+          },
+          "closing_m_s": 3.715020117369891,
+          "wall_fraction": 0.0017613866284909717,
+          "initial": 19,
+          "retained": 19,
+          "lost": 0,
+          "outside_initial": 0,
+          "retained_after_intermediate_loss": 0
+        },
+        {
+          "step": 10240,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 3124,
+          "counts": {
+            "interception": 0,
+            "save": 4,
+            "miss": 0,
+            "goal": 60
+          },
+          "rates_pct": {
+            "interception": 0.0,
+            "prevention": 6.25,
+            "active_defense": 6.25
+          },
+          "closing_m_s": -0.8087974968612234,
+          "wall_fraction": 0.25423728813559315,
+          "initial": 19,
+          "retained": 0,
+          "lost": 19,
+          "outside_initial": 0,
+          "retained_after_intermediate_loss": 0
+        },
+        {
+          "step": 25600,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 2610,
+          "counts": {
+            "interception": 15,
+            "save": 32,
+            "miss": 0,
+            "goal": 17
+          },
+          "rates_pct": {
+            "interception": 23.4375,
+            "prevention": 73.4375,
+            "active_defense": 73.4375
+          },
+          "closing_m_s": 3.340614960555617,
+          "wall_fraction": 0.010743566039258908,
+          "initial": 19,
+          "retained": 12,
+          "lost": 7,
+          "outside_initial": 3,
+          "retained_after_intermediate_loss": 12
+        },
+        {
+          "step": 51200,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 2469,
+          "counts": {
+            "interception": 23,
+            "save": 28,
+            "miss": 0,
+            "goal": 13
+          },
+          "rates_pct": {
+            "interception": 35.9375,
+            "prevention": 79.6875,
+            "active_defense": 79.6875
+          },
+          "closing_m_s": 3.7592287017506454,
+          "wall_fraction": 0.0,
+          "initial": 19,
+          "retained": 19,
+          "lost": 0,
+          "outside_initial": 4,
+          "retained_after_intermediate_loss": 19
+        },
+        {
+          "step": 102400,
+          "bank": "diagnostic",
+          "encounters": 64,
+          "steps": 2619,
+          "counts": {
+            "interception": 15,
+            "save": 29,
+            "miss": 0,
+            "goal": 20
+          },
+          "rates_pct": {
+            "interception": 23.4375,
+            "prevention": 68.75,
+            "active_defense": 68.75
+          },
+          "closing_m_s": 3.3646862208565818,
+          "wall_fraction": 0.0021676522111725204,
+          "initial": 19,
+          "retained": 13,
+          "lost": 6,
+          "outside_initial": 2,
+          "retained_after_intermediate_loss": 13
+        },
+        {
+          "step": 102400,
+          "bank": "fresh",
+          "encounters": 200,
+          "steps": 7671,
+          "counts": {
+            "interception": 36,
+            "save": 107,
+            "miss": 0,
+            "goal": 57
+          },
+          "rates_pct": {
+            "interception": 18.0,
+            "prevention": 71.5,
+            "active_defense": 71.5
+          },
+          "closing_m_s": 3.2993549821327197,
+          "wall_fraction": 0.002409222724107075
+        },
+        {
+          "step": 102400,
+          "bank": "adaptive",
+          "encounters": 100,
+          "steps": 3972,
+          "counts": {
+            "interception": 14,
+            "save": 8,
+            "miss": 0,
+            "goal": 78
+          },
+          "rates_pct": {
+            "interception": 14.000000000000002,
+            "prevention": 22.0,
+            "active_defense": 22.0
+          },
+          "closing_m_s": 3.2788121942174464,
+          "wall_fraction": 0.0
+        }
+      ],
+      "supervision": {
+        "updates": 2000,
+        "rows_drawn": 256000,
+        "elapsed_s": 2.38228108399926,
+        "last_batch_mse": 0.016490792855620384
+      },
+      "online_s": 611.0503582079982,
+      "eval_s": 6.150486918006209,
+      "final_sha256": "eab7c8a2484987b6e12731461945c87c42b137a9fbc6001be3f3b613a4e57e41"
+    }
+  ],
+  "pairing": [
+    {
+      "seed": 2102540001,
+      "witnesses": {
+        "initial": {
+          "learner": "ae00c6d3de0cde1be8de950b89566eb7f6ba4b0b11ca6f9ceb36356b9e66411c",
+          "rng": {
+            "python": "93d5e13cc7809982a0f2cfbb1c0d844410cd78bed99a6db65947843ad35b1393",
+            "numpy": "efabfe508d6349aa423ec58849877a8e56c3b1d6f7c8e1abf48a5bcef11b1f5d",
+            "torch": "e1919185f5faf8d701aab5554196f47c1409e462b6286c103b07f3848bf50ddc",
+            "scenario": "6c09635decb8153d3c12e3782a69fd2eb097426f912547d351a8647b27d5580a",
+            "action_space": "c491bca9e200325486eca77959ea3fc4cc4999f32c96dc8b5c93accf10189f0d",
+            "queued_seeds": "7c7a7ce602088a9fcc5f4131d077b7cb5f435c97a1459885b1083974dda4f54e"
+          },
+          "replay_pos": 0,
+          "replay_full": false
+        },
+        "prefit": {
+          "learner": "1f9d6842f9581c4d219d1679a1f7a613b6e740d7e4f07fbc3b2f7aafdfbbc5cf",
+          "rng": {
+            "python": "93d5e13cc7809982a0f2cfbb1c0d844410cd78bed99a6db65947843ad35b1393",
+            "numpy": "efabfe508d6349aa423ec58849877a8e56c3b1d6f7c8e1abf48a5bcef11b1f5d",
+            "torch": "e1919185f5faf8d701aab5554196f47c1409e462b6286c103b07f3848bf50ddc",
+            "scenario": "6c09635decb8153d3c12e3782a69fd2eb097426f912547d351a8647b27d5580a",
+            "action_space": "c491bca9e200325486eca77959ea3fc4cc4999f32c96dc8b5c93accf10189f0d",
+            "queued_seeds": "7c7a7ce602088a9fcc5f4131d077b7cb5f435c97a1459885b1083974dda4f54e"
+          },
+          "replay_pos": 0,
+          "replay_full": false
+        },
+        "warmup": {
+          "replay": "9fc0d77a7d73d9d34fe570d4f8ea610f875ca8e28ca52f1416bdea5d094c1c5f",
+          "reset_state": {
+            "bit_generator": "PCG64",
+            "state": {
+              "state": 83178162674981109202662521638346636948,
+              "inc": 267239479624469457892204092940106882723
+            },
+            "has_uint32": 0,
+            "uinteger": 4271946331
+          }
+        },
+        "initial_diagnostics": {
+          "sha256": "569c68f16fed7d3a1810a08cbc8e32b943392c234357ae08e553ada86283b8ae"
+        }
+      }
+    },
+    {
+      "seed": 2102540002,
+      "witnesses": {
+        "initial": {
+          "learner": "8b0287e090f279f7c03e2543a1bb9b8705d664f6c3ee091020312b15a4ec12c3",
+          "rng": {
+            "python": "7fb0d251647d346098e5fc21276d8aed17f4a2e4326fa91cbbf61ab3b5dd18fc",
+            "numpy": "426320380136cff78dd85ada637bfe5119d0e8278890ddf22f937ad1209f4f3d",
+            "torch": "5acf253509fd03c85947c46a60087b99fca1a2897ba7c562cbad35312470d7f5",
+            "scenario": "6c09635decb8153d3c12e3782a69fd2eb097426f912547d351a8647b27d5580a",
+            "action_space": "872683571e04e1140aa909b96aa9f091e44c58851d15c85e63a32b73dd93492c",
+            "queued_seeds": "d84e28ab453a79e40101aab349259753a86735ab49b12f5f9f63b5424955a368"
+          },
+          "replay_pos": 0,
+          "replay_full": false
+        },
+        "prefit": {
+          "learner": "a5dfeb93a30f19c8c58f90fc0b6576c88a70636ab7e2c6f4880d6b65ca415d86",
+          "rng": {
+            "python": "7fb0d251647d346098e5fc21276d8aed17f4a2e4326fa91cbbf61ab3b5dd18fc",
+            "numpy": "426320380136cff78dd85ada637bfe5119d0e8278890ddf22f937ad1209f4f3d",
+            "torch": "5acf253509fd03c85947c46a60087b99fca1a2897ba7c562cbad35312470d7f5",
+            "scenario": "6c09635decb8153d3c12e3782a69fd2eb097426f912547d351a8647b27d5580a",
+            "action_space": "872683571e04e1140aa909b96aa9f091e44c58851d15c85e63a32b73dd93492c",
+            "queued_seeds": "d84e28ab453a79e40101aab349259753a86735ab49b12f5f9f63b5424955a368"
+          },
+          "replay_pos": 0,
+          "replay_full": false
+        },
+        "warmup": {
+          "replay": "4dcee3640536bb5b37888bccc771967809b56b903af854670f650b01c21f4ebd",
+          "reset_state": {
+            "bit_generator": "PCG64",
+            "state": {
+              "state": 214065785280052082011892622111321891895,
+              "inc": 316147509218864320920292434455751763943
+            },
+            "has_uint32": 0,
+            "uinteger": 1520347716
+          }
+        },
+        "initial_diagnostics": {
+          "sha256": "003b4268d377c2bbf60b24f00b3469191837af5e52123ddd0097ab0101878821"
+        }
+      }
+    },
+    {
+      "seed": 2102540003,
+      "witnesses": {
+        "initial": {
+          "learner": "7c1b1aa7b2247afa71020dbc5995029e52d2b243c80edae299eee1cb885eb929",
+          "rng": {
+            "python": "36e830f174d2330134623da44742630b6cabf39f13f7b72b7ccd40a81f71dd23",
+            "numpy": "47096d508002434f138f87946651cf27822e7f4795425bd155c0c326aa34872b",
+            "torch": "8292c2e8b776d65d90eaa9e39689fe158a3548e4b0726793f226dc49966c1950",
+            "scenario": "6c09635decb8153d3c12e3782a69fd2eb097426f912547d351a8647b27d5580a",
+            "action_space": "d869790452b0c86a8db0c252d86cd44bb0f3cf1455ff3e092d86ae7df1c305f1",
+            "queued_seeds": "dd58b4e5badf18856e520b68a5d6437f412d25d26edf3313d410e19b38bb78ce"
+          },
+          "replay_pos": 0,
+          "replay_full": false
+        },
+        "prefit": {
+          "learner": "507173722fc473bf06c0d27ba1f3ce74d5c682516a227714768e899eea9239eb",
+          "rng": {
+            "python": "36e830f174d2330134623da44742630b6cabf39f13f7b72b7ccd40a81f71dd23",
+            "numpy": "47096d508002434f138f87946651cf27822e7f4795425bd155c0c326aa34872b",
+            "torch": "8292c2e8b776d65d90eaa9e39689fe158a3548e4b0726793f226dc49966c1950",
+            "scenario": "6c09635decb8153d3c12e3782a69fd2eb097426f912547d351a8647b27d5580a",
+            "action_space": "d869790452b0c86a8db0c252d86cd44bb0f3cf1455ff3e092d86ae7df1c305f1",
+            "queued_seeds": "dd58b4e5badf18856e520b68a5d6437f412d25d26edf3313d410e19b38bb78ce"
+          },
+          "replay_pos": 0,
+          "replay_full": false
+        },
+        "warmup": {
+          "replay": "a6dff06ceb5c860023a08625fbc57b9838b9402d374a76ca8c76e71dd5e1a268",
+          "reset_state": {
+            "bit_generator": "PCG64",
+            "state": {
+              "state": 39852945483439953484731384872831862654,
+              "inc": 250567108549068352233506649916756417553
+            },
+            "has_uint32": 0,
+            "uinteger": 2050956754
+          }
+        },
+        "initial_diagnostics": {
+          "sha256": "d3a0416ff7f3fcda83af65f6ff62ee432f5b66e71a6b6a799adef84b68e4adc7"
+        }
+      }
+    }
+  ]
+}
