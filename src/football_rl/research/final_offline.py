@@ -135,12 +135,12 @@ def _training_view(fit, root, plan):
     return chosen
 
 
-def _rng_block(root, ref, block):
+def _rng_block(root, ref, block, *, pilot=False):
     manifest = data.read_json(root, ref)
     require(
         manifest["schema"] == "football-final-offline-rng/v1"
-        and len(manifest["blocks"]) == 3,
-        "Require three paired offline RNG blocks",
+        and len(manifest["blocks"]) == (1 if pilot else 3),
+        "Incorrect number of offline RNG blocks",
     )
     all_seeds = []
     for entry in manifest["blocks"]:
@@ -204,10 +204,11 @@ def _actions(actor, device):
     )
 
 
-def _checkpoint(root, folder, model, fit, rng):
+def _checkpoint(root, folder, model, fit, rng, scope):
     path = folder / "checkpoint.pt"
     payload = dict(
         schema="football-final-offline-checkpoint/v1",
+        scope=scope,
         method=model.method,
         config_sha256=CONFIG_SHA,
         fit=asdict(fit),
@@ -225,12 +226,49 @@ def _checkpoint(root, folder, model, fit, rng):
 def fit_offline(
     fit: Fit, *, factory: Factory | None, run: Execution, output_root: str
 ) -> Artifact:
+    return _fit(fit, factory=factory, run=run, output_root=output_root, pilot=False)
+
+
+def fit_pilot(
+    fit: Fit, *, factory: Factory | None, run: Execution, output_root: str
+) -> Artifact:
+    """Registered eight-batch timing slice. Every input and debit is local to the pilot."""
+    return _fit(fit, factory=factory, run=run, output_root=output_root, pilot=True)
+
+
+def _fit(fit, *, factory, run, output_root, pilot):
     require(
         factory is None and fit.algorithm in ("bc", "iql"),
         "Offline fit cannot accept a factory",
     )
     root = data.custody_root(output_root)
     plan = data._registered_plan(root, fit.execution_plan, run)
+    scope = "f1-pilot" if pilot else "f1-production"
+    # Historical F1B manufactured fixtures predate scope. A live pilot can never
+    # fall through to the production reader or its scientific dose.
+    trusted_scope = run._spec.get(
+        "scope", "f1-production" if run._spec.get("kind") == "fixture" else None
+    )
+    require(
+        trusted_scope == scope and plan.get("scope", "f1-production") == scope,
+        "Offline execution scope mismatch",
+    )
+    version, recipe = data.DESIGN["conditions"][fit.condition]
+    batches = 8 if pilot else data.DESIGN["offline_batches"]
+    require(
+        plan.get("offline_batches", batches if not pilot else None) == batches,
+        "Offline dose mismatch",
+    )
+    if pilot:
+        require(
+            fit.block == 0
+            and fit.condition in ("B", "D")
+            and plan["cell"] == f"{fit.algorithm}.0.{fit.condition}"
+            and plan["views"]["B"] == plan["views"]["D"] == asdict(fit.dataset_view)
+            and plan["rng_manifest"] == asdict(fit.rng_manifest)
+            and plan["environments"][version] == asdict(fit.environment_seal),
+            "Unregistered compact pilot inputs",
+        )
     inputs = {
         k: getattr(fit, k)
         for k in ("environment_seal", "rng_manifest", "dataset_view", "execution_plan")
@@ -243,8 +281,12 @@ def fit_offline(
         _without_env(),
     ):
         cfg = _config()
-        train = _training_view(fit, root, plan)
-        seed = _rng_block(root, fit.rng_manifest, fit.block)
+        train = (
+            data.pilot_prefit_rows(fit.dataset_view, version=version, output_root=root)
+            if pilot
+            else _training_view(fit, root, plan)
+        )
+        seed = _rng_block(root, fit.rng_manifest, fit.block, pilot=pilot)
         torch.set_num_threads(cfg["torch_threads"])
         model = native.Learner(
             fit.algorithm,
@@ -261,12 +303,10 @@ def fit_offline(
         }
         rng = np.random.default_rng(seed["offline_row"])
         initial_rng = rng.bit_generator.state
-        version, recipe = data.DESIGN["conditions"][fit.condition]
-        batches = data.DESIGN["offline_batches"]
         sampled, batch_hashes = _optimize(
             model, train, recipe, rng, batches, run, plan["cell"]
         )
-        checkpoint = _checkpoint(root, folder, model, fit, rng)
+        checkpoint = _checkpoint(root, folder, model, fit, rng, scope)
         with custody(root):
             deployed = load_offline(checkpoint, algorithm=fit.algorithm, device="cpu")
             require(
@@ -281,6 +321,8 @@ def fit_offline(
             dict(
                 schema="football-final-offline-fit/v1",
                 native_source=NATIVE_SOURCE,
+                scope=scope,
+                data_source_version="v1" if pilot else version,
                 fit=asdict(fit),
                 version=version,
                 recipe=recipe,
