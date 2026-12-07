@@ -208,18 +208,33 @@ def cross(r, root, claim):
     )
 
 
-def strategy(r, root, claim):
+def strategy(r, root, claim, recovery=None):
     path = root / r["receipt_path"]
     out = path.parent
-    complete = q.read(path)
     entry = q.read(out / "entry.json")
     q.require(
-        entry["source"] == r["source_commit"]
-        and entry["claim"] == claim
-        and entry["weights"] == complete["weights_after"],
-        "source or frozen weights",
+        entry["source"] == r["source_commit"] and entry["claim"] == claim,
+        "entry source",
     )
-    for name, h in complete["files"].items():
+    if recovery:
+        q.require(not path.exists(), "stopped attempt must retain absent completion")
+        path = out / "stopped.json"
+        complete = q.read(path)
+        q.require("int64" in complete["error"], "expected native stop")
+        seals = q.read(q.HERE / "receipts/r3-stopped-files.json")
+        summary = json.loads(
+            subprocess.check_output(["git", "-C", root, "show", recovery])
+        )
+    else:
+        complete = q.read(path)
+        q.require(
+            entry["weights"] == complete["weights_after"]
+            and complete["fits"] == complete["retries"] == 0,
+            "frozen weights or fit",
+        )
+        seals = complete["files"]
+        summary = q.read(out / "summary.json")
+    for name, h in seals.items():
         q.require(q.digest((out / name).read_bytes()) == h, "file seal")
     cfg = pinned(r, "config")
     q.require(
@@ -228,7 +243,6 @@ def strategy(r, root, claim):
         "registered model identity",
     )
     ids = pinned(r, "allowlist")
-    summary = q.read(out / "summary.json")
     attempts = iter(readlines(out / "attempts.jsonl"))
     total = 0
     resets = 0
@@ -330,9 +344,11 @@ def strategy(r, root, claim):
         and total == complete["steps"] <= 1228800,
         "total exposure",
     )
-    q.require(complete["fits"] == complete["retries"] == 0, "fit or retry")
+
     return dict(
         stages=result,
+        recovered_summary_ref=recovery,
+        native_status="stopped" if recovery else "finished",
         resets=resets,
         steps=total,
         fits=0,
@@ -347,11 +363,19 @@ if __name__ == "__main__":
     (release,) = [
         e for e in log if e["kind"] == "release" and e["claim"] == acquire["claim"]
     ]
-    q.require(release["status"] == "finished", "incomplete scientific attempt")
     r = acquire["grant"]["reviewed_reservation"]
-    results = {"r4-cross": cross, "r3-strategy": strategy}[job](
-        r, q.WORKSPACE / r["checkout"], acquire["claim"]
-    )
+    root = q.WORKSPACE / r["checkout"]
+    if job == "r3-strategy" and release["status"] == "failed":
+        q.require(
+            len(sys.argv) == 3 and release["exit_code"] == 1,
+            "supply separately pinned saved-ledger summary",
+        )
+        results = strategy(r, root, acquire["claim"], sys.argv[2])
+    else:
+        q.require(release["status"] == "finished", "incomplete scientific attempt")
+        results = {"r4-cross": cross, "r3-strategy": strategy}[job](
+            r, root, acquire["claim"]
+        )
     print(
         json.dumps(
             dict(

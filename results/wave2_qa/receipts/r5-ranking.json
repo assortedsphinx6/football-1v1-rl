@@ -1,0 +1,14 @@
+{
+  "job": "r5-ranking",
+  "source": "bd4f4534afc08a3f564f7b279ffdb490012a6a38",
+  "reservation_sha256": "0c582092b4c34d23474e071a9b7d13cdadd1cd06cdf36b69ad26ce96c4dfe55b",
+  "native_receipt_sha256": "17a104f3f2fbfc13d2fbf30357b26d494a12dfc07675c09ddb5bea0ab7badf90",
+  "parent_manifest_sha256": "7007d2bee9d23c3c7e9c06efceab2759657eb36da1f40a626fb49bc7e7787298",
+  "scheduler_s": 13.63299249999909,
+  "prefix_replays": 64,
+  "prefix_steps": 1212,
+  "suffix_restores": 512,
+  "suffix_steps": 9799,
+  "checked_statistics": 132,
+  "updates": 0
+}

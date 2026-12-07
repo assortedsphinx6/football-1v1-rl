@@ -1,0 +1,20 @@
+{
+  "r5-offline": {
+    "intervals_matched": 72
+  },
+  "r4-cross": {
+    "intervals_matched": 5
+  },
+  "r2-prefit": {
+    "intervals_matched": 12
+  },
+  "r2-ppo": {
+    "intervals_matched": 16
+  },
+  "r3-strategy": {
+    "intervals_matched": 13
+  },
+  "joint-ranking": {
+    "intervals_matched": 24
+  }
+}

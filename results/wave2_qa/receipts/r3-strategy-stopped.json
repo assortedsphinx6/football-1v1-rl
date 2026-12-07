@@ -1,0 +1,54 @@
+{
+  "job": "r3-strategy",
+  "source": "7b9f01436d455f8b40e245c001a6b55d31a02447",
+  "reservation_sha256": "04e42a917bc5637b53d7ae22213a9ec0789f4a82bba3b7e39a7f4d54434c0378",
+  "elapsed_s": 71.72577291699781,
+  "stages": {
+    "geometry": {
+      "resets": 4096,
+      "steps": 170408,
+      "physical_starts": 256,
+      "goal_delta_pp": {
+        "greedy": 0.0,
+        "rush": -19.53125,
+        "ppo-s0": 0.0,
+        "ppo-s1": 0.0,
+        "ppo-s2": 0.0,
+        "sac-s0": 0.0,
+        "sac-s1": -0.78125,
+        "sac-s2": -3.515625
+      },
+      "learned_panel_seed_sd_pp": {
+        "ppo": 0.0,
+        "sac": 1.8460217290049252
+      }
+    },
+    "risk": {
+      "resets": 2048,
+      "steps": 89304,
+      "physical_starts": 64,
+      "goal_delta_pp": {
+        "rush": 3.3203125,
+        "angle": 6.640625
+      },
+      "learned_panel_seed_sd_pp": {}
+    },
+    "steering": {
+      "resets": 1536,
+      "steps": 63853,
+      "physical_starts": 128,
+      "goal_delta_pp": {
+        "rush": -0.78125,
+        "angle": 0.0,
+        "sac-s1": 3.125
+      },
+      "learned_panel_seed_sd_pp": {}
+    }
+  },
+  "recovered_summary_ref": "7927c6192d1ddb8b590e3dab32c30c59677e449c:results/r3_wave2/evidence/summary.json",
+  "native_status": "stopped",
+  "resets": 7680,
+  "steps": 323565,
+  "fits": 0,
+  "native_receipt_sha256": "bdbfcba6a85c84b00331698764386140eb2f51f92d4a12f7ce2e933ae7060924"
+}

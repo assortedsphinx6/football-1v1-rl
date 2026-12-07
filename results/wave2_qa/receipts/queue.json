@@ -1,0 +1,252 @@
+{
+  "reservations": {
+    "r5-offline": {
+      "commit": "7dd51616ff0f0a28a88e8bea99fb391cd29d4f96",
+      "reservation_sha256": "11a4b2f0c07b200c2b7f027ffcb6d6d59ffe2a1be1b45b19ef59ed80ff9c726e",
+      "runner": "scripts/r5b/worker.py",
+      "argv": [
+        "--registered-r5b"
+      ],
+      "cells": 48,
+      "cap_s": 3000,
+      "sealed_files": 19
+    },
+    "r4-cross": {
+      "commit": "7a10757f97eea0ad47b2dde93466cae9414f1723",
+      "reservation_sha256": "a6477ddb177a8d266b928213994017bbb54fa2e49c7e5dd59d0a69422b1fbf20",
+      "runner": "results/r4/wave2/driver.py",
+      "argv": [
+        "execute"
+      ],
+      "cells": 22,
+      "cap_s": 900,
+      "sealed_files": 44
+    },
+    "r3-strategy": {
+      "commit": "7b9f01436d455f8b40e245c001a6b55d31a02447",
+      "reservation_sha256": "04e42a917bc5637b53d7ae22213a9ec0789f4a82bba3b7e39a7f4d54434c0378",
+      "runner": "results/r3_wave2/worker.py",
+      "argv": [],
+      "cells": 32,
+      "cap_s": 600,
+      "sealed_files": 55
+    },
+    "r2-prefit": {
+      "commit": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+      "reservation_sha256": "defd2c77d66a40b074fe28006bf0858ed7f38c6041227a1639790671e8142c1d",
+      "runner": "results/r2_wave2/execute.py",
+      "argv": [
+        "r2-prefit"
+      ],
+      "cells": 3,
+      "cap_s": 420,
+      "sealed_files": 54
+    },
+    "r2-ppo": {
+      "commit": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+      "reservation_sha256": "cc550b22f14e352d83b0394818544672974e1717067d233e03cba87e729a0bbc",
+      "runner": "results/r2_wave2/execute.py",
+      "argv": [
+        "r2-ppo"
+      ],
+      "cells": 6,
+      "cap_s": 1100,
+      "sealed_files": 49
+    },
+    "joint-ranking": {
+      "commit": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+      "reservation_sha256": "e05d99aeb7edb31dd3cfbc5ba23879e0b9a05e478c307bda8418aab3c05847ae",
+      "runner": "results/r2_wave2/execute.py",
+      "argv": [
+        "joint-ranking"
+      ],
+      "cells": 8,
+      "cap_s": 760,
+      "sealed_files": 53
+    },
+    "r5-ranking": {
+      "commit": "bd4f4534afc08a3f564f7b279ffdb490012a6a38",
+      "reservation_sha256": "0c582092b4c34d23474e071a9b7d13cdadd1cd06cdf36b69ad26ce96c4dfe55b",
+      "runner": "scripts/r5b/rank.py",
+      "argv": [
+        "--registered-ranking"
+      ],
+      "cells": 4,
+      "cap_s": 600,
+      "sealed_files": 14
+    }
+  },
+  "claims": [
+    {
+      "job": "r5-offline",
+      "lane": "short",
+      "claim": "f60dc4f8c677476caa4b69157ffca9f9",
+      "supervisor": [
+        60336,
+        1796600296.42501
+      ],
+      "acquire_unix": 1796600296.706343,
+      "end_unix": 1796603296.7030241,
+      "available_ram": 3750035456,
+      "disk_free": 36789211136,
+      "calendar_remaining_s": 22843.29697585106,
+      "worker_remaining_s": 10800,
+      "worker": [
+        60353,
+        1796600296.708599
+      ],
+      "status": "finished",
+      "exit_code": 0,
+      "elapsed_s": 1051.7848858329999,
+      "within_cap": true
+    },
+    {
+      "job": "r4-cross",
+      "lane": "short",
+      "claim": "478cebb75285494b9435181802268f0a",
+      "supervisor": [
+        63054,
+        1796600453.51578
+      ],
+      "acquire_unix": 1796601478.7419798,
+      "end_unix": 1796602378.735369,
+      "available_ram": 4994891776,
+      "disk_free": 36733820928,
+      "calendar_remaining_s": 21661.264631032944,
+      "worker_remaining_s": 9748.215114167,
+      "worker": [
+        72270,
+        1796601478.744733
+      ],
+      "status": "finished",
+      "exit_code": 0,
+      "elapsed_s": 28.25377729200045,
+      "within_cap": true
+    },
+    {
+      "job": "r2-prefit",
+      "lane": "short",
+      "claim": "0873ab6afa5540879fd8c9d4f8eb8cf3",
+      "supervisor": [
+        63054,
+        1796600453.51578
+      ],
+      "acquire_unix": 1796601510.198914,
+      "end_unix": 1796601930.194196,
+      "available_ram": 5036326912,
+      "disk_free": 36756148224,
+      "calendar_remaining_s": 21629.805804014206,
+      "worker_remaining_s": 9719.961336875,
+      "worker": [
+        72458,
+        1796601510.200674
+      ],
+      "status": "finished",
+      "exit_code": 0,
+      "elapsed_s": 14.735828708002373,
+      "within_cap": true
+    },
+    {
+      "job": "r2-ppo",
+      "lane": "short",
+      "claim": "e8da92a153784903879920ba8bd37501",
+      "supervisor": [
+        63054,
+        1796600453.51578
+      ],
+      "acquire_unix": 1796601528.108861,
+      "end_unix": 1796602628.102211,
+      "available_ram": 5069733888,
+      "disk_free": 36737835008,
+      "calendar_remaining_s": 21611.897789001465,
+      "worker_remaining_s": 9705.225508166997,
+      "worker": [
+        72634,
+        1796601528.110711
+      ],
+      "status": "finished",
+      "exit_code": 0,
+      "elapsed_s": 168.75967108400073,
+      "within_cap": true
+    },
+    {
+      "job": "r3-strategy",
+      "lane": "short",
+      "claim": "20aeebff0a7d40dc9d80ff36276ced49",
+      "supervisor": [
+        63054,
+        1796600453.51578
+      ],
+      "acquire_unix": 1796601700.130312,
+      "end_unix": 1796602300.120739,
+      "available_ram": 5090738176,
+      "disk_free": 36716720128,
+      "calendar_remaining_s": 21439.879261016846,
+      "worker_remaining_s": 9536.465837082997,
+      "worker": [
+        74191,
+        1796601700.134377
+      ],
+      "status": "failed",
+      "exit_code": 1,
+      "elapsed_s": 71.72577291699781,
+      "within_cap": true
+    },
+    {
+      "job": "joint-ranking",
+      "lane": "short",
+      "claim": "a0f7ec510b404525a4b18b42f82c5dcb",
+      "supervisor": [
+        63054,
+        1796600453.51578
+      ],
+      "acquire_unix": 1796601781.4453068,
+      "end_unix": 1796602541.436131,
+      "available_ram": 5081366528,
+      "disk_free": 36628942848,
+      "calendar_remaining_s": 21358.56386899948,
+      "worker_remaining_s": 9464.740064165999,
+      "worker": [
+        75331,
+        1796601781.447495
+      ],
+      "status": "finished",
+      "exit_code": 0,
+      "elapsed_s": 35.90074258399909,
+      "within_cap": true
+    },
+    {
+      "job": "r5-ranking",
+      "lane": "short",
+      "claim": "8d2b8fe5565543aa8e2a2f702d1a54a5",
+      "supervisor": [
+        76243,
+        1796601911.453048
+      ],
+      "acquire_unix": 1796601911.762182,
+      "end_unix": 1796602511.754148,
+      "available_ram": 4981342208,
+      "disk_free": 36579508224,
+      "calendar_remaining_s": 21228.24585199356,
+      "worker_remaining_s": 9428.839321582,
+      "worker": [
+        76269,
+        1796601911.76444
+      ],
+      "status": "finished",
+      "exit_code": 0,
+      "elapsed_s": 13.63299249999909,
+      "within_cap": true
+    }
+  ],
+  "open_claim": null,
+  "charged_s": {
+    "short": 1384.7936709179994
+  },
+  "remaining_s": {
+    "short": 9415.206329082
+  },
+  "events": 57,
+  "head_sha256": "85d29efa0ab56d98adfd34f47f89e7c03e4e5d27388a19d827bfa6cf9bcff4de",
+  "as_of": "2026-12-06T18:06:29.104137-06:00"
+}

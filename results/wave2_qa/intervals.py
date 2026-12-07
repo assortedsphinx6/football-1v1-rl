@@ -1,6 +1,8 @@
 """Recompute published 95% intervals from saved whole-start outcomes on one CPU thread."""
 
 from collections import defaultdict
+from itertools import combinations
+import subprocess
 import json
 import os
 import sys
@@ -222,6 +224,142 @@ def cross(root, r):
     return count
 
 
+def strategy(root, r):
+    directory = (root / r["receipt_path"]).parent
+    stop = q.HERE / "receipts/r3-strategy-stopped.json"
+    if (directory / "stopped.json").exists():
+        ref = q.read(stop)["recovered_summary_ref"]
+        summaries = json.loads(
+            subprocess.check_output(["git", "-C", root, "show", ref])
+        )
+    else:
+        summaries = q.read(directory / "summary.json")
+    cfg = pinned(r, "config")
+    allocation = pinned(r, "allowlist")
+    count = 0
+    for stage_index, (stage, spec) in enumerate(cfg["studies"].items()):
+        outcomes = {}
+        signs = {}
+        for row in readlines(directory / (stage + ".jsonl")):
+            sid = row["scenario_id"]
+            outcomes[
+                sid, row["keeper"], row["aim"], row["arm"], row["timing"], row["draw"]
+            ] = int(row["detail"] == "goal")
+            signs[sid] = row["scenario"]["start_y"] >= 0
+        ids = allocation[stage]
+        groups = defaultdict(list)
+        for j, sid in enumerate(ids):
+            groups[(sid % 2, signs[sid]) if stage == "geometry" else 0].append(j)
+        w = weights(
+            np.random.default_rng(cfg["rng_domains"]["bootstrap"][0] + stage_index),
+            groups.values(),
+            len(ids),
+            cfg["bootstrap_draws"],
+        ) / len(ids)
+        for keeper in spec["keepers"]:
+
+            def score(sid, aim, arm="A0", timing="fixed", draw=0):
+                return outcomes[sid, keeper, aim, arm, timing, draw]
+
+            if stage == "steering":
+                differences = [
+                    score(sid, "actual", "A4", "reactive")
+                    - score(sid, "actual", "A2", "reactive")
+                    - score(sid, "actual", "A4", "fixed")
+                    + score(sid, "actual", "A2", "fixed")
+                    for sid in ids
+                ]
+                key = keeper + "/goal/interaction"
+            else:
+                a, b = spec["aims"]
+                differences = [
+                    np.mean(
+                        [
+                            score(sid, b, draw=d) - score(sid, a, draw=d)
+                            for d in range(spec["draws"])
+                        ]
+                    )
+                    for sid in ids
+                ]
+                key = keeper + "/goal"
+            check(100 * (w @ differences), summaries[stage]["contrasts"][key]["ci"])
+            count += 1
+    return count
+
+
+def ranking(root, r):
+    out = (root / r["receipt_path"]).parent
+    data = defaultdict(list)
+    states = {}
+    for row in readlines(out / "raw/suffixes.jsonl"):
+        states[row["sid"]] = (row["phase"], row["opponent"])
+        data[row["sid"], str(row["seed"]), row["command"]].append(row)
+    seeds = sorted(r["checkpoints"])
+    ids = sorted(states)
+    cells = np.zeros((len(ids), len(seeds), 2, 2))
+    for j, id_ in enumerate(ids):
+        for k, seed in enumerate(seeds):
+            for a, b in combinations(("actor", "greedy", "hold", "rush"), 2):
+                x, y = data[id_, seed, a], data[id_, seed, b]
+                dup = (
+                    max(
+                        abs(u - v) for u, v in zip(x[0]["projected"], y[0]["projected"])
+                    )
+                    <= 1e-7
+                )
+                dq = min(x[0]["q"]) - min(y[0]["q"])
+                for m, metric in enumerate(("hard", "soft")):
+                    dr = np.mean([e[metric] for e in x]) - np.mean(
+                        [e[metric] for e in y]
+                    )
+                    if not dup and abs(dr) > 1e-10 and abs(dq) > 1e-10:
+                        cells[j, k, m, 1] += 1
+                        cells[j, k, m, 0] += int(dq * dr > 0)
+    all_groups = [
+        [i for i, sid in enumerate(ids) if states[sid] == (phase, opp)]
+        for phase in ("possession", "flight")
+        for opp in ("direct", "dribbling")
+    ]
+    w = weights(
+        np.random.default_rng(r["rng_domains"]["bootstrap"][0]),
+        all_groups,
+        len(ids),
+        20000,
+        True,
+    )
+    estimates = q.read(out / "effects.json")["estimates"]
+    count = 0
+    for phase in ("all", "possession", "flight"):
+        ix = [
+            i for i, sid in enumerate(ids) if phase == "all" or states[sid][0] == phase
+        ]
+        for name, table in zip(
+            [*seeds, "equal_panel"],
+            [*cells.transpose(1, 0, 2, 3), cells.sum(axis=1)],
+            strict=True,
+        ):
+            for m, metric in enumerate(("hard", "soft")):
+                obs = table[ix, m, :]
+                y, n = obs.sum(axis=0)
+                pub = estimates[name][phase]["comparisons"][metric][
+                    "concordant_given_informative"
+                ]
+                q.require(
+                    pub["numerator"] == y and pub["denominator"] == n,
+                    "informative pair counts",
+                )
+                boot = w[:, ix] @ obs
+                valid = boot[:, 1] > 0
+                q.require(
+                    sum(valid) == pub["defined_bootstrap_draws"],
+                    "bootstrap denominator",
+                )
+                if valid.any():
+                    check(boot[valid, 0] / boot[valid, 1], pub["ci95"])
+                    count += 1
+    return count
+
+
 if __name__ == "__main__":
     result = {}
     for job in sys.argv[1:]:
@@ -237,6 +375,8 @@ if __name__ == "__main__":
                 "r2-prefit": prefit,
                 "r2-ppo": ppo,
                 "r4-cross": cross,
+                "r3-strategy": strategy,
+                "joint-ranking": ranking,
             }[job](root, r)
         }
     print(json.dumps(result, indent=2))

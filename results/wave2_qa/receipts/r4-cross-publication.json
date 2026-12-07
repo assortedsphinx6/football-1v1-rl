@@ -1,0 +1,16 @@
+{
+  "job": "r4-cross",
+  "evidence_commit": "dd40a6477dc2e4895b2641a439f725542df29e94",
+  "archives": {
+    "cross": {
+      "sha256": "ab6112683da58f61ff00813e88150eca7ed500d6c591b37f2e0c4802c3cc7d8e",
+      "members": 7
+    },
+    "information": {
+      "sha256": "bb0bcce2a924f1e8d889524bf9f7c49a3e71d58daf84fbf15753d57b9b361d00",
+      "members": 7
+    }
+  },
+  "registered_and_native_receipts_matched": true,
+  "embedded_r6_receipt_matches": true
+}

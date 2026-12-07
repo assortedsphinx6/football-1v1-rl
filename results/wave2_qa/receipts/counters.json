@@ -1,0 +1,142 @@
+{
+  "r5-offline": {
+    "status": "finished",
+    "cells": 48,
+    "actual": {
+      "adam_steps": 480000,
+      "eval_resets": 14400,
+      "eval_steps": 600255,
+      "extra_actor_draws": 3840000,
+      "fit_env_steps": 0,
+      "native_minibatches": 240000,
+      "native_row_draws": 30720000
+    },
+    "maxima": {
+      "adam_steps": 480000,
+      "eval_resets": 14400,
+      "eval_steps": 2304000,
+      "extra_actor_draws": 3840000,
+      "fit_env_steps": 0,
+      "native_minibatches": 240000,
+      "native_row_draws": 30720000
+    },
+    "worker_s": 1051.7848858329999,
+    "cap_s": 3000
+  },
+  "r4-cross": {
+    "status": "finished",
+    "cells": 22,
+    "actual": {
+      "direct": 800,
+      "dribbling": 800,
+      "max_resets": 1600,
+      "max_transitions": 61426,
+      "updates": 0
+    },
+    "maxima": {
+      "direct": 800,
+      "dribbling": 800,
+      "max_resets": 1600,
+      "max_transitions": 256000,
+      "updates": 0
+    },
+    "worker_s": 28.25377729200045,
+    "cap_s": 900
+  },
+  "r2-prefit": {
+    "status": "finished",
+    "cells": 3,
+    "actual": {
+      "eval_resets": 1344,
+      "eval_steps": 55588,
+      "updates": 0
+    },
+    "maxima": {
+      "eval_resets": 1344,
+      "eval_steps": 215040,
+      "updates": 0
+    },
+    "worker_s": 14.735828708002373,
+    "cap_s": 420
+  },
+  "r2-ppo": {
+    "status": "finished",
+    "cells": 6,
+    "actual": {
+      "eval_resets": 3720,
+      "eval_steps": 150473,
+      "joint_adam": 9600,
+      "native_rows": 2457600,
+      "rollouts": 120,
+      "supervised_rows": 768000,
+      "supervised_updates": 6000,
+      "train_resets": 5607,
+      "train_steps": 245760
+    },
+    "maxima": {
+      "eval_resets": 3720,
+      "eval_steps": 595200,
+      "joint_adam": 9600,
+      "native_rows": 2457600,
+      "rollouts": 120,
+      "supervised_rows": 768000,
+      "supervised_updates": 6000,
+      "train_resets": 245766,
+      "train_steps": 245760
+    },
+    "worker_s": 168.75967108400073,
+    "cap_s": 1100
+  },
+  "r3-strategy": {
+    "status": "failed",
+    "cells": 32,
+    "actual": {
+      "fits": 0,
+      "resets": 7680,
+      "transitions": 323565
+    },
+    "maxima": {
+      "fits": 0,
+      "resets": 7680,
+      "transitions": 1228800
+    },
+    "worker_s": 71.72577291699781,
+    "cap_s": 600
+  },
+  "joint-ranking": {
+    "status": "finished",
+    "cells": 8,
+    "actual": {
+      "branch_restores": 2304,
+      "eval_resets": 71,
+      "eval_steps": 48804,
+      "updates": 0
+    },
+    "maxima": {
+      "branch_restores": 2304,
+      "eval_resets": 128,
+      "eval_steps": 389120,
+      "updates": 0
+    },
+    "worker_s": 35.90074258399909,
+    "cap_s": 760
+  },
+  "r5-ranking": {
+    "status": "finished",
+    "cells": 4,
+    "actual": {
+      "eval_resets": 64,
+      "eval_steps": 11011,
+      "branch_restores": 512,
+      "suffixes": 512
+    },
+    "maxima": {
+      "eval_resets": 64,
+      "eval_steps": 83132,
+      "branch_restores": 512,
+      "suffixes": 512
+    },
+    "worker_s": 13.63299249999909,
+    "cap_s": 600
+  }
+}

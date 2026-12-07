@@ -1,0 +1,34 @@
+{
+  "job": "r2-ppo",
+  "source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+  "reservation_sha256": "cc550b22f14e352d83b0394818544672974e1717067d233e03cba87e729a0bbc",
+  "native_receipt_sha256": "30d83f37b87934bd688a5eaf042511760bae6835dbd74d59d0b2d2ea0deeb3b6",
+  "files": 122,
+  "scheduler_s": 168.75967108400073,
+  "actual": {
+    "supervised_updates": 6000,
+    "supervised_rows": 768000,
+    "train_steps": 245760,
+    "eval_steps": 150473,
+    "eval_encounters": 3720,
+    "native_adam": 9600,
+    "native_rows": 2457600
+  },
+  "checkpoints": 30,
+  "interception_delta_pp": {
+    "fresh": [
+      22.5,
+      23.5,
+      20.5
+    ],
+    "adaptive": [
+      22.0,
+      21.0,
+      21.0
+    ]
+  },
+  "seed_sd_pp": {
+    "fresh": 1.5275252316519468,
+    "adaptive": 0.5773502691896257
+  }
+}
