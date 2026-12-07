@@ -1,0 +1,178 @@
+[
+  {
+    "ci": [
+      0.0,
+      0.14374824909674397
+    ],
+    "continuation": "greedy",
+    "metric": "return",
+    "phase": "possession",
+    "phase_minus_native": 0.04791608303224799,
+    "starts": 32
+  },
+  {
+    "ci": [
+      0.0,
+      9.375
+    ],
+    "continuation": "greedy",
+    "metric": "active",
+    "phase": "possession",
+    "phase_minus_native": 3.125,
+    "starts": 32
+  },
+  {
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "continuation": "greedy",
+    "metric": "interception",
+    "phase": "possession",
+    "phase_minus_native": 0.0,
+    "starts": 32
+  },
+  {
+    "ci": [
+      0.0,
+      9.375
+    ],
+    "continuation": "greedy",
+    "metric": "save",
+    "phase": "possession",
+    "phase_minus_native": 3.125,
+    "starts": 32
+  },
+  {
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "continuation": "bc",
+    "metric": "return",
+    "phase": "possession",
+    "phase_minus_native": 0.0,
+    "starts": 32
+  },
+  {
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "continuation": "bc",
+    "metric": "active",
+    "phase": "possession",
+    "phase_minus_native": 0.0,
+    "starts": 32
+  },
+  {
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "continuation": "bc",
+    "metric": "interception",
+    "phase": "possession",
+    "phase_minus_native": 0.0,
+    "starts": 32
+  },
+  {
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "continuation": "bc",
+    "metric": "save",
+    "phase": "possession",
+    "phase_minus_native": 0.0,
+    "starts": 32
+  },
+  {
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "continuation": "greedy",
+    "metric": "return",
+    "phase": "flight",
+    "phase_minus_native": 0.0,
+    "starts": 32
+  },
+  {
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "continuation": "greedy",
+    "metric": "active",
+    "phase": "flight",
+    "phase_minus_native": 0.0,
+    "starts": 32
+  },
+  {
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "continuation": "greedy",
+    "metric": "interception",
+    "phase": "flight",
+    "phase_minus_native": 0.0,
+    "starts": 32
+  },
+  {
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "continuation": "greedy",
+    "metric": "save",
+    "phase": "flight",
+    "phase_minus_native": 0.0,
+    "starts": 32
+  },
+  {
+    "ci": [
+      0.0,
+      0.17653644354440529
+    ],
+    "continuation": "bc",
+    "metric": "return",
+    "phase": "flight",
+    "phase_minus_native": 0.05884548118146843,
+    "starts": 32
+  },
+  {
+    "ci": [
+      0.0,
+      9.375
+    ],
+    "continuation": "bc",
+    "metric": "active",
+    "phase": "flight",
+    "phase_minus_native": 3.125,
+    "starts": 32
+  },
+  {
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "continuation": "bc",
+    "metric": "interception",
+    "phase": "flight",
+    "phase_minus_native": 0.0,
+    "starts": 32
+  },
+  {
+    "ci": [
+      0.0,
+      9.375
+    ],
+    "continuation": "bc",
+    "metric": "save",
+    "phase": "flight",
+    "phase_minus_native": 3.125,
+    "starts": 32
+  }
+]

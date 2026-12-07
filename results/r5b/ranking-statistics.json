@@ -1,0 +1,2189 @@
+[
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "r5a-300-1990300000-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "r5a-1500-1990300000-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "both_tie": 1,
+      "concordant": 3,
+      "return_tie": 188
+    },
+    "informative_pairs": 3,
+    "model": "r5a-300-1990300001-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "r5a-1500-1990300001-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      0.6666666666666666,
+      0.6666666666666666
+    ],
+    "concordance": 0.6666666666666666,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 2,
+      "discordant": 1,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "r5a-300-1990300002-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "r5a-1500-1990300002-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "m4-iql-s0",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "m4-iql-s1",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "m4-iql-s2",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "mixed-0-0-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "mixed-1-1-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "mixed-2-2-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "competent-0-0-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "competent-1-1-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "competent-2-2-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "native-0-0-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "native-1-1-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "native-2-2-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "phase-0-0-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "phase-1-1-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "phase-2-2-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "episode-0-0-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "episode-1-1-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "episode-2-2-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      0.6666666666666666,
+      0.6666666666666666
+    ],
+    "concordance": 0.6666666666666666,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 2,
+      "discordant": 1,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "cross-0-0-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "cross-0-1-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "cross-0-2-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      0.6666666666666666,
+      0.6666666666666666
+    ],
+    "concordance": 0.6666666666666666,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 2,
+      "discordant": 1,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "cross-1-0-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "cross-1-1-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "cross-1-2-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      0.6666666666666666,
+      0.6666666666666666
+    ],
+    "concordance": 0.6666666666666666,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 2,
+      "discordant": 1,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "cross-2-0-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "cross-2-1-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6392,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "cross-2-2-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.6666666666666666,
+      0.6666666666666666
+    ],
+    "concordance": 0.6666666666666666,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 2,
+      "discordant": 1,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "r5a-300-1990300000-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "concordance": 0.0,
+    "continuation": "bc",
+    "counts": {
+      "discordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "r5a-1500-1990300000-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "bc",
+    "counts": {
+      "both_tie": 1,
+      "concordant": 3,
+      "return_tie": 188
+    },
+    "informative_pairs": 3,
+    "model": "r5a-300-1990300001-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "concordance": 0.3333333333333333,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 1,
+      "discordant": 2,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "r5a-1500-1990300001-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "r5a-300-1990300002-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "concordance": 0.3333333333333333,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 1,
+      "discordant": 2,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "r5a-1500-1990300002-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "concordance": 0.0,
+    "continuation": "bc",
+    "counts": {
+      "discordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "m4-iql-s0",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "concordance": 0.3333333333333333,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 1,
+      "discordant": 2,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "m4-iql-s1",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "concordance": 0.0,
+    "continuation": "bc",
+    "counts": {
+      "discordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "m4-iql-s2",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "concordance": 0.0,
+    "continuation": "bc",
+    "counts": {
+      "discordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "mixed-0-0-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "concordance": 0.3333333333333333,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 1,
+      "discordant": 2,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "mixed-1-1-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "concordance": 0.3333333333333333,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 1,
+      "discordant": 2,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "mixed-2-2-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.6666666666666666,
+      0.6666666666666666
+    ],
+    "concordance": 0.6666666666666666,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 2,
+      "discordant": 1,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "competent-0-0-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.6666666666666666,
+      0.6666666666666666
+    ],
+    "concordance": 0.6666666666666666,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 2,
+      "discordant": 1,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "competent-1-1-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.6666666666666666,
+      0.6666666666666666
+    ],
+    "concordance": 0.6666666666666666,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 2,
+      "discordant": 1,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "competent-2-2-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "concordance": 0.0,
+    "continuation": "bc",
+    "counts": {
+      "discordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "native-0-0-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "concordance": 0.3333333333333333,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 1,
+      "discordant": 2,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "native-1-1-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "native-2-2-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "concordance": 0.0,
+    "continuation": "bc",
+    "counts": {
+      "discordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "phase-0-0-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "concordance": 0.3333333333333333,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 1,
+      "discordant": 2,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "phase-1-1-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "phase-2-2-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "concordance": 0.0,
+    "continuation": "bc",
+    "counts": {
+      "discordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "episode-0-0-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "concordance": 0.3333333333333333,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 1,
+      "discordant": 2,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "episode-1-1-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "episode-2-2-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "cross-0-0-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "concordance": 0.3333333333333333,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 1,
+      "discordant": 2,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "cross-0-1-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "concordance": 0.0,
+    "continuation": "bc",
+    "counts": {
+      "discordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "cross-0-2-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "cross-1-0-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "concordance": 0.3333333333333333,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 1,
+      "discordant": 2,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "cross-1-1-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "concordance": 0.0,
+    "continuation": "bc",
+    "counts": {
+      "discordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "cross-1-2-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "cross-2-0-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "concordance": 0.3333333333333333,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 1,
+      "discordant": 2,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "cross-2-1-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 6385,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "concordance": 0.0,
+    "continuation": "bc",
+    "counts": {
+      "discordant": 3,
+      "return_tie": 189
+    },
+    "informative_pairs": 3,
+    "model": "cross-2-2-iql",
+    "phase": "possession"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 10,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "r5a-300-1990300000-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.6666666666666666,
+      1.0
+    ],
+    "concordance": 0.8,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 8,
+      "discordant": 2,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "r5a-1500-1990300000-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.5,
+      1.0
+    ],
+    "concordance": 0.8,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 8,
+      "discordant": 2,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "r5a-300-1990300001-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.5,
+      1.0
+    ],
+    "concordance": 0.7,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 7,
+      "discordant": 3,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "r5a-1500-1990300001-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 10,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "r5a-300-1990300002-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 10,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "r5a-1500-1990300002-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.5,
+      1.0
+    ],
+    "concordance": 0.7,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 7,
+      "discordant": 3,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "m4-iql-s0",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.4,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 4,
+      "discordant": 6,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "m4-iql-s1",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.75,
+      1.0
+    ],
+    "concordance": 0.9,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 9,
+      "discordant": 1,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "m4-iql-s2",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.3333333333333333,
+      1.0
+    ],
+    "concordance": 0.7,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 7,
+      "discordant": 3,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "mixed-0-0-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.4,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 4,
+      "discordant": 6,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "mixed-1-1-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.4,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 4,
+      "discordant": 6,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "mixed-2-2-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.3,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "discordant": 7,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "competent-0-0-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.3,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "discordant": 7,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "competent-1-1-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.3,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 3,
+      "discordant": 7,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "competent-2-2-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.5,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 5,
+      "discordant": 5,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "native-0-0-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.5,
+      1.0
+    ],
+    "concordance": 0.8,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 8,
+      "discordant": 2,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "native-1-1-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.4,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 4,
+      "discordant": 6,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "native-2-2-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.5,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 5,
+      "discordant": 5,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "phase-0-0-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.5,
+      1.0
+    ],
+    "concordance": 0.8,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 8,
+      "discordant": 2,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "phase-1-1-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.4,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 4,
+      "discordant": 6,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "phase-2-2-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.5,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 5,
+      "discordant": 5,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "episode-0-0-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.5,
+      1.0
+    ],
+    "concordance": 0.8,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 8,
+      "discordant": 2,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "episode-1-1-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.4,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 4,
+      "discordant": 6,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "episode-2-2-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.7,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 7,
+      "discordant": 3,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "cross-0-0-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.5,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 5,
+      "discordant": 5,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "cross-0-1-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.5,
+      1.0
+    ],
+    "concordance": 0.7,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 7,
+      "discordant": 3,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "cross-0-2-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.7,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 7,
+      "discordant": 3,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "cross-1-0-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.5,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 5,
+      "discordant": 5,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "cross-1-1-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.5,
+      1.0
+    ],
+    "concordance": 0.7,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 7,
+      "discordant": 3,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "cross-1-2-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.7,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 7,
+      "discordant": 3,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "cross-2-0-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.5,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 5,
+      "discordant": 5,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "cross-2-1-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 9561,
+    "ci": [
+      0.5,
+      1.0
+    ],
+    "concordance": 0.7,
+    "continuation": "greedy",
+    "counts": {
+      "concordant": 7,
+      "discordant": 3,
+      "return_tie": 182
+    },
+    "informative_pairs": 10,
+    "model": "cross-2-2-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 6,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "r5a-300-1990300000-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.3333333333333333,
+      1.0
+    ],
+    "concordance": 0.6666666666666666,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 4,
+      "discordant": 2,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "r5a-1500-1990300000-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.3333333333333333,
+      1.0
+    ],
+    "concordance": 0.6666666666666666,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 4,
+      "discordant": 2,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "r5a-300-1990300001-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.6666666666666666,
+      1.0
+    ],
+    "concordance": 0.8333333333333334,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 5,
+      "discordant": 1,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "r5a-1500-1990300001-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 6,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "r5a-300-1990300002-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.6666666666666666,
+      1.0
+    ],
+    "concordance": 0.8333333333333334,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 5,
+      "discordant": 1,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "r5a-1500-1990300002-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 6,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "m4-iql-s0",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.5,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 3,
+      "discordant": 3,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "m4-iql-s1",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.6666666666666666,
+      1.0
+    ],
+    "concordance": 0.8333333333333334,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 5,
+      "discordant": 1,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "m4-iql-s2",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.3333333333333333,
+      0.6666666666666666
+    ],
+    "concordance": 0.5,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 3,
+      "discordant": 3,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "mixed-0-0-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.6666666666666666,
+      1.0
+    ],
+    "concordance": 0.8333333333333334,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 5,
+      "discordant": 1,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "mixed-1-1-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.6666666666666666,
+      1.0
+    ],
+    "concordance": 0.8333333333333334,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 5,
+      "discordant": 1,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "mixed-2-2-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 6,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "competent-0-0-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 6,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "competent-1-1-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 6,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "competent-2-2-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.5,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 3,
+      "discordant": 3,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "native-0-0-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.6666666666666666,
+      1.0
+    ],
+    "concordance": 0.8333333333333334,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 5,
+      "discordant": 1,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "native-1-1-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.3333333333333333,
+      1.0
+    ],
+    "concordance": 0.6666666666666666,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 4,
+      "discordant": 2,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "native-2-2-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.5,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 3,
+      "discordant": 3,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "phase-0-0-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.6666666666666666,
+      1.0
+    ],
+    "concordance": 0.8333333333333334,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 5,
+      "discordant": 1,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "phase-1-1-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.3333333333333333,
+      1.0
+    ],
+    "concordance": 0.6666666666666666,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 4,
+      "discordant": 2,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "phase-2-2-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.0,
+      1.0
+    ],
+    "concordance": 0.5,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 3,
+      "discordant": 3,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "episode-0-0-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.6666666666666666,
+      1.0
+    ],
+    "concordance": 0.8333333333333334,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 5,
+      "discordant": 1,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "episode-1-1-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.3333333333333333,
+      1.0
+    ],
+    "concordance": 0.6666666666666666,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 4,
+      "discordant": 2,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "episode-2-2-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.3333333333333333,
+      1.0
+    ],
+    "concordance": 0.6666666666666666,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 4,
+      "discordant": 2,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "cross-0-0-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 6,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "cross-0-1-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.6666666666666666,
+      1.0
+    ],
+    "concordance": 0.8333333333333334,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 5,
+      "discordant": 1,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "cross-0-2-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.3333333333333333,
+      1.0
+    ],
+    "concordance": 0.6666666666666666,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 4,
+      "discordant": 2,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "cross-1-0-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 6,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "cross-1-1-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.6666666666666666,
+      1.0
+    ],
+    "concordance": 0.8333333333333334,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 5,
+      "discordant": 1,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "cross-1-2-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.3333333333333333,
+      1.0
+    ],
+    "concordance": 0.6666666666666666,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 4,
+      "discordant": 2,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "cross-2-0-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      1.0,
+      1.0
+    ],
+    "concordance": 1.0,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 6,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "cross-2-1-iql",
+    "phase": "flight"
+  },
+  {
+    "bootstrap_defined": 8884,
+    "ci": [
+      0.6666666666666666,
+      1.0
+    ],
+    "concordance": 0.8333333333333334,
+    "continuation": "bc",
+    "counts": {
+      "concordant": 5,
+      "discordant": 1,
+      "return_tie": 186
+    },
+    "informative_pairs": 6,
+    "model": "cross-2-2-iql",
+    "phase": "flight"
+  }
+]
