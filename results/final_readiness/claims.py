@@ -52,8 +52,12 @@ def validate_pools(spec, load_parent):
     shared = spec.get("shared_pools", {})
     require(not (fresh.keys() & shared.keys()), "pool both issued and borrowed")
     effective = dict(fresh)
+    parents = {}
     for role, ref in shared.items():
-        parent = load_parent(sha(ref["registration_sha256"]))
+        pin = sha(ref["registration_sha256"])
+        if pin not in parents:
+            parents[pin] = load_parent(pin)
+        parent = parents[pin]
         require(
             parent["schema"] == "football-f1-host-registration/v1"
             and parent["status"] == "registered"
