@@ -98,7 +98,7 @@
   "cap_s": 21600,
   "planning_s": 11414.564951541426,
   "instrumented_sensitivity_s": 14940,
-  "checkout": "football-1v1-rl-r2-wave2",
+  "checkout": "football-1v1-rl-r2c-protected",
   "runner": "results/r2_wave2/long/runner.py",
   "args": [
     "--protected-window"
@@ -323,5 +323,9 @@
   "verified_sealed_inputs": 34,
   "raw_plan_matches_original": true,
   "native_receipt_path": "artifacts/r2c-long-v1/complete.json",
-  "r7_prepared_sha256": "9cf380ee3a09fc1e228f09d9470b1e7b6b4080cea7e891a46f67737788f1b0ae"
+  "r7_prepared_sha256": "9cf380ee3a09fc1e228f09d9470b1e7b6b4080cea7e891a46f67737788f1b0ae",
+  "original_prepared_checkout": "football-1v1-rl-r2-wave2",
+  "source_worktree": "detached at runner_commit",
+  "r7_detached_checkout_preparation_sha256": "a80e7f8a1a4d8b36cdac15b060f87e026829e813dec73832803afac3a2153be3",
+  "native_validation_without_execution": "passed"
 }

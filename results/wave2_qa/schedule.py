@@ -208,9 +208,10 @@ def validate(g):
     require(job in SHORT_CAPS or job == "r2c", "no owner-authorized resource envelope")
     base_name = f"football-1v1-rl-r{JOBS[job]}"
     checkout = g["reviewed_reservation"]["checkout"]
-    require(
-        checkout in {base_name, base_name + "-wave2"}, "unexpected package worktree"
-    )
+    allowed_checkouts = {base_name, base_name + "-wave2"}
+    if job == "r2c":
+        allowed_checkouts.add("football-1v1-rl-r2c-protected")
+    require(checkout in allowed_checkouts, "unexpected package worktree")
     root = WORKSPACE / checkout
     require(
         root.resolve() == root

@@ -360,6 +360,57 @@ def ranking(root, r):
     return count
 
 
+def offline_ranking(root, r):
+    out = (root / r["receipt_path"]).parent
+    rows = sorted(readlines(out / "panel.jsonl"), key=lambda x: x["sid"])
+    stats = q.read(out / "statistics.json")
+    matched = 0
+    for phase in ("possession", "flight"):
+        panel = [row for row in rows if row["phase"] == phase]
+        groups = [
+            [j for j, row in enumerate(panel) if row["opponent"] == o]
+            for o in ("direct", "dribbling")
+        ]
+        w = weights(
+            np.random.default_rng(r["rng_domains"]["bootstrap"][0]),
+            groups,
+            len(panel),
+            10000,
+        )
+        for stat in stats:
+            if stat["phase"] != phase:
+                continue
+            totals = []
+            for row in panel:
+                x = np.asarray(row["projected"])
+                scores = row["q"][stat["model"]]
+                values = row["returns"][stat["continuation"]]
+                wins = 0
+                eligible = 0
+                for i, j in combinations(range(4), 2):
+                    qdiff = scores[i] - scores[j]
+                    ydiff = values[i] - values[j]
+                    if (
+                        np.linalg.norm(x[i] - x[j]) > 1e-6
+                        and abs(qdiff) > 1e-6
+                        and abs(ydiff) > 1e-6
+                    ):
+                        eligible += 1
+                        wins += int(qdiff * ydiff > 0)
+                totals.append([wins, eligible])
+            sampled = w @ np.array(totals)
+            ok = sampled[:, 1] > 0
+            q.require(
+                int(ok.sum()) == stat["bootstrap_defined"], "defined ranking samples"
+            )
+            if ok.any():
+                check(sampled[ok, 0] / sampled[ok, 1], stat["ci"])
+                matched += 1
+            else:
+                q.require(stat["ci"] is None, "undefined ranking ratio")
+    return matched
+
+
 if __name__ == "__main__":
     result = {}
     for job in sys.argv[1:]:
@@ -377,6 +428,7 @@ if __name__ == "__main__":
                 "r4-cross": cross,
                 "r3-strategy": strategy,
                 "joint-ranking": ranking,
+                "r5-ranking": offline_ranking,
             }[job](root, r)
         }
     print(json.dumps(result, indent=2))

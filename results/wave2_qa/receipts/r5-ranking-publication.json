@@ -1,0 +1,9 @@
+{
+  "job": "r5-ranking",
+  "evidence_commit": "8067a9ba12ff698fb7ceda60d6a82df246195d8b",
+  "release": "research-r5b-ranking-evidence-v1",
+  "release_sha256": "e5ac67b34ecad8d9288c9ca1a694f54ce7304e716dbb55947a64ace86085f5d7",
+  "unique_archive_members_matched": 6,
+  "compact_products_matched": 4,
+  "included_shared_manifest": true
+}

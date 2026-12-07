@@ -16,5 +16,8 @@
   },
   "joint-ranking": {
     "intervals_matched": 24
+  },
+  "r5-ranking": {
+    "intervals_matched": 132
   }
 }

@@ -1,0 +1,23 @@
+{
+  "evidence_commit": "e835772b2c93e643cba434ad57ff0aca00d33b7c",
+  "checked_index_entries": 39,
+  "jobs": {
+    "r2-prefit": {
+      "raw_zip_sha256": "b85adbff7cc8f7672653015b88bed420a7b73d4cb8ab7487ac2925373a498ba0",
+      "members": 7,
+      "r6_receipt_matched": true
+    },
+    "r2-ppo": {
+      "raw_zip_sha256": "a8d3441231303536ab12d6601127504f38d497edd956f2155abb65318b45b0df",
+      "members": 123,
+      "r6_receipt_matched": true
+    },
+    "joint-ranking": {
+      "raw_zip_sha256": "70b72e848bc977cd9019eff7529e2b8a791b4e73225738f117f2486ea8a2287c",
+      "members": 10,
+      "r6_receipt_matched": true
+    }
+  },
+  "final_handoff_commit": "55aff05f7b431ad7ab833d195c6b5f3b8652c3a4",
+  "final_index_entries_verified": 39
+}
