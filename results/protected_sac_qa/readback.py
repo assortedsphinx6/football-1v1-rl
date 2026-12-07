@@ -152,6 +152,7 @@ def verify_cell(cell, pair, arm, reg, limits, total):
         prefit_batches=supervision["updates"], prefit_draws=supervision["rows_drawn"]
     )
     checkpoint_hashes = {}
+    curve = []
     terminal = {}
     aux_hash = hashlib.sha256()
     aux_rng = np.random.default_rng(pair["aux"])
@@ -223,7 +224,23 @@ def verify_cell(cell, pair, arm, reg, limits, total):
         ):
             flags, nsteps = evaluate_file(cell, step, bank, reg["banks"][bank])
             total.update(eval_encounters=len(flags), eval_steps=nsteps)
+            interception, prevention, active = map(int, flags.sum(axis=0))
+            census = dict(
+                interception=interception,
+                save=active - interception,
+                miss=prevention - active,
+                goal=len(flags) - prevention,
+            )
+            rates = dict(
+                interception=100 * interception / len(flags),
+                prevention=100 * prevention / len(flags),
+            )
+            scores = dict(counts=census, steps=nsteps, **rates)
             if bank == "diagnostic":
+                curve.append(rates)
+                q.require(
+                    scores == report["curve"][steps.index(step)], "diagnostic rates"
+                )
                 hits = set(np.flatnonzero(flags[:, 0]))
                 if step == 0:
                     initial = hits
@@ -245,6 +262,20 @@ def verify_cell(cell, pair, arm, reg, limits, total):
                 )
             else:
                 terminal[bank] = flags
+                q.require(scores == report["terminal"][bank], "terminal rates")
+    for metric in ("interception", "prevention"):
+        area = (
+            sum(
+                (b[metric] + a[metric]) * (right - left) / 2
+                for a, b, left, right in zip(
+                    curve[:-1], curve[1:], steps[:-1], steps[1:], strict=True
+                )
+            )
+            / steps[-1]
+        )
+        np.testing.assert_allclose(
+            area, report["normalized_auc"][metric], atol=1e-10, rtol=0
+        )
     final = verify_endpoint(cell, actor, n, step)
     total.update(
         online_steps=step,
@@ -384,6 +415,12 @@ def main():
                 "initial physical parity",
             )
             limits = reservation["cells"][f"{pair['seed']}-{arm}"]
+            published = complete["cells"][f"{pair['seed']}/{arm}"]
+            local_report = q.read(cell / "report.json")
+            q.require(
+                all(local_report[k] == v for k, v in published.items()),
+                "native cell report",
+            )
             panels[arm], cells[str(pair["seed"]) + "/" + arm] = verify_cell(
                 cell, pair, arm, reg, limits, total
             )

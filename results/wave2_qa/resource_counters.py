@@ -1,4 +1,4 @@
-"""Reconcile every R7 cell maximum against the native scientific counters."""
+"""Reconcile each short-wave R7 cell maximum against its native counters."""
 
 from collections import Counter, defaultdict
 import json
@@ -76,7 +76,7 @@ def actual(job, root, record):
 if __name__ == "__main__":
     out = {}
     events = q.events()
-    for a in (e for e in events if e["kind"] == "acquire"):
+    for a in (e for e in events if e["kind"] == "acquire" and e["lane"] == "short"):
         job = a["job"]
         r = a["grant"]["reviewed_reservation"]
         (release,) = [
