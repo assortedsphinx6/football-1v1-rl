@@ -107,6 +107,7 @@ class ManufacturedRun(Execution):
                 required_outputs=["checkpoint", "fit", "usage"],
             )
         spec_cell.update(
+            format="r7-native",
             inputs=inputs,
             limits=limits,
             resource_limits=dict(wall_seconds=180, output_bytes=2**29),
@@ -123,7 +124,7 @@ class ManufacturedRun(Execution):
                 runtime_sha256=binding["runtime"]["sha256"],
                 host_id="fixture",
                 cells={cell: spec_cell},
-                physical_ids={"fixture": [0, 750]},
+                physical_ids={"fixture": [0, 750]} if "assignment" in binding else {},
                 namespace={"fixture": [0, 750]},
             ),
         )
