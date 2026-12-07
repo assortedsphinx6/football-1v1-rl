@@ -1,0 +1,519 @@
+{
+  "producer": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+  "raw_sha256": "7007d2bee9d23c3c7e9c06efceab2759657eb36da1f40a626fb49bc7e7787298",
+  "reservation": "e05d99aeb7edb31dd3cfbc5ba23879e0b9a05e478c307bda8418aab3c05847ae",
+  "rows": [
+    {
+      "opponent": "direct",
+      "phase": "possession",
+      "record_sha256": "99c90cb7a67c09e9bd37609f80a15c61f5116c1369bbbf0534bb2782cb11c628",
+      "sid": 2102300000,
+      "state_sha256": "d964db32fc3fd646589ab8719d86445b3bd1ac62c636e09462c4616b63cbb43c",
+      "trace_sha256": "e6792e83658a563ea472fa6ad153f8b379d4660c6a8b38b11b126c71b8aa2a56"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "possession",
+      "record_sha256": "e7a975c117f8ae7e29c465acf27e4e8b4a9309d3bca3d90dab2c998cc34cac27",
+      "sid": 2102300001,
+      "state_sha256": "43fa2c3f4ba2d9dd329e9cb07b80cf479bc7e0987d0913a3c3c55c0ce1bd6d53",
+      "trace_sha256": "7463fc06b23d748fe69c5e9a389f382438f2c45764978d1eb84cd00c8c2da610"
+    },
+    {
+      "opponent": "direct",
+      "phase": "flight",
+      "record_sha256": "49402b8562ea827dbe9463a5b2eed425137d7f827246232d35f0ed19b9db4094",
+      "sid": 2102300002,
+      "state_sha256": "027b929c54dba8eb8ab548d63ef2056a58bbe505a0e899a2087e716a3e6f8e2f",
+      "trace_sha256": "73d15afa05dbedc84d9782b0abba5f50bba415a99b5c7da45bd0cbef8f404b91"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "flight",
+      "record_sha256": "19e8602e4a6d144e5995d29abdbde072ba67700fd2332b9a5416b42757e22e7a",
+      "sid": 2102300003,
+      "state_sha256": "129a04ea7026c6cdf0a8995fb13aa754ca7acfd7b7f2a00d5b041956a2d49ae3",
+      "trace_sha256": "443d55605a28db148f55317b23968bb727209218080873759e3687c76c50fc37"
+    },
+    {
+      "opponent": "direct",
+      "phase": "possession",
+      "record_sha256": "0de29ea21789c1b1d2115884751ad1a34042c43c282f6f0be1852436e036eeea",
+      "sid": 2102300004,
+      "state_sha256": "7fe924bf52e060344de525c81a9b228861c1e4b377821ce81d6b2844d49069b2",
+      "trace_sha256": "eab778261f1bddb0616f47a849dcc5f96ca6dbd253e21af66ac1284811302a4f"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "possession",
+      "record_sha256": "5c0e9cbec8bde583e17616b5fc6eae957967c26ccdccc44df4032a67d45d58c8",
+      "sid": 2102300005,
+      "state_sha256": "be7cee9202b73933e355128d7084b545a5b67ef001b5f72b4926fd6e580f4452",
+      "trace_sha256": "6f001ad18e9efab50ea72962dc99f2d8cf7a9c5a85e4361811e8aa783f00cc8c"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "flight",
+      "record_sha256": "05f443be69400aae00b8510ac9143edf4a545b735253a7181d83863193bfe92b",
+      "sid": 2102300007,
+      "state_sha256": "c846d3e5498ee5eea628b68ca9149f057f57d835080ca1ee2b13c12c365bf7da",
+      "trace_sha256": "58e5113660d727e652763530d5f4c2e7b8011a1a890a45c3a5e10140cfe8e0b0"
+    },
+    {
+      "opponent": "direct",
+      "phase": "possession",
+      "record_sha256": "56123a29ddbdde27f19b54a92990aeab2a0caccad4041c13ad24cc14fcdfa077",
+      "sid": 2102300008,
+      "state_sha256": "24805492f763d5e24d8474def99c3e732aca6f43818daf6900d1c36cf039126b",
+      "trace_sha256": "6182814d2b8910bb87a75cb6536b29dd70084d3a98f01bc9df4dc433bacfeb29"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "possession",
+      "record_sha256": "80b9b322b233eb97734bee2a2f5a66ea80a0ecbe0519661a8932c41cc0267737",
+      "sid": 2102300009,
+      "state_sha256": "ef67d5987d2c700f63da78cee6b38d7a330cf1f6ac2dbdbacbe07a31e82800fa",
+      "trace_sha256": "e1578a03209e67c395fba57d59c8b0429b8d02219d8b82e9aafbab05499bc284"
+    },
+    {
+      "opponent": "direct",
+      "phase": "flight",
+      "record_sha256": "057847b612413779e7b5938afe6b447ef0408266b7cc7b0f78fc924f29aea72b",
+      "sid": 2102300010,
+      "state_sha256": "04829dc9ad1246b818b63c6d30701fd277f565353591feae9f65b5510428fec0",
+      "trace_sha256": "7581540a4512826032d6b59d4d168712181eb988af3aab710d95c9fddb258833"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "flight",
+      "record_sha256": "b19fafc9ce6ebfafff2ffaea16fdb13a4a427d7b3ee26df9391fe4a713a1c307",
+      "sid": 2102300011,
+      "state_sha256": "d878c4c9beb43360dd1375d289c0323b9633bc55685352e523c27c83377baa6a",
+      "trace_sha256": "20aba8f6add60089c2a3e3cb4eaa8c1ea0858020b01bec10f3bf7f781143ee9f"
+    },
+    {
+      "opponent": "direct",
+      "phase": "possession",
+      "record_sha256": "2dcda58c76ddc712e53e69df180b3570d65948645bf322b8a5ea1884a4fba54a",
+      "sid": 2102300012,
+      "state_sha256": "4068e0b39a0af754b8cf2e6638314b4ec01a9320d8d8d73166e06cb6f5ecaba1",
+      "trace_sha256": "1a2190a643072ff007e471020acdc6c2d40d259f254ddf0392fed2779623168f"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "possession",
+      "record_sha256": "07afede3be26cc341ebcb23db4ae35218a4fb61951eea14d6e94f679a6a7eb59",
+      "sid": 2102300013,
+      "state_sha256": "ca3a77de0e778d0c37d158fd54cd814e5d31a315f2820c3f8e5bf892bf598f22",
+      "trace_sha256": "8d03769e48fb2598abd907c98eb9af05deaca0f08ee412280992ce632c244a30"
+    },
+    {
+      "opponent": "direct",
+      "phase": "flight",
+      "record_sha256": "b4e446b9fd9088153ce201b549576060fb433182817ef39cbe4cafdf3a9ec97b",
+      "sid": 2102300014,
+      "state_sha256": "5a689f3a4659a7f4dca3d7698fc5fb2632928d8ac0f7858b48acc140eb3dfb18",
+      "trace_sha256": "24d33ca117c8bbb32548ec33eac0dc827a07b99aace29c253de8b66a6a7bc046"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "flight",
+      "record_sha256": "a1fad675d521b20d75e29d67a30428198b6b3abaa1951365d90e56f095098b76",
+      "sid": 2102300015,
+      "state_sha256": "586cabedbe028b221bc9e4f30dd026ca51c3a1beac9bb06f8af4e4b4bf391f44",
+      "trace_sha256": "c21211fc26b0b1072ff2244a2110abe1c23d642935f64553772c0a0bbaab331a"
+    },
+    {
+      "opponent": "direct",
+      "phase": "possession",
+      "record_sha256": "4edad4a9789e999bd71f381189ab7e3367bf716acfec0284fa82546f3b88aa0c",
+      "sid": 2102300016,
+      "state_sha256": "82e62d9b1a125af873a40c477706bd9a7c9be12aa49b63e9c1c6488ae6d72946",
+      "trace_sha256": "4377537c43030db310c130186f88782f376b42b777cb1b94269fac7ef4fec20d"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "possession",
+      "record_sha256": "e91307a9dd05ad611671cbf34cc3cb69f507221f62994cd80ee5e7c1f4bcfe60",
+      "sid": 2102300017,
+      "state_sha256": "c3e40c814fd4836a1ec23a594919be6dd7786144f808cedfb8cb0c4032ea0150",
+      "trace_sha256": "47211b2414b755ad2fc35e99d5365dfc44f4b8e9638602932124134954606656"
+    },
+    {
+      "opponent": "direct",
+      "phase": "flight",
+      "record_sha256": "d82f91eaae12bfc4876229ec3892b850451ab09ab709f9e69185a1b90338c630",
+      "sid": 2102300018,
+      "state_sha256": "431a489f78b0ae6ca0d8d48e695498ccedb26e61a4dcd455b1d3787f7d030334",
+      "trace_sha256": "54d9fae1f7df370c646e4187eb8b92d958ac3bd51d1e9aa49554c4d48dc04dc4"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "flight",
+      "record_sha256": "2bcdb099c49052c2d4b75fdedd2a3daf1cc199b6c9dd31048ec7e5d0ccb77412",
+      "sid": 2102300019,
+      "state_sha256": "bef3914181fd344f65edb389377e80a5ba2370b32cf94e97aa072f8f63d7ef0d",
+      "trace_sha256": "d81c0a4e48b813d8ff5bf92d085b5837317f7890a3e98e2ecbe0ff6bc1eea99a"
+    },
+    {
+      "opponent": "direct",
+      "phase": "possession",
+      "record_sha256": "fbab640844b7c2558e1cf0deba28d67487c6f8a6b5efe6360a6536cb9a969d9f",
+      "sid": 2102300020,
+      "state_sha256": "1e465596f97f896ed4d3a6a17ab80452dd0313a524c32d0bce4c22479569c2f4",
+      "trace_sha256": "51bfb656269628b535bd8319b9376bd8d16936b6e4bdeac9b3bc66ddd99b7f01"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "possession",
+      "record_sha256": "28ecf4dfdbe8da4d426738d4047d034372d5d5ced8c866f27fcb5d98b391e750",
+      "sid": 2102300021,
+      "state_sha256": "57094e8c9d2dbe988cad529d2315fb82c6cde4a5a3478283597d277e614eefe2",
+      "trace_sha256": "064cb2c92f97ca0e1ba2eb4c11486d1a8cf09c67b3dfc7086b5e2ed41d5410ac"
+    },
+    {
+      "opponent": "direct",
+      "phase": "flight",
+      "record_sha256": "2a661d6ad6d85615b584ad4e9a4938fa8c57b8a5654edbd8a9bdaece8e92a6ff",
+      "sid": 2102300022,
+      "state_sha256": "f59e53b16e271e6397af729d082ee8c9d949c6c218938d70d867e05255daaa4a",
+      "trace_sha256": "4613751976f0da9adaf2e1c20bedac0c81a49f1635fa126c4f2c1aeeb0cfa943"
+    },
+    {
+      "opponent": "direct",
+      "phase": "possession",
+      "record_sha256": "bf4576701d9c166d7769682da4017e706e1c97239a7412c6bd9507fe809ba831",
+      "sid": 2102300024,
+      "state_sha256": "76df1a3149bcb50904230bb21813d9fd3a1d21911a88bbb6b71ce1a45ff88bac",
+      "trace_sha256": "dc1191a87429616f0cfb452d014f43fd7595737defd99962523fc84e1722d3cc"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "possession",
+      "record_sha256": "89b20292c76abf82927f89da97cdc0b190c8a2bca965024e496fe918397a3bf4",
+      "sid": 2102300025,
+      "state_sha256": "2fd79125f60fb0f6b75e37cc4ae6ca89366a7241bbe1ba97e4f878703c23b528",
+      "trace_sha256": "904a63297c39f0a37a55e7a1e5b175b4bba6653f978ae1aa924e0b74d7062e23"
+    },
+    {
+      "opponent": "direct",
+      "phase": "flight",
+      "record_sha256": "4f813f72871d324945f00dfafffbbfbddaef4c34a31b1374d916b608b413be6d",
+      "sid": 2102300026,
+      "state_sha256": "cb00f083ce3202005c255b31fba80f17dd6d3cf0ac6b031e05dd3a554e2131c4",
+      "trace_sha256": "817c16ca71698edf96a7d90f3895c8a20f33895588ab0490bfeb5e49ea818476"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "flight",
+      "record_sha256": "8418cd1c46ba50ded3a7d1666240bd5deea92536a528b5bef708b378a164a358",
+      "sid": 2102300027,
+      "state_sha256": "23c78ab12142853f0f12fc8eb5cc52a22c1366cdb8abab2d5844902a407c0595",
+      "trace_sha256": "ba3540cda104a7c64e01460bc8175f6912ca3b23291969928a844b3f274a1874"
+    },
+    {
+      "opponent": "direct",
+      "phase": "possession",
+      "record_sha256": "d50cbd0484e702f7098a8fccbafa332f6dfab65843582a3cb6a3894d05aa9f62",
+      "sid": 2102300028,
+      "state_sha256": "47db5ae7c1e2f9ec1f4b00ceee46ed38c05a5044edb1ba5ebd46b11c66ce1f91",
+      "trace_sha256": "914aec02e9f114a8f760246eb7aa0d319d01a831fb307df0a1e06b9398ae878e"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "possession",
+      "record_sha256": "1f766a915fb836a2a82ba321127fbbbaacc2a72427d3b1e08d8d5e2017602e00",
+      "sid": 2102300029,
+      "state_sha256": "d95cf0f858b589d2f94cc579ee70ac64557c32966e0c1d8dd846b8e0df3a66ba",
+      "trace_sha256": "560dd6cb780f95ae7425ed4713a946c0e3976a004ca843aa6f5d6f2046524a43"
+    },
+    {
+      "opponent": "direct",
+      "phase": "flight",
+      "record_sha256": "ab15f883c433ae4c7427024fa24d3068369738f1373cd9dfad7d390de2426bb2",
+      "sid": 2102300030,
+      "state_sha256": "c8a43e061449a060400a4b6af2ec15cb8ffba4722ff1fb7837014a130e6ff478",
+      "trace_sha256": "05f5f06b6d4de79b143a603501fa7609d0e816e96463d608799a259a88d4b9ea"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "flight",
+      "record_sha256": "8e8b33aae1a29fbd2bd0d3c359c2a340e6254dee204e4bdd0f0920ec06b2b784",
+      "sid": 2102300031,
+      "state_sha256": "9ddee2ed89b2eda6039d94a421f99d0a46e00de021f79c5d2007b661433d2ce9",
+      "trace_sha256": "93c29a69d85be88dc9c6e517cbd742e07ab702e0200cd01c96d6a9e0c49ee7f0"
+    },
+    {
+      "opponent": "direct",
+      "phase": "possession",
+      "record_sha256": "5f3dca29b1841f9c6c01887acd4f06ba7111974990a5706d5edfd0600ed15be4",
+      "sid": 2102300032,
+      "state_sha256": "ab49af1b0cc54d4f3557bf0618210283b11ab184be7eae23c75e93422738b0bc",
+      "trace_sha256": "4fffabbdc1afa81324bdc2b0db55fe447db01fc267d833de99623592263188eb"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "possession",
+      "record_sha256": "61d47af5ae826d9cbfbdb538ed674e550f1841fd07099faa87111557d31be69b",
+      "sid": 2102300033,
+      "state_sha256": "624a73b3f54641829d960c96fb8d1320abe3fa66fdf6ad0cf681824618d2d381",
+      "trace_sha256": "7d514162e9bd039f3f19adaaf98484fb460b7aa228bfde5df76aa060ad695b54"
+    },
+    {
+      "opponent": "direct",
+      "phase": "flight",
+      "record_sha256": "e524cd3388018cb6a165ad00ef9f6b7d779f4e56110c87c7949ce10298fe8c6a",
+      "sid": 2102300034,
+      "state_sha256": "1514ea8f4e06386ab39fe2f8ca8b33db96d6d13d2b8ed2dd37c6104f01b29cc4",
+      "trace_sha256": "ef8ab0d4af4cceaddab289aba123a4fc15dde4704a9dc72de3dd8c275b0dcfe1"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "flight",
+      "record_sha256": "a88c963c6260e06810a8965351a52f38dbe99e015cb3616d7080b949d5764b5b",
+      "sid": 2102300035,
+      "state_sha256": "8ed55cfd3607ea53cbfe9452ebacaaccb65bda0c3f9bfed11c32e9268774cb99",
+      "trace_sha256": "1cfaf0edabffeea14aca9ee742341273b7e534ebc0ebac6815953dded27f4f4c"
+    },
+    {
+      "opponent": "direct",
+      "phase": "possession",
+      "record_sha256": "c075d6acd1ce1b05ed1cc07084fecb8a2539a6ccf7efe991fd8187dfd9106d4d",
+      "sid": 2102300036,
+      "state_sha256": "da3940e2f7052a80a4ceb08cd02ed7a639bccc819a709d0958d9805e62629f4f",
+      "trace_sha256": "3c446a928454342767e63ec3e2f8b8272c1a265f3f155452f98d2802af8cc982"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "possession",
+      "record_sha256": "49456e57f61f18efdc230eb21a6743aa52b16f9de9eb2f5268f9a3876151ddab",
+      "sid": 2102300037,
+      "state_sha256": "b5e581c6968ac5da15ff62a8d91ca062e4b72049128c5fd1c9414ed05d723b2c",
+      "trace_sha256": "8b006cfcfcd578b5cfbe2a65523bfdb507948fcde153c633fd177b7011a66861"
+    },
+    {
+      "opponent": "direct",
+      "phase": "flight",
+      "record_sha256": "7dae39e04a10dfc3876b2eba1305688e280dd68609df40196e2a987e85db63dd",
+      "sid": 2102300038,
+      "state_sha256": "4a10522eb781354d47b1f164024ef4da6ab21c803e24c8d48b3475eb88f5e1fe",
+      "trace_sha256": "abebed899697d32d8f668de769335d6b25168129d4e39067bd58bda1827ba0bd"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "flight",
+      "record_sha256": "21b4fa6a486ecf420f95c6ca0d5200fcef93f358063dfb309515a46d5737eb3f",
+      "sid": 2102300039,
+      "state_sha256": "125e78341edcdd1ac81618805322b46ecc62b2f9f6aeddffa7c538b686ab02e7",
+      "trace_sha256": "8902e8b387d6352f3a810d448c654e7ae881c1737308ead2a1ef5624ebbc7f20"
+    },
+    {
+      "opponent": "direct",
+      "phase": "possession",
+      "record_sha256": "ff428e57ae2bca1596d7e67fdfb4e5e8d1baf387c9e5c790e27274b2cfd5ce7e",
+      "sid": 2102300040,
+      "state_sha256": "d15db939d46d84cb39765b4d3f64373c1367178e7ea032606d4f2cbd07be56c8",
+      "trace_sha256": "aa9f64a1bd0da739b7bb13ffbaeb9d41ee5bae66aadfc8240e1d0550bc8a1630"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "possession",
+      "record_sha256": "adae866defdf9acbfc2d8e38d206953a8583cb4036e59ffbacf8a4872401feff",
+      "sid": 2102300041,
+      "state_sha256": "1d6c6d0834d41714b1885bf2d776fbb788db7a7523fbf6d16ed27e030e8fdb63",
+      "trace_sha256": "fd2c6e7b1778b3a0bee00a2cf65a80f49fbe7f2c07d1538c7ed40035eacce702"
+    },
+    {
+      "opponent": "direct",
+      "phase": "flight",
+      "record_sha256": "338ad00a1f8a8fc446d737e31332a6744597443559fbec5b8e2582f8ff568db0",
+      "sid": 2102300042,
+      "state_sha256": "846b42894a53f97573891f8a7a2899ca1625ff58b58b3bc8e5ed706377598c4e",
+      "trace_sha256": "5a005359d493e42bc8e944db41aa79b49fe98cd6105e9682e87c1824e28f2167"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "flight",
+      "record_sha256": "0ec60114525d1a62a5964bdef30d5fb341ad0101cc230583d524447d5d0c45c3",
+      "sid": 2102300043,
+      "state_sha256": "5837a93ab80a8db2b8733620f16f235eaa524929fb76e27d48e293e05ba65aad",
+      "trace_sha256": "a8c3dda46a9bb014953de5e2cee7d06bdf73fe570c7d99c044dc12b89aff2ae7"
+    },
+    {
+      "opponent": "direct",
+      "phase": "possession",
+      "record_sha256": "06e75798bc1945668149394d0463845b7d48ea1aae3a90d4e5d6f58ac3620d39",
+      "sid": 2102300044,
+      "state_sha256": "34da72a575255142f6ddf005df7e669cc571766372f1672fe49e31ea42670276",
+      "trace_sha256": "b4bbe4d986a1c155a68bc6c5cf7a37ebcb56d202b1deec1a9dbede828dc8878f"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "possession",
+      "record_sha256": "3467957597df3f40d882af32ba046eaebf3968d53530cbcaa7c17c8a6d3e27f9",
+      "sid": 2102300045,
+      "state_sha256": "8bfd1bacee657cddfda7b2b28f1fd23135436d4057c9a92097fefb17df231b13",
+      "trace_sha256": "f965d5eb708c5fbd2cbd37f6a51a50c0d172043d6e435430db56470c72995322"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "flight",
+      "record_sha256": "df6ba51492d7e11b009c1600812b885079858551899164f5336aa8021dcd76dd",
+      "sid": 2102300047,
+      "state_sha256": "c4ff064a78ed5ca46df75a406eaf06da606f3c091392d7019028e1bfd314c57b",
+      "trace_sha256": "8273e43ca2952a6e3af4b35873abe1d2b1ae50cc5082a4621e9cb8282d73555d"
+    },
+    {
+      "opponent": "direct",
+      "phase": "possession",
+      "record_sha256": "a761cc64b10e5b5ba6da9eba3c022e2e298458ff4c2f80cefb359f0e2bc48b85",
+      "sid": 2102300048,
+      "state_sha256": "885401efbdf2d4fe844125a33ad488679199a7850a94f7c07de852dc8f1bf8c2",
+      "trace_sha256": "c35579f32f74581c6b4c8814b59bf907ef0e51a204a40e1c10d14eb7a6c9c323"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "possession",
+      "record_sha256": "0a5dfe97680392a70fd3152565d060bf94f9c65fd5ffdfba7f16ea79cc3b1ca3",
+      "sid": 2102300049,
+      "state_sha256": "5dc2b434157e98fc6befc4197251fe275f94fb8b802780d99284f90a5dbe93de",
+      "trace_sha256": "49493cd8381c2b389fa5bff4a88c115ffc54d3b0b5f876d62a7de8eb7fea669c"
+    },
+    {
+      "opponent": "direct",
+      "phase": "flight",
+      "record_sha256": "962c12dfd50b00223b8dfb7a391892fde5d56603cc24df28be93c50e33599e6b",
+      "sid": 2102300050,
+      "state_sha256": "1b5bbd6ea03663db2050ffc154830ada1ef960bd5ae4f1f645f250ae4c2376ff",
+      "trace_sha256": "6459b28d3a51b8626a2818fc3a4a8bc723f5cb2b438774c60bb147b12535fd98"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "flight",
+      "record_sha256": "86fc1ba08785b338c35c5596964b4f69b77bc1392d8fa7f02a37321c9bbaf33f",
+      "sid": 2102300051,
+      "state_sha256": "b35a0cbb8e180b3b6581bee1b63cca96f538742c4c3b26d606ff7132b87a3f84",
+      "trace_sha256": "4617247442cf377997028c9df2ff14e790f4c0eecdf75c60acaabf440ea41a38"
+    },
+    {
+      "opponent": "direct",
+      "phase": "possession",
+      "record_sha256": "2da1c5f4249a499172a7939e4923e9bf202c9b3520119660755805a4aba05dc2",
+      "sid": 2102300052,
+      "state_sha256": "9ffaaeba5d86a65c2b51af834d2bb50ae18d7a0a2f679d6e922d326a66aa1425",
+      "trace_sha256": "e22c4e72e28e0c638090c9b7bbe0c613410cfacd9eaa127e82b18e2b6820a397"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "possession",
+      "record_sha256": "5315e6d96e03bfd967f20d8ee18d0f2dae8e4d7b3164e094f325e847ddb123b9",
+      "sid": 2102300053,
+      "state_sha256": "989a63bda85bfeb38fbc95a07cc2f7ad1c1584d95fbc8042ee07a41ceb778b1a",
+      "trace_sha256": "096cbd1c7e2b2b75fa521a2ebdabc95bed6f145af1b334df6cedc3f0eccc1529"
+    },
+    {
+      "opponent": "direct",
+      "phase": "possession",
+      "record_sha256": "7a09f3c922d06011ffbd2f22925b6ca00a48143731d8f6c27c940ee6fc13fa80",
+      "sid": 2102300056,
+      "state_sha256": "9bf5548dc46eae56a9be8e82b11a44cfdc43c956272ce517f936eef872da5866",
+      "trace_sha256": "0d7c85defc1fde094939d80f7b69f3575b5deaab90ed4bf110a0665ba3258a0c"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "possession",
+      "record_sha256": "04dc0eb507751b085ad3922f24139e0a7a743c014df61485df965c03061d3458",
+      "sid": 2102300057,
+      "state_sha256": "047ce49fdeb5d75e4c06c687b7e55be723645addae6e9c24e7dda6a445ba8fcf",
+      "trace_sha256": "8be5338f466d73eb8db5426ea07e41f2b6dfbcfd7e19990f172985ba08427179"
+    },
+    {
+      "opponent": "direct",
+      "phase": "flight",
+      "record_sha256": "351b0954ac9e2a9cab686f3c010345cad25d9de5224b396f1ed11c3e516151d4",
+      "sid": 2102300058,
+      "state_sha256": "1f5d2d8d24befae4c60302472ed765cfd6417069ce0b32d37038e4e71e499932",
+      "trace_sha256": "39daec6ddcc6db1ca8d861a9cb2b0d8dedf17c50b4d115fbff52ec67a2013e41"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "flight",
+      "record_sha256": "111bce965b54ec05a0857975c7d24f0bd9e8471858a93e1b5c3bc7997409f0f7",
+      "sid": 2102300059,
+      "state_sha256": "53ff4eac7d9d4291f5adbb2c157ce476d194365d7ebe4e0c62ee98ab073803b5",
+      "trace_sha256": "8c5d490d996bc80815adbc78e250d8bb7fcb59b0dba629a7af4aa95674a9025b"
+    },
+    {
+      "opponent": "direct",
+      "phase": "possession",
+      "record_sha256": "1d8d0159c81a1ebe5fc9bbffa5460875b4a4e1c6893838624fc8d1e4313a0e5f",
+      "sid": 2102300060,
+      "state_sha256": "279108d345dcd55972b6547c74d3f0c70b83157d7e63a192c85934e3a29d42d1",
+      "trace_sha256": "f877ce39e8491f19b0565b7a0d54ff4dbe6a5bccd995bfe06efd81bb9ff656e4"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "possession",
+      "record_sha256": "39ee3d08d6bfc916d1aa39c40c3ce81735d5e5a37f5b424bf8af1ef7cf38820d",
+      "sid": 2102300061,
+      "state_sha256": "3bf32d12a099143f43da6e87143c8b4c62a5a1cb7e7f623bb5844a23c841484c",
+      "trace_sha256": "2210317a2b752739981b42439e4287ea58a850e7bd9a1aad58ca2ceb98e76d20"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "flight",
+      "record_sha256": "927fcc75a95785aa2cece1ce696a95bdb7db802975d1df70b136a32b9abc75ee",
+      "sid": 2102300063,
+      "state_sha256": "7e5b590c6efd862b7e3c97c6ea890a06ef9b3d6c87a217d908a35bd2d4a87880",
+      "trace_sha256": "bd66be220234e1ccf100eeb271ce8e8e95f04ffaf086583cbd579540f968d61b"
+    },
+    {
+      "opponent": "direct",
+      "phase": "flight",
+      "record_sha256": "8a51f02b7d5f2b5cf385a16a084354978e1cab6ba193cf2f9ab6730a413a0fda",
+      "sid": 2102300066,
+      "state_sha256": "89a6ec677f4a85036ad569836685bd7b11f49cc12b9b001d376daf9690017521",
+      "trace_sha256": "68a04d1b64343111011cc818174ce5038d6324907fbf604a55c2b01e6f6d5753"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "flight",
+      "record_sha256": "50cff5a9a5b0b84da49917c6d4b74203078f0b077285e9c37ef780e83322e760",
+      "sid": 2102300067,
+      "state_sha256": "458848c39b89b876953552c09ac10b2807c8ca8bd4bac2b441b54ebfecd38fc6",
+      "trace_sha256": "68a48d441e156bade70ed74084687948538e2bb60176fd8020eb76cbef72fc0e"
+    },
+    {
+      "opponent": "direct",
+      "phase": "flight",
+      "record_sha256": "c3dc22175da1d2515a1b001c3db3218b038fd3cdd524d95239924ce1f470a35f",
+      "sid": 2102300070,
+      "state_sha256": "3214136f47e2d7b54dfe1ce02e0235cbef5c1e4a56337a718865b2136c45332e",
+      "trace_sha256": "3bfbab10f9914e26d238fb3cc2cb62499a3806f80bcf3c7400ad41755524256f"
+    },
+    {
+      "opponent": "dribbling",
+      "phase": "flight",
+      "record_sha256": "08c43c7f5c3b131e33a2183d43cb3275dcfdba226102034633d76d0a39464ecf",
+      "sid": 2102300071,
+      "state_sha256": "33706d69df22f8041d3e86b88fc451f69a97b91ebade5fa0ed4109dfa469fec5",
+      "trace_sha256": "778d429ab7a4e09cfd924976e5c4b5a44a67c8d0b9ea29e02aacc067e00b6b23"
+    },
+    {
+      "opponent": "direct",
+      "phase": "flight",
+      "record_sha256": "fa92970b56ce843446b72a71aa13e420cfe090ddbe54ddcab5d883d63d4b290c",
+      "sid": 2102300074,
+      "state_sha256": "afc225c4a45315ea455c4ffc8b9f10908fd8bd60cfdcb2d8ea301c26a598394a",
+      "trace_sha256": "23173a3f597eea9ef28fc0bbb45f4cef7187b77d4352df56a7a13756b32f359b"
+    },
+    {
+      "opponent": "direct",
+      "phase": "flight",
+      "record_sha256": "2428d568238b9072af17bde8ad3597808f32f94ee607ca4d28e688642e1947ab",
+      "sid": 2102300082,
+      "state_sha256": "f276ba1f6a9273381939eea04da87794bdf40c7378f6dcb6ebd81d3eb6eca9d0",
+      "trace_sha256": "4d3b32d9e25e40d81e32969458d60b795ff79c1255707ad6daea8a7670d300dd"
+    }
+  ]
+}

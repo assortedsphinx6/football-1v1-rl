@@ -1,0 +1,25 @@
+{
+  "bound_inputs": {
+    "artifacts/r5b-v1/fitset.json": "fcf2d040f85e532204a8233ded21b90e4bbbb9bb1e6f2bb24eabd34e6051f9bb",
+    "results/r5b/fitset.json": "fcf2d040f85e532204a8233ded21b90e4bbbb9bb1e6f2bb24eabd34e6051f9bb",
+    "results/r5b/offline-receipt.json": "c992cffa1ab5895975a3e77948fdf9277a9dc5bc1490edf58788ddb6fca7d66c"
+  },
+  "manifest": "artifacts/r5b-prefixes.json",
+  "manifest_hash": "7007d2bee9d23c3c7e9c06efceab2759657eb36da1f40a626fb49bc7e7787298",
+  "parent_receipt_hash": "2b074a7dcaa5ba8408a9120d158fd004479d02a80b8cfbf9e4f74ea6b68de47b",
+  "parent_reservation": "e05d99aeb7edb31dd3cfbc5ba23879e0b9a05e478c307bda8418aab3c05847ae",
+  "parent_source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+  "r7_checkout": "football-1v1-rl-r7",
+  "r7_pin": "9e9576c3946ec5eed059578b3603d89932b214e8",
+  "r7_source_hashes": {
+    "src/football_rl/research/__init__.py": "5a676ab92fa8583d650bbcd750ea98f1e6e4ff1664325f8608cc439732f27cbc",
+    "src/football_rl/research/feint.py": "2cef2a04960debebc724cc13162b8067bae49cd645cf54f01dba8452010447f7",
+    "src/football_rl/research/lifecycle.py": "57a437e8709bb0ab93724ebeeb0fb6136ada564f41079c5b16fdb2dd3b0f19c3",
+    "src/football_rl/research/prefix.py": "cd5d0261a53bd353e536b292951ed2d04635615e1a8436083b5058fcee7e7cab",
+    "src/football_rl/research/pressure.py": "8b9d8d349956e89e78e331bff34cf61ae9d61d07597a881851f24b1e5191dc8c",
+    "src/football_rl/research/protocol.py": "e424176e3306244134f187bbcb63bbd17744f9c0871ea947cd04e4b84b73a2a7",
+    "src/football_rl/research/reservations.py": "e5fd18ae3fae5d6f9c56c5a9a304d2b3d34f862f1fc19c36bd72cf635aa2e364",
+    "src/football_rl/research/shot.py": "a66020605cbdf6c70ea6954dea4ea9ad13d27bad53bb571dab5ce4ab37d64e63",
+    "src/football_rl/research/variants.py": "f2337d6ebe697aaf5977f0ec7c8398a6edaded56d82acbbaf017d54e8164b817"
+  }
+}
