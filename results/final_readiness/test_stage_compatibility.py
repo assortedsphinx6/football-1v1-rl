@@ -150,6 +150,8 @@ def test_stage_grant_stale_refresh_longer_budget_and_spent_failure(tmp_path):
         status="failed",
         new_bytes=128,
         overruns=["external_wall_seconds"],
+        host_actual={"external_wall_seconds": 1801, "new_bytes": 128},
+        errors={"fit": "manufactured stop"},
     )
     with pytest.raises(ValueError):
         store.close(
@@ -222,3 +224,95 @@ def test_terminal_preflight_binds_prepared_and_live_runtime(tmp_path, monkeypatc
     (src / "src/driver.py").write_text("# changed\n")
     with pytest.raises(ValueError, match="checkout changes"):
         check()
+
+
+def test_native_assessment_gzip_case_outcome_and_failed_tail(tmp_path):
+    # R4 bdfa422, retained manufactured LL early-interception terminal.
+    trace = json.loads(
+        (Path(__file__).parent / "fixtures/early-interception.json").read_bytes()
+    )
+    reset = trace["raw_prefix"]["reset"]
+    ep = reset["episode"]
+    case = dict(
+        stage="timing",
+        actor="heuristic.greedy",
+        checkpoint=0,
+        version="v1",
+        bank="iid",
+        slot=0,
+    )
+    actor = put(tmp_path, "actor.json", {"fixture": True})
+    env = r.digest(b"environment")
+    binding = put(
+        tmp_path,
+        "binding.json",
+        dict(
+            panels={"iid": [ep["physical_id"]]},
+            streams={
+                "iid": dict(
+                    episode_shot=ep["shot_domain"], policy_action=ep["policy_domain"]
+                )
+            },
+            policies={"heuristic.greedy@0": actor.sha256},
+            environments={"v1": env},
+        ),
+    )
+    inputs = dict(binding=asdict(binding), actor=asdict(actor))
+    cell = dict(
+        cases=[case],
+        schedule=[
+            dict(
+                physical_id=ep["physical_id"],
+                opponent=ep["opponent"],
+                latent_sha256=reset["scenario_sha256"],
+            )
+        ],
+        version="v1",
+        stage="assessment",
+    )
+    row = dict(
+        case=case,
+        actor_sha256=actor.sha256,
+        factory_sha256=env,
+        assignment_sha256=r.digest(r.canonical(ep)),
+        outcome="interception",
+        possession_prefix=trace["possession_prefix"],
+        observed_flight=False,
+        terminated=True,
+        truncated=False,
+        steps=1,
+        sparse_return=1.0,
+    )
+    raw = tmp_path / "rows.jsonl"
+    raw.write_bytes(r.canonical(row) + b"\n")
+    zipped = tmp_path / "terminals.jsonl.gz"
+    zipped.write_bytes(
+        gzip.compress(
+            r.canonical(
+                dict(case=case, info=dict(trace["native_info"], final_terminal=trace))
+            )
+            + b"\n"
+        )
+    )
+    counts = dict(completed_episodes=1, assessment_steps=1)
+    outputs = dict(terminals=zipped, rows=raw)
+    assert (
+        native.assessment(outputs, inputs, tmp_path, cell, counts, True)[
+            "verified_steps"
+        ]
+        == 1
+    )
+    for changed in (
+        dict(row, outcome="goal"),
+        dict(row, steps=2),
+        dict(row, actor_sha256=env),
+    ):
+        raw.write_bytes(r.canonical(changed) + b"\n")
+        with pytest.raises(ValueError):
+            native.assessment(outputs, inputs, tmp_path, cell, counts, True)
+    raw.write_bytes(b'{"case"')
+    stop = native.assessment(outputs, inputs, tmp_path, cell, counts, False)
+    assert stop["verified_encounters"] == 0 and stop["unpaired_records"] == 1
+    assert stop["partial_files"] == ["rows.jsonl"]
+    with pytest.raises(ValueError):
+        native.assessment(outputs, inputs, tmp_path, cell, counts, True)
