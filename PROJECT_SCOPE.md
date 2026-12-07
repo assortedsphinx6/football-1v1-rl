@@ -1,4 +1,19 @@
 # The Art of the Finish
+
+## Adopted owner amendment — frozen V1 and prospective final comparison
+
+The owner adopted this documentation amendment on December 6, 2026, following the integration of [PR #6](https://github.com/assortedsphinx6/football-1v1-rl/pull/6). This closes second-wave evidence integration. The final V2 specification, learning recipes, data contracts and training budgets await separate owner decisions.
+
+**Frozen scientific specification.** Sections 1–7 and their dated status entries document the original V1 contract. Its physics, action/observation interface, sparse reward, datasets, budgets, checkpoint identities and M0–M4 assessment populations remain frozen. The original M3/M4 terminal assessments have been consumed. Later experiments have separate registrations and result pins. Use [CURRENT_RESULTS.md](docs/CURRENT_RESULTS.md) for the accepted findings and [EVIDENCE.md](docs/EVIDENCE.md) for custody and exact checkouts.
+
+**Prospective final phase.** The owner may select a separately versioned final environment and fresh comparison. The proposed V2 keeps the V1 keeper interface and physical bounds, uses straight possession and actual-keeper aim, and mixes fixed and pressure-reactive release with engineered shot error. The proposed held-out attacker uses fixed release and risk-aware aim. Candidate recipes initialize PPO/SAC actors from demonstrations and continue with native updates. BC/IQL candidates use paired greedy/Rush episodes with uniform episode then within-episode sampling. Historical V1 recipes remain controlled comparison arms. The continuing 0.10 SAC imitation intervention missed its adoption threshold.
+
+**Decisions before a release.** Freeze the actual factory, data and prefit sources per version/recipe, original controls, allocation of physical IDs and RNG, update/interaction/row budgets, hardware, checkpointing, coverage gates, outcome classes, denominators and estimators. Select a fully costed design. The coordinator's illustrative 32 online fits at 102,400 steps and 24 offline fits of 5,000 minibatches of 128, R3’s environment-only 409,600-step-per-fit comparison, and the R3/R5 alternative 1,500-episode collections are proposals. Original M4 used 300 episodes. Neither this amendment nor an earlier pilot supplies collection, training or assessment authority.
+
+**Final evaluation contract if approved.** Deploy compatible fresh and authenticated historical actors on common paired populations with disjoint training, diagnostic and terminal draws. Compare environment and recipe separately, including transfer, adaptation and backward retention. Report goals, interceptions, on-target saves, off-target contacts, untouched misses and truncations over every assigned start. Separate active defense from prevention, between-fit dispersion from conditional scenario uncertainty, and online interactions from demonstration and optimizer costs. Preserve failed, negative and inconclusive outcomes. R2c, other research extensions, presentation and any public release remain subject to separate owner decisions.
+
+## Historical V1 specification and decisions
+
 ## Project scope and shared implementation contract
 
 **FINM 33165 — Deep Reinforcement Learning, University of Chicago**  
