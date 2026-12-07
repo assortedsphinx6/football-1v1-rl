@@ -1,6 +1,7 @@
 """R7 integration boundary for the F1 adapters. No scheduler or launch entry point."""
 
 from collections import Counter
+from contextlib import contextmanager
 from dataclasses import asdict
 import json
 from pathlib import Path
@@ -13,7 +14,9 @@ from .lifecycle import Execution
 from .protocol import canonical, digest, integer
 
 
-def fixture_run(folder, cell, limits):
+def fixture_run(
+    folder, cell, limits, *, inputs=None, source_commit=None, final_context=None
+):
     """An isolated manufactured Execution. Cannot issue an allocation or grant."""
     folder = Path(folder)
     folder.mkdir(exist_ok=False)
@@ -21,12 +24,17 @@ def fixture_run(folder, cell, limits):
         integer(n)
     spec = dict(
         kind="fixture",
+        inputs=dict(inputs or {}),
+        source_commit=source_commit,
         cells={cell: {"limits": dict(limits)}},
         limits=dict(limits),
         wall_seconds=120,
         min_free_bytes=0,
     )
-    return Execution(SimpleNamespace(spec=spec), folder)
+    run = Execution(SimpleNamespace(spec=spec), folder)
+    if final_context is not None:
+        run.final_context = dict(final_context)
+    return run
 
 
 def counted_factory(run, cell, *, factory, version, assignments, phase):
@@ -43,12 +51,31 @@ def counted_factory(run, cell, *, factory, version, assignments, phase):
     }[phase]
     expected = iter(assignments)
     built = False
+    native_events = run.outputs / ("final-events-" + digest(canonical(cell)) + ".jsonl")
+    native_events.touch(exist_ok=False)
 
     def build(requested_version, *, assignment):
         nonlocal built
         if built or version != requested_version:
             raise ValueError("Factory already consumed or version mismatch")
         built = True
+
+        def native_event(event, **details):
+            with native_events.open("ab") as output:
+                output.write(canonical(dict(cell=cell, event=event, **details)) + b"\n")
+
+        @contextmanager
+        def counted(**counts):
+            try:
+                with run.debit(cell, **counts):
+                    yield
+            except BaseException as exc:
+                native_event(
+                    "failed", counts=counts, error=type(exc).__name__, message=str(exc)
+                )
+                run.failed = True
+                raise
+
         current = None
         calls = 0
 
@@ -64,11 +91,17 @@ def counted_factory(run, cell, *, factory, version, assignments, phase):
 
         class Counted(gym.Wrapper):
             active = False
+            retired = False
+
+            def close(self):
+                if not self.retired:
+                    self.retired = True
+                    self.env.close()
 
             def reset(self, *, seed=None, options=None):
                 nonlocal current, calls
-                with run.debit(cell, attempted_resets=1):
-                    if self.active:
+                with counted(attempted_resets=1):
+                    if self.active or self.retired:
                         raise ValueError("Reset would discard an unfinished episode")
                     current = next(expected, None)
                     calls = 0
@@ -79,7 +112,7 @@ def counted_factory(run, cell, *, factory, version, assignments, phase):
                         ):
                             raise ValueError("Missing or invalid registered episode")
                         identity = digest(canonical(asdict(current)))
-                        run.record(dict(event="assigned", cell=cell, episode=identity))
+                        native_event("assigned", episode=identity)
                         obs, info = self.env.reset(seed=seed, options=options)
                         witness = info["final_reset"]
                         if (
@@ -93,14 +126,15 @@ def counted_factory(run, cell, *, factory, version, assignments, phase):
                             raise ValueError(
                                 "Native reset witness differs from assignment"
                             )
+                        native_event("reset", witness=witness)
                         self.active = True
                         return obs, info
                     finally:
                         current = None
 
             def step(self, action):
-                with run.debit(cell, **{step_counter: 1}):
-                    if not self.active:
+                with counted(**{step_counter: 1}):
+                    if not self.active or self.retired:
                         raise ValueError("Step outside a successfully reset episode")
                     obs, reward, terminated, truncated, info = self.env.step(action)
                     if terminated and truncated:
@@ -108,10 +142,8 @@ def counted_factory(run, cell, *, factory, version, assignments, phase):
                     if terminated or truncated:
                         self.active = False
                 if terminated or truncated:
-                    with run.debit(cell, completed_episodes=1):
-                        run.record(
-                            dict(event="terminal", cell=cell, outcome=info["outcome"])
-                        )
+                    with counted(completed_episodes=1):
+                        native_event("terminal", outcome=info["outcome"])
                 return obs, reward, terminated, truncated, info
 
         return Counted(factory(version, assignment=take))
@@ -122,13 +154,13 @@ def counted_factory(run, cell, *, factory, version, assignments, phase):
 def usage_readback(journal):
     """Reconcile begin/complete pairs; never infer completion of interrupted work."""
     attempted, completed, pending = {}, {}, None
+    if journal and not journal.endswith(b"\n"):
+        raise ValueError("Incomplete usage journal")
     for line in journal.splitlines():
         event = json.loads(line)
         kind, cell = event["event"], event["cell"]
-        if kind in ("assigned", "terminal"):
-            if pending is None or pending["cell"] != cell:
-                raise ValueError("Orphan native witness")
-            continue
+        if canonical(event) != line:
+            raise ValueError("Noncanonical usage journal")
         counts = event["counts"]
         for n in counts.values():
             integer(n)

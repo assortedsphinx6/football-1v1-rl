@@ -226,6 +226,22 @@ class Execution:
             self.pending = None
             self.check_resources()
 
+    def final_factory(self, cell, *, version, assignments, phase):
+        """Manufactured F1 join only. Real grants require a separate owner release."""
+        from .final_env import make_env as final_make_env
+        from .final_join import counted_factory
+
+        if self._spec["kind"] != "fixture" or cell not in self.per_cell:
+            raise ValueError("F1B permits only a bound fixture cell")
+        return counted_factory(
+            self,
+            cell,
+            factory=final_make_env,
+            version=version,
+            assignments=assignments,
+            phase=phase,
+        )
+
     def environment(self, cell, allocation):
         """Build a bank-bound adapter. Only explicitly registered physical IDs may reset."""
         if allocation not in self._spec["cells"][cell]["allocations"]:
