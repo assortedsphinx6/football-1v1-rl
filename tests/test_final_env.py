@@ -1,5 +1,11 @@
-"""Final factory conformance. Every reset uses a manufactured physical scenario."""
+"""Final factory conformance. Every reset uses a manufactured physical scenario.
 
+Fetch the R3 strategic and R7 counted-adapter Git objects for live native comparisons.
+For the R2 join, import the owner's final_online module in the same research package.
+The tests exercise the actual wrapping callable without constructing a learner.
+"""
+
+from contextlib import contextmanager
 from dataclasses import asdict, replace
 from hashlib import sha256
 import importlib.util
@@ -121,27 +127,41 @@ def test_v1_native_trajectory_and_assigned_stratum(opponent, sid, monkeypatch):
     assert term["raw_prefix"]["shot_draws"] == 0 and term["release"]["z"] is None
 
 
+@contextmanager
+def reference_modules(tmp_path_factory, commit, *names):
+    """Load off-branch reference code in tests only, by immutable Git object."""
+    dest = tmp_path_factory.mktemp("reference")
+    found = subprocess.run(
+        ["git", "cat-file", "-e", commit], cwd=ROOT, capture_output=True
+    )
+    if found.returncode:
+        pytest.skip(f"Fetch reference {commit} for cross-branch conformance")
+    with pytest.MonkeyPatch.context() as patches:
+        for name in names:
+            path = dest / f"{name}.py"
+            ref = f"{commit}:src/football_rl/research/{name}.py"
+            path.write_bytes(subprocess.check_output(["git", "show", ref], cwd=ROOT))
+            full_name = f"football_rl.research.{name}"
+            spec = importlib.util.spec_from_file_location(full_name, path)
+            module = importlib.util.module_from_spec(spec)
+            patches.setitem(sys.modules, full_name, module)
+            spec.loader.exec_module(module)
+        yield module
+
+
 @pytest.fixture(scope="module")
 def native_driver(tmp_path_factory):
-    """Import the accepted native oracle from its exact Git objects, never at runtime."""
-    dest = tmp_path_factory.mktemp("native-r3")
-    package = "football_rl.research"
-    contents = {}
-    for name in ("strategic_forecast", "strategic"):
-        ref = f"{NATIVE}:src/football_rl/research/{name}.py"
-        res = subprocess.run(["git", "show", ref], cwd=ROOT, capture_output=True)
-        if res.returncode:
-            pytest.skip(f"Fetch accepted R3 source {NATIVE} for live native parity")
-        contents[name] = res.stdout
-    with pytest.MonkeyPatch.context() as m:
-        for name, source in contents.items():
-            path = dest / f"{name}.py"
-            path.write_bytes(source)
-            fullname = f"{package}.{name}"
-            spec = importlib.util.spec_from_file_location(fullname, path)
-            module = importlib.util.module_from_spec(spec)
-            m.setitem(sys.modules, fullname, module)
-            spec.loader.exec_module(module)
+    with reference_modules(
+        tmp_path_factory, NATIVE, "strategic_forecast", "strategic"
+    ) as module:
+        yield module
+
+
+@pytest.fixture(scope="module")
+def counted_join(tmp_path_factory):
+    with reference_modules(
+        tmp_path_factory, "2d0b07ffcb3fe09fa03cfda4648f6194c6455ee7", "final_join"
+    ) as module:
         yield module
 
 
@@ -296,13 +316,13 @@ def test_rng_occurrence_and_paired_assessment():
         )
     )
 
-    def release(ep):
-        env = adapter.make_env("v2", assignment=lambda: ep)
+    def release(env, ep):
         _, info = env.reset(
             seed=ep.physical_id, options={"scenario_id": ep.physical_id}
         )
-        pose(env, depth=8.0, gap=(6.5, 0.0))
-        *_, info2 = env.step(ZERO)
+        pose(env, depth=8.0, gap=(6.5, 0.0), steps=159)
+        _, _, _, truncated, info2 = env.step(ZERO)
+        assert truncated and info2["final_terminal"]["raw_prefix"]["shot_draws"] == 1
         record = info["final_reset"]
         assert record["policy_key"] == ep.key("policy_action")
         # Independent byte derivation, seeded with all eight little-endian words.
@@ -323,10 +343,12 @@ def test_rng_occurrence_and_paired_assessment():
         assert z == adapter.z_quantile(draw)
         return z
 
-    first = release(episodes[0])
-    assert first != release(episodes[8])
+    training = adapter.make_env("v2", assignment=iter(episodes).__next__)
+    innovations = [release(training, ep) for ep in episodes]
+    assert len(set(innovations)) == len(episodes)
     other = replace(episodes[0], opponent="pressure_actual", policy_domain="a" * 64)
-    assert first == release(other)
+    assessment = adapter.make_env("v2", assignment=lambda: other)
+    assert innovations[0] == release(assessment, other)
 
 
 @pytest.mark.parametrize(
@@ -434,7 +456,7 @@ def test_raw_terminal_prefix_six_classes_and_serialization(
         )
 
 
-def check_training_vec_env(wrap, version):
+def check_training_vec_env(wrap, version, factory=adapter.make_env):
     """Actual learner wrapping entry point, exercised with a bounded synthetic schedule."""
     labels = (
         ("direct", "dribbling")
@@ -449,7 +471,7 @@ def check_training_vec_env(wrap, version):
         callbacks.append(ep)
         return ep
 
-    env = adapter.make_env(version, assignment=assignment)
+    env = factory(version, assignment=assignment)
     vec = wrap(env)
     try:
         assert not callbacks
@@ -483,3 +505,189 @@ def test_sb3_training_wrapper(version):
     from stable_baselines3.common.base_class import BaseAlgorithm
 
     check_training_vec_env(BaseAlgorithm._wrap_env, version)
+
+
+def test_counted_rejected_attempt_spends_assignment(counted_join, tmp_path):
+    ep = episode()
+    calls = []
+    limits = dict(attempted_resets=1, completed_episodes=0, assessment_steps=0)
+    run = counted_join.fixture_run(tmp_path / "run", "wrong_id", limits)
+    bound = counted_join.counted_factory(
+        run,
+        "wrong_id",
+        factory=adapter.make_env,
+        version="v2",
+        assignments=[ep],
+        phase="assessment",
+    )
+    env = bound("v2", assignment=lambda: calls.append(ep) or ep)
+    with pytest.raises(ValueError, match="scenario_id"):
+        env.reset(options={"scenario_id": ep.physical_id + 1})
+    attempted, completed, pending = counted_join.usage_readback(
+        run.journal.read_bytes()
+    )
+    assert calls == [ep] and env.unwrapped.state is None
+    assert attempted["wrong_id"] == {"attempted_resets": 1} and not completed
+    assert run.failed and pending == dict(
+        cell="wrong_id", counts={"attempted_resets": 1}
+    )
+
+
+@pytest.mark.parametrize("version", ["v1", "v2"])
+def test_counted_training_through_auto_reset(counted_join, tmp_path, version):
+    from stable_baselines3.common.base_class import BaseAlgorithm
+
+    check_counted_training(counted_join, BaseAlgorithm._wrap_env, tmp_path, version)
+
+
+def check_counted_training(join, wrap, tmp_path, version):
+    expected = (
+        [episode("direct"), episode("dribbling", occurrence=1)]
+        if version == "v1"
+        else [episode(), episode("pressure_actual", occurrence=1)]
+    )
+    limits = dict(attempted_resets=2, completed_episodes=1, train_steps=2)
+    run = join.fixture_run(tmp_path / "run", "partial_train", limits)
+    bound = join.counted_factory(
+        run,
+        "partial_train",
+        factory=adapter.make_env,
+        version=version,
+        assignments=expected,
+        phase="train",
+    )
+    check_training_vec_env(wrap, version, factory=bound)
+    attempted, completed, pending = join.usage_readback(run.journal.read_bytes())
+    assert pending is None and attempted == completed == {"partial_train": limits}
+    assert (
+        completed["partial_train"]["attempted_resets"]
+        - completed["partial_train"]["completed_episodes"]
+        == 1
+    )
+
+
+@pytest.mark.parametrize("version", ["v1", "v2"])
+def test_r2_actual_training_entry(counted_join, tmp_path, version):
+    # The joined checkout provides this owner module. In the isolated R3 tree the
+    # test command can extend football_rl.research.__path__ with the R2 source.
+    if importlib.util.find_spec("football_rl.research.final_online") is None:
+        pytest.skip("Load the R2 final_online source for the cross-owner wrapper test")
+    from football_rl.research.final_online import training_vec_env
+
+    check_counted_training(counted_join, training_vec_env, tmp_path, version)
+
+
+@pytest.mark.parametrize("version", ["v1", "v2"])
+def test_sb3_native_trace_equal_through_auto_reset(native_driver, monkeypatch, version):
+    from stable_baselines3.common.base_class import BaseAlgorithm
+
+    sid = 37
+    ep = episode("dribbling" if version == "v1" else "pressure_actual")
+    if version == "v1":
+        reference = FootballEnv(opponent=ep.opponent)
+    else:
+        reference = native_driver.StrategicEnv(
+            native_driver.Strategy(timing="reactive", noise=4),
+            range(sid, sid + 1),
+            0,
+            758,
+        )
+        u = np.random.default_rng([sid, 758]).random()
+        monkeypatch.setattr(adapter._BalancedRelease, "_shot_uniform", lambda self: u)
+    # Supply the *reference* simulator its obligatory ID on both explicit and
+    # automatic resets. Its native physics and reset logic remain in use.
+    native_reset = reference.reset
+    monkeypatch.setattr(
+        reference,
+        "reset",
+        lambda *, seed=None, options=None: native_reset(
+            seed=seed, options={"scenario_id": sid}
+        ),
+    )
+    native = BaseAlgorithm._wrap_env(reference)
+    candidate = adapter.make_env(version, assignment=lambda: ep)
+    wrapped = BaseAlgorithm._wrap_env(candidate)
+    try:
+        np.testing.assert_array_equal(wrapped.reset(), native.reset())
+        for i in range(160):
+            action = np.asarray([[-0.25, 0.3 if i % 2 else -0.1]], np.float32)
+            obs, r, done, info = wrapped.step(action)
+            other, nr, nd, ni = native.step(action)
+            np.testing.assert_array_equal(obs, other)
+            np.testing.assert_array_equal(r, nr)
+            np.testing.assert_array_equal(done, nd)
+            if done[0]:
+                a, b = info[0], ni[0]
+                np.testing.assert_array_equal(
+                    a["terminal_observation"], b["terminal_observation"]
+                )
+                assert (
+                    a["outcome"] == b["outcome"]
+                    and a["TimeLimit.truncated"] == b["TimeLimit.truncated"]
+                )
+                assert (
+                    a["episode"]["r"] == b["episode"]["r"]
+                    and a["episode"]["l"] == b["episode"]["l"]
+                )
+                break
+        else:
+            pytest.fail("Missing native auto-reset")
+    finally:
+        wrapped.close()
+        native.close()
+
+
+@pytest.mark.parametrize("opponent", ["dribbling", "pressure_actual", "fixed_risk"])
+def test_paired_prefix_ends_on_release_successor(opponent):
+    def collect(flight_command):
+        env = start(opponent)
+        obs = env.unwrapped._observation()
+        for _ in range(160):
+            cmd = flight_command if obs[12] else ZERO
+            obs, _, term, trunc, info = env.step(cmd)
+            if term or trunc:
+                return info["final_terminal"]
+        pytest.fail("Missing manufactured endpoint")
+
+    first = collect(np.ones(2, np.float32))
+    other = collect(-np.ones(2, np.float32))
+    assert first["observed_flight"] and other["observed_flight"]
+    prefix = first["raw_prefix"]
+    assert canonical(prefix) == canonical(other["raw_prefix"])
+    assert (
+        digest(canonical(prefix))
+        == first["possession_prefix"]
+        == other["possession_prefix"]
+    )
+    rows = prefix["rows"]
+    assert len(rows) == 1 + prefix["release"]["steps"]
+    assert all(
+        row["observation"][12] == 0 and row["submitted_action"] == [0.0, 0.0]
+        for row in rows
+    )
+    assert rows[-1]["next_observation"][12] == 1
+    for before, after in zip(rows, rows[1:]):
+        assert (
+            before["next_state"] == after["state"]
+            and before["next_observation"] == after["observation"]
+        )
+    assert (
+        first["terminal_row"]["submitted_action"]
+        != other["terminal_row"]["submitted_action"]
+    )
+
+
+def test_held_out_forecast_matches_native_quadrature(native_driver):
+    env = start("fixed_risk")
+    c = env.unwrapped.config
+    grid = native_driver.aim_grid(c)
+    # Incoming motion that hits different pitch walls, plus a horizon-limited shot.
+    for ball, keeper, velocity, clock in [
+        ([14.0, 8.0], [23.5, 11.8], [3.0, 3.0], 1.0),
+        ([16.0, -3.0], [23.0, -2.0], [3.5, -2.5], 1.0),
+        ([16.0, 0.0], [23.5, 0.0], [2.0, 0.0], 7.5),
+    ]:
+        args = tuple(np.asarray(x) for x in (ball, keeper, velocity)) + (clock, c, grid)
+        np.testing.assert_array_equal(
+            adapter.forecast(*args), native_driver.forecast(*args)
+        )
