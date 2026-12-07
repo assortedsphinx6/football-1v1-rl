@@ -2,6 +2,7 @@
 
 from collections import Counter
 from dataclasses import asdict
+import hashlib
 import io
 import json
 import zipfile
@@ -10,6 +11,7 @@ import numpy as np
 import torch
 
 from football_rl.research.final_contract import Artifact
+from football_rl.research.benchmark import sha
 from football_rl.research.protocol import canonical, digest, integer
 from football_rl.offline_learning import array_hash
 from .claims import require
@@ -118,6 +120,122 @@ def tensors_sha(state):
     return array_hash({k: t.detach().cpu().numpy() for k, t in state.items()})
 
 
+def role_hashes(method, initial):
+    """Use the complete pre-treatment role, including scale, targets and value."""
+
+    def combine(source, names):
+        return digest(canonical({n: sha(source[n]) for n in names}))
+
+    if method in ("bc", "iql"):
+        result = {"actor_init": sha(initial["actor"])}
+        if method == "iql":
+            result["critic_init"] = combine(initial, ("critics", "value", "targets"))
+        return result
+    before = initial["before"]
+    return {
+        "actor_init": combine(before, ("actor_mean", "scale_parameters")),
+        "critic_init": combine(
+            before,
+            (
+                ("critic", "target_critic", "temperature")
+                if method == "sac"
+                else ("critic",)
+            ),
+        ),
+    }
+
+
+def offline_stream(report, inputs, root):
+    from football_rl import offline_learning
+    from football_rl.offline_data import config
+
+    view = json.loads(
+        Artifact(**inputs["dataset_view"]).verified_path(root).read_bytes()
+    )
+    manifest = json.loads(
+        Artifact(**view["collection"]).verified_path(root).read_bytes()
+    )
+    episodes = manifest["episodes"]
+    dtype = np.dtype([tuple(v) for v in manifest["row_dtype"]])
+    data = Artifact(**manifest["data"]).verified_path(root)
+    require(not dtype.hasobject and dtype.itemsize > 0, "invalid dataset dtype")
+    raw = np.memmap(data, dtype=dtype, mode="r")
+    offsets = np.cumsum([0] + [e["length"] for e in episodes])
+    require(offsets[-1] == len(raw), "dataset length")
+    indices = [i for i in view["episodes"] if episodes[i]["split"] == "train"]
+    require(
+        len(set(indices)) == len(indices)
+        and all(0 <= i < len(episodes) for i in indices),
+        "training view episode identity",
+    )
+    training = np.concatenate([raw[offsets[i] : offsets[i + 1]] for i in indices])
+    arrays = {
+        n: np.ascontiguousarray(training[n], dtype=dtype[n].base) for n in dtype.names
+    }
+    require(
+        array_hash(arrays)
+        == report["expanded_training_sha256"]
+        == view["splits"]["train"]["expanded_sha256"],
+        "expanded training view",
+    )
+    _, inverse, freq = np.unique(
+        training["episode"], return_counts=True, return_inverse=True
+    )
+    improved = view["recipe"] == "improved"
+    require(
+        view["recipe"] == report["recipe"] and view["version"] == report["version"],
+        "selected recipe",
+    )
+    p = (
+        1.0 / (len(freq) * freq[inverse])
+        if improved
+        else np.full(len(training), 1.0 / len(training))
+    )
+    require(
+        array_hash({"p": p}) == view["probabilities_sha256"], "sampling probabilities"
+    )
+    rng = np.random.default_rng(report["seeds"]["offline_row"])
+    require(rng.bit_generator.state == report["initial_row_rng"], "initial sampler")
+    stream = hashlib.sha256()
+    require(
+        len(report["batch_indices_sha256"]) == report["batches"], "batch stream length"
+    )
+    for expected in report["batch_indices_sha256"]:
+        rows = (
+            rng.choice(len(training), 128, replace=True, p=p if improved else None)
+            .astype("<i8")
+            .tobytes()
+        )
+        require(digest(rows) == expected, "actual sampled indices")
+        stream.update(rows)
+    require(
+        stream.hexdigest() == report["row_indices_sha256"]
+        and rng.bit_generator.state == report["final_row_rng"],
+        "sampling stream",
+    )
+    # Seeded construction only. No optimizer call, environment or dataset fitting.
+    seeds = report["seeds"]
+    with torch.random.fork_rng(devices=[]):
+        model = offline_learning.Learner(
+            report["fit"]["algorithm"],
+            seeds["actor_init"],
+            dict(
+                config()["learning"],
+                critic_seed_base=seeds["critic_init"] - seeds["actor_init"],
+            ),
+        )
+        names = (
+            ("actor",)
+            if report["fit"]["algorithm"] == "bc"
+            else ("actor", "critics", "value", "targets")
+        )
+        require(
+            {n: offline_learning.tensor_hash(getattr(model, n)) for n in names}
+            == report["initial"],
+            "native seeded initialization",
+        )
+
+
 def offline(outputs, inputs, root, cell, counts):
     payload = torch.load(outputs["checkpoint"], weights_only=True, map_location="cpu")
     report = json.loads(outputs["fit"].read_bytes())
@@ -173,6 +291,8 @@ def offline(outputs, inputs, root, cell, counts):
         and report["final_row_rng"] == payload["row_rng"],
         "offline RNG roles",
     )
+    if cell.get("fixture_clock_only") is not True:
+        offline_stream(report, inputs, root)
     return report["initial"]
 
 
@@ -196,6 +316,7 @@ def collection(outputs, inputs, root, schedule):
             require(
                 size <= 160
                 and row["episode"]["physical_id"] == assigned["physical_id"]
+                and row["episode"]["occurrence"] == assigned["occurrence"]
                 and row["controller"] == assigned["controller"]
                 and row["reset_seal"] == assigned["latent_sha256"],
                 "collection assignment",
@@ -221,7 +342,7 @@ def collection(outputs, inputs, root, schedule):
     return n
 
 
-def online(outputs, inputs, root, cell, counts):
+def online(outputs, inputs, root, cell, counts, source):
     method = cell["algorithm"]
     checkpoints = sorted(
         (
@@ -239,7 +360,11 @@ def online(outputs, inputs, root, cell, counts):
         dose = ck["train_steps"]
         identity = ck["identity"]
         require(
-            identity["algorithm"] == method
+            identity["source"] == source
+            and identity["native_config"] == inputs["config"]["sha256"]
+            and identity["version"] == cell["version"]
+            and identity["view"] == inputs.get("dataset_view", {}).get("sha256")
+            and identity["algorithm"] == method
             and identity["condition"] == cell["condition"]
             and identity["block"] == cell["block"]
             and identity["dose"] == dose,
@@ -277,9 +402,18 @@ def online(outputs, inputs, root, cell, counts):
                     "native snapshot optimizer",
                 )
         require(
-            identity["plan"] == inputs["execution_plan"]["sha256"]
+            identity["plan"] == inputs["plan"]["sha256"]
             and identity["rng_manifest"] == inputs["rng_manifest"]["sha256"],
             "snapshot scientific provenance",
+        )
+        require(
+            ck["native_rows"]
+            == (
+                ck["native_optimizer_clocks"]["ppo_joint_updates"] * 256
+                if method == "ppo"
+                else ck["native_optimizer_clocks"]["actor_updates"] * 64
+            ),
+            "native minibatch row exposure",
         )
     last = checkpoints[-1]
     require(
@@ -305,4 +439,127 @@ def online(outputs, inputs, root, cell, counts):
         == counts["train_steps"],
         "terminal ledger and final partial",
     )
-    return json.loads(outputs["initialization.json"].read_bytes())
+    init = json.loads(outputs["initialization.json"].read_bytes())
+    supervised = counts["supervised_updates"]
+    require(
+        init["after"]["supervised_updates"] == supervised
+        and init["after"]["supervised_rows"] == 128 * supervised,
+        "prefit dose",
+    )
+    before, after = init["before"], init["after"]
+    protected = ["critic", "scale_parameters", "native_optimizer", "native_rng"] + (
+        ["target_critic", "temperature", "replay"]
+        if method == "sac"
+        else ["scale_outputs"]
+    )
+    require(
+        all(before[k] == after[k] for k in protected)
+        and (before["actor_mean"] != after["actor_mean"]) == bool(supervised),
+        "prefit treatment parity",
+    )
+    require(
+        init["rng"] == inputs["rng_manifest"]
+        and init["view"] == inputs.get("dataset_view", {}).get("sha256"),
+        "initialization custody",
+    )
+    require(
+        all(after[k] == v for k, v in checkpoints[0]["identity"]["witness"].items()),
+        "post-prefit witness differs from saved snapshot",
+    )
+    if supervised:
+        require(
+            adam_clock(
+                torch.load(
+                    outputs["prefit-adam.pt"], weights_only=True, map_location="cpu"
+                )
+            )
+            == supervised,
+            "separate prefit Adam clock",
+        )
+    with zipfile.ZipFile(outputs["actor-0.zip"]) as archive:
+        params = torch.load(
+            io.BytesIO(archive.read("policy.pth")),
+            map_location="cpu",
+            weights_only=True,
+        )
+
+    def tensor_digest(t):
+        x = t.detach().cpu().contiguous().numpy()
+        return digest(canonical(["array", x.dtype.str, list(x.shape)]) + x.tobytes())
+
+    require(
+        {name: tensor_digest(t) for name, t in params.items()} == after["tensors"],
+        "zero-step snapshot tensors",
+    )
+    raw_initial = torch.load(
+        outputs["initial-native.pt"], map_location="cpu", weights_only=True
+    )
+    require(
+        {k: tensor_digest(t) for k, t in raw_initial["policy"].items()}
+        == before["tensors"],
+        "raw pre-treatment initialization",
+    )
+    require(
+        set(raw_initial["optimizers"]) == set(roles.values())
+        and all(adam_clock(o) == 0 for o in raw_initial["optimizers"].values()),
+        "pre-treatment optimizer state",
+    )
+    if method == "sac":
+        require(
+            tensor_digest(raw_initial["temperature"]) == before["temperature"],
+            "initial SAC temperature",
+        )
+    rng = json.loads(
+        Artifact(**inputs["rng_manifest"]).verified_path(root).read_bytes()
+    )
+    require(
+        rng["seeds"]["actor_init"] == last["identity"]["actor_init"]
+        and len(set(rng["seeds"].values())) == len(rng["seeds"]),
+        "registered online seeds",
+    )
+    require(
+        rng["shot_domain"] == cell["domains"]["episode_shot"]
+        and rng["policy_domain"] == cell["domains"]["policy_action"],
+        "registered episode RNG domains",
+    )
+    groups = (
+        (
+            ("actor_mean", ("actor.latent_pi.", "actor.mu.")),
+            ("scale_parameters", ("actor.log_std.",)),
+            ("critic", ("critic.",)),
+            ("target_critic", ("critic_target.",)),
+        )
+        if method == "sac"
+        else (
+            ("actor_mean", ("mlp_extractor.policy_net.", "action_net.")),
+            ("scale_parameters", ("log_std",)),
+            ("critic", ("mlp_extractor.value_net.", "value_net.")),
+        )
+    )
+    for key, prefixes in groups:
+        items = sorted(
+            (name, t)
+            for name, t in raw_initial["policy"].items()
+            if name.startswith(prefixes)
+        )
+        h = hashlib.sha256(b"{")
+        for name, t in items:
+            x = t.detach().cpu().contiguous().numpy()
+            h.update(
+                canonical(name)
+                + b"\n"
+                + canonical(["array", x.dtype.str, list(x.shape)])
+                + x.tobytes()
+            )
+        h.update(b"}")
+        require(items and h.hexdigest() == before[key], "initial named tensor group")
+    require(
+        set(before["tensors"]) == set(after["tensors"])
+        and all(
+            before["tensors"][k] == v
+            for k, v in after["tensors"].items()
+            if k not in init["trainable"] or not supervised
+        ),
+        "paired prefit tensors",
+    )
+    return init

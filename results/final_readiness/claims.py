@@ -6,6 +6,8 @@ Hosts receive individually bound grants, never a writable replica of the databas
 
 from contextlib import contextmanager
 from pathlib import Path
+from datetime import datetime
+import shutil
 import json
 import os
 import sqlite3
@@ -65,11 +67,11 @@ class Registry:
                 db.executescript(
                     """
                 CREATE TABLE identity(value TEXT PRIMARY KEY);
-                CREATE TABLE issues(allocation TEXT PRIMARY KEY, record TEXT UNIQUE, host TEXT);
+                CREATE TABLE issues(allocation TEXT PRIMARY KEY, record TEXT UNIQUE, host TEXT, runtime TEXT, scope TEXT);
                 CREATE TABLE spans(allocation TEXT, lo INTEGER, hi INTEGER);
                 CREATE TABLE claims(allocation TEXT PRIMARY KEY, claim_id TEXT UNIQUE, host TEXT, release TEXT);
                 CREATE TABLE live(host TEXT PRIMARY KEY, claim_id TEXT UNIQUE);
-                CREATE TABLE dead(claim_id TEXT PRIMARY KEY, supervisor_sha TEXT);
+                CREATE TABLE dead(claim_id TEXT PRIMARY KEY, supervisor_sha TEXT, elapsed REAL);
                 """
                 )
                 db.execute("insert into identity values (?)", (identity,))
@@ -107,6 +109,10 @@ class Registry:
         )
         identifier(spec["allocation"])
         require(spec["host_id"] in ("A", "B"), "unknown host")
+        if spec["scope"] == "f1-pilot":
+            from .pilot import check_issue
+
+            check_issue(spec)
         spans = checked_spans(spec["namespace"])
         with self.transaction() as db:
             for lo, hi in spans:
@@ -117,8 +123,14 @@ class Registry:
                     "global namespace overlap",
                 )
             db.execute(
-                "insert into issues values(?,?,?)",
-                (spec["allocation"], registration.sha256, spec["host_id"]),
+                "insert into issues values(?,?,?,?,?)",
+                (
+                    spec["allocation"],
+                    registration.sha256,
+                    spec["host_id"],
+                    sha(spec["runtime_sha256"]),
+                    spec["scope"],
+                ),
             )
             db.executemany(
                 "insert into spans values(?,?,?)",
@@ -161,13 +173,32 @@ class Registry:
         allocation = release["allocation"]
         host = release["host_id"]
         with self.transaction() as db:
+            issue = db.execute(
+                "select record,host,runtime,scope from issues where allocation=?",
+                (allocation,),
+            ).fetchone()
             require(
-                db.execute(
-                    "select record,host from issues where allocation=?", (allocation,)
-                ).fetchone()
-                == (release["registration_sha256"], host),
+                issue
+                and issue[:3]
+                == (release["registration_sha256"], host, release["runtime_sha256"]),
                 "registration and owner binding",
             )
+            if issue[3] == "f1-pilot":
+                from football_rl.research.final_contract import Artifact
+
+                runtime = json.loads(
+                    Artifact(**qa["runtime"]).verified_path(root).read_bytes()
+                )
+                age = now - datetime.fromisoformat(runtime["measured_utc"]).timestamp()
+                require(
+                    0 <= age <= 120 and runtime["ac_power"] is True,
+                    "refresh live hardware review",
+                )
+                require(
+                    qa["plan"]["sha256"] == release["plan_sha256"]
+                    and release["registry_id"] == self.identity,
+                    "release plan or registry",
+                )
             token = uuid.uuid4().hex
             db.execute("insert into live values(?,?)", (host, token))
             db.execute(
@@ -181,6 +212,8 @@ class Registry:
             registration_sha256=release["registration_sha256"],
             release_sha256=owner_sha256,
             registry_id=self.identity,
+            scope=issue[3],
+            start_unix=now,
             end_unix=now + seconds,
             runtime_sha256=release["runtime_sha256"],
         )
@@ -190,6 +223,11 @@ class Registry:
         require(
             evidence["claim_id"] == grant["claim_id"]
             and evidence["host_id"] == grant["host_id"]
+            and evidence["registration_sha256"] == grant["registration_sha256"]
+            and evidence["release_sha256"] == grant["release_sha256"]
+            and type(evidence["external_wall_seconds"]) in (int, float)
+            and math.isfinite(evidence["external_wall_seconds"])
+            and evidence["external_wall_seconds"] >= 0
             and evidence["process_group_empty"] is True
             and evidence["status"] in ("completed", "failed", "stopped"),
             "uncertain supervisor release",
@@ -203,7 +241,12 @@ class Registry:
                 "claim is not active",
             )
             db.execute(
-                "insert into dead values(?,?)", (grant["claim_id"], supervisor.sha256)
+                "insert into dead values(?,?,?)",
+                (
+                    grant["claim_id"],
+                    supervisor.sha256,
+                    evidence["external_wall_seconds"],
+                ),
             )
             db.execute("delete from live where host=?", (grant["host_id"],))
 
@@ -219,6 +262,27 @@ def enter_worker(host_root, grant, *, host_id, grant_sha256):
     root = Path(host_root).resolve(strict=True)
     lock = root / "worker.lock"
     lock.mkdir()  # Never remove or steal a pre-existing lock, even on PID disappearance.
+    if grant["scope"] == "f1-pilot":
+        # A fresh failure after acquisition consumes the claim and leaves the
+        # uncertain lock in place for supervisor reconciliation.
+        import torch
+        from .inventory import THREADS
+
+        battery = psutil.sensors_battery()
+        require(
+            battery is not None and battery.power_plugged is True,
+            "AC confirmation at worker entry",
+        )
+        require(
+            psutil.virtual_memory().available >= 3 * 2**30
+            and shutil.disk_usage(root).free >= 8 * 2**30,
+            "worker entry resources",
+        )
+        require(
+            torch.get_num_threads() == torch.get_num_interop_threads() == 1
+            and all(os.environ.get(k) == "1" for k in THREADS),
+            "worker thread configuration",
+        )
     claim = dict(grant, pid=os.getpid(), created=psutil.Process().create_time())
     write_new(lock / "identity.json", claim)
     write_new(root / (grant["allocation"] + ".spent.json"), claim)
