@@ -1,0 +1,94 @@
+{
+  "ac_power": true,
+  "arch": "arm64",
+  "available_ram_bytes": 3279568896,
+  "backend": {
+    "cuda_available": false,
+    "cuda_built": null,
+    "cuda_devices": [],
+    "deterministic_algorithms": false,
+    "interop_threads": 1,
+    "mps_available": true,
+    "mps_built": true,
+    "torch_config": "PyTorch built with:\n  - GCC 4.2\n  - C++ Version: 201703\n  - clang 15.0.0\n  - OpenMP 201811\n  - LAPACK is enabled (usually provided by MKL)\n  - NNPACK is enabled\n  - CPU capability usage: DEFAULT\n  - Build settings: BLAS_INFO=accelerate, BUILD_TYPE=Release, COMMIT_SHA=5811a8d7da873dd699ff6687092c225caffcf1bb, CXX_COMPILER=/usr/bin/c++, CXX_FLAGS= -fvisibility-inlines-hidden -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DLIBKINETO_NOCUPTI -DLIBKINETO_NOROCTRACER -DLIBKINETO_NOXPUPTI=ON -DUSE_PYTORCH_QNNPACK -DAT_BUILD_ARM_VEC256_WITH_SLEEF -DUSE_XNNPACK -DUSE_PYTORCH_METAL_EXPORT -DSYMBOLICATE_MOBILE_DEBUG_HANDLE -DUSE_COREML_DELEGATE -O2 -fPIC -DC10_NODEPRECATED -Wall -Wextra -Werror=return-type -Werror=non-virtual-dtor -Werror=braced-scalar-init -Werror=range-loop-construct -Werror=bool-operation -Wnarrowing -Wno-missing-field-initializers -Wno-unknown-pragmas -Wno-unused-parameter -Wno-strict-overflow -Wno-strict-aliasing -Wvla-extension -Wsuggest-override -Wnewline-eof -Winconsistent-missing-override -Winconsistent-missing-destructor-override -Wno-pass-failed -Wno-error=old-style-cast -Wconstant-conversion -Qunused-arguments -faligned-new -fno-math-errno -fno-trapping-math -Werror=format -DUSE_MPS -Wno-missing-braces, LAPACK_INFO=accelerate, TORCH_VERSION=2.9.1, USE_CUDA=OFF, USE_CUDNN=OFF, USE_CUSPARSELT=OFF, USE_EIGEN_FOR_BLAS=ON, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_GLOO=ON, USE_MKL=OFF, USE_MKLDNN=OFF, USE_MPI=OFF, USE_NCCL=OFF, USE_NNPACK=ON, USE_OPENMP=ON, USE_ROCM=OFF, USE_ROCM_KERNEL_ASSERT=OFF, USE_XCCL=OFF, USE_XPU=OFF, \n",
+    "torch_threads": 1
+  },
+  "checkout_commit": "869b892b5d899cfd1c017a08e38fdb2bc75be09c",
+  "cpu": "Apple M1",
+  "disk_free_bytes": 35078692864,
+  "gpu": [
+    "Apple M1"
+  ],
+  "historical_services": {
+    "org.footballrl.c3-scientific-v1": "-",
+    "org.footballrl.d1-seed103-recovery-v1": "-",
+    "org.footballrl.demo-init-sac-v1": "-",
+    "org.footballrl.r2a-retention-v1": "-"
+  },
+  "host_id": "A",
+  "imports": {
+    "gym_sb3_numpy": true,
+    "torch": true
+  },
+  "logical_cpus": 8,
+  "measured_utc": "2026-12-07T03:12:33.012075+00:00",
+  "os": "macOS-26.3-arm64-arm-64bit",
+  "other_python": [],
+  "packages": {
+    "gymnasium": {
+      "record_sha256": "279c470590a3c8bbedfa23eda1b0aa213919daaa1d226b3636ff25c8d49e9026",
+      "version": "1.2.2"
+    },
+    "matplotlib": {
+      "record_sha256": "1908740fa2f999e6c579105d5ab3a811203d686f7542d6ead4544ebc0f5aaa59",
+      "version": "3.10.7"
+    },
+    "numpy": {
+      "record_sha256": "cb682985ea529f8250764cdc49f2a00a9c868fb156742dbff2fdb6c77b22e86d",
+      "version": "2.2.6"
+    },
+    "psutil": {
+      "record_sha256": "5a3c4e6425a5cfee4f3fb3cbbcc5441398e87ca6f6684660a08f5305c1f4e59c",
+      "version": "7.2.2"
+    },
+    "setuptools": {
+      "record_sha256": "54d32a3b2c6d19f0837effe38e91d4643003f19f4a2a59b978d41d6e2f5ca5db",
+      "version": "80.9.0"
+    },
+    "stable-baselines3": {
+      "record_sha256": "63c7c6778457a626b691c15292de632da5093d9022657cb99d94dff9451693d0",
+      "version": "2.7.1"
+    },
+    "torch": {
+      "record_sha256": "078f8aad5c210203b34c71c64e620147a9f72aa7539d00fa0932ddfa5435a42a",
+      "version": "2.9.1"
+    }
+  },
+  "physical_cpus": 8,
+  "previous_thread_environment": {
+    "BLIS_NUM_THREADS": null,
+    "MKL_NUM_THREADS": null,
+    "NUMEXPR_NUM_THREADS": null,
+    "OMP_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null,
+    "VECLIB_MAXIMUM_THREADS": null
+  },
+  "private_transfer_consent": false,
+  "python": "3.11.4",
+  "runtime_hashes": {
+    "inventory.py": "fe0b7485f965a4504fddd4bf848a5a5ac9fed27e77be962fe2549273f7a13902",
+    "numpy._multiarray_umath": "a11d151bacb8889e4ca2015e98864030e4f20f04e0723da999832e07608fb9c4",
+    "python": "690ff84223d152000549f124e52752a724c0797a0f88a5c68b2b6fa304e50e36",
+    "torch._C": "63da29ef5da262164de48f55d3c6417f7508eec4a22670dcb54463b6b100e288"
+  },
+  "schema": "football-f1-host/v1",
+  "thread_environment": {
+    "BLIS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "total_ram_bytes": 17179869184
+}
