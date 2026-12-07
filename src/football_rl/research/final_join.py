@@ -9,7 +9,7 @@ from types import SimpleNamespace
 
 import gymnasium as gym
 
-from .final_contract import Artifact, Episode
+from .final_contract import Episode
 from .lifecycle import Execution
 from .protocol import canonical, digest, integer
 

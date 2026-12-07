@@ -6,7 +6,6 @@ from itertools import product
 
 import numpy as np
 
-from .controllers import phase_action
 from .benchmark import ACTIVE, OUTCOMES, PREVENTED, paired_summary, rates, sha
 from .final_contract import Assessment, Episode, assessment_slots, endpoints
 from .protocol import canonical, digest, fields, integer
@@ -71,7 +70,9 @@ def _public_episode(env, policy, *, reset_seed, physical_id, horizon=160):
     raise ValueError("Missing native endpoint at horizon")
 
 
-def _record_assignment(case, binding, counted_env, policy, *, rush, terminal_witness):
+def _record_assignment(
+    case, binding, counted_env, policy, *, rush, terminal_witness, retain=None
+):
     """Prepared inner dispatch; constructed by a future authorized supervisor.
 
     terminal_witness(info, terminated, truncated) returns (outcome, prefix_sha256,
@@ -80,8 +81,9 @@ def _record_assignment(case, binding, counted_env, policy, *, rush, terminal_wit
     episode = assignment(case, binding)
     if case.stage == "hybrid":
 
-        def controller(observation):
-            return phase_action(observation, policy, rush)
+        from .final_controllers import hybrid
+
+        controller = hybrid(policy, rush)
 
     else:
         controller = policy
@@ -92,6 +94,8 @@ def _record_assignment(case, binding, counted_env, policy, *, rush, terminal_wit
         physical_id=episode.physical_id,
     )
     outcome, prefix, flight = terminal_witness(info, term, trunc)
+    if retain is not None:
+        retain(case, info)
     return dict(
         case=asdict(case),
         assignment_sha256=digest(canonical(asdict(episode))),

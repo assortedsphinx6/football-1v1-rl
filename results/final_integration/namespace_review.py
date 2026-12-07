@@ -4,9 +4,8 @@ import argparse
 import json
 from pathlib import Path
 import re
-import subprocess
 
-from football_rl.research.protocol import canonical, digest, integer
+from football_rl.research.protocol import digest, integer
 from football_rl.research.reservations import PROTECTED, RESERVED_SEEDS
 from football_rl.research.evidence import blob
 

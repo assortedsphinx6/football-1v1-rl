@@ -1,5 +1,7 @@
 # F1A · Final retraining integration contract
 
+The subsequent [F1B integration checkpoint](final_integration_join.md) records accepted decisions, the R7 registration authority, adapter pins and joined verification.
+
 **Coordinator 05 checkpoint.** The owner selected `r3-balanced-release-v2` and the A–D comparison for implementation readiness. The manifest contains design positions and resource targets. Its production allocation list is empty. Collection, fitting, assessment and even the readiness pilot require separate releases. Standalone R2c is deferred. The [design and resource inventory](../../configs/final_integration_v1.json) is the machine-readable companion. Run the following from the checkout in the pinned Python 3.11 environment to reconcile it without constructing an environment.
 
 ```sh

@@ -1,12 +1,17 @@
 """Coordinator readback of final native evidence. All external digests come from custody."""
 
-from dataclasses import asdict, dataclass, replace
+from dataclasses import asdict, dataclass, field, replace
 import json
 from pathlib import Path
+from types import MappingProxyType
+from typing import Mapping
 
 from .benchmark import original_checkpoints
 from .final_assessment import assignment, read_assessment
-from .final_contract import Artifact, endpoints
+from .evidence import blob
+from .final_contract import Artifact, Assessment, endpoints
+from .final_join import usage_readback
+from .lifecycle import write_new
 from .protocol import canonical, digest, fields, integer
 
 
@@ -17,13 +22,29 @@ class CustodyRoots:
     heuristics: Path
     evidence: Path
 
+    per_cell: Mapping[str, Path] = field(default_factory=dict)
+
     def __post_init__(self):
-        for k, root in vars(self).items():
+        def checked(root):
+            root = Path(root)
             if not root.is_absolute() or not root.is_dir():
-                raise ValueError(f"Missing explicit absolute {k} custody root")
-            object.__setattr__(self, k, root.resolve(strict=True))
+                raise ValueError("Missing explicit absolute custody root")
+            return root.resolve(strict=True)
+
+        for k in ("online", "offline", "heuristics", "evidence"):
+            object.__setattr__(self, k, checked(getattr(self, k)))
+        object.__setattr__(
+            self,
+            "per_cell",
+            MappingProxyType({k: checked(v) for k, v in self.per_cell.items()}),
+        )
+
+    def native_root(self, cell):
+        return self.per_cell.get(cell, self.evidence)
 
     def policy_root(self, actor):
+        if actor.split("@")[0] in self.per_cell:
+            return self.per_cell[actor.split("@")[0]]
         names = actor.split("@")[0].split(".")
         if names[0] == "heuristic":
             return self.heuristics
@@ -34,7 +55,7 @@ class CustodyRoots:
             return self.online
         raise ValueError("Unknown policy family")
 
-    def load(self, ref, *, algorithm, device):
+    def load(self, ref, *, algorithm, device, actor=None):
         """Bind custody only for this load; return the downstream public policy."""
         if algorithm in ("ppo", "sac"):
             from .final_online import load_online, online_custody
@@ -46,6 +67,11 @@ class CustodyRoots:
             root, bind, loader = self.offline, custody, load_offline
         else:
             raise ValueError("Unsupported learner")
+        if actor is not None:
+            parts = actor.split("@")[0].split(".")
+            if algorithm != (parts[1] if parts[0] == "historical" else parts[0]):
+                raise ValueError("Actor and loader algorithm differ")
+            root = self.policy_root(actor)
         with bind(root):
             return loader(ref, algorithm=algorithm, device=device)
 
@@ -62,6 +88,18 @@ def read_json(root, spec):
     return json.loads(read_bytes(root, spec))
 
 
+def retain_terminal(root, case, info):
+    """Save one encounter exclusively. Its supervisor independently seals the returned ref."""
+    root = Path(root)
+    if not root.is_absolute() or not root.is_dir():
+        raise ValueError("Expected an existing absolute native-witness root")
+    source = dict(case=asdict(case), info=info)
+    name = "terminal-" + digest(canonical(source["case"])) + ".json"
+    path = root / name
+    write_new(path, source)
+    return Artifact(name, digest(canonical(source)))
+
+
 def verify_hybrid(panel, binding, cases, root):
     """Reconstruct each LL/LA pair from separately retained raw native terminal records."""
     from .final_controllers import terminal_witness, verify_prefix_pair
@@ -69,7 +107,6 @@ def verify_hybrid(panel, binding, cases, root):
     expected = {key for key in panel if key.stage == "hybrid"}
     used = set()
     for entry in cases:
-        from .final_contract import Assessment
 
         hybrid = Assessment(**entry["case"])
         if hybrid not in expected:
@@ -112,6 +149,35 @@ def verify_hybrid(panel, binding, cases, root):
         raise ValueError("Missing raw evidence for LL reuse")
 
 
+def read_frozen_views(refs, root):
+    """Reconstruct every split and its coverage from the two authenticated raw unions."""
+    from .final_data import read_view
+
+    fields(refs, ("v1", "v2"))
+    starts = None
+    for version, pair in refs.items():
+        fields(pair, ("original", "improved"))
+        manifests = {}
+        for recipe, ref in pair.items():
+            view = Artifact(**ref)
+            read_view(view, version=version, recipe=recipe, output_root=str(root))
+            manifests[recipe] = read_json(root, ref)
+        original, improved = (manifests[k] for k in ("original", "improved"))
+        if (
+            original["collection"] != improved["collection"]
+            or original["assignment"] != improved["assignment"]
+            or len(set(original["episodes"]) & set(improved["episodes"])) != 900
+        ):
+            raise ValueError(
+                "Recipe views do not share the registered union and overlap"
+            )
+        assigned = read_json(root, original["assignment"])
+        source = assigned["starts"]["sha256"]
+        if starts is not None and starts != source:
+            raise ValueError("Demo versions differ in physical starts or split")
+        starts = source
+
+
 def verify_fit(design, actor, refs, binding, root):
     """Require the independently pinned R6 readback, its exact native inputs and endpoint dose."""
     algorithm, block, condition = actor.split(".")
@@ -137,7 +203,10 @@ def verify_fit(design, actor, refs, binding, root):
         raise ValueError("Fit lacks completed independent native verification")
     cell = registration["cells"][actor]
     if (
-        cell["algorithm"] != algorithm
+        cell["format"] != "r7-native"
+        or qa["native_initial"] is None
+        or cell["block"] != int(block)
+        or cell["algorithm"] != algorithm
         or cell["version"] != design["conditions"][condition][0]
         or cell["condition"] != condition
         or cell["stage"] != ("training" if online else "offline")
@@ -191,10 +260,69 @@ def verify_fit(design, actor, refs, binding, root):
     for ck in design["online_diagnostics"] if online else [dose]:
         key = f"{actor}@{ck}"
         # Map logical names, never designate a new unregistered artifact after fitting.
-        ref = native["outputs"][refs["checkpoints"][str(ck)]]
+        role = f"actor-{ck}.zip" if online else "checkpoint"
+        ref = native["outputs"][role]
         if ref["sha256"] != binding["policies"][key]:
             raise ValueError("Evaluated snapshot differs from audited fit")
     return counts
+
+
+def read_attempt_history(root, scheduler_index, *, custody=None):
+    """Read every claim in an externally pinned scheduler export, including stopped claims."""
+    census = read_json(root, scheduler_index)
+    if census["schema"] != "football-final-attempt-census/v1":
+        raise ValueError("Unexpected scheduler export")
+    attempts = {}
+    for ref in census["claims"]:
+        record = read_json(root, ref)
+        claim = (record["claim_id"], record["cell"])
+        if (
+            not all(claim)
+            or claim in attempts
+            or record["status"] not in ("failed", "stopped", "completed")
+        ):
+            raise ValueError("Unknown or duplicated claim")
+        cell_root = custody.native_root(claim[1]) if custody is not None else root
+        # The supervisor seals raw usage (when entry occurred), any partial files and failure.
+        for artifact in record["retained"].values():
+            Artifact(**artifact).verified_path(cell_root)
+        used, done, pending = ({}, {}, None)
+        torn = None
+        if record["journal"] is not None:
+            raw = read_bytes(cell_root, record["journal"])
+            if raw and not raw.endswith(b"\n") and record["status"] != "completed":
+                boundary = raw.rfind(b"\n") + 1
+                torn = {"bytes": len(raw) - boundary, "sha256": digest(raw[boundary:])}
+                raw = raw[:boundary]
+            used, done, pending = usage_readback(raw)
+        elif record["status"] == "completed":
+            raise ValueError("Completed cell lacks a usage journal")
+        if record["receipt"] is not None:
+            native = read_json(cell_root, record["receipt"])
+            if (native["claim_id"], native["cell"]) != claim or native[
+                "status"
+            ] != record["status"]:
+                raise ValueError("Scheduler census differs from the native receipt")
+        elif record["status"] == "completed":
+            raise ValueError("Completed cell lacks its native receipt")
+        if record["status"] == "completed" and (
+            (pending and pending["cell"] == claim[1]) or record["failure"] is not None
+        ):
+            raise ValueError("Completed claim contains unresolved work")
+        if record["status"] != "completed" and not record["failure"]:
+            raise ValueError("Missing native or pre-entry failure")
+        attempts[claim] = dict(
+            claim_id=claim[0],
+            cell=record["cell"],
+            status=record["status"],
+            receipt=record["receipt"],
+            attempted=dict(used.get(claim[1], {})),
+            completed=dict(done.get(claim[1], {})),
+            pending=pending if pending and pending["cell"] == claim[1] else None,
+            incomplete_journal_tail=torn,
+            failure=record["failure"],
+        )
+    return attempts
 
 
 def read_integrated(design, manifest: Artifact, *, roots: CustodyRoots, repository):
@@ -203,10 +331,25 @@ def read_integrated(design, manifest: Artifact, *, roots: CustodyRoots, reposito
     R6's native QA must have completed for every fit. Partial attempts remain listed
     separately and cannot provide endpoint or assessment credit.
     """
+    accepted = blob(
+        repository,
+        "869b892b5d899cfd1c017a08e38fdb2bc75be09c",
+        "configs/final_integration_v1.json",
+    )
+    if canonical(design) != canonical(json.loads(accepted)):
+        raise ValueError(
+            "Final readback requires the accepted F1A treatment and budgets"
+        )
     root = roots.evidence
     index = read_json(root, asdict(manifest))
     if index["schema"] != "football-final-integrated-readback/v1":
         raise ValueError("Unknown integrated readback")
+    attempts = read_attempt_history(root, index["attempt_census"], custody=roots)
+    by_cell = {}
+    for attempt in attempts.values():
+        if attempt["status"] != "completed" or attempt["cell"] in by_cell:
+            raise ValueError("Final matrix has an unsuccessful or repeated claim")
+        by_cell[attempt["cell"]] = attempt
     binding = read_json(root, index["binding"])
     rows = read_json(root, index["rows"])
     fresh = {
@@ -215,8 +358,67 @@ def read_integrated(design, manifest: Artifact, *, roots: CustodyRoots, reposito
         if actor.split(".")[0] in design["blocks"]
     }
     fields(index["fits"], fresh)
+    views = index["views"]
+    read_frozen_views(views, roots.offline)
+    groups = {}
+    starts = {}
+    from results.final_readiness.resources import verify_pairing
+
+    for actor, refs in index["fits"].items():
+        if by_cell.get(actor, {}).get("receipt") != refs["receipt"]:
+            raise ValueError("Fresh fit missing from scheduler census")
+        algorithm, block, condition = actor.split(".")
+        native_root = roots.native_root(actor)
+        registration = read_json(native_root, refs["registration"])
+        cell = registration["cells"][actor]
+        version, recipe = design["conditions"][condition]
+        online = algorithm in ("ppo", "sac")
+        expected_view = (
+            None
+            if online and recipe == "original"
+            else views[version][recipe]["sha256"]
+        )
+        if (cell["inputs"].get("dataset_view") or {}).get("sha256") != expected_view:
+            raise ValueError("Fit used a different frozen training view")
+        if (
+            cell["inputs"]["environment" if online else "environment_seal"]["sha256"]
+            != binding["environments"][version]
+        ):
+            raise ValueError("Fit and assessment factory seals differ")
+        qa = read_json(native_root, refs["qa"])
+        if registration["cells"][actor]["initial_tensors"] != qa["initial_tensors"]:
+            raise ValueError(
+                "Registered initialization differs from R6 native tensor roles"
+            )
+        initial = qa["native_initial"]
+        if algorithm in ("ppo", "sac"):
+            initial = initial["before"]
+        if not isinstance(initial, dict) or not initial:
+            raise ValueError("Missing actual pre-treatment initialization")
+        pair = (algorithm, block)
+        witness = digest(canonical(initial))
+        if starts.setdefault(pair, witness) != witness:
+            raise ValueError("Matched cells differ at actual native initialization")
+        usage = by_cell[actor]["completed"]
+        for k in set(qa["actual"]) - {"open_training_episodes"}:
+            if usage.get(k, 0) != qa["actual"][k]:
+                raise ValueError(
+                    "Scheduler census differs from independent native exposure"
+                )
+        if (
+            registration["scope"] in ("manufactured", "f1-pilot")
+            or qa["external_wall_seconds"] is None
+        ):
+            raise ValueError(
+                "Pilot or manufactured registration cannot supply a final factorial fit"
+            )
+        groups.setdefault((algorithm, block), {})[condition] = registration["cells"][
+            actor
+        ]
+    for matched in groups.values():
+        verify_pairing(matched)
     budgets = {
-        a: verify_fit(design, a, refs, binding, root)
+        a: verify_fit(design, a, refs, binding, roots.native_root(a))
         for a, refs in index["fits"].items()
     }
     fields(index["policies"], binding["policies"])
