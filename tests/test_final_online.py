@@ -302,7 +302,7 @@ def test_r3_native_wrapper_with_manufactured_scenarios(tmp_path, monkeypatch):
         assert run.per_cell["wrapper"] == limits
 
 
-def joined_fixture(root, algorithm, condition, monkeypatch):
+def joined_fixture(root, algorithm, condition, monkeypatch, *, pilot=False):
     from shutil import copyfile
     from football_rl.research.final_contract import training_assignments
 
@@ -338,7 +338,29 @@ def joined_fixture(root, algorithm, condition, monkeypatch):
     rows = [[i, labels[i % 2]] for i in range(242)]
     schedule = ref(root, "schedule", rows)
     view = None
-    if condition in ("B", "D"):
+    if pilot:
+        from football_rl.research import final_data
+
+        view = ref(
+            root,
+            "synthetic-compact-view.json",
+            dict(source_version="v1", split="train"),
+        )
+
+        # R5 owns the compact reader. This fixture uses manufactured public rows only.
+        def manufactured_rows(given, *, version, output_root):
+            assert given == view and version == online._version(condition)
+            assert online._json(given, Path(output_root))["split"] == "train"
+            gen = np.random.default_rng(227)
+            return dict(
+                obs=gen.random((137, 14), dtype=np.float32),
+                action=gen.uniform(-1, 1, (137, 2)).astype("f4"),
+            )
+
+        monkeypatch.setattr(
+            final_data, "pilot_prefit_rows", manufactured_rows, raising=False
+        )
+    elif condition in ("B", "D"):
         import football_rl.research as package
 
         data = load_pinned_module(
@@ -385,9 +407,22 @@ def joined_fixture(root, algorithm, condition, monkeypatch):
             schedule=asdict(schedule),
             config=asdict(cfg),
             driver=asdict(driver),
+            **(
+                dict(
+                    scope="f1-pilot",
+                    checkpoints=[0, 2048],
+                    train_steps=2048,
+                    prefit_batches=8,
+                )
+                if pilot
+                else {}
+            ),
         ),
     )
     limits = dict.fromkeys(design["receipt_schema"]["counts"], 1000000)
+    if pilot:
+        limits.update(train_steps=2048, supervised_updates=8, supervised_rows=1024)
+    doses = online.PILOT_CHECKPOINTS if pilot else online.CHECKPOINTS
     source_commit = subprocess.check_output(
         ["git", "rev-parse", "HEAD"], cwd=online.ROOT, text=True
     ).strip()
@@ -409,7 +444,7 @@ def joined_fixture(root, algorithm, condition, monkeypatch):
         algorithm=algorithm,
         block=0,
         condition=condition,
-        snapshots=list(online.CHECKPOINTS),
+        snapshots=list(doses),
         inputs={k: asdict(v) for k, v in inputs.items()},
         domains=domains,
         schedule=[
@@ -423,7 +458,7 @@ def joined_fixture(root, algorithm, condition, monkeypatch):
             for i, (idx, name) in enumerate(rows)
         ],
         limits=limits,
-        exact=dict(train_steps=online.CHECKPOINTS[-1]),
+        exact=dict(train_steps=doses[-1]),
         required_outputs=["usage"],
         resource_limits=dict(wall_seconds=900, output_bytes=2**30),
     )
@@ -467,6 +502,9 @@ def joined_fixture(root, algorithm, condition, monkeypatch):
             claim_id="fixture-claim",
         ),
     )
+    if pilot:
+        run._spec["scope"] = "f1-pilot"
+        run._spec["cells"][cell] = host_cell
     assignments = training_assignments(
         version, rows, shot_domain=digest(b"shot"), policy_domain=digest(b"policy")
     )
@@ -754,3 +792,79 @@ def test_archived_m3_public_actions_if_custody_is_available():
                 )
             validated.add((algo, seed))
     assert validated == {(algo, seed) for algo in ("ppo", "sac") for seed in range(3)}
+
+
+@pytest.mark.parametrize("algorithm,condition", [("ppo", "B"), ("sac", "D")])
+def test_registered_pilot_native_dose(tmp_path, monkeypatch, algorithm, condition):
+    fit, factory, run = joined_fixture(
+        tmp_path, algorithm, condition, monkeypatch, pilot=True
+    )
+    endpoint = online.fit_online(
+        fit, factory=factory, run=run, output_root=str(tmp_path)
+    )
+    folder = endpoint.verified_path(tmp_path).parent
+    receipt = online._reference(tmp_path, folder / "receipt.json")
+    report = online.read_online_fit(
+        receipt, output_root=str(tmp_path), manufactured=True
+    )
+    c = report["counts"]
+    assert sorted(report["checkpoints"]) == [0, 2048] and report["endpoint"] == asdict(
+        endpoint
+    )
+    assert (c["train_steps"], c["supervised_updates"], c["supervised_rows"]) == (
+        2048,
+        8,
+        1024,
+    )
+    if algorithm == "sac":
+        assert (
+            c["actor_updates"]
+            == c["joint_critic_updates"]
+            == c["temperature_updates"]
+            == 1536
+        )
+        assert c["replay_rows"] == 98304
+    else:
+        assert 0 < c["ppo_joint_updates"] <= 80
+    assert (
+        "historical V1"
+        in json.loads((folder / "initialization.json").read_bytes())["support"]
+    )
+    with online.online_custody(tmp_path, pilot=True, manufactured=True):
+        assert online.load_online(endpoint, algorithm=algorithm, device="cpu")(
+            np.zeros(14, np.float32)
+        ).shape == (2,)
+    with (
+        online.online_custody(tmp_path, manufactured=True),
+        pytest.raises(ValueError, match="scope"),
+    ):
+        online.load_online(
+            Artifact(**report["checkpoints"][0]), algorithm=algorithm, device="cpu"
+        )
+
+
+def test_pilot_rejects_dose_or_scope_mismatch_before_work(tmp_path, monkeypatch):
+    from dataclasses import replace
+
+    fit, factory, run = joined_fixture(tmp_path, "sac", "B", monkeypatch, pilot=True)
+    exact = online._json(fit.execution_plan, tmp_path)
+    for key, value in (
+        ("prefit_batches", 2000),
+        ("train_steps", 4096),
+        ("checkpoints", [0, 1024, 2048]),
+        ("scope", "f1-production"),
+        ("device", "mps"),
+    ):
+        plan = ref(tmp_path, "changed-" + key, dict(exact, **{key: value}))
+        run._spec["inputs"][plan.path] = plan.sha256
+        with pytest.raises(ValueError):
+            online.fit_online(
+                replace(fit, execution_plan=plan),
+                factory=factory,
+                run=run,
+                output_root=str(tmp_path),
+            )
+    run._spec["cells"]["sac.0.B"]["limits"]["supervised_updates"] = 9
+    with pytest.raises(ValueError, match="Host registration"):
+        online.fit_online(fit, factory=factory, run=run, output_root=str(tmp_path))
+    assert not any(run.actual.values()) and not (run.outputs / "sac.0.B").exists()
