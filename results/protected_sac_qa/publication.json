@@ -1,0 +1,11 @@
+{
+  "publication_commit": "4c09ccda1ebed0e8109a7f62277eb05543e39ed7",
+  "archive_sha256": "17a9e59c50f25fb6887e42ef49b6cd0ca524638872af6544d1a105833f6a7a45",
+  "archive_bytes": 948158,
+  "members_matched": 158,
+  "native_receipt_sha256": "9d0840d7e33e3017410fb40d78efb0a448e8c1ed8148345c48dfe88b89da258c",
+  "readback_sha256": "1305abafb62363d84ae06b2b8d1a24e1b2b416998076604ea9ba382022bb7e1a",
+  "scheduler_events_matched": 6,
+  "source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+  "registration": "8f787b3b27249b12af014e09f6fb3385006b40495b3506c79f1cdee35df6250c"
+}
