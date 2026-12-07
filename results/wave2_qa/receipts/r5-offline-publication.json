@@ -1,0 +1,16 @@
+{
+  "job": "r5-offline",
+  "source": "7dd51616ff0f0a28a88e8bea99fb391cd29d4f96",
+  "evidence_commit": "f3db837e5f3039a95d250f157e6c450c8c730072",
+  "release": "research-r5b-offline-evidence-v1",
+  "release_sha256": "6bef5e363ba6b8f4a8f0da9b7df3fe73549a74531ba0785d773815943adfc598",
+  "unique_archive_members_matched": 156,
+  "published_and_local_byte_matches": [
+    "fitset.json",
+    "comparisons.json",
+    "offline-receipt.json",
+    "initialization.json",
+    "assessment.jsonl.gz (expanded)"
+  ],
+  "qa_receipt_sha256": "436cedd45587ad44f8d9c628d1d4b01b680671d9cd99f7613133df2b0cf32cc6"
+}

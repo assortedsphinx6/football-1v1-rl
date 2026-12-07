@@ -1,0 +1,18 @@
+{
+  "job": "r2-prefit",
+  "source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+  "reservation_sha256": "defd2c77d66a40b074fe28006bf0858ed7f38c6041227a1639790671e8142c1d",
+  "native_receipt_sha256": "e04c7053f40768eed4da0e0669a5d0b308d5533694c1fb78e599bb5bb39f0c30",
+  "files": 6,
+  "scheduler_s": 14.735828708002373,
+  "encounters": 1344,
+  "steps": 55588,
+  "updates": 0,
+  "physical_starts": 64,
+  "paired_interception_deltas_pp": [
+    -22.395833333333332,
+    -20.3125,
+    -22.916666666666668
+  ],
+  "seed_sd_pp": 1.3779954745128078
+}
