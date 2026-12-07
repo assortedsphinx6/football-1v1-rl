@@ -266,6 +266,7 @@ for _env in ("v1", "v2"):
             (1, _improved, _env),
             (-1, _original, _env),
         ]
+    CONTRASTS["D-A_on_" + _env] = [(1, "D", _env), (-1, "A", _env)]
     CONTRASTS["factorial_interaction_" + _env] = [
         (1, "D", _env),
         (-1, "C", _env),
