@@ -484,5 +484,48 @@
       "results/wave2_qa/receipts/r5-ranking-publication.json": "4f008c6e1a4c273fa46ec78383ff780ffe30c256b27f0eff877726073c277595",
       "results/wave2_qa/receipts/r5-ranking.json": "287d886832cd1d609b0c39ae713f2ff51b2b39d11e358ee8fb53b9b7ebb2b190"
     }
+  },
+  {
+    "study": "r2-protected-sac-completed",
+    "source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+    "checkout": "4c09ccda1ebed0e8109a7f62277eb05543e39ed7",
+    "status": "One completed protected run. The fixed 0.10 auxiliary imitation term missed its prospective fresh interception threshold. No retry.",
+    "files": {
+      "results/r2_wave2/auxiliary/empirical/00000019-allocation-plan.json": "d9e942ac627be0713a44e45339af5abc21f6b618f9b761ab75d1e1a0ec1fc9ba",
+      "results/r2_wave2/auxiliary/empirical/00000058-grant.json": "c4a97123874ef1cb2fd07b0903fa7f1f7b0fcae7a7564efec59c364d25208872",
+      "results/r2_wave2/auxiliary/empirical/00000059-window.json": "a2daac4d87274c359b80815fa7d6a4b532bedf50af25d0ec21ff5594ff4a391e",
+      "results/r2_wave2/auxiliary/empirical/00000060-acquire.json": "8d98b47e1be0a70976c2cb0f0bb9556036e8988745e98da29c78a1634acdab38",
+      "results/r2_wave2/auxiliary/empirical/00000061-enter.json": "49dc049aaa8257da63b01bd881ba087ba263ccc09e4f5a29669fbbdc06b24fc2",
+      "results/r2_wave2/auxiliary/empirical/00000062-release.json": "14b59b9d89cef1847374fd557356f00606b464550fe134c822c8715c8a3a0fc5",
+      "results/r2_wave2/auxiliary/empirical/00000063-verified.json": "2a9e4021db4cc7df46829fc5bd7812f5424972386966e3bf1440df965d8a47fc",
+      "results/r2_wave2/auxiliary/empirical/HANDOFF.md": "827ce770a6b798acb0c7a2d105e41cf4a8dc1058cff50c82f8edb1a1a71be9c0",
+      "results/r2_wave2/auxiliary/empirical/NUMERICAL.md": "154a21076c5885dca51590a2d6b64ed87d7756836d0b4b2d77973430e89865a6",
+      "results/r2_wave2/auxiliary/empirical/complete.json": "9d0840d7e33e3017410fb40d78efb0a448e8c1ed8148345c48dfe88b89da258c",
+      "results/r2_wave2/auxiliary/empirical/custody.json": "c0e74f144ce038bd99fc664b78546e7640b8215fcbefb50ceb2a1973eec73efa",
+      "results/r2_wave2/auxiliary/empirical/entry.json": "5fb8b7569205c75bf4ad750195e320b80da19dca924ba2e303d94e65b3fd591b",
+      "results/r2_wave2/auxiliary/empirical/evidence.sha256": "8e1adb093bfb51bf434ab1a0dedd6cdff056aeee92c796eccb2e6841c98a7ce2",
+      "results/r2_wave2/auxiliary/empirical/native_evidence.zip": "17a9e59c50f25fb6887e42ef49b6cd0ca524638872af6544d1a105833f6a7a45",
+      "results/r2_wave2/auxiliary/empirical/preflight.json": "b5cd41654d82a5b7e498fed40168ce69d8515582b3f0a768aedc04fceb7410ee",
+      "results/r2_wave2/auxiliary/empirical/preflight.py": "795b784412d2d4d8674ff61e0ff519335bba1d328fc43fd4875ff2bdb220357e",
+      "results/r2_wave2/auxiliary/empirical/r6-qa.json": "441a18dd186b6da62ab4e16761620ce3cde07aaf64c1bca3d948a698258c6717",
+      "results/r2_wave2/auxiliary/empirical/r7-registration.json": "8f787b3b27249b12af014e09f6fb3385006b40495b3506c79f1cdee35df6250c",
+      "results/r2_wave2/auxiliary/empirical/readback.json": "1305abafb62363d84ae06b2b8d1a24e1b2b416998076604ea9ba382022bb7e1a",
+      "results/r2_wave2/auxiliary/empirical/readback.py": "fc1bfd7523d6aac83517e2df779689f9c2f4307cd41072e9415394aa6c00eef0",
+      "results/r2_wave2/auxiliary/empirical/tables.py": "776c1e9a20caa1e40d0b78cc7b9bad0255b28d4c5420bd382727144c3d68495e"
+    }
+  },
+  {
+    "study": "r6-protected-sac-verification",
+    "source": "a1179302a50ae6c952d3e10b8271e79d56d68cef",
+    "checkout": "8e1b0816dc2be03d6ef7172e02a5efbdee480798",
+    "status": "Independent validation of all six native cells and 24 paired intervals. Separate protected-lane debit.",
+    "files": {
+      "results/protected_sac_qa/HANDOFF.md": "a3b5ef11bd7445163cf4ac4b53a09a87ad816aeeef1831bc8b65b212d76149d7",
+      "results/protected_sac_qa/publication.json": "09c20bfb8478521fe56a4c9b5e77e81a932d6514222747097819aa336d49337b",
+      "results/protected_sac_qa/publication.py": "3b4bba1a36c8fe58ecb1087b93ce7fe1014a898e3184dc332efcca48d72b66a8",
+      "results/protected_sac_qa/readback.py": "1cfa5bbd0b4c707b5f59828b559173f53347a26f3e4b63d35c99dc7e1510080c",
+      "results/protected_sac_qa/test_readback.py": "31373ae3ebd4ade2b88ff9f1ce3204290c90cc5243446eb285f04b30a293356b",
+      "results/wave2_qa/receipts/r2-sac-long.json": "441a18dd186b6da62ab4e16761620ce3cde07aaf64c1bca3d948a698258c6717"
+    }
   }
 ]

@@ -110,8 +110,8 @@
     "original_actor_files_matched": 12,
     "prior_records": 10,
     "prior_hashes": 365,
-    "indexed_records": 22,
-    "indexed_hashes": 545,
+    "indexed_records": 24,
+    "indexed_hashes": 572,
     "r6_final_qa_commit": "de400d0fd813b550c7b6ef8fc72641b6d80f6b2f",
     "r6_intervals_matched": 274
   },
@@ -228,5 +228,40 @@
     "qa_queue_commit": "23e080690ef147b48ef051f39daad7586e85d087",
     "qa_queue_sha256": "b200a31b3d0baa8b7118605a0d41dc673a9dc9379c2994fa98c771ddc349cc6e",
     "final_benchmark_ids_allocated": 0
+  },
+  "protected_sac_execution": {
+    "source": "a109dde447affe57011562c3dc05c3c6fe88ed00",
+    "result_commit": "4c09ccda1ebed0e8109a7f62277eb05543e39ed7",
+    "qa_commit": "8e1b0816dc2be03d6ef7172e02a5efbdee480798",
+    "reservation_sha256": "8f787b3b27249b12af014e09f6fb3385006b40495b3506c79f1cdee35df6250c",
+    "native_receipt_sha256": "9d0840d7e33e3017410fb40d78efb0a448e8c1ed8148345c48dfe88b89da258c",
+    "qa_sha256": "441a18dd186b6da62ab4e16761620ce3cde07aaf64c1bca3d948a698258c6717",
+    "archive_sha256": "17a9e59c50f25fb6887e42ef49b6cd0ca524638872af6544d1a105833f6a7a45",
+    "archive_members_verified": 158,
+    "rerun_readback_sha256": "1305abafb62363d84ae06b2b8d1a24e1b2b416998076604ea9ba382022bb7e1a",
+    "actual": {
+      "prefit_batches": 12000,
+      "prefit_draws": 1536000,
+      "eval_encounters": 3720,
+      "eval_steps": 153752,
+      "online_steps": 614400,
+      "replay_draws": 39124992,
+      "aux_batches": 305664,
+      "aux_draws": 39124992,
+      "actor": 611328,
+      "critic": 611328,
+      "alpha": 611328
+    },
+    "checkpoint_snapshots": 30,
+    "endpoint_checkpoints": 6,
+    "protected_seconds": 3257.08262175,
+    "short_seconds_debited_by_this_job": 0,
+    "conditional_intervals_verified": 24,
+    "screen": {
+      "mean_interception": false,
+      "positive_pairs": true,
+      "prevention": true
+    },
+    "passes": false
   }
 }
