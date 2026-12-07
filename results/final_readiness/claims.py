@@ -46,6 +46,42 @@ def checked_spans(groups):
     return seen
 
 
+def validate_pools(spec, load_parent):
+    """New spans have exactly one registered owner. Reuse names its original role."""
+    fresh = spec["namespace"]
+    shared = spec.get("shared_pools", {})
+    require(not (fresh.keys() & shared.keys()), "pool both issued and borrowed")
+    effective = dict(fresh)
+    for role, ref in shared.items():
+        parent = load_parent(sha(ref["registration_sha256"]))
+        require(
+            parent["scope"] == "f1-production" and ref["role"] in parent["namespace"],
+            "borrowed pool is not an original production allocation",
+        )
+        span = parent["namespace"][ref["role"]]
+        require(
+            (role in spec["physical_ids"]) == (span in parent["physical_ids"].values()),
+            "physical/RNG pool role mismatch",
+        )
+        effective[role] = span
+    if effective:
+        checked_spans(effective)
+    require(
+        all(effective.get(role) == span for role, span in spec["physical_ids"].items()),
+        "unbound physical pool",
+    )
+    for cell in spec["cells"].values():
+        for row in cell["schedule"]:
+            require(
+                any(
+                    lo <= row["physical_id"] < hi
+                    for lo, hi in spec["physical_ids"].values()
+                ),
+                "assignment outside physical pool",
+            )
+    return effective
+
+
 def machine_binding(registry_id):
     """Local attestation for trusted custodians. Publish only the per-registry digest."""
     if sys.platform == "darwin":
@@ -134,8 +170,8 @@ class Registry:
         require(
             spec["schema"] == "football-f1-host-registration/v1"
             and spec["status"] == "registered"
-            and spec["scope"] in ("manufactured", "f1-pilot"),
-            "unissued or production proposal",
+            and spec["scope"] in ("manufactured", "f1-pilot", "f1-production"),
+            "unissued or unknown registration scope",
         )
         identifier(spec["allocation"])
         require(spec["host_id"] in ("A", "B"), "unknown host")
@@ -143,8 +179,57 @@ class Registry:
             from .pilot import check_issue
 
             check_issue(spec)
-        spans = checked_spans(spec["namespace"])
+        production = spec["scope"] == "f1-production"
+        spans = (
+            checked_spans(spec["namespace"])
+            if spec["namespace"] or not production
+            else []
+        )
+
         with self.transaction() as db:
+            if production:
+                # This additive table also supports an existing F1B registry. New
+                # spans still go through the original conflict check and transaction.
+                db.execute(
+                    "CREATE TABLE IF NOT EXISTS stage_specs(record TEXT PRIMARY KEY, payload TEXT NOT NULL)"
+                )
+                integer(spec["worker_seconds"], 1)
+                integer(spec["output_bytes_max"], 1)
+                require(
+                    spec["cells"]
+                    and all(
+                        c["format"] == "r7-native" and not c.get("fixture_clock_only")
+                        for c in spec["cells"].values()
+                    ),
+                    "native stage cells required",
+                )
+
+                def load_parent(pin):
+                    found = db.execute(
+                        "select payload from stage_specs where record=?", (pin,)
+                    ).fetchone()
+                    require(found, "unknown production pool owner")
+                    return json.loads(found[0])
+
+                validate_pools(spec, load_parent)
+                db.execute(
+                    "insert into stage_specs values (?,?)",
+                    (
+                        registration.sha256,
+                        canonical(
+                            {
+                                k: spec[k]
+                                for k in (
+                                    "scope",
+                                    "namespace",
+                                    "physical_ids",
+                                    "worker_seconds",
+                                    "output_bytes_max",
+                                )
+                            }
+                        ).decode(),
+                    ),
+                )
             for lo, hi in spans:
                 require(
                     not db.execute(
@@ -167,7 +252,7 @@ class Registry:
                 [(spec["allocation"], a, b) for a, b in spans],
             )
 
-    def grant(self, release, *, owner_sha256, review, root):
+    def grant(self, release, *, owner_sha256, review, root, live_review=None):
         # Pin comes from the direct owner through the R6 operator, outside the request.
         require(
             digest(canonical(release)) == sha(owner_sha256), "independent owner release"
@@ -194,8 +279,7 @@ class Registry:
         seconds = release["worker_seconds"]
         integer(seconds, 1)
         require(
-            seconds <= 900
-            and all(type(v) in (int, float) and math.isfinite(v) for v in (start, end))
+            all(type(v) in (int, float) and math.isfinite(v) for v in (start, end))
             and start <= now
             and now + seconds <= end,
             "insufficient released window",
@@ -214,7 +298,16 @@ class Registry:
                 "registration and owner binding",
             )
             binding = folder = None
-            if issue[3] == "f1-pilot":
+            maximum = 900
+            if issue[3] == "f1-production":
+                payload = db.execute(
+                    "select payload from stage_specs where record=?", (issue[0],)
+                ).fetchone()
+                require(payload, "missing registered stage envelope")
+                registered = json.loads(payload[0])
+                maximum = registered["worker_seconds"]
+            require(seconds <= maximum, "exceeds registered worker seconds")
+            if issue[3] in ("f1-pilot", "f1-production"):
                 from football_rl.research.final_contract import Artifact
 
                 binding = sha(release["host_binding_sha256"])
@@ -234,8 +327,37 @@ class Registry:
                     )
                 else:
                     require(existing == (binding, folder), "host enrollment changed")
+                if live_review is not None:
+                    current = json.loads(live_review.verified_path(root).read_bytes())
+                    require(
+                        current.get("schema") == qa["schema"]
+                        and current["snapshot_pass"] is True
+                        and current["join_blockers"] == []
+                        and all(
+                            current[k] == qa[k]
+                            for k in (
+                                "registration_sha256",
+                                "runtime",
+                                "host_root",
+                                "host_id",
+                                "host_binding_sha256",
+                                "plan",
+                            )
+                        ),
+                        "dispatch review binding",
+                    )
+                else:
+                    current = qa
+                if "registration_sha256" in current or issue[3] == "f1-production":
+                    require(
+                        current["registration_sha256"] == issue[0]
+                        and current["registry_id"] == self.identity,
+                        "stage preflight registration",
+                    )
                 runtime = json.loads(
-                    Artifact(**qa["runtime"]).verified_path(root).read_bytes()
+                    Artifact(**current.get("live_runtime", current["runtime"]))
+                    .verified_path(root)
+                    .read_bytes()
                 )
                 age = now - datetime.fromisoformat(runtime["measured_utc"]).timestamp()
                 require(
@@ -264,6 +386,8 @@ class Registry:
                 runtime_sha256=release["runtime_sha256"],
             )
 
+            if issue[3] == "f1-production":
+                grant["output_bytes_max"] = registered["output_bytes_max"]
             db.execute(
                 "insert into claims values(?,?,?,?,?)",
                 (allocation, token, host, owner_sha256, digest(canonical(grant))),
@@ -316,6 +440,22 @@ class Registry:
                     evidence["status"] != "completed" or not evidence["overruns"],
                     "pilot exceeded released envelope",
                 )
+            elif grant["scope"] == "f1-production":
+                integer(evidence["new_bytes"])
+                within = (
+                    evidence["external_wall_seconds"]
+                    <= grant["end_unix"] - grant["start_unix"]
+                    and evidence["new_bytes"] <= grant["output_bytes_max"]
+                )
+                require(
+                    evidence["status"] != "completed"
+                    or (
+                        within
+                        and evidence["exit_code"] == 0
+                        and not evidence["overruns"]
+                    ),
+                    "production stage exceeded envelope or failed",
+                )
             db.execute(
                 "insert into dead values(?,?,?)",
                 (
@@ -336,7 +476,7 @@ def enter_worker(host_root, grant, *, host_id, grant_sha256):
     require(time.time() < grant["end_unix"], "expired worker grant")
     identifier(grant["allocation"])
     root = Path(host_root).resolve(strict=True)
-    if grant["scope"] == "f1-pilot":
+    if grant["scope"] in ("f1-pilot", "f1-production"):
         require(
             str(root) == grant["host_root"]
             and machine_binding(grant["registry_id"]) == grant["host_binding_sha256"],
@@ -347,7 +487,7 @@ def enter_worker(host_root, grant, *, host_id, grant_sha256):
     claim = dict(grant, pid=os.getpid(), created=psutil.Process().create_time())
     write_new(lock / "identity.json", claim)
     write_new(root / (grant["allocation"] + ".spent.json"), claim)
-    if grant["scope"] == "f1-pilot":
+    if grant["scope"] in ("f1-pilot", "f1-production"):
         # A fresh failure after acquisition consumes the claim and leaves the
         # uncertain lock in place for supervisor reconciliation.
         import torch
