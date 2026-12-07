@@ -37,7 +37,9 @@ def fixture_run(
     return run
 
 
-def counted_factory(run, cell, *, factory, version, assignments, phase):
+def counted_factory(
+    run, cell, *, factory, version, assignments, phase, latent_hashes=None
+):
     """Bind the registered episode sequence independently of a learner's reset callback.
 
     One consumer owns the cursor. Beginning a reset spends its ordinal, even when
@@ -50,6 +52,7 @@ def counted_factory(run, cell, *, factory, version, assignments, phase):
         "assessment": "assessment_steps",
     }[phase]
     expected = iter(assignments)
+    latents = iter(latent_hashes) if latent_hashes is not None else None
     built = False
     native_events = run.outputs / ("final-events-" + digest(canonical(cell)) + ".jsonl")
     native_events.touch(exist_ok=False)
@@ -117,6 +120,10 @@ def counted_factory(run, cell, *, factory, version, assignments, phase):
                         witness = info["final_reset"]
                         if (
                             calls != 1
+                            or (
+                                latents is not None
+                                and next(latents, None) != witness["scenario_sha256"]
+                            )
                             or witness["episode"] != asdict(current)
                             or witness["shot_key"] != current.key("episode_shot")
                             or witness["policy_key"] != current.key("policy_action")
