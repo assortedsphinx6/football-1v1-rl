@@ -1,0 +1,100 @@
+{
+  "candidate_id": "r3-balanced-release-v2",
+  "disposition": "prospective training and evaluation design",
+  "scientific_driver_commit": "7b9f01436d455f8b40e245c001a6b55d31a02447",
+  "factory": "football_rl.research.strategic.StrategicEnv",
+  "episode_config": "football_rl.research.strategic.Strategy",
+  "dependencies": {
+    "src/football_rl/research/strategic.py": "b1bfb12a572a3fd226d8bc661438cf894161f9a669fe9ade24bce5e89a6e40c7",
+    "src/football_rl/research/strategic_forecast.py": "e373c55d6e02a2ff07485db3244fa2bca3f0dbc1d7fe769640ff68fd7faaab2d",
+    "src/football_rl/research/variants.py": "f2337d6ebe697aaf5977f0ec7c8398a6edaded56d82acbbaf017d54e8164b817",
+    "configs/m3_official.json": "ad054ab63c9de8fc16b48281a61e4786447e6248c821c9b41655764d706d6644",
+    "configs/m4_offline.json": "6d2b9ac15ff98226d3d4d685ab5e4d7e7e7b4ec34986575d8111093fd7a55e9a"
+  },
+  "v1": {
+    "source_commit": "27527610ce9f31cf62d5ba95ccd2f526e74a1114",
+    "train_and_iid": [
+      {
+        "opponent": "direct",
+        "weight": 0.5
+      },
+      {
+        "opponent": "dribbling",
+        "weight": 0.5
+      }
+    ],
+    "held_out": [
+      {
+        "opponent": "adaptive",
+        "weight": 1.0
+      }
+    ]
+  },
+  "v2": {
+    "train_and_iid": [
+      {
+        "weight": 0.5,
+        "aim": "actual",
+        "timing": "fixed",
+        "steering": "A0",
+        "noise": 4
+      },
+      {
+        "weight": 0.5,
+        "aim": "actual",
+        "timing": "reactive",
+        "steering": "A0",
+        "noise": 4
+      }
+    ],
+    "held_out": [
+      {
+        "weight": 1.0,
+        "aim": "risk",
+        "timing": "fixed",
+        "steering": "A0",
+        "noise": 4
+      }
+    ],
+    "training_error": "One fresh tagged truncated-normal draw per released encounter, keyed to a prospectively assigned physical ID and shot stream. Unique training starts or an explicitly registered episode-innovation stream are required to avoid repeating errors unintentionally.",
+    "allocation_status": "No new physical IDs, seeds or training slots assigned."
+  },
+  "recipe": {
+    "online_algorithms": [
+      "ppo",
+      "sac"
+    ],
+    "online_seed_blocks": 4,
+    "online_versions": 2,
+    "online_transitions_per_fit": 409600,
+    "offline_algorithms": [
+      "bc",
+      "iql"
+    ],
+    "offline_fit_seeds": 3,
+    "offline_versions": 2,
+    "behavior_episodes_per_version": 1500,
+    "physical_starts_per_offline_pool": 600,
+    "train_fraction": 0.8,
+    "offline_updates_per_fit": 5000,
+    "offline_batch": 128
+  },
+  "assessment": {
+    "iid_ids_per_version": 256,
+    "held_out_ids_per_version": 256,
+    "common_physical_starts_across_versions": true,
+    "cross_deploy_all_fresh_actors": true,
+    "primary_metric": "active defense per assigned start",
+    "design_reference_pp": 5,
+    "other_metrics": [
+      "pre_release_interception",
+      "on_target_save",
+      "off_target_contact",
+      "natural_miss",
+      "goal",
+      "truncation",
+      "confirmed prevention",
+      "sparse return"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source": "7b9f01436d455f8b40e245c001a6b55d31a02447",
+  "r7_sha256": "04e42a917bc5637b53d7ae22213a9ec0789f4a82bba3b7e39a7f4d54434c0378",
+  "summary_sha256": "7f655731fe1f5ca97bc66c9a37ac93de7f119b8d3c915c7ac800b0e779e3569a",
+  "studies": {
+    "geometry": {
+      "assignments": 4096,
+      "transitions": 170408,
+      "physical_starts": 256,
+      "contrasts": 48
+    },
+    "risk": {
+      "assignments": 2048,
+      "transitions": 89304,
+      "physical_starts": 64,
+      "contrasts": 12
+    },
+    "steering": {
+      "assignments": 1536,
+      "transitions": 63853,
+      "physical_starts": 128,
+      "contrasts": 27
+    }
+  },
+  "steps": 323565,
+  "elapsed_worker": 68.71439129200007,
+  "elapsed_external": 71.72577291699781,
+  "native_status": "failed during summary serialization",
+  "offline_status": "reconciled from all assigned ledgers",
+  "learning_updates": 0,
+  "retries": 0
+}

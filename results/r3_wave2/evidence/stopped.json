@@ -1,0 +1,7 @@
+{
+  "resets": 7680,
+  "completed": 7680,
+  "steps": 323565,
+  "error": "TypeError('Object of type int64 is not JSON serializable')",
+  "elapsed": 68.71439129200007
+}

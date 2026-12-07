@@ -1,0 +1,2881 @@
+{
+  "geometry": {
+    "steps": 170408,
+    "completed": 4096,
+    "cells": {
+      "greedy/actual/A0/fixed": {
+        "assigned": 256,
+        "outcomes": {
+          "pre_release_interception": 66,
+          "on_target_save": 31,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 159,
+          "truncated": 0
+        },
+        "releases": 190,
+        "pressure": 0,
+        "bait": 0,
+        "switch": 0,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 97,
+        "prevention": 97,
+        "aims": [
+          89,
+          0,
+          0,
+          0,
+          101
+        ],
+        "mean_release_time": 1.373157894736842,
+        "mean_release_xy": [
+          14.81067860282269,
+          0.0675236915066329
+        ],
+        "mean_keeper_xy": [
+          18.6680190058752,
+          -0.045937091721553365
+        ],
+        "mean_keeper_vxy": [
+          -4.118116899805926,
+          -0.030341085740048967
+        ],
+        "mean_incoming_ball_vxy": [
+          4.711785426947375,
+          0.0
+        ],
+        "shot_fixed_goals_saved": 31
+      },
+      "greedy/nominal/A0/fixed": {
+        "assigned": 256,
+        "outcomes": {
+          "pre_release_interception": 66,
+          "on_target_save": 31,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 159,
+          "truncated": 0
+        },
+        "releases": 190,
+        "pressure": 0,
+        "bait": 0,
+        "switch": 0,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 97,
+        "prevention": 97,
+        "aims": [
+          90,
+          0,
+          0,
+          0,
+          100
+        ],
+        "mean_release_time": 1.373157894736842,
+        "mean_release_xy": [
+          14.81067860282269,
+          0.0675236915066329
+        ],
+        "mean_keeper_xy": [
+          18.6680190058752,
+          -0.045937091721553365
+        ],
+        "mean_keeper_vxy": [
+          -4.118116899805926,
+          -0.030341085740048967
+        ],
+        "mean_incoming_ball_vxy": [
+          4.711785426947375,
+          0.0
+        ],
+        "shot_fixed_goals_saved": 31
+      },
+      "rush/actual/A0/fixed": {
+        "assigned": 256,
+        "outcomes": {
+          "pre_release_interception": 65,
+          "on_target_save": 45,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 146,
+          "truncated": 0
+        },
+        "releases": 191,
+        "pressure": 0,
+        "bait": 0,
+        "switch": 0,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 110,
+        "prevention": 110,
+        "aims": [
+          96,
+          0,
+          0,
+          0,
+          95
+        ],
+        "mean_release_time": 1.3740837696335082,
+        "mean_release_xy": [
+          14.799095317105436,
+          0.10053460182394705
+        ],
+        "mean_keeper_xy": [
+          18.844451561145885,
+          0.0037935658579173466
+        ],
+        "mean_keeper_vxy": [
+          -3.9161291027373055,
+          0.08967000408814219
+        ],
+        "mean_incoming_ball_vxy": [
+          4.690881421231916,
+          0.0
+        ],
+        "shot_fixed_goals_saved": 45
+      },
+      "rush/nominal/A0/fixed": {
+        "assigned": 256,
+        "outcomes": {
+          "pre_release_interception": 65,
+          "on_target_save": 95,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 96,
+          "truncated": 0
+        },
+        "releases": 191,
+        "pressure": 0,
+        "bait": 0,
+        "switch": 0,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 160,
+        "prevention": 160,
+        "aims": [
+          90,
+          0,
+          0,
+          0,
+          101
+        ],
+        "mean_release_time": 1.3740837696335082,
+        "mean_release_xy": [
+          14.799095317105436,
+          0.10053460182394705
+        ],
+        "mean_keeper_xy": [
+          18.844451561145885,
+          0.0037935658579173466
+        ],
+        "mean_keeper_vxy": [
+          -3.9161291027373055,
+          0.08967000408814219
+        ],
+        "mean_incoming_ball_vxy": [
+          4.690881421231916,
+          0.0
+        ],
+        "shot_fixed_goals_saved": 95
+      },
+      "ppo-s0/actual/A0/fixed": {
+        "assigned": 256,
+        "outcomes": {
+          "pre_release_interception": 0,
+          "on_target_save": 0,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 256,
+          "truncated": 0
+        },
+        "releases": 256,
+        "pressure": 0,
+        "bait": 0,
+        "switch": 0,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 0,
+        "prevention": 0,
+        "aims": [
+          173,
+          0,
+          0,
+          0,
+          83
+        ],
+        "mean_release_time": 1.63515625,
+        "mean_release_xy": [
+          15.14278931531995,
+          -0.13403266740013853
+        ],
+        "mean_keeper_xy": [
+          21.505206329459657,
+          0.23222382631170332
+        ],
+        "mean_keeper_vxy": [
+          -0.8990395442741888,
+          -0.04782868400143716
+        ],
+        "mean_incoming_ball_vxy": [
+          4.497191530274838,
+          0.0
+        ],
+        "shot_fixed_goals_saved": 0
+      },
+      "ppo-s0/nominal/A0/fixed": {
+        "assigned": 256,
+        "outcomes": {
+          "pre_release_interception": 0,
+          "on_target_save": 0,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 256,
+          "truncated": 0
+        },
+        "releases": 256,
+        "pressure": 0,
+        "bait": 0,
+        "switch": 0,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 0,
+        "prevention": 0,
+        "aims": [
+          128,
+          0,
+          0,
+          0,
+          128
+        ],
+        "mean_release_time": 1.63515625,
+        "mean_release_xy": [
+          15.14278931531995,
+          -0.13403266740013853
+        ],
+        "mean_keeper_xy": [
+          21.505206329459657,
+          0.23222382631170332
+        ],
+        "mean_keeper_vxy": [
+          -0.8990395442741888,
+          -0.04782868400143716
+        ],
+        "mean_incoming_ball_vxy": [
+          4.497191530274838,
+          0.0
+        ],
+        "shot_fixed_goals_saved": 0
+      },
+      "ppo-s1/actual/A0/fixed": {
+        "assigned": 256,
+        "outcomes": {
+          "pre_release_interception": 0,
+          "on_target_save": 0,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 256,
+          "truncated": 0
+        },
+        "releases": 256,
+        "pressure": 0,
+        "bait": 0,
+        "switch": 0,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 0,
+        "prevention": 0,
+        "aims": [
+          179,
+          0,
+          0,
+          0,
+          77
+        ],
+        "mean_release_time": 1.63515625,
+        "mean_release_xy": [
+          15.14278931531995,
+          -0.13403266740013853
+        ],
+        "mean_keeper_xy": [
+          22.032242172500215,
+          0.21669679759620614
+        ],
+        "mean_keeper_vxy": [
+          -0.6948532420986592,
+          0.36234256244501
+        ],
+        "mean_incoming_ball_vxy": [
+          4.497191530274838,
+          0.0
+        ],
+        "shot_fixed_goals_saved": 0
+      },
+      "ppo-s1/nominal/A0/fixed": {
+        "assigned": 256,
+        "outcomes": {
+          "pre_release_interception": 0,
+          "on_target_save": 0,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 256,
+          "truncated": 0
+        },
+        "releases": 256,
+        "pressure": 0,
+        "bait": 0,
+        "switch": 0,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 0,
+        "prevention": 0,
+        "aims": [
+          128,
+          0,
+          0,
+          0,
+          128
+        ],
+        "mean_release_time": 1.63515625,
+        "mean_release_xy": [
+          15.14278931531995,
+          -0.13403266740013853
+        ],
+        "mean_keeper_xy": [
+          22.032242172500215,
+          0.21669679759620614
+        ],
+        "mean_keeper_vxy": [
+          -0.6948532420986592,
+          0.36234256244501
+        ],
+        "mean_incoming_ball_vxy": [
+          4.497191530274838,
+          0.0
+        ],
+        "shot_fixed_goals_saved": 0
+      },
+      "ppo-s2/actual/A0/fixed": {
+        "assigned": 256,
+        "outcomes": {
+          "pre_release_interception": 0,
+          "on_target_save": 0,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 256,
+          "truncated": 0
+        },
+        "releases": 256,
+        "pressure": 0,
+        "bait": 0,
+        "switch": 0,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 0,
+        "prevention": 0,
+        "aims": [
+          188,
+          0,
+          0,
+          0,
+          68
+        ],
+        "mean_release_time": 1.63515625,
+        "mean_release_xy": [
+          15.14278931531995,
+          -0.13403266740013853
+        ],
+        "mean_keeper_xy": [
+          21.892810610176262,
+          0.45845921798405004
+        ],
+        "mean_keeper_vxy": [
+          -0.7693784884158104,
+          0.226209983114217
+        ],
+        "mean_incoming_ball_vxy": [
+          4.497191530274838,
+          0.0
+        ],
+        "shot_fixed_goals_saved": 0
+      },
+      "ppo-s2/nominal/A0/fixed": {
+        "assigned": 256,
+        "outcomes": {
+          "pre_release_interception": 0,
+          "on_target_save": 0,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 256,
+          "truncated": 0
+        },
+        "releases": 256,
+        "pressure": 0,
+        "bait": 0,
+        "switch": 0,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 0,
+        "prevention": 0,
+        "aims": [
+          128,
+          0,
+          0,
+          0,
+          128
+        ],
+        "mean_release_time": 1.63515625,
+        "mean_release_xy": [
+          15.14278931531995,
+          -0.13403266740013853
+        ],
+        "mean_keeper_xy": [
+          21.892810610176262,
+          0.45845921798405004
+        ],
+        "mean_keeper_vxy": [
+          -0.7693784884158104,
+          0.226209983114217
+        ],
+        "mean_incoming_ball_vxy": [
+          4.497191530274838,
+          0.0
+        ],
+        "shot_fixed_goals_saved": 0
+      },
+      "sac-s0/actual/A0/fixed": {
+        "assigned": 256,
+        "outcomes": {
+          "pre_release_interception": 0,
+          "on_target_save": 0,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 256,
+          "truncated": 0
+        },
+        "releases": 256,
+        "pressure": 0,
+        "bait": 0,
+        "switch": 0,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 0,
+        "prevention": 0,
+        "aims": [
+          234,
+          0,
+          0,
+          0,
+          22
+        ],
+        "mean_release_time": 1.63515625,
+        "mean_release_xy": [
+          15.14278931531995,
+          -0.13403266740013853
+        ],
+        "mean_keeper_xy": [
+          24.497981272385008,
+          0.48459123555859746
+        ],
+        "mean_keeper_vxy": [
+          0.02405049441141284,
+          0.6632260438688118
+        ],
+        "mean_incoming_ball_vxy": [
+          4.497191530274838,
+          0.0
+        ],
+        "shot_fixed_goals_saved": 0
+      },
+      "sac-s0/nominal/A0/fixed": {
+        "assigned": 256,
+        "outcomes": {
+          "pre_release_interception": 0,
+          "on_target_save": 0,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 256,
+          "truncated": 0
+        },
+        "releases": 256,
+        "pressure": 0,
+        "bait": 0,
+        "switch": 0,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 0,
+        "prevention": 0,
+        "aims": [
+          128,
+          0,
+          0,
+          0,
+          128
+        ],
+        "mean_release_time": 1.63515625,
+        "mean_release_xy": [
+          15.14278931531995,
+          -0.13403266740013853
+        ],
+        "mean_keeper_xy": [
+          24.497981272385008,
+          0.48459123555859746
+        ],
+        "mean_keeper_vxy": [
+          0.02405049441141284,
+          0.6632260438688118
+        ],
+        "mean_incoming_ball_vxy": [
+          4.497191530274838,
+          0.0
+        ],
+        "shot_fixed_goals_saved": 0
+      },
+      "sac-s1/actual/A0/fixed": {
+        "assigned": 256,
+        "outcomes": {
+          "pre_release_interception": 46,
+          "on_target_save": 31,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 179,
+          "truncated": 0
+        },
+        "releases": 210,
+        "pressure": 0,
+        "bait": 0,
+        "switch": 0,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 77,
+        "prevention": 77,
+        "aims": [
+          135,
+          2,
+          1,
+          0,
+          72
+        ],
+        "mean_release_time": 1.462857142857143,
+        "mean_release_xy": [
+          14.933591874629636,
+          -0.15472167940295095
+        ],
+        "mean_keeper_xy": [
+          18.744240481507806,
+          -0.14864488440429754
+        ],
+        "mean_keeper_vxy": [
+          -3.938288298503567,
+          -0.2161827983553294
+        ],
+        "mean_incoming_ball_vxy": [
+          4.642126603939331,
+          0.0
+        ],
+        "shot_fixed_goals_saved": 31
+      },
+      "sac-s1/nominal/A0/fixed": {
+        "assigned": 256,
+        "outcomes": {
+          "pre_release_interception": 46,
+          "on_target_save": 33,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 177,
+          "truncated": 0
+        },
+        "releases": 210,
+        "pressure": 0,
+        "bait": 0,
+        "switch": 0,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 79,
+        "prevention": 79,
+        "aims": [
+          105,
+          0,
+          0,
+          0,
+          105
+        ],
+        "mean_release_time": 1.462857142857143,
+        "mean_release_xy": [
+          14.933591874629636,
+          -0.15472167940295095
+        ],
+        "mean_keeper_xy": [
+          18.744240481507806,
+          -0.14864488440429754
+        ],
+        "mean_keeper_vxy": [
+          -3.938288298503567,
+          -0.2161827983553294
+        ],
+        "mean_incoming_ball_vxy": [
+          4.642126603939331,
+          0.0
+        ],
+        "shot_fixed_goals_saved": 33
+      },
+      "sac-s2/actual/A0/fixed": {
+        "assigned": 256,
+        "outcomes": {
+          "pre_release_interception": 3,
+          "on_target_save": 1,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 252,
+          "truncated": 0
+        },
+        "releases": 253,
+        "pressure": 0,
+        "bait": 0,
+        "switch": 0,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 4,
+        "prevention": 4,
+        "aims": [
+          192,
+          0,
+          0,
+          0,
+          61
+        ],
+        "mean_release_time": 1.623715415019763,
+        "mean_release_xy": [
+          15.13856914250348,
+          -0.18178844508246444
+        ],
+        "mean_keeper_xy": [
+          23.30658650361497,
+          0.6226145720321651
+        ],
+        "mean_keeper_vxy": [
+          -0.09048954386589139,
+          0.31490150508453707
+        ],
+        "mean_incoming_ball_vxy": [
+          4.512286835917627,
+          0.0
+        ],
+        "shot_fixed_goals_saved": 1
+      },
+      "sac-s2/nominal/A0/fixed": {
+        "assigned": 256,
+        "outcomes": {
+          "pre_release_interception": 3,
+          "on_target_save": 10,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 243,
+          "truncated": 0
+        },
+        "releases": 253,
+        "pressure": 0,
+        "bait": 0,
+        "switch": 0,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 13,
+        "prevention": 13,
+        "aims": [
+          128,
+          0,
+          0,
+          0,
+          125
+        ],
+        "mean_release_time": 1.623715415019763,
+        "mean_release_xy": [
+          15.13856914250348,
+          -0.18178844508246444
+        ],
+        "mean_keeper_xy": [
+          23.30658650361497,
+          0.6226145720321651
+        ],
+        "mean_keeper_vxy": [
+          -0.09048954386589139,
+          0.31490150508453707
+        ],
+        "mean_incoming_ball_vxy": [
+          4.512286835917627,
+          0.0
+        ],
+        "shot_fixed_goals_saved": 10
+      }
+    },
+    "contrasts": {
+      "greedy/goal": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "greedy/prevention": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "greedy/active": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "greedy/natural_miss": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "greedy/off_target_contact": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "greedy/on_target_save": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "rush/goal": {
+        "pp": -19.53125,
+        "ci": [
+          -24.609375,
+          -14.84375
+        ],
+        "positive": 0,
+        "negative": 50,
+        "equal": 206,
+        "n": 256
+      },
+      "rush/prevention": {
+        "pp": 19.53125,
+        "ci": [
+          14.84375,
+          24.609375
+        ],
+        "positive": 50,
+        "negative": 0,
+        "equal": 206,
+        "n": 256
+      },
+      "rush/active": {
+        "pp": 19.53125,
+        "ci": [
+          14.84375,
+          24.609375
+        ],
+        "positive": 50,
+        "negative": 0,
+        "equal": 206,
+        "n": 256
+      },
+      "rush/natural_miss": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "rush/off_target_contact": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "rush/on_target_save": {
+        "pp": 19.53125,
+        "ci": [
+          14.84375,
+          24.609375
+        ],
+        "positive": 50,
+        "negative": 0,
+        "equal": 206,
+        "n": 256
+      },
+      "ppo-s0/goal": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "ppo-s0/prevention": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "ppo-s0/active": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "ppo-s0/natural_miss": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "ppo-s0/off_target_contact": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "ppo-s0/on_target_save": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "ppo-s1/goal": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "ppo-s1/prevention": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "ppo-s1/active": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "ppo-s1/natural_miss": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "ppo-s1/off_target_contact": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "ppo-s1/on_target_save": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "ppo-s2/goal": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "ppo-s2/prevention": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "ppo-s2/active": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "ppo-s2/natural_miss": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "ppo-s2/off_target_contact": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "ppo-s2/on_target_save": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "sac-s0/goal": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "sac-s0/prevention": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "sac-s0/active": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "sac-s0/natural_miss": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "sac-s0/off_target_contact": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "sac-s0/on_target_save": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "sac-s1/goal": {
+        "pp": -0.78125,
+        "ci": [
+          -2.34375,
+          0.78125
+        ],
+        "positive": 1,
+        "negative": 3,
+        "equal": 252,
+        "n": 256
+      },
+      "sac-s1/prevention": {
+        "pp": 0.78125,
+        "ci": [
+          -0.78125,
+          2.34375
+        ],
+        "positive": 3,
+        "negative": 1,
+        "equal": 252,
+        "n": 256
+      },
+      "sac-s1/active": {
+        "pp": 0.78125,
+        "ci": [
+          -0.78125,
+          2.34375
+        ],
+        "positive": 3,
+        "negative": 1,
+        "equal": 252,
+        "n": 256
+      },
+      "sac-s1/natural_miss": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "sac-s1/off_target_contact": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "sac-s1/on_target_save": {
+        "pp": 0.78125,
+        "ci": [
+          -0.78125,
+          2.34375
+        ],
+        "positive": 3,
+        "negative": 1,
+        "equal": 252,
+        "n": 256
+      },
+      "sac-s2/goal": {
+        "pp": -3.515625,
+        "ci": [
+          -5.859375,
+          -1.5625
+        ],
+        "positive": 0,
+        "negative": 9,
+        "equal": 247,
+        "n": 256
+      },
+      "sac-s2/prevention": {
+        "pp": 3.515625,
+        "ci": [
+          1.5625,
+          5.859375
+        ],
+        "positive": 9,
+        "negative": 0,
+        "equal": 247,
+        "n": 256
+      },
+      "sac-s2/active": {
+        "pp": 3.515625,
+        "ci": [
+          1.5625,
+          5.859375
+        ],
+        "positive": 9,
+        "negative": 0,
+        "equal": 247,
+        "n": 256
+      },
+      "sac-s2/natural_miss": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "sac-s2/off_target_contact": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 256,
+        "n": 256
+      },
+      "sac-s2/on_target_save": {
+        "pp": 3.515625,
+        "ci": [
+          1.5625,
+          5.859375
+        ],
+        "positive": 9,
+        "negative": 0,
+        "equal": 247,
+        "n": 256
+      }
+    },
+    "aim_changes": {
+      "greedy": {
+        "released": 190,
+        "changed": 1
+      },
+      "rush": {
+        "released": 191,
+        "changed": 156
+      },
+      "ppo-s0": {
+        "released": 256,
+        "changed": 45
+      },
+      "ppo-s1": {
+        "released": 256,
+        "changed": 51
+      },
+      "ppo-s2": {
+        "released": 256,
+        "changed": 60
+      },
+      "sac-s0": {
+        "released": 256,
+        "changed": 132
+      },
+      "sac-s1": {
+        "released": 210,
+        "changed": 84
+      },
+      "sac-s2": {
+        "released": 253,
+        "changed": 152
+      }
+    },
+    "paired_censoring": {}
+  },
+  "risk": {
+    "steps": 89304,
+    "completed": 2048,
+    "cells": {
+      "rush/actual/A0/fixed": {
+        "assigned": 512,
+        "outcomes": {
+          "pre_release_interception": 208,
+          "on_target_save": 74,
+          "off_target_contact": 34,
+          "natural_miss": 90,
+          "goal": 106,
+          "truncated": 0
+        },
+        "releases": 304,
+        "pressure": 0,
+        "bait": 0,
+        "switch": 0,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 282,
+        "prevention": 406,
+        "aims": [
+          168,
+          0,
+          0,
+          0,
+          136
+        ],
+        "mean_release_time": 1.467105263157895,
+        "mean_release_xy": [
+          15.107701158219443,
+          -0.1966711369237744
+        ],
+        "mean_keeper_xy": [
+          18.434362352589815,
+          -0.09402364146935634
+        ],
+        "mean_keeper_vxy": [
+          -3.917800557175056,
+          -0.15662323917999382
+        ],
+        "mean_incoming_ball_vxy": [
+          4.74213306343346,
+          0.0
+        ],
+        "shot_fixed_goals_saved": 74,
+        "forecast": {
+          "n": 304,
+          "forecast": [
+            0.3834035773026316,
+            0.32612047697368424,
+            0.6110197368421053
+          ],
+          "observed": [
+            0.34868421052631576,
+            0.35526315789473684,
+            0.5921052631578947
+          ],
+          "brier": [
+            0.1650756785744115,
+            0.061999923304507605,
+            0.24252158717105263
+          ],
+          "bias": [
+            0.03471936677631579,
+            -0.02914268092105263,
+            0.018914473684210526
+          ]
+        },
+        "goal_probability_bins": {
+          "0": {
+            "n": 96,
+            "forecast": [
+              8.138020833333333e-05,
+              0.9342447916666666,
+              0.6223958333333334
+            ],
+            "observed": [
+              0.0,
+              0.9479166666666666,
+              0.59375
+            ],
+            "brier": [
+              7.947285970052083e-08,
+              0.04103533426920573,
+              0.24141438802083334
+            ],
+            "bias": [
+              8.138020833333333e-05,
+              -0.013671875,
+              0.028645833333333332
+            ]
+          },
+          "1": {
+            "n": 8,
+            "forecast": [
+              0.35546875,
+              0.26953125,
+              0.625
+            ],
+            "observed": [
+              0.25,
+              0.125,
+              0.375
+            ],
+            "brier": [
+              0.1986236572265625,
+              0.1302642822265625,
+              0.296875
+            ],
+            "bias": [
+              0.10546875,
+              0.14453125,
+              0.25
+            ]
+          },
+          "2": {
+            "n": 160,
+            "forecast": [
+              0.55673828125,
+              0.04560546875,
+              0.60234375
+            ],
+            "observed": [
+              0.51875,
+              0.1,
+              0.61875
+            ],
+            "brier": [
+              0.23961343765258789,
+              0.0866654396057129,
+              0.23699951171875
+            ],
+            "bias": [
+              0.03798828125,
+              -0.05439453125,
+              -0.01640625
+            ]
+          },
+          "3": {
+            "n": 40,
+            "forecast": [
+              0.615625,
+              0.0,
+              0.615625
+            ],
+            "observed": [
+              0.525,
+              0.0,
+              0.525
+            ],
+            "brier": [
+              0.256396484375,
+              0.0,
+              0.256396484375
+            ],
+            "bias": [
+              0.090625,
+              0.0,
+              0.090625
+            ]
+          }
+        }
+      },
+      "rush/risk/A0/fixed": {
+        "assigned": 512,
+        "outcomes": {
+          "pre_release_interception": 208,
+          "on_target_save": 108,
+          "off_target_contact": 32,
+          "natural_miss": 41,
+          "goal": 123,
+          "truncated": 0
+        },
+        "releases": 304,
+        "pressure": 0,
+        "bait": 0,
+        "switch": 0,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 316,
+        "prevention": 389,
+        "aims": [
+          56,
+          64,
+          0,
+          56,
+          128
+        ],
+        "mean_release_time": 1.467105263157895,
+        "mean_release_xy": [
+          15.107701158219443,
+          -0.1966711369237744
+        ],
+        "mean_keeper_xy": [
+          18.434362352589815,
+          -0.09402364146935634
+        ],
+        "mean_keeper_vxy": [
+          -3.917800557175056,
+          -0.15662323917999382
+        ],
+        "mean_incoming_ball_vxy": [
+          4.74213306343346,
+          0.0
+        ],
+        "shot_fixed_goals_saved": 108,
+        "forecast": {
+          "n": 304,
+          "forecast": [
+            0.4535361842105263,
+            0.40853721217105265,
+            0.7639802631578947
+          ],
+          "observed": [
+            0.40460526315789475,
+            0.4605263157894737,
+            0.7598684210526315
+          ],
+          "brier": [
+            0.15328472538998253,
+            0.11606198862979286,
+            0.14588044819078946
+          ],
+          "bias": [
+            0.04893092105263158,
+            -0.05198910361842105,
+            0.004111842105263158
+          ]
+        },
+        "goal_probability_bins": {
+          "0": {
+            "n": 96,
+            "forecast": [
+              0.00016276041666666666,
+              0.9810384114583334,
+              0.6705729166666666
+            ],
+            "observed": [
+              0.0,
+              0.9791666666666666,
+              0.6458333333333334
+            ],
+            "brier": [
+              3.178914388020833e-07,
+              0.02024070421854655,
+              0.21929931640625
+            ],
+            "bias": [
+              0.00016276041666666666,
+              0.0018717447916666667,
+              0.024739583333333332
+            ]
+          },
+          "1": {
+            "n": 8,
+            "forecast": [
+              0.35546875,
+              0.26953125,
+              0.625
+            ],
+            "observed": [
+              0.25,
+              0.125,
+              0.375
+            ],
+            "brier": [
+              0.1986236572265625,
+              0.1302642822265625,
+              0.296875
+            ],
+            "bias": [
+              0.10546875,
+              0.14453125,
+              0.25
+            ]
+          },
+          "2": {
+            "n": 80,
+            "forecast": [
+              0.534375,
+              0.1046875,
+              0.6390625
+            ],
+            "observed": [
+              0.5,
+              0.15,
+              0.65
+            ],
+            "brier": [
+              0.2385152816772461,
+              0.1202230453491211,
+              0.2138916015625
+            ],
+            "bias": [
+              0.034375,
+              -0.0453125,
+              -0.0109375
+            ]
+          },
+          "3": {
+            "n": 56,
+            "forecast": [
+              0.6513671875,
+              0.22809709821428573,
+              0.8794642857142857
+            ],
+            "observed": [
+              0.5892857142857143,
+              0.30357142857142855,
+              0.8928571428571429
+            ],
+            "brier": [
+              0.24044922419956752,
+              0.17624895913260324,
+              0.06724330357142858
+            ],
+            "bias": [
+              0.06208147321428571,
+              -0.07547433035714286,
+              -0.013392857142857142
+            ]
+          },
+          "4": {
+            "n": 64,
+            "forecast": [
+              0.8717041015625,
+              0.1048583984375,
+              0.9765625
+            ],
+            "observed": [
+              0.75,
+              0.25,
+              1.0
+            ],
+            "brier": [
+              0.19473683834075928,
+              0.20015370845794678,
+              0.00067138671875
+            ],
+            "bias": [
+              0.1217041015625,
+              -0.1451416015625,
+              -0.0234375
+            ]
+          }
+        }
+      },
+      "angle/actual/A0/fixed": {
+        "assigned": 512,
+        "outcomes": {
+          "pre_release_interception": 0,
+          "on_target_save": 20,
+          "off_target_contact": 0,
+          "natural_miss": 175,
+          "goal": 317,
+          "truncated": 0
+        },
+        "releases": 512,
+        "pressure": 0,
+        "bait": 0,
+        "switch": 0,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 20,
+        "prevention": 195,
+        "aims": [
+          248,
+          0,
+          0,
+          0,
+          264
+        ],
+        "mean_release_time": 1.86953125,
+        "mean_release_xy": [
+          15.496231382027629,
+          0.11611277116041606
+        ],
+        "mean_keeper_xy": [
+          21.09741896052083,
+          0.042730047089393444
+        ],
+        "mean_keeper_vxy": [
+          1.3677990365204387,
+          -0.013395524743621282
+        ],
+        "mean_incoming_ball_vxy": [
+          4.450607634037848,
+          0.0
+        ],
+        "shot_fixed_goals_saved": 20,
+        "forecast": {
+          "n": 512,
+          "forecast": [
+            0.638519287109375,
+            0.006744384765625,
+            0.645263671875
+          ],
+          "observed": [
+            0.619140625,
+            0.0390625,
+            0.658203125
+          ],
+          "brier": [
+            0.23443520069122314,
+            0.03757011890411377,
+            0.22515487670898438
+          ],
+          "bias": [
+            0.019378662109375,
+            -0.032318115234375,
+            -0.012939453125
+          ]
+        },
+        "goal_probability_bins": {
+          "2": {
+            "n": 24,
+            "forecast": [
+              0.5810546875,
+              0.038736979166666664,
+              0.6197916666666666
+            ],
+            "observed": [
+              0.4166666666666667,
+              0.16666666666666666,
+              0.5833333333333334
+            ],
+            "brier": [
+              0.26161734263102215,
+              0.14955679575602213,
+              0.2504069010416667
+            ],
+            "bias": [
+              0.16438802083333334,
+              -0.1279296875,
+              0.036458333333333336
+            ]
+          },
+          "3": {
+            "n": 488,
+            "forecast": [
+              0.6413454149590164,
+              0.005170978483606557,
+              0.6465163934426229
+            ],
+            "observed": [
+              0.6290983606557377,
+              0.03278688524590164,
+              0.6618852459016393
+            ],
+            "brier": [
+              0.23309837403844613,
+              0.03206257741959369,
+              0.2239129738729508
+            ],
+            "bias": [
+              0.012247054303278689,
+              -0.02761590676229508,
+              -0.015368852459016393
+            ]
+          }
+        }
+      },
+      "angle/risk/A0/fixed": {
+        "assigned": 512,
+        "outcomes": {
+          "pre_release_interception": 0,
+          "on_target_save": 157,
+          "off_target_contact": 0,
+          "natural_miss": 4,
+          "goal": 351,
+          "truncated": 0
+        },
+        "releases": 512,
+        "pressure": 0,
+        "bait": 0,
+        "switch": 0,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 157,
+        "prevention": 161,
+        "aims": [
+          0,
+          256,
+          0,
+          256,
+          0
+        ],
+        "mean_release_time": 1.86953125,
+        "mean_release_xy": [
+          15.496231382027629,
+          0.11611277116041606
+        ],
+        "mean_keeper_xy": [
+          21.09741896052083,
+          0.042730047089393444
+        ],
+        "mean_keeper_vxy": [
+          1.3677990365204387,
+          -0.013395524743621282
+        ],
+        "mean_incoming_ball_vxy": [
+          4.450607634037848,
+          0.0
+        ],
+        "shot_fixed_goals_saved": 157,
+        "forecast": {
+          "n": 512,
+          "forecast": [
+            0.875518798828125,
+            0.111541748046875,
+            0.987060546875
+          ],
+          "observed": [
+            0.685546875,
+            0.306640625,
+            0.9921875
+          ],
+          "brier": [
+            0.25075244903564453,
+            0.24870967864990234,
+            0.007877349853515625
+          ],
+          "bias": [
+            0.189971923828125,
+            -0.195098876953125,
+            -0.005126953125
+          ]
+        },
+        "goal_probability_bins": {
+          "3": {
+            "n": 56,
+            "forecast": [
+              0.7769252232142857,
+              0.20968191964285715,
+              0.9866071428571429
+            ],
+            "observed": [
+              0.6607142857142857,
+              0.3392857142857143,
+              1.0
+            ],
+            "brier": [
+              0.23965767451695033,
+              0.24329362596784318,
+              0.00020926339285714285
+            ],
+            "bias": [
+              0.1162109375,
+              -0.12960379464285715,
+              -0.013392857142857142
+            ]
+          },
+          "4": {
+            "n": 456,
+            "forecast": [
+              0.8876267817982456,
+              0.09948944627192982,
+              0.9871162280701754
+            ],
+            "observed": [
+              0.6885964912280702,
+              0.3026315789473684,
+              0.9912280701754386
+            ],
+            "brier": [
+              0.25211496520460697,
+              0.24937480792664646,
+              0.008819044682017545
+            ],
+            "bias": [
+              0.19903029057017543,
+              -0.2031421326754386,
+              -0.004111842105263158
+            ]
+          }
+        }
+      }
+    },
+    "contrasts": {
+      "rush/goal": {
+        "pp": 3.3203125,
+        "ci": [
+          0.1953125,
+          6.8359375
+        ],
+        "positive": 9,
+        "negative": 3,
+        "equal": 52,
+        "n": 64
+      },
+      "rush/prevention": {
+        "pp": -3.3203125,
+        "ci": [
+          -6.8359375,
+          -0.1953125
+        ],
+        "positive": 3,
+        "negative": 9,
+        "equal": 52,
+        "n": 64
+      },
+      "rush/active": {
+        "pp": 6.640625,
+        "ci": [
+          1.953125,
+          11.5234375
+        ],
+        "positive": 14,
+        "negative": 4,
+        "equal": 46,
+        "n": 64
+      },
+      "rush/natural_miss": {
+        "pp": -9.5703125,
+        "ci": [
+          -14.453125,
+          -5.078125
+        ],
+        "positive": 0,
+        "negative": 14,
+        "equal": 50,
+        "n": 64
+      },
+      "rush/off_target_contact": {
+        "pp": -0.390625,
+        "ci": [
+          -3.515625,
+          2.5390625
+        ],
+        "positive": 3,
+        "negative": 3,
+        "equal": 58,
+        "n": 64
+      },
+      "rush/on_target_save": {
+        "pp": 6.640625,
+        "ci": [
+          1.953125,
+          11.5234375
+        ],
+        "positive": 14,
+        "negative": 4,
+        "equal": 46,
+        "n": 64
+      },
+      "angle/goal": {
+        "pp": 6.640625,
+        "ci": [
+          2.1484375,
+          10.9375
+        ],
+        "positive": 31,
+        "negative": 8,
+        "equal": 25,
+        "n": 64
+      },
+      "angle/prevention": {
+        "pp": -6.640625,
+        "ci": [
+          -10.9375,
+          -2.1484375
+        ],
+        "positive": 8,
+        "negative": 31,
+        "equal": 25,
+        "n": 64
+      },
+      "angle/active": {
+        "pp": 26.7578125,
+        "ci": [
+          22.265625,
+          31.4453125
+        ],
+        "positive": 57,
+        "negative": 1,
+        "equal": 6,
+        "n": 64
+      },
+      "angle/natural_miss": {
+        "pp": -33.3984375,
+        "ci": [
+          -37.109375,
+          -29.8828125
+        ],
+        "positive": 0,
+        "negative": 64,
+        "equal": 0,
+        "n": 64
+      },
+      "angle/off_target_contact": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 64,
+        "n": 64
+      },
+      "angle/on_target_save": {
+        "pp": 26.7578125,
+        "ci": [
+          22.265625,
+          31.4453125
+        ],
+        "positive": 57,
+        "negative": 1,
+        "equal": 6,
+        "n": 64
+      }
+    },
+    "aim_changes": {
+      "rush": {
+        "released": 304,
+        "changed": 168
+      },
+      "angle": {
+        "released": 512,
+        "changed": 512
+      }
+    },
+    "paired_censoring": {}
+  },
+  "steering": {
+    "steps": 63853,
+    "completed": 1536,
+    "cells": {
+      "rush/actual/A2/fixed": {
+        "assigned": 128,
+        "outcomes": {
+          "pre_release_interception": 35,
+          "on_target_save": 30,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 63,
+          "truncated": 0
+        },
+        "releases": 93,
+        "pressure": 0,
+        "bait": 84,
+        "switch": 84,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 65,
+        "prevention": 65,
+        "aims": [
+          49,
+          0,
+          0,
+          0,
+          44
+        ],
+        "mean_release_time": 1.374731182795699,
+        "mean_release_xy": [
+          14.681210805028613,
+          0.02542337838652709
+        ],
+        "mean_keeper_xy": [
+          18.860413771397713,
+          -0.029399247738907574
+        ],
+        "mean_keeper_vxy": [
+          -3.8951574757159633,
+          0.0110407741505649
+        ],
+        "mean_incoming_ball_vxy": [
+          4.649033036409679,
+          -0.03364381309315569
+        ],
+        "shot_fixed_goals_saved": 30
+      },
+      "rush/actual/A2/reactive": {
+        "assigned": 128,
+        "outcomes": {
+          "pre_release_interception": 0,
+          "on_target_save": 7,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 121,
+          "truncated": 0
+        },
+        "releases": 128,
+        "pressure": 87,
+        "bait": 84,
+        "switch": 84,
+        "pressure_before_bait": 6,
+        "pressure_during_bait": 0,
+        "active": 7,
+        "prevention": 7,
+        "aims": [
+          65,
+          0,
+          0,
+          0,
+          63
+        ],
+        "mean_release_time": 1.3421875,
+        "mean_release_xy": [
+          13.807270019302084,
+          -0.12802965355395846
+        ],
+        "mean_keeper_xy": [
+          18.954790441815927,
+          -0.09921514406636728
+        ],
+        "mean_keeper_vxy": [
+          -4.107204042623837,
+          -0.010881303547574578
+        ],
+        "mean_incoming_ball_vxy": [
+          4.500347612257112,
+          0.04669104346968545
+        ],
+        "shot_fixed_goals_saved": 7
+      },
+      "rush/actual/A4/fixed": {
+        "assigned": 128,
+        "outcomes": {
+          "pre_release_interception": 38,
+          "on_target_save": 20,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 70,
+          "truncated": 0
+        },
+        "releases": 90,
+        "pressure": 0,
+        "bait": 84,
+        "switch": 40,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 58,
+        "prevention": 58,
+        "aims": [
+          48,
+          0,
+          0,
+          0,
+          42
+        ],
+        "mean_release_time": 1.3633333333333335,
+        "mean_release_xy": [
+          14.640623671734069,
+          0.045865550189110975
+        ],
+        "mean_keeper_xy": [
+          18.85924915224005,
+          -0.023367245881268886
+        ],
+        "mean_keeper_vxy": [
+          -4.033441575970986,
+          0.04790727725407207
+        ],
+        "mean_incoming_ball_vxy": [
+          4.651656412384638,
+          0.021895456569654158
+        ],
+        "shot_fixed_goals_saved": 20
+      },
+      "rush/actual/A4/reactive": {
+        "assigned": 128,
+        "outcomes": {
+          "pre_release_interception": 0,
+          "on_target_save": 1,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 127,
+          "truncated": 0
+        },
+        "releases": 128,
+        "pressure": 86,
+        "bait": 84,
+        "switch": 40,
+        "pressure_before_bait": 6,
+        "pressure_during_bait": 12,
+        "active": 1,
+        "prevention": 1,
+        "aims": [
+          64,
+          0,
+          0,
+          0,
+          64
+        ],
+        "mean_release_time": 1.337890625,
+        "mean_release_xy": [
+          13.777571100115017,
+          -0.1294281621389764
+        ],
+        "mean_keeper_xy": [
+          18.93795475388514,
+          -0.10329494782867393
+        ],
+        "mean_keeper_vxy": [
+          -4.223950658378083,
+          -0.010426012907221921
+        ],
+        "mean_incoming_ball_vxy": [
+          4.413573127218575,
+          0.054573694807841716
+        ],
+        "shot_fixed_goals_saved": 1
+      },
+      "angle/actual/A2/fixed": {
+        "assigned": 128,
+        "outcomes": {
+          "pre_release_interception": 0,
+          "on_target_save": 1,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 127,
+          "truncated": 0
+        },
+        "releases": 128,
+        "pressure": 0,
+        "bait": 81,
+        "switch": 81,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 1,
+        "prevention": 1,
+        "aims": [
+          58,
+          0,
+          0,
+          0,
+          70
+        ],
+        "mean_release_time": 1.6546875,
+        "mean_release_xy": [
+          15.041152085617954,
+          -0.09748413974964874
+        ],
+        "mean_keeper_xy": [
+          20.95801021176039,
+          -0.0432001239416966
+        ],
+        "mean_keeper_vxy": [
+          0.7199846111648878,
+          0.09739231359548003
+        ],
+        "mean_incoming_ball_vxy": [
+          4.409494136103609,
+          -0.0007123623178895092
+        ],
+        "shot_fixed_goals_saved": 1
+      },
+      "angle/actual/A2/reactive": {
+        "assigned": 128,
+        "outcomes": {
+          "pre_release_interception": 0,
+          "on_target_save": 1,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 127,
+          "truncated": 0
+        },
+        "releases": 128,
+        "pressure": 0,
+        "bait": 81,
+        "switch": 81,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 1,
+        "prevention": 1,
+        "aims": [
+          58,
+          0,
+          0,
+          0,
+          70
+        ],
+        "mean_release_time": 1.6546875,
+        "mean_release_xy": [
+          15.041152085617954,
+          -0.09748413974964874
+        ],
+        "mean_keeper_xy": [
+          20.95801021176039,
+          -0.0432001239416966
+        ],
+        "mean_keeper_vxy": [
+          0.7199846111648878,
+          0.09739231359548003
+        ],
+        "mean_incoming_ball_vxy": [
+          4.409494136103609,
+          -0.0007123623178895092
+        ],
+        "shot_fixed_goals_saved": 1
+      },
+      "angle/actual/A4/fixed": {
+        "assigned": 128,
+        "outcomes": {
+          "pre_release_interception": 0,
+          "on_target_save": 2,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 126,
+          "truncated": 0
+        },
+        "releases": 128,
+        "pressure": 0,
+        "bait": 81,
+        "switch": 2,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 2,
+        "prevention": 2,
+        "aims": [
+          60,
+          0,
+          0,
+          0,
+          68
+        ],
+        "mean_release_time": 1.6675781250000001,
+        "mean_release_xy": [
+          15.044143004985402,
+          -0.15213202669309667
+        ],
+        "mean_keeper_xy": [
+          20.974713514058447,
+          -0.06978880987598288
+        ],
+        "mean_keeper_vxy": [
+          0.7263449433913525,
+          0.06788775490008833
+        ],
+        "mean_incoming_ball_vxy": [
+          4.385328390997426,
+          0.00321362366704306
+        ],
+        "shot_fixed_goals_saved": 2
+      },
+      "angle/actual/A4/reactive": {
+        "assigned": 128,
+        "outcomes": {
+          "pre_release_interception": 0,
+          "on_target_save": 2,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 126,
+          "truncated": 0
+        },
+        "releases": 128,
+        "pressure": 0,
+        "bait": 81,
+        "switch": 2,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 2,
+        "prevention": 2,
+        "aims": [
+          60,
+          0,
+          0,
+          0,
+          68
+        ],
+        "mean_release_time": 1.6675781250000001,
+        "mean_release_xy": [
+          15.044143004985402,
+          -0.15213202669309667
+        ],
+        "mean_keeper_xy": [
+          20.974713514058447,
+          -0.06978880987598288
+        ],
+        "mean_keeper_vxy": [
+          0.7263449433913525,
+          0.06788775490008833
+        ],
+        "mean_incoming_ball_vxy": [
+          4.385328390997426,
+          0.00321362366704306
+        ],
+        "shot_fixed_goals_saved": 2
+      },
+      "sac-s1/actual/A2/fixed": {
+        "assigned": 128,
+        "outcomes": {
+          "pre_release_interception": 22,
+          "on_target_save": 12,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 94,
+          "truncated": 0
+        },
+        "releases": 106,
+        "pressure": 0,
+        "bait": 82,
+        "switch": 82,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 34,
+        "prevention": 34,
+        "aims": [
+          70,
+          0,
+          1,
+          1,
+          34
+        ],
+        "mean_release_time": 1.489622641509434,
+        "mean_release_xy": [
+          14.85904971426845,
+          -0.1898134564246145
+        ],
+        "mean_keeper_xy": [
+          18.655081789630362,
+          -0.15345327384490226
+        ],
+        "mean_keeper_vxy": [
+          -3.8701951207716654,
+          -0.18048663387809144
+        ],
+        "mean_incoming_ball_vxy": [
+          4.581230588307632,
+          0.012262067955920348
+        ],
+        "shot_fixed_goals_saved": 12
+      },
+      "sac-s1/actual/A2/reactive": {
+        "assigned": 128,
+        "outcomes": {
+          "pre_release_interception": 0,
+          "on_target_save": 2,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 126,
+          "truncated": 0
+        },
+        "releases": 128,
+        "pressure": 66,
+        "bait": 82,
+        "switch": 82,
+        "pressure_before_bait": 4,
+        "pressure_during_bait": 0,
+        "active": 2,
+        "prevention": 2,
+        "aims": [
+          98,
+          0,
+          1,
+          1,
+          28
+        ],
+        "mean_release_time": 1.417578125,
+        "mean_release_xy": [
+          14.125581895913054,
+          -0.14354846860433845
+        ],
+        "mean_keeper_xy": [
+          18.862307641061054,
+          -0.03292126270365476
+        ],
+        "mean_keeper_vxy": [
+          -4.0467939789956,
+          -0.18665076122381616
+        ],
+        "mean_incoming_ball_vxy": [
+          4.467112814315865,
+          0.03892910310572038
+        ],
+        "shot_fixed_goals_saved": 2
+      },
+      "sac-s1/actual/A4/fixed": {
+        "assigned": 128,
+        "outcomes": {
+          "pre_release_interception": 25,
+          "on_target_save": 13,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 90,
+          "truncated": 0
+        },
+        "releases": 103,
+        "pressure": 0,
+        "bait": 82,
+        "switch": 28,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 38,
+        "prevention": 38,
+        "aims": [
+          74,
+          0,
+          0,
+          0,
+          29
+        ],
+        "mean_release_time": 1.4941747572815538,
+        "mean_release_xy": [
+          14.787143689191279,
+          -0.17778863198840936
+        ],
+        "mean_keeper_xy": [
+          18.671316864659808,
+          -0.14384091503315763
+        ],
+        "mean_keeper_vxy": [
+          -3.891952620709449,
+          -0.0782234566571131
+        ],
+        "mean_incoming_ball_vxy": [
+          4.548668696727039,
+          0.17669257506755717
+        ],
+        "shot_fixed_goals_saved": 13
+      },
+      "sac-s1/actual/A4/reactive": {
+        "assigned": 128,
+        "outcomes": {
+          "pre_release_interception": 0,
+          "on_target_save": 2,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 126,
+          "truncated": 0
+        },
+        "releases": 128,
+        "pressure": 72,
+        "bait": 82,
+        "switch": 28,
+        "pressure_before_bait": 4,
+        "pressure_during_bait": 10,
+        "active": 2,
+        "prevention": 2,
+        "aims": [
+          100,
+          0,
+          0,
+          0,
+          28
+        ],
+        "mean_release_time": 1.4148437500000002,
+        "mean_release_xy": [
+          14.054857008302669,
+          -0.16391411051163446
+        ],
+        "mean_keeper_xy": [
+          18.91724787688068,
+          -0.02759942297965281
+        ],
+        "mean_keeper_vxy": [
+          -4.054772288739729,
+          -0.14036639993337938
+        ],
+        "mean_incoming_ball_vxy": [
+          4.415899452292589,
+          0.07969252007766132
+        ],
+        "shot_fixed_goals_saved": 2
+      }
+    },
+    "contrasts": {
+      "rush/goal/fixed": {
+        "pp": 5.46875,
+        "ci": [
+          0.78125,
+          10.9375
+        ],
+        "positive": 9,
+        "negative": 2,
+        "equal": 117,
+        "n": 128
+      },
+      "rush/goal/reactive": {
+        "pp": 4.6875,
+        "ci": [
+          1.5625,
+          8.59375
+        ],
+        "positive": 6,
+        "negative": 0,
+        "equal": 122,
+        "n": 128
+      },
+      "rush/goal/interaction": {
+        "pp": -0.78125,
+        "ci": [
+          -7.03125,
+          5.46875
+        ],
+        "positive": 7,
+        "negative": 8,
+        "equal": 113,
+        "n": 128
+      },
+      "rush/active/fixed": {
+        "pp": -5.46875,
+        "ci": [
+          -10.9375,
+          -0.78125
+        ],
+        "positive": 2,
+        "negative": 9,
+        "equal": 117,
+        "n": 128
+      },
+      "rush/active/reactive": {
+        "pp": -4.6875,
+        "ci": [
+          -8.59375,
+          -1.5625
+        ],
+        "positive": 0,
+        "negative": 6,
+        "equal": 122,
+        "n": 128
+      },
+      "rush/active/interaction": {
+        "pp": 0.78125,
+        "ci": [
+          -5.46875,
+          7.03125
+        ],
+        "positive": 8,
+        "negative": 7,
+        "equal": 113,
+        "n": 128
+      },
+      "rush/prevention/fixed": {
+        "pp": -5.46875,
+        "ci": [
+          -10.9375,
+          -0.78125
+        ],
+        "positive": 2,
+        "negative": 9,
+        "equal": 117,
+        "n": 128
+      },
+      "rush/prevention/reactive": {
+        "pp": -4.6875,
+        "ci": [
+          -8.59375,
+          -1.5625
+        ],
+        "positive": 0,
+        "negative": 6,
+        "equal": 122,
+        "n": 128
+      },
+      "rush/prevention/interaction": {
+        "pp": 0.78125,
+        "ci": [
+          -5.46875,
+          7.03125
+        ],
+        "positive": 8,
+        "negative": 7,
+        "equal": 113,
+        "n": 128
+      },
+      "angle/goal/fixed": {
+        "pp": -0.78125,
+        "ci": [
+          -2.34375,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 1,
+        "equal": 127,
+        "n": 128
+      },
+      "angle/goal/reactive": {
+        "pp": -0.78125,
+        "ci": [
+          -2.34375,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 1,
+        "equal": 127,
+        "n": 128
+      },
+      "angle/goal/interaction": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 128,
+        "n": 128
+      },
+      "angle/active/fixed": {
+        "pp": 0.78125,
+        "ci": [
+          0.0,
+          2.34375
+        ],
+        "positive": 1,
+        "negative": 0,
+        "equal": 127,
+        "n": 128
+      },
+      "angle/active/reactive": {
+        "pp": 0.78125,
+        "ci": [
+          0.0,
+          2.34375
+        ],
+        "positive": 1,
+        "negative": 0,
+        "equal": 127,
+        "n": 128
+      },
+      "angle/active/interaction": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 128,
+        "n": 128
+      },
+      "angle/prevention/fixed": {
+        "pp": 0.78125,
+        "ci": [
+          0.0,
+          2.34375
+        ],
+        "positive": 1,
+        "negative": 0,
+        "equal": 127,
+        "n": 128
+      },
+      "angle/prevention/reactive": {
+        "pp": 0.78125,
+        "ci": [
+          0.0,
+          2.34375
+        ],
+        "positive": 1,
+        "negative": 0,
+        "equal": 127,
+        "n": 128
+      },
+      "angle/prevention/interaction": {
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "positive": 0,
+        "negative": 0,
+        "equal": 128,
+        "n": 128
+      },
+      "sac-s1/goal/fixed": {
+        "pp": -3.125,
+        "ci": [
+          -7.8125,
+          0.78125
+        ],
+        "positive": 2,
+        "negative": 6,
+        "equal": 120,
+        "n": 128
+      },
+      "sac-s1/goal/reactive": {
+        "pp": 0.0,
+        "ci": [
+          -2.34375,
+          2.34375
+        ],
+        "positive": 1,
+        "negative": 1,
+        "equal": 126,
+        "n": 128
+      },
+      "sac-s1/goal/interaction": {
+        "pp": 3.125,
+        "ci": [
+          -0.78125,
+          7.8125
+        ],
+        "positive": 6,
+        "negative": 2,
+        "equal": 120,
+        "n": 128
+      },
+      "sac-s1/active/fixed": {
+        "pp": 3.125,
+        "ci": [
+          -0.78125,
+          7.8125
+        ],
+        "positive": 6,
+        "negative": 2,
+        "equal": 120,
+        "n": 128
+      },
+      "sac-s1/active/reactive": {
+        "pp": 0.0,
+        "ci": [
+          -2.34375,
+          2.34375
+        ],
+        "positive": 1,
+        "negative": 1,
+        "equal": 126,
+        "n": 128
+      },
+      "sac-s1/active/interaction": {
+        "pp": -3.125,
+        "ci": [
+          -7.8125,
+          0.78125
+        ],
+        "positive": 2,
+        "negative": 6,
+        "equal": 120,
+        "n": 128
+      },
+      "sac-s1/prevention/fixed": {
+        "pp": 3.125,
+        "ci": [
+          -0.78125,
+          7.8125
+        ],
+        "positive": 6,
+        "negative": 2,
+        "equal": 120,
+        "n": 128
+      },
+      "sac-s1/prevention/reactive": {
+        "pp": 0.0,
+        "ci": [
+          -2.34375,
+          2.34375
+        ],
+        "positive": 1,
+        "negative": 1,
+        "equal": 126,
+        "n": 128
+      },
+      "sac-s1/prevention/interaction": {
+        "pp": -3.125,
+        "ci": [
+          -7.8125,
+          0.78125
+        ],
+        "positive": 2,
+        "negative": 6,
+        "equal": 120,
+        "n": 128
+      }
+    },
+    "aim_changes": {},
+    "paired_censoring": {
+      "rush/A2": {
+        "assigned": 128,
+        "fixed_bait": 84,
+        "fixed_switch": 84,
+        "lost_bait_to_pressure": 0,
+        "lost_switch_to_pressure": 0
+      },
+      "rush/A4": {
+        "assigned": 128,
+        "fixed_bait": 84,
+        "fixed_switch": 40,
+        "lost_bait_to_pressure": 0,
+        "lost_switch_to_pressure": 0
+      },
+      "angle/A2": {
+        "assigned": 128,
+        "fixed_bait": 81,
+        "fixed_switch": 81,
+        "lost_bait_to_pressure": 0,
+        "lost_switch_to_pressure": 0
+      },
+      "angle/A4": {
+        "assigned": 128,
+        "fixed_bait": 81,
+        "fixed_switch": 2,
+        "lost_bait_to_pressure": 0,
+        "lost_switch_to_pressure": 0
+      },
+      "sac-s1/A2": {
+        "assigned": 128,
+        "fixed_bait": 82,
+        "fixed_switch": 82,
+        "lost_bait_to_pressure": 0,
+        "lost_switch_to_pressure": 0
+      },
+      "sac-s1/A4": {
+        "assigned": 128,
+        "fixed_bait": 82,
+        "fixed_switch": 28,
+        "lost_bait_to_pressure": 0,
+        "lost_switch_to_pressure": 0
+      }
+    }
+  }
+}

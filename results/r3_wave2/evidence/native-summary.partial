@@ -1,0 +1,25 @@
+{
+  "geometry": {
+    "steps": 170408,
+    "completed": 4096,
+    "cells": {
+      "greedy/actual/A0/fixed": {
+        "assigned": 256,
+        "outcomes": {
+          "pre_release_interception": 66,
+          "on_target_save": 31,
+          "off_target_contact": 0,
+          "natural_miss": 0,
+          "goal": 159,
+          "truncated": 0
+        },
+        "releases": 190,
+        "pressure": 0,
+        "bait": 0,
+        "switch": 0,
+        "pressure_before_bait": 0,
+        "pressure_during_bait": 0,
+        "active": 97,
+        "prevention": 97,
+        "aims": [
+          
