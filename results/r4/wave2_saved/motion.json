@@ -1,0 +1,2092 @@
+{
+  "section7": {
+    "input_receipt": "eb14022:results/reactive_feint_v1/section_7_owner/verification.json",
+    "metrics": {
+      "all": {
+        "counters": {
+          "pairs": 1000,
+          "rush_possession_steps": 32681,
+          "rush_total_possession_time_s": 1625.8277142194693,
+          "rush_total_keeper_travel_m": 6118.041436688462,
+          "rush_interior_accel_bound_steps": 12072,
+          "rush_interior_full_steps": 32322,
+          "cautious_possession_steps": 32688,
+          "cautious_total_possession_time_s": 1626.0602045979601,
+          "cautious_total_keeper_travel_m": 6115.375751228926,
+          "cautious_interior_accel_bound_steps": 12106,
+          "cautious_interior_full_steps": 32329,
+          "radial_steps": 800,
+          "radial_episodes": 334,
+          "lateral_steps": 278,
+          "lateral_episodes": 49,
+          "paired_incoming_possession_frames": 32681,
+          "pairs_ever_different_keeper_position_m": 318,
+          "pairs_ever_different_keeper_velocity_m_s": 318,
+          "pairs_ever_different_attacker_position_m": 0,
+          "paired_full_post_frames": 32322,
+          "pairs_ever_different_command": 373,
+          "terminal_different": 3,
+          "goals_gained_by_cautious": 0,
+          "goals_avoided_by_cautious": 1,
+          "distinct_starts": 200
+        },
+        "terminal_Rush_to_cautious": {
+          "save to save": 550,
+          "interception to interception": 257,
+          "goal to goal": 190,
+          "interception to save": 2,
+          "goal to save": 1
+        },
+        "metrics": {
+          "rush_command_speed_m_s": {
+            "n": 32681,
+            "mean": 4.463717661241036,
+            "p95": 4.500000118367167,
+            "max": 4.500000187190811
+          },
+          "rush_command_abs_y_m_s": {
+            "n": 32681,
+            "mean": 1.3425468757747379,
+            "p95": 2.8610973358154297,
+            "max": 3.968196541070938
+          },
+          "rush_post_speed_m_s": {
+            "n": 32681,
+            "mean": 3.7597589185000286,
+            "p95": 4.5,
+            "max": 4.500000000000001
+          },
+          "rush_post_abs_vy_m_s": {
+            "n": 32681,
+            "mean": 1.1487271821787008,
+            "p95": 2.847098618745804,
+            "max": 3.968196541070938
+          },
+          "rush_post_vx_m_s": {
+            "n": 32681,
+            "mean": -3.498540354528164,
+            "p95": -0.7835208858079907,
+            "max": -0.33688756874074177
+          },
+          "rush_path_length_per_episode_m": {
+            "n": 1000,
+            "mean": 6.118041436688464,
+            "p95": 9.452971101193194,
+            "max": 10.720976141273688
+          },
+          "rush_requested_minus_outgoing_norm_m_s": {
+            "n": 32681,
+            "mean": 0.7130509503590172,
+            "p95": 3.700000028845678,
+            "max": 4.1000001353829845
+          },
+          "rush_interior_full_accel_m_s2": {
+            "n": 32322,
+            "mean": 3.895850500820431,
+            "p95": 8.000000000000007,
+            "max": 8.000000000000046
+          },
+          "cautious_command_speed_m_s": {
+            "n": 32688,
+            "mean": 4.4457804378356975,
+            "p95": 4.500000117993533,
+            "max": 4.500000183115671
+          },
+          "cautious_command_abs_y_m_s": {
+            "n": 32688,
+            "mean": 1.3357494874181062,
+            "p95": 2.853533774614334,
+            "max": 3.3466401994228363
+          },
+          "cautious_post_speed_m_s": {
+            "n": 32688,
+            "mean": 3.7572737729257795,
+            "p95": 4.5,
+            "max": 4.500000000000001
+          },
+          "cautious_post_abs_vy_m_s": {
+            "n": 32688,
+            "mean": 1.146427953809824,
+            "p95": 2.8399135235509188,
+            "max": 3.3466401994228403
+          },
+          "cautious_post_vx_m_s": {
+            "n": 32688,
+            "mean": -3.4974421023579354,
+            "p95": -0.7836257872873286,
+            "max": -0.33688756874074177
+          },
+          "cautious_path_length_per_episode_m": {
+            "n": 1000,
+            "mean": 6.115375751228924,
+            "p95": 9.43056548044722,
+            "max": 10.699079384164722
+          },
+          "cautious_requested_minus_outgoing_norm_m_s": {
+            "n": 32688,
+            "mean": 0.7281748864207594,
+            "p95": 3.7000000284118766,
+            "max": 4.1000001353829845
+          },
+          "cautious_interior_full_accel_m_s2": {
+            "n": 32329,
+            "mean": 3.90018358526239,
+            "p95": 8.000000000000007,
+            "max": 8.000000000000048
+          },
+          "paired_command_difference_m_s": {
+            "n": 32681,
+            "mean": 0.01731463401063278,
+            "p95": 0.0,
+            "max": 2.3331783322040325
+          },
+          "paired_incoming_keeper_position_m": {
+            "n": 32681,
+            "mean": 0.00027480002295163323,
+            "p95": 0.0,
+            "max": 0.16473535011171023
+          },
+          "paired_incoming_keeper_velocity_m_s": {
+            "n": 32681,
+            "mean": 0.0019134491023796213,
+            "p95": 0.0,
+            "max": 0.575073555624022
+          },
+          "paired_incoming_attacker_position_m": {
+            "n": 32681,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "paired_full_post_velocity_difference_m_s": {
+            "n": 32322,
+            "mean": 0.002162098355939649,
+            "p95": 0.0,
+            "max": 0.6487810770937096
+          },
+          "absolute_terminal_time_difference_s": {
+            "n": 1000,
+            "mean": 0.0007668363298977893,
+            "p95": 0.0007704598051706944,
+            "max": 0.4966805056610837
+          }
+        }
+      },
+      "A0": {
+        "counters": {
+          "pairs": 200,
+          "rush_possession_steps": 6475,
+          "rush_total_possession_time_s": 322.2371836590389,
+          "rush_total_keeper_travel_m": 1210.5901497043926,
+          "rush_interior_accel_bound_steps": 2330,
+          "rush_interior_full_steps": 6405,
+          "cautious_possession_steps": 6475,
+          "cautious_total_possession_time_s": 322.23741283588396,
+          "cautious_total_keeper_travel_m": 1210.533884275649,
+          "cautious_interior_accel_bound_steps": 2331,
+          "cautious_interior_full_steps": 6405,
+          "radial_steps": 137,
+          "radial_episodes": 60,
+          "lateral_steps": 16,
+          "lateral_episodes": 4,
+          "paired_incoming_possession_frames": 6475,
+          "pairs_ever_different_keeper_position_m": 55,
+          "pairs_ever_different_keeper_velocity_m_s": 55,
+          "pairs_ever_different_attacker_position_m": 0,
+          "paired_full_post_frames": 6405,
+          "pairs_ever_different_command": 64,
+          "terminal_different": 0,
+          "goals_gained_by_cautious": 0,
+          "goals_avoided_by_cautious": 0,
+          "distinct_starts": 200
+        },
+        "terminal_Rush_to_cautious": {
+          "save to save": 116,
+          "goal to goal": 36,
+          "interception to interception": 48
+        },
+        "metrics": {
+          "rush_command_speed_m_s": {
+            "n": 6475,
+            "mean": 4.464141471612296,
+            "p95": 4.5000001189242065,
+            "max": 4.500000182322897
+          },
+          "rush_command_abs_y_m_s": {
+            "n": 6475,
+            "mean": 1.4350616169274644,
+            "p95": 2.7432972103357307,
+            "max": 3.4906517565250397
+          },
+          "rush_post_speed_m_s": {
+            "n": 6475,
+            "mean": 3.753552890083583,
+            "p95": 4.5,
+            "max": 4.500000000000001
+          },
+          "rush_post_abs_vy_m_s": {
+            "n": 6475,
+            "mean": 1.2404661701539705,
+            "p95": 2.7273301810026167,
+            "max": 3.490651696122289
+          },
+          "rush_post_vx_m_s": {
+            "n": 6475,
+            "mean": -3.4700564977973634,
+            "p95": -0.7811761860273269,
+            "max": -0.33688756874074177
+          },
+          "rush_path_length_per_episode_m": {
+            "n": 200,
+            "mean": 6.05295074852196,
+            "p95": 9.287223240898046,
+            "max": 10.446264108748169
+          },
+          "rush_requested_minus_outgoing_norm_m_s": {
+            "n": 6475,
+            "mean": 0.7181929597447636,
+            "p95": 3.7000000362759904,
+            "max": 4.1000001353829845
+          },
+          "rush_interior_full_accel_m_s2": {
+            "n": 6405,
+            "mean": 3.2620385112160224,
+            "p95": 8.000000000000005,
+            "max": 8.000000000000046
+          },
+          "cautious_command_speed_m_s": {
+            "n": 6475,
+            "mean": 4.450668964446482,
+            "p95": 4.5000001189242065,
+            "max": 4.500000182322897
+          },
+          "cautious_command_abs_y_m_s": {
+            "n": 6475,
+            "mean": 1.4302423910302213,
+            "p95": 2.7432972103357307,
+            "max": 3.3466401994228363
+          },
+          "cautious_post_speed_m_s": {
+            "n": 6475,
+            "mean": 3.75335088673062,
+            "p95": 4.5,
+            "max": 4.500000000000001
+          },
+          "cautious_post_abs_vy_m_s": {
+            "n": 6475,
+            "mean": 1.2398842660586473,
+            "p95": 2.7273301810026167,
+            "max": 3.3466401994228363
+          },
+          "cautious_post_vx_m_s": {
+            "n": 6475,
+            "mean": -3.4701673167961458,
+            "p95": -0.7811761860273269,
+            "max": -0.33688756874074177
+          },
+          "cautious_path_length_per_episode_m": {
+            "n": 200,
+            "mean": 6.052669421378247,
+            "p95": 9.287127601990154,
+            "max": 10.442753879687436
+          },
+          "cautious_requested_minus_outgoing_norm_m_s": {
+            "n": 6475,
+            "mean": 0.7314535387903707,
+            "p95": 3.7000000362759904,
+            "max": 4.1000001353829845
+          },
+          "cautious_interior_full_accel_m_s2": {
+            "n": 6405,
+            "mean": 3.262177348823951,
+            "p95": 8.000000000000005,
+            "max": 8.000000000000046
+          },
+          "paired_command_difference_m_s": {
+            "n": 6475,
+            "mean": 0.013499341980689528,
+            "p95": 0.0,
+            "max": 2.2907027657601513
+          },
+          "paired_incoming_keeper_position_m": {
+            "n": 6475,
+            "mean": 2.6204659432137898e-05,
+            "p95": 0.0,
+            "max": 0.031932926822627265
+          },
+          "paired_incoming_keeper_velocity_m_s": {
+            "n": 6475,
+            "mean": 0.000234570369027405,
+            "p95": 0.0,
+            "max": 0.12860889768217695
+          },
+          "paired_incoming_attacker_position_m": {
+            "n": 6475,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "paired_full_post_velocity_difference_m_s": {
+            "n": 6405,
+            "mean": 0.0002848283877666202,
+            "p95": 0.0,
+            "max": 0.14606173451701984
+          },
+          "absolute_terminal_time_difference_s": {
+            "n": 200,
+            "mean": 1.1787572252801581e-05,
+            "p95": 3.926297983072301e-05,
+            "max": 0.0010639936895540103
+          }
+        }
+      },
+      "A1": {
+        "counters": {
+          "pairs": 200,
+          "rush_possession_steps": 6589,
+          "rush_total_possession_time_s": 327.8378395763718,
+          "rush_total_keeper_travel_m": 1236.287896912059,
+          "rush_interior_accel_bound_steps": 2389,
+          "rush_interior_full_steps": 6522,
+          "cautious_possession_steps": 6592,
+          "cautious_total_possession_time_s": 327.9138803681138,
+          "cautious_total_keeper_travel_m": 1234.8385071618761,
+          "cautious_interior_accel_bound_steps": 2400,
+          "cautious_interior_full_steps": 6525,
+          "radial_steps": 171,
+          "radial_episodes": 67,
+          "lateral_steps": 154,
+          "lateral_episodes": 20,
+          "paired_incoming_possession_frames": 6589,
+          "pairs_ever_different_keeper_position_m": 73,
+          "pairs_ever_different_keeper_velocity_m_s": 73,
+          "pairs_ever_different_attacker_position_m": 0,
+          "paired_full_post_frames": 6522,
+          "pairs_ever_different_command": 84,
+          "terminal_different": 1,
+          "goals_gained_by_cautious": 0,
+          "goals_avoided_by_cautious": 1,
+          "distinct_starts": 200
+        },
+        "terminal_Rush_to_cautious": {
+          "interception to interception": 52,
+          "save to save": 102,
+          "goal to goal": 45,
+          "goal to save": 1
+        },
+        "metrics": {
+          "rush_command_speed_m_s": {
+            "n": 6589,
+            "mean": 4.466508439905584,
+            "p95": 4.500000118639167,
+            "max": 4.500000183115671
+          },
+          "rush_command_abs_y_m_s": {
+            "n": 6589,
+            "mean": 1.4422333223342263,
+            "p95": 3.123837840557098,
+            "max": 3.968196541070938
+          },
+          "rush_post_speed_m_s": {
+            "n": 6589,
+            "mean": 3.767881143890195,
+            "p95": 4.5,
+            "max": 4.500000000000001
+          },
+          "rush_post_abs_vy_m_s": {
+            "n": 6589,
+            "mean": 1.2498108891539272,
+            "p95": 3.120680397748946,
+            "max": 3.968196541070938
+          },
+          "rush_post_vx_m_s": {
+            "n": 6589,
+            "mean": -3.44962980490078,
+            "p95": -0.7846002784441032,
+            "max": -0.33688756874074177
+          },
+          "rush_path_length_per_episode_m": {
+            "n": 200,
+            "mean": 6.181439484560297,
+            "p95": 9.481311884561684,
+            "max": 10.6842403027878
+          },
+          "rush_requested_minus_outgoing_norm_m_s": {
+            "n": 6589,
+            "mean": 0.7072384760927202,
+            "p95": 3.7000000235457615,
+            "max": 4.1000001353829845
+          },
+          "rush_interior_full_accel_m_s2": {
+            "n": 6522,
+            "mean": 3.721796682247929,
+            "p95": 8.000000000000005,
+            "max": 8.000000000000046
+          },
+          "cautious_command_speed_m_s": {
+            "n": 6592,
+            "mean": 4.443641962207795,
+            "p95": 4.50000011806297,
+            "max": 4.500000183115671
+          },
+          "cautious_command_abs_y_m_s": {
+            "n": 6592,
+            "mean": 1.4312876113692758,
+            "p95": 3.1174634769558907,
+            "max": 3.3466401994228363
+          },
+          "cautious_post_speed_m_s": {
+            "n": 6592,
+            "mean": 3.7620657389003913,
+            "p95": 4.5,
+            "max": 4.500000000000001
+          },
+          "cautious_post_abs_vy_m_s": {
+            "n": 6592,
+            "mean": 1.244225911657593,
+            "p95": 3.1141657814383503,
+            "max": 3.3466401994228363
+          },
+          "cautious_post_vx_m_s": {
+            "n": 6592,
+            "mean": -3.4475151520307055,
+            "p95": -0.7846491633835161,
+            "max": -0.33688756874074177
+          },
+          "cautious_path_length_per_episode_m": {
+            "n": 200,
+            "mean": 6.174192535809377,
+            "p95": 9.481211655359221,
+            "max": 10.6607767388264
+          },
+          "cautious_requested_minus_outgoing_norm_m_s": {
+            "n": 6592,
+            "mean": 0.7236500819266708,
+            "p95": 3.7000000234777977,
+            "max": 4.1000001353829845
+          },
+          "cautious_interior_full_accel_m_s2": {
+            "n": 6525,
+            "mean": 3.728947149775357,
+            "p95": 8.000000000000005,
+            "max": 8.000000000000046
+          },
+          "paired_command_difference_m_s": {
+            "n": 6589,
+            "mean": 0.021622949023627505,
+            "p95": 0.0,
+            "max": 2.3331783322040325
+          },
+          "paired_incoming_keeper_position_m": {
+            "n": 6589,
+            "mean": 0.0007603524173661008,
+            "p95": 0.0,
+            "max": 0.16473535011171023
+          },
+          "paired_incoming_keeper_velocity_m_s": {
+            "n": 6589,
+            "mean": 0.004601644627219248,
+            "p95": 0.0,
+            "max": 0.544197058247588
+          },
+          "paired_incoming_attacker_position_m": {
+            "n": 6589,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "paired_full_post_velocity_difference_m_s": {
+            "n": 6522,
+            "mean": 0.005463831501522698,
+            "p95": 0.0,
+            "max": 0.6487810770937096
+          },
+          "absolute_terminal_time_difference_s": {
+            "n": 200,
+            "mean": 0.002988167697032652,
+            "p95": 0.0033572492230962685,
+            "max": 0.4966805056610837
+          }
+        }
+      },
+      "A2": {
+        "counters": {
+          "pairs": 200,
+          "rush_possession_steps": 6559,
+          "rush_total_possession_time_s": 326.4211755772209,
+          "rush_total_keeper_travel_m": 1231.1025371978233,
+          "rush_interior_accel_bound_steps": 2484,
+          "rush_interior_full_steps": 6489,
+          "cautious_possession_steps": 6563,
+          "cautious_total_possession_time_s": 326.57759759170665,
+          "cautious_total_keeper_travel_m": 1230.0431109047179,
+          "cautious_interior_accel_bound_steps": 2506,
+          "cautious_interior_full_steps": 6493,
+          "radial_steps": 191,
+          "radial_episodes": 69,
+          "lateral_steps": 76,
+          "lateral_episodes": 17,
+          "paired_incoming_possession_frames": 6559,
+          "pairs_ever_different_keeper_position_m": 70,
+          "pairs_ever_different_keeper_velocity_m_s": 70,
+          "pairs_ever_different_attacker_position_m": 0,
+          "paired_full_post_frames": 6489,
+          "pairs_ever_different_command": 79,
+          "terminal_different": 2,
+          "goals_gained_by_cautious": 0,
+          "goals_avoided_by_cautious": 0,
+          "distinct_starts": 200
+        },
+        "terminal_Rush_to_cautious": {
+          "save to save": 118,
+          "goal to goal": 35,
+          "interception to interception": 45,
+          "interception to save": 2
+        },
+        "metrics": {
+          "rush_command_speed_m_s": {
+            "n": 6559,
+            "mean": 4.47153509473885,
+            "p95": 4.500000119537176,
+            "max": 4.500000183115671
+          },
+          "rush_command_abs_y_m_s": {
+            "n": 6559,
+            "mean": 1.4751882480931917,
+            "p95": 3.008576184511184,
+            "max": 3.911059856414795
+          },
+          "rush_post_speed_m_s": {
+            "n": 6559,
+            "mean": 3.7694221431287787,
+            "p95": 4.5,
+            "max": 4.500000000000001
+          },
+          "rush_post_abs_vy_m_s": {
+            "n": 6559,
+            "mean": 1.2809384229084158,
+            "p95": 3.001247552676192,
+            "max": 3.911059788462622
+          },
+          "rush_post_vx_m_s": {
+            "n": 6559,
+            "mean": -3.4502350248459415,
+            "p95": -0.7838459185095524,
+            "max": -0.33688756874074177
+          },
+          "rush_path_length_per_episode_m": {
+            "n": 200,
+            "mean": 6.155512685989116,
+            "p95": 9.517832038250946,
+            "max": 10.720976141273688
+          },
+          "rush_requested_minus_outgoing_norm_m_s": {
+            "n": 6559,
+            "mean": 0.7118272813973541,
+            "p95": 3.7000000269182256,
+            "max": 4.1000001353829845
+          },
+          "rush_interior_full_accel_m_s2": {
+            "n": 6489,
+            "mean": 4.733683279938816,
+            "p95": 8.000000000000007,
+            "max": 8.000000000000046
+          },
+          "cautious_command_speed_m_s": {
+            "n": 6563,
+            "mean": 4.448346744793659,
+            "p95": 4.5000001188357865,
+            "max": 4.500000183115671
+          },
+          "cautious_command_abs_y_m_s": {
+            "n": 6563,
+            "mean": 1.4627834044663535,
+            "p95": 2.9907216310501097,
+            "max": 3.3466401994228363
+          },
+          "cautious_post_speed_m_s": {
+            "n": 6563,
+            "mean": 3.763442710062678,
+            "p95": 4.5,
+            "max": 4.500000000000001
+          },
+          "cautious_post_abs_vy_m_s": {
+            "n": 6563,
+            "mean": 1.276209146124704,
+            "p95": 2.9900277546779046,
+            "max": 3.3466401994228403
+          },
+          "cautious_post_vx_m_s": {
+            "n": 6563,
+            "mean": -3.4468652167406875,
+            "p95": -0.7839108499380812,
+            "max": -0.33688756874074177
+          },
+          "cautious_path_length_per_episode_m": {
+            "n": 200,
+            "mean": 6.150215554523587,
+            "p95": 9.509989303190473,
+            "max": 10.699079384164722
+          },
+          "cautious_requested_minus_outgoing_norm_m_s": {
+            "n": 6563,
+            "mean": 0.728155290890364,
+            "p95": 3.7000000265303012,
+            "max": 4.1000001353829845
+          },
+          "cautious_interior_full_accel_m_s2": {
+            "n": 6493,
+            "mean": 4.748214139083767,
+            "p95": 8.000000000000007,
+            "max": 8.000000000000048
+          },
+          "paired_command_difference_m_s": {
+            "n": 6559,
+            "mean": 0.021232174089832728,
+            "p95": 0.0,
+            "max": 2.0102142154992
+          },
+          "paired_incoming_keeper_position_m": {
+            "n": 6559,
+            "mean": 0.0005164191198141956,
+            "p95": 0.0,
+            "max": 0.10516549292195594
+          },
+          "paired_incoming_keeper_velocity_m_s": {
+            "n": 6559,
+            "mean": 0.004199615938388324,
+            "p95": 0.0,
+            "max": 0.575073555624022
+          },
+          "paired_incoming_attacker_position_m": {
+            "n": 6559,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "paired_full_post_velocity_difference_m_s": {
+            "n": 6489,
+            "mean": 0.00445263468899671,
+            "p95": 0.0,
+            "max": 0.5773274911496905
+          },
+          "absolute_terminal_time_difference_s": {
+            "n": 200,
+            "mean": 0.0008172803920827343,
+            "p95": 0.006325820618800543,
+            "max": 0.01459204225601285
+          }
+        }
+      },
+      "A3": {
+        "counters": {
+          "pairs": 200,
+          "rush_possession_steps": 6517,
+          "rush_total_possession_time_s": 323.9955365157952,
+          "rush_total_keeper_travel_m": 1216.532929367119,
+          "rush_interior_accel_bound_steps": 2409,
+          "rush_interior_full_steps": 6439,
+          "cautious_possession_steps": 6517,
+          "cautious_total_possession_time_s": 323.99518320425966,
+          "cautious_total_keeper_travel_m": 1216.4953262597485,
+          "cautious_interior_accel_bound_steps": 2409,
+          "cautious_interior_full_steps": 6439,
+          "radial_steps": 150,
+          "radial_episodes": 70,
+          "lateral_steps": 13,
+          "lateral_episodes": 3,
+          "paired_incoming_possession_frames": 6517,
+          "pairs_ever_different_keeper_position_m": 58,
+          "pairs_ever_different_keeper_velocity_m_s": 58,
+          "pairs_ever_different_attacker_position_m": 0,
+          "paired_full_post_frames": 6439,
+          "pairs_ever_different_command": 73,
+          "terminal_different": 0,
+          "goals_gained_by_cautious": 0,
+          "goals_avoided_by_cautious": 0,
+          "distinct_starts": 200
+        },
+        "terminal_Rush_to_cautious": {
+          "interception to interception": 57,
+          "save to save": 110,
+          "goal to goal": 33
+        },
+        "metrics": {
+          "rush_command_speed_m_s": {
+            "n": 6517,
+            "mean": 4.455780352116207,
+            "p95": 4.500000116963345,
+            "max": 4.500000170061545
+          },
+          "rush_command_abs_y_m_s": {
+            "n": 6517,
+            "mean": 1.1164376991918683,
+            "p95": 2.3084846019744867,
+            "max": 3.4906517565250397
+          },
+          "rush_post_speed_m_s": {
+            "n": 6517,
+            "mean": 3.7505073976219987,
+            "p95": 4.5,
+            "max": 4.500000000000001
+          },
+          "rush_post_abs_vy_m_s": {
+            "n": 6517,
+            "mean": 0.9230818657593609,
+            "p95": 2.1341700669726524,
+            "max": 3.490651696122289
+          },
+          "rush_post_vx_m_s": {
+            "n": 6517,
+            "mean": -3.586427814456568,
+            "p95": -0.7833379869250862,
+            "max": -0.33688756874074177
+          },
+          "rush_path_length_per_episode_m": {
+            "n": 200,
+            "mean": 6.082664646835591,
+            "p95": 9.279727803087853,
+            "max": 10.300481351766607
+          },
+          "rush_requested_minus_outgoing_norm_m_s": {
+            "n": 6517,
+            "mean": 0.7144817028361349,
+            "p95": 3.700000029433666,
+            "max": 4.1000001353829845
+          },
+          "rush_interior_full_accel_m_s2": {
+            "n": 6439,
+            "mean": 3.5819908923617154,
+            "p95": 8.000000000000005,
+            "max": 8.000000000000046
+          },
+          "cautious_command_speed_m_s": {
+            "n": 6517,
+            "mean": 4.4410873281473,
+            "p95": 4.500000116963345,
+            "max": 4.500000170061545
+          },
+          "cautious_command_abs_y_m_s": {
+            "n": 6517,
+            "mean": 1.1136305899793115,
+            "p95": 2.3084846019744867,
+            "max": 3.3466401994228363
+          },
+          "cautious_post_speed_m_s": {
+            "n": 6517,
+            "mean": 3.7503890201404113,
+            "p95": 4.5,
+            "max": 4.500000000000001
+          },
+          "cautious_post_abs_vy_m_s": {
+            "n": 6517,
+            "mean": 0.9229083803703416,
+            "p95": 2.1341700669726524,
+            "max": 3.3466401994228363
+          },
+          "cautious_post_vx_m_s": {
+            "n": 6517,
+            "mean": -3.5864209634121442,
+            "p95": -0.7833379869250862,
+            "max": -0.33688756874074177
+          },
+          "cautious_path_length_per_episode_m": {
+            "n": 200,
+            "mean": 6.082476631298741,
+            "p95": 9.279648752275763,
+            "max": 10.300458903308783
+          },
+          "cautious_requested_minus_outgoing_norm_m_s": {
+            "n": 6517,
+            "mean": 0.7290531483328233,
+            "p95": 3.700000029433666,
+            "max": 4.1000001353829845
+          },
+          "cautious_interior_full_accel_m_s2": {
+            "n": 6439,
+            "mean": 3.5817837783696915,
+            "p95": 8.000000000000005,
+            "max": 8.000000000000046
+          },
+          "paired_command_difference_m_s": {
+            "n": 6517,
+            "mean": 0.014716644234523242,
+            "p95": 0.0,
+            "max": 2.135120996523457
+          },
+          "paired_incoming_keeper_position_m": {
+            "n": 6517,
+            "mean": 2.1298809277086054e-05,
+            "p95": 0.0,
+            "max": 0.031932926822627265
+          },
+          "paired_incoming_keeper_velocity_m_s": {
+            "n": 6517,
+            "mean": 0.0001604523732109245,
+            "p95": 0.0,
+            "max": 0.12860889768217695
+          },
+          "paired_incoming_attacker_position_m": {
+            "n": 6517,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "paired_full_post_velocity_difference_m_s": {
+            "n": 6439,
+            "mean": 0.00019142615383052795,
+            "p95": 0.0,
+            "max": 0.14606173451701984
+          },
+          "absolute_terminal_time_difference_s": {
+            "n": 200,
+            "mean": 2.1891800868845126e-06,
+            "p95": 1.207333738617588e-05,
+            "max": 8.11277176333558e-05
+          }
+        }
+      },
+      "A4": {
+        "counters": {
+          "pairs": 200,
+          "rush_possession_steps": 6541,
+          "rush_total_possession_time_s": 325.33597889104294,
+          "rush_total_keeper_travel_m": 1223.527923507072,
+          "rush_interior_accel_bound_steps": 2460,
+          "rush_interior_full_steps": 6467,
+          "cautious_possession_steps": 6541,
+          "cautious_total_possession_time_s": 325.33613059799507,
+          "cautious_total_keeper_travel_m": 1223.464922626934,
+          "cautious_interior_accel_bound_steps": 2460,
+          "cautious_interior_full_steps": 6467,
+          "radial_steps": 151,
+          "radial_episodes": 68,
+          "lateral_steps": 19,
+          "lateral_episodes": 5,
+          "paired_incoming_possession_frames": 6541,
+          "pairs_ever_different_keeper_position_m": 62,
+          "pairs_ever_different_keeper_velocity_m_s": 62,
+          "pairs_ever_different_attacker_position_m": 0,
+          "paired_full_post_frames": 6467,
+          "pairs_ever_different_command": 73,
+          "terminal_different": 0,
+          "goals_gained_by_cautious": 0,
+          "goals_avoided_by_cautious": 0,
+          "distinct_starts": 200
+        },
+        "terminal_Rush_to_cautious": {
+          "interception to interception": 55,
+          "save to save": 104,
+          "goal to goal": 41
+        },
+        "metrics": {
+          "rush_command_speed_m_s": {
+            "n": 6541,
+            "mean": 4.460556108646592,
+            "p95": 4.500000117787627,
+            "max": 4.500000187190811
+          },
+          "rush_command_abs_y_m_s": {
+            "n": 6541,
+            "mean": 1.2428208090279784,
+            "p95": 2.7303686141967773,
+            "max": 3.4906517565250397
+          },
+          "rush_post_speed_m_s": {
+            "n": 6541,
+            "mean": 3.7572482568462835,
+            "p95": 4.5,
+            "max": 4.500000000000001
+          },
+          "rush_post_abs_vy_m_s": {
+            "n": 6541,
+            "mean": 1.0483306842057605,
+            "p95": 2.691209383110399,
+            "max": 3.490651696122289
+          },
+          "rush_post_vx_m_s": {
+            "n": 6541,
+            "mean": -3.536879548055001,
+            "p95": -0.7838206043203827,
+            "max": -0.33688756874074177
+          },
+          "rush_path_length_per_episode_m": {
+            "n": 200,
+            "mean": 6.117639617535359,
+            "p95": 9.304714503833647,
+            "max": 10.300481351766607
+          },
+          "rush_requested_minus_outgoing_norm_m_s": {
+            "n": 6541,
+            "mean": 0.713617486514665,
+            "p95": 3.700000027606245,
+            "max": 4.1000001353829845
+          },
+          "rush_interior_full_accel_m_s2": {
+            "n": 6467,
+            "mean": 4.170937854046435,
+            "p95": 8.000000000000007,
+            "max": 8.000000000000046
+          },
+          "cautious_command_speed_m_s": {
+            "n": 6541,
+            "mean": 4.445197338127467,
+            "p95": 4.500000117412678,
+            "max": 4.500000178676182
+          },
+          "cautious_command_abs_y_m_s": {
+            "n": 6541,
+            "mean": 1.2397697279083102,
+            "p95": 2.7303686141967773,
+            "max": 3.3466401994228363
+          },
+          "cautious_post_speed_m_s": {
+            "n": 6541,
+            "mean": 3.756997553369412,
+            "p95": 4.5,
+            "max": 4.500000000000001
+          },
+          "cautious_post_abs_vy_m_s": {
+            "n": 6541,
+            "mean": 1.0478358937271042,
+            "p95": 2.691209383110399,
+            "max": 3.3466401994228363
+          },
+          "cautious_post_vx_m_s": {
+            "n": 6541,
+            "mean": -3.5368525221539016,
+            "p95": -0.7838206043203827,
+            "max": -0.33688756874074177
+          },
+          "cautious_path_length_per_episode_m": {
+            "n": 200,
+            "mean": 6.1173246131346675,
+            "p95": 9.30458350257019,
+            "max": 10.300458903308783
+          },
+          "cautious_requested_minus_outgoing_norm_m_s": {
+            "n": 6541,
+            "mean": 0.728634022595177,
+            "p95": 3.700000027606245,
+            "max": 4.1000001353829845
+          },
+          "cautious_interior_full_accel_m_s2": {
+            "n": 6467,
+            "mean": 4.170426612409597,
+            "p95": 8.000000000000007,
+            "max": 8.000000000000046
+          },
+          "paired_command_difference_m_s": {
+            "n": 6541,
+            "mean": 0.01541163481550874,
+            "p95": 0.0,
+            "max": 2.3331783322040325
+          },
+          "paired_incoming_keeper_position_m": {
+            "n": 6541,
+            "mean": 4.205854690627082e-05,
+            "p95": 0.0,
+            "max": 0.031932926822627265
+          },
+          "paired_incoming_keeper_velocity_m_s": {
+            "n": 6541,
+            "mean": 0.0003215718499562312,
+            "p95": 0.0,
+            "max": 0.12860889768217695
+          },
+          "paired_incoming_attacker_position_m": {
+            "n": 6541,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "paired_full_post_velocity_difference_m_s": {
+            "n": 6467,
+            "mean": 0.0003553685917257882,
+            "p95": 0.0,
+            "max": 0.14606173451701984
+          },
+          "absolute_terminal_time_difference_s": {
+            "n": 200,
+            "mean": 1.475680803387447e-05,
+            "p95": 5.548629485938588e-05,
+            "max": 0.001109617249015038
+          }
+        }
+      }
+    }
+  },
+  "section8": {
+    "input_receipt": "84c8f5b:results/r4/section8/verification.json",
+    "metrics": {
+      "all": {
+        "counters": {
+          "pairs": 2000,
+          "rush_possession_steps": 65257,
+          "rush_total_possession_time_s": 3244.1254606677558,
+          "rush_total_keeper_travel_m": 12192.454767061488,
+          "rush_interior_accel_bound_steps": 24231,
+          "rush_interior_full_steps": 64459,
+          "cautious_possession_steps": 65279,
+          "cautious_total_possession_time_s": 3245.1827803452247,
+          "cautious_total_keeper_travel_m": 12185.913997603486,
+          "cautious_interior_accel_bound_steps": 24316,
+          "cautious_interior_full_steps": 64482,
+          "radial_steps": 1759,
+          "radial_episodes": 735,
+          "lateral_steps": 649,
+          "lateral_episodes": 86,
+          "paired_incoming_possession_frames": 65257,
+          "pairs_ever_different_keeper_position_m": 676,
+          "pairs_ever_different_keeper_velocity_m_s": 680,
+          "pairs_ever_different_attacker_position_m": 2,
+          "paired_full_post_frames": 64459,
+          "pairs_ever_different_command": 790,
+          "terminal_different": 7,
+          "goals_gained_by_cautious": 0,
+          "goals_avoided_by_cautious": 4,
+          "distinct_starts": 400
+        },
+        "terminal_Rush_to_cautious": {
+          "interception to interception": 580,
+          "save to save": 1065,
+          "goal to goal": 348,
+          "goal to save": 4,
+          "interception to save": 3
+        },
+        "metrics": {
+          "rush_command_speed_m_s": {
+            "n": 65257,
+            "mean": 4.458862494266845,
+            "p95": 4.50000011738736,
+            "max": 4.5000001827901155
+          },
+          "rush_command_abs_y_m_s": {
+            "n": 65257,
+            "mean": 1.3302739389378089,
+            "p95": 2.9086338043212874,
+            "max": 4.183527499437332
+          },
+          "rush_post_speed_m_s": {
+            "n": 65257,
+            "mean": 3.7544975278142823,
+            "p95": 4.5,
+            "max": 4.5000000000000036
+          },
+          "rush_post_abs_vy_m_s": {
+            "n": 65257,
+            "mean": 1.1432011171601388,
+            "p95": 2.90101026892662,
+            "max": 4.183527490561305
+          },
+          "rush_post_vx_m_s": {
+            "n": 65257,
+            "mean": -3.4888452841112048,
+            "p95": -0.785582384624191,
+            "max": -0.32838757299572485
+          },
+          "rush_path_length_per_episode_m": {
+            "n": 2000,
+            "mean": 6.096227383530751,
+            "p95": 9.157767971766562,
+            "max": 10.921606638665818
+          },
+          "rush_requested_minus_outgoing_norm_m_s": {
+            "n": 65257,
+            "mean": 0.7143561274948755,
+            "p95": 3.70000003822906,
+            "max": 4.100000138285838
+          },
+          "rush_interior_full_accel_m_s2": {
+            "n": 64459,
+            "mean": 3.913593383355401,
+            "p95": 8.000000000000005,
+            "max": 8.000000000000048
+          },
+          "cautious_command_speed_m_s": {
+            "n": 65279,
+            "mean": 4.438197582059214,
+            "p95": 4.500000117120647,
+            "max": 4.5000001827901155
+          },
+          "cautious_command_abs_y_m_s": {
+            "n": 65279,
+            "mean": 1.322483247136351,
+            "p95": 2.900981515645981,
+            "max": 3.3466401994228363
+          },
+          "cautious_post_speed_m_s": {
+            "n": 65279,
+            "mean": 3.750926482611973,
+            "p95": 4.5,
+            "max": 4.5000000000000036
+          },
+          "cautious_post_abs_vy_m_s": {
+            "n": 65279,
+            "mean": 1.1405045508247276,
+            "p95": 2.8957610560147042,
+            "max": 3.3466401994228434
+          },
+          "cautious_post_vx_m_s": {
+            "n": 65279,
+            "mean": -3.486626540004284,
+            "p95": -0.7851749588132464,
+            "max": 0.04085573664532675
+          },
+          "cautious_path_length_per_episode_m": {
+            "n": 2000,
+            "mean": 6.092956998801765,
+            "p95": 9.134522286518036,
+            "max": 10.89493029538969
+          },
+          "cautious_requested_minus_outgoing_norm_m_s": {
+            "n": 65279,
+            "mean": 0.7309576581623858,
+            "p95": 3.70000003822906,
+            "max": 4.100000138285838
+          },
+          "cautious_interior_full_accel_m_s2": {
+            "n": 64482,
+            "mean": 3.9176146498512354,
+            "p95": 8.000000000000005,
+            "max": 8.000000000000048
+          },
+          "paired_command_difference_m_s": {
+            "n": 65257,
+            "mean": 0.020253576714650667,
+            "p95": 0.0,
+            "max": 2.6153816265534204
+          },
+          "paired_incoming_keeper_position_m": {
+            "n": 65257,
+            "mean": 0.000701951393634452,
+            "p95": 0.0,
+            "max": 1.0832017899946769
+          },
+          "paired_incoming_keeper_velocity_m_s": {
+            "n": 65257,
+            "mean": 0.0032667155994244657,
+            "p95": 0.0,
+            "max": 2.5155882787209696
+          },
+          "paired_incoming_attacker_position_m": {
+            "n": 65257,
+            "mean": 0.00025849528127931616,
+            "p95": 0.0,
+            "max": 1.902125189288987
+          },
+          "paired_full_post_velocity_difference_m_s": {
+            "n": 64459,
+            "mean": 0.0035010739605370912,
+            "p95": 0.0,
+            "max": 2.5155882787209696
+          },
+          "absolute_terminal_time_difference_s": {
+            "n": 2000,
+            "mean": 0.0015696428738448715,
+            "p95": 0.0008241453089085513,
+            "max": 0.605246386298175
+          }
+        }
+      },
+      "A0": {
+        "counters": {
+          "pairs": 400,
+          "rush_possession_steps": 12920,
+          "rush_total_possession_time_s": 642.4416271460572,
+          "rush_total_keeper_travel_m": 2409.387500811189,
+          "rush_interior_accel_bound_steps": 4709,
+          "rush_interior_full_steps": 12769,
+          "cautious_possession_steps": 12920,
+          "cautious_total_possession_time_s": 642.4424972162777,
+          "cautious_total_keeper_travel_m": 2409.3272269451604,
+          "cautious_interior_accel_bound_steps": 4710,
+          "cautious_interior_full_steps": 12769,
+          "radial_steps": 305,
+          "radial_episodes": 137,
+          "lateral_steps": 7,
+          "lateral_episodes": 2,
+          "paired_incoming_possession_frames": 12920,
+          "pairs_ever_different_keeper_position_m": 118,
+          "pairs_ever_different_keeper_velocity_m_s": 119,
+          "pairs_ever_different_attacker_position_m": 0,
+          "paired_full_post_frames": 12769,
+          "pairs_ever_different_command": 139,
+          "terminal_different": 0,
+          "goals_gained_by_cautious": 0,
+          "goals_avoided_by_cautious": 0,
+          "distinct_starts": 400
+        },
+        "terminal_Rush_to_cautious": {
+          "interception to interception": 112,
+          "goal to goal": 72,
+          "save to save": 216
+        },
+        "metrics": {
+          "rush_command_speed_m_s": {
+            "n": 12920,
+            "mean": 4.45779400143269,
+            "p95": 4.500000117699165,
+            "max": 4.500000180787613
+          },
+          "rush_command_abs_y_m_s": {
+            "n": 12920,
+            "mean": 1.3831426569835166,
+            "p95": 2.751349818706512,
+            "max": 3.4950489699840546
+          },
+          "rush_post_speed_m_s": {
+            "n": 12920,
+            "mean": 3.746364344970775,
+            "p95": 4.5,
+            "max": 4.500000000000001
+          },
+          "rush_post_abs_vy_m_s": {
+            "n": 12920,
+            "mean": 1.1947684731271533,
+            "p95": 2.7287869642300024,
+            "max": 3.4950488901316836
+          },
+          "rush_post_vx_m_s": {
+            "n": 12920,
+            "mean": -3.4743677315263923,
+            "p95": -0.7842830960748159,
+            "max": -0.32838757299572485
+          },
+          "rush_path_length_per_episode_m": {
+            "n": 400,
+            "mean": 6.0234687520279735,
+            "p95": 8.980763945951322,
+            "max": 10.206910305438004
+          },
+          "rush_requested_minus_outgoing_norm_m_s": {
+            "n": 12920,
+            "mean": 0.7205910661253884,
+            "p95": 3.7000000435035347,
+            "max": 4.100000138285838
+          },
+          "rush_interior_full_accel_m_s2": {
+            "n": 12769,
+            "mean": 3.303325576141093,
+            "p95": 8.000000000000005,
+            "max": 8.000000000000046
+          },
+          "cautious_command_speed_m_s": {
+            "n": 12920,
+            "mean": 4.442408903697433,
+            "p95": 4.500000117627748,
+            "max": 4.500000180787613
+          },
+          "cautious_command_abs_y_m_s": {
+            "n": 12920,
+            "mean": 1.3778143881538,
+            "p95": 2.750812169909477,
+            "max": 3.3466401994228363
+          },
+          "cautious_post_speed_m_s": {
+            "n": 12920,
+            "mean": 3.746235458222108,
+            "p95": 4.5,
+            "max": 4.500000000000001
+          },
+          "cautious_post_abs_vy_m_s": {
+            "n": 12920,
+            "mean": 1.1942135789173363,
+            "p95": 2.7277563025752096,
+            "max": 3.3466401994228363
+          },
+          "cautious_post_vx_m_s": {
+            "n": 12920,
+            "mean": -3.4745387783253494,
+            "p95": -0.7842830960748159,
+            "max": -0.32838757299572485
+          },
+          "cautious_path_length_per_episode_m": {
+            "n": 400,
+            "mean": 6.0233180673629,
+            "p95": 8.980425247922808,
+            "max": 10.206380632784956
+          },
+          "cautious_requested_minus_outgoing_norm_m_s": {
+            "n": 12920,
+            "mean": 0.7358131037461862,
+            "p95": 3.7000000435035347,
+            "max": 4.100000138285838
+          },
+          "cautious_interior_full_accel_m_s2": {
+            "n": 12769,
+            "mean": 3.3033779765458497,
+            "p95": 8.000000000000005,
+            "max": 8.000000000000046
+          },
+          "paired_command_difference_m_s": {
+            "n": 12920,
+            "mean": 0.015396625491260267,
+            "p95": 0.0,
+            "max": 2.49066953297889
+          },
+          "paired_incoming_keeper_position_m": {
+            "n": 12920,
+            "mean": 1.2948271385784742e-05,
+            "p95": 0.0,
+            "max": 0.018824378443680675
+          },
+          "paired_incoming_keeper_velocity_m_s": {
+            "n": 12920,
+            "mean": 0.0001884857916853897,
+            "p95": 0.0,
+            "max": 0.1344842132324262
+          },
+          "paired_incoming_attacker_position_m": {
+            "n": 12920,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "paired_full_post_velocity_difference_m_s": {
+            "n": 12769,
+            "mean": 0.00020386408763004097,
+            "p95": 0.0,
+            "max": 0.1489516174735274
+          },
+          "absolute_terminal_time_difference_s": {
+            "n": 400,
+            "mean": 1.5915827879877664e-05,
+            "p95": 5.257977493069441e-05,
+            "max": 0.0029396503278449337
+          }
+        }
+      },
+      "A1": {
+        "counters": {
+          "pairs": 400,
+          "rush_possession_steps": 13206,
+          "rush_total_possession_time_s": 656.729223312335,
+          "rush_total_keeper_travel_m": 2476.8824842721638,
+          "rush_interior_accel_bound_steps": 4746,
+          "rush_interior_full_steps": 13048,
+          "cautious_possession_steps": 13222,
+          "cautious_total_possession_time_s": 657.5426589121342,
+          "cautious_total_keeper_travel_m": 2472.0841887511433,
+          "cautious_interior_accel_bound_steps": 4800,
+          "cautious_interior_full_steps": 13064,
+          "radial_steps": 402,
+          "radial_episodes": 150,
+          "lateral_steps": 470,
+          "lateral_episodes": 47,
+          "paired_incoming_possession_frames": 13206,
+          "pairs_ever_different_keeper_position_m": 153,
+          "pairs_ever_different_keeper_velocity_m_s": 153,
+          "pairs_ever_different_attacker_position_m": 0,
+          "paired_full_post_frames": 13048,
+          "pairs_ever_different_command": 175,
+          "terminal_different": 6,
+          "goals_gained_by_cautious": 0,
+          "goals_avoided_by_cautious": 4,
+          "distinct_starts": 400
+        },
+        "terminal_Rush_to_cautious": {
+          "save to save": 210,
+          "goal to goal": 75,
+          "interception to interception": 109,
+          "goal to save": 4,
+          "interception to save": 2
+        },
+        "metrics": {
+          "rush_command_speed_m_s": {
+            "n": 13206,
+            "mean": 4.465302451208675,
+            "p95": 4.500000117762507,
+            "max": 4.5000001827901155
+          },
+          "rush_command_abs_y_m_s": {
+            "n": 13206,
+            "mean": 1.486426570747624,
+            "p95": 3.2387903183698654,
+            "max": 4.183527499437332
+          },
+          "rush_post_speed_m_s": {
+            "n": 13206,
+            "mean": 3.7686432837894377,
+            "p95": 4.5,
+            "max": 4.500000000000001
+          },
+          "rush_post_abs_vy_m_s": {
+            "n": 13206,
+            "mean": 1.3015111320766468,
+            "p95": 3.2395255118608475,
+            "max": 4.183527490561305
+          },
+          "rush_post_vx_m_s": {
+            "n": 13206,
+            "mean": -3.412988513830792,
+            "p95": -0.7866509766826443,
+            "max": -0.32838757299572485
+          },
+          "rush_path_length_per_episode_m": {
+            "n": 400,
+            "mean": 6.192206210680407,
+            "p95": 9.418502149625372,
+            "max": 10.921606638665818
+          },
+          "rush_requested_minus_outgoing_norm_m_s": {
+            "n": 13206,
+            "mean": 0.7055160630014561,
+            "p95": 3.7000000293586597,
+            "max": 4.100000138285838
+          },
+          "rush_interior_full_accel_m_s2": {
+            "n": 13048,
+            "mean": 3.737482738378354,
+            "p95": 8.000000000000005,
+            "max": 8.000000000000048
+          },
+          "cautious_command_speed_m_s": {
+            "n": 13222,
+            "mean": 4.434203417866466,
+            "p95": 4.500000116575282,
+            "max": 4.5000001827901155
+          },
+          "cautious_command_abs_y_m_s": {
+            "n": 13222,
+            "mean": 1.468934424624894,
+            "p95": 3.223901858925819,
+            "max": 3.3466401994228363
+          },
+          "cautious_post_speed_m_s": {
+            "n": 13222,
+            "mean": 3.7557403726604104,
+            "p95": 4.5,
+            "max": 4.500000000000001
+          },
+          "cautious_post_abs_vy_m_s": {
+            "n": 13222,
+            "mean": 1.2908553837881565,
+            "p95": 3.222763326365717,
+            "max": 3.3466401994228434
+          },
+          "cautious_post_vx_m_s": {
+            "n": 13222,
+            "mean": -3.406070327330522,
+            "p95": -0.7842965737702674,
+            "max": 0.04085573664532675
+          },
+          "cautious_path_length_per_episode_m": {
+            "n": 400,
+            "mean": 6.180210471877856,
+            "p95": 9.38331927836297,
+            "max": 10.89493029538969
+          },
+          "cautious_requested_minus_outgoing_norm_m_s": {
+            "n": 13222,
+            "mean": 0.722108475989307,
+            "p95": 3.7000000290958694,
+            "max": 4.100000138285838
+          },
+          "cautious_interior_full_accel_m_s2": {
+            "n": 13064,
+            "mean": 3.754119823176613,
+            "p95": 8.000000000000005,
+            "max": 8.000000000000046
+          },
+          "paired_command_difference_m_s": {
+            "n": 13206,
+            "mean": 0.028137620277702995,
+            "p95": 0.10336249708616102,
+            "max": 2.308659024741604
+          },
+          "paired_incoming_keeper_position_m": {
+            "n": 13206,
+            "mean": 0.0024141774614660633,
+            "p95": 0.0,
+            "max": 0.39130909862493213
+          },
+          "paired_incoming_keeper_velocity_m_s": {
+            "n": 13206,
+            "mean": 0.010297079194559211,
+            "p95": 0.0,
+            "max": 0.9754932126463963
+          },
+          "paired_incoming_attacker_position_m": {
+            "n": 13206,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "paired_full_post_velocity_difference_m_s": {
+            "n": 13048,
+            "mean": 0.011048511570399122,
+            "p95": 0.002679782590743926,
+            "max": 0.9754932126463963
+          },
+          "absolute_terminal_time_difference_s": {
+            "n": 400,
+            "mean": 0.006957925706618907,
+            "p95": 0.01266956289616081,
+            "max": 0.605246386298175
+          }
+        }
+      },
+      "A2": {
+        "counters": {
+          "pairs": 400,
+          "rush_possession_steps": 13088,
+          "rush_total_possession_time_s": 650.7561742437631,
+          "rush_total_keeper_travel_m": 2450.179122279873,
+          "rush_interior_accel_bound_steps": 4989,
+          "rush_interior_full_steps": 12933,
+          "cautious_possession_steps": 13093,
+          "cautious_total_possession_time_s": 650.9468911401834,
+          "cautious_total_keeper_travel_m": 2448.8638998194065,
+          "cautious_interior_accel_bound_steps": 5019,
+          "cautious_interior_full_steps": 12938,
+          "radial_steps": 403,
+          "radial_episodes": 149,
+          "lateral_steps": 110,
+          "lateral_episodes": 25,
+          "paired_incoming_possession_frames": 13088,
+          "pairs_ever_different_keeper_position_m": 146,
+          "pairs_ever_different_keeper_velocity_m_s": 149,
+          "pairs_ever_different_attacker_position_m": 0,
+          "paired_full_post_frames": 12933,
+          "pairs_ever_different_command": 165,
+          "terminal_different": 1,
+          "goals_gained_by_cautious": 0,
+          "goals_avoided_by_cautious": 0,
+          "distinct_starts": 400
+        },
+        "terminal_Rush_to_cautious": {
+          "interception to interception": 113,
+          "goal to goal": 72,
+          "save to save": 214,
+          "interception to save": 1
+        },
+        "metrics": {
+          "rush_command_speed_m_s": {
+            "n": 13088,
+            "mean": 4.4647153524239185,
+            "p95": 4.500000117872056,
+            "max": 4.5000001827901155
+          },
+          "rush_command_abs_y_m_s": {
+            "n": 13088,
+            "mean": 1.4457518272135865,
+            "p95": 3.000364279747009,
+            "max": 3.9126828610897064
+          },
+          "rush_post_speed_m_s": {
+            "n": 13088,
+            "mean": 3.7620092831454337,
+            "p95": 4.5,
+            "max": 4.5000000000000036
+          },
+          "rush_post_abs_vy_m_s": {
+            "n": 13088,
+            "mean": 1.2583566664788723,
+            "p95": 3.000861198349207,
+            "max": 3.91268286108971
+          },
+          "rush_post_vx_m_s": {
+            "n": 13088,
+            "mean": -3.4511008319569028,
+            "p95": -0.785986165626694,
+            "max": -0.32838757299572485
+          },
+          "rush_path_length_per_episode_m": {
+            "n": 400,
+            "mean": 6.125447805699682,
+            "p95": 9.159997165054113,
+            "max": 10.271465989193404
+          },
+          "rush_requested_minus_outgoing_norm_m_s": {
+            "n": 13088,
+            "mean": 0.7135942967245751,
+            "p95": 3.700000036286265,
+            "max": 4.100000138285838
+          },
+          "rush_interior_full_accel_m_s2": {
+            "n": 12933,
+            "mean": 4.719898619786157,
+            "p95": 8.000000000000007,
+            "max": 8.000000000000046
+          },
+          "cautious_command_speed_m_s": {
+            "n": 13093,
+            "mean": 4.441613455511857,
+            "p95": 4.500000117760734,
+            "max": 4.5000001827901155
+          },
+          "cautious_command_abs_y_m_s": {
+            "n": 13093,
+            "mean": 1.4346244892521058,
+            "p95": 2.9887889385223385,
+            "max": 3.3466401994228363
+          },
+          "cautious_post_speed_m_s": {
+            "n": 13093,
+            "mean": 3.758251017885874,
+            "p95": 4.5,
+            "max": 4.5000000000000036
+          },
+          "cautious_post_abs_vy_m_s": {
+            "n": 13093,
+            "mean": 1.2550239167548372,
+            "p95": 2.987936718633965,
+            "max": 3.3466401994228403
+          },
+          "cautious_post_vx_m_s": {
+            "n": 13093,
+            "mean": -3.449281135878788,
+            "p95": -0.7860619658410268,
+            "max": -0.32838757299572485
+          },
+          "cautious_path_length_per_episode_m": {
+            "n": 400,
+            "mean": 6.122159749548515,
+            "p95": 9.138561315534355,
+            "max": 10.271455239309956
+          },
+          "cautious_requested_minus_outgoing_norm_m_s": {
+            "n": 13093,
+            "mean": 0.7323354894144266,
+            "p95": 3.700000035609025,
+            "max": 4.100000138285838
+          },
+          "cautious_interior_full_accel_m_s2": {
+            "n": 12938,
+            "mean": 4.728823551527462,
+            "p95": 8.000000000000007,
+            "max": 8.000000000000048
+          },
+          "paired_command_difference_m_s": {
+            "n": 13088,
+            "mean": 0.021913326012811606,
+            "p95": 0.0,
+            "max": 2.6153816265534204
+          },
+          "paired_incoming_keeper_position_m": {
+            "n": 13088,
+            "mean": 0.00044829638065459947,
+            "p95": 0.0,
+            "max": 0.07612907099826326
+          },
+          "paired_incoming_keeper_velocity_m_s": {
+            "n": 13088,
+            "mean": 0.0029175573103596766,
+            "p95": 0.0,
+            "max": 0.4822340774391886
+          },
+          "paired_incoming_attacker_position_m": {
+            "n": 13088,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "paired_full_post_velocity_difference_m_s": {
+            "n": 12933,
+            "mean": 0.003051497677514288,
+            "p95": 0.0,
+            "max": 0.4822340774391886
+          },
+          "absolute_terminal_time_difference_s": {
+            "n": 400,
+            "mean": 0.0005125175482471833,
+            "p95": 0.0034411727116471546,
+            "max": 0.01523560119642653
+          }
+        }
+      },
+      "A3": {
+        "counters": {
+          "pairs": 400,
+          "rush_possession_steps": 12982,
+          "rush_total_possession_time_s": 644.8927114713206,
+          "rush_total_keeper_travel_m": 2417.1786082076783,
+          "rush_interior_accel_bound_steps": 4867,
+          "rush_interior_full_steps": 12817,
+          "cautious_possession_steps": 12982,
+          "cautious_total_possession_time_s": 644.8921177780909,
+          "cautious_total_keeper_travel_m": 2417.1527320182963,
+          "cautious_interior_accel_bound_steps": 4867,
+          "cautious_interior_full_steps": 12817,
+          "radial_steps": 315,
+          "radial_episodes": 147,
+          "lateral_steps": 7,
+          "lateral_episodes": 2,
+          "paired_incoming_possession_frames": 12982,
+          "pairs_ever_different_keeper_position_m": 124,
+          "pairs_ever_different_keeper_velocity_m_s": 124,
+          "pairs_ever_different_attacker_position_m": 0,
+          "paired_full_post_frames": 12817,
+          "pairs_ever_different_command": 149,
+          "terminal_different": 0,
+          "goals_gained_by_cautious": 0,
+          "goals_avoided_by_cautious": 0,
+          "distinct_starts": 400
+        },
+        "terminal_Rush_to_cautious": {
+          "interception to interception": 121,
+          "goal to goal": 61,
+          "save to save": 218
+        },
+        "metrics": {
+          "rush_command_speed_m_s": {
+            "n": 12982,
+            "mean": 4.450512172071277,
+            "p95": 4.500000116894898,
+            "max": 4.50000017745352
+          },
+          "rush_command_abs_y_m_s": {
+            "n": 12982,
+            "mean": 1.0815585837198392,
+            "p95": 2.310724528133869,
+            "max": 3.4950489699840546
+          },
+          "rush_post_speed_m_s": {
+            "n": 12982,
+            "mean": 3.7430961754503014,
+            "p95": 4.5,
+            "max": 4.500000000000001
+          },
+          "rush_post_abs_vy_m_s": {
+            "n": 12982,
+            "mean": 0.8940849772170794,
+            "p95": 2.1141921385883715,
+            "max": 3.4950488901316836
+          },
+          "rush_post_vx_m_s": {
+            "n": 12982,
+            "mean": -3.58506327024557,
+            "p95": -0.7851815376004352,
+            "max": -0.32838757299572485
+          },
+          "rush_path_length_per_episode_m": {
+            "n": 400,
+            "mean": 6.0429465205192,
+            "p95": 8.917051166849232,
+            "max": 10.045915550671006
+          },
+          "rush_requested_minus_outgoing_norm_m_s": {
+            "n": 12982,
+            "mean": 0.7179605410073954,
+            "p95": 3.7000000407397953,
+            "max": 4.100000138285838
+          },
+          "rush_interior_full_accel_m_s2": {
+            "n": 12817,
+            "mean": 3.5983922417692327,
+            "p95": 8.000000000000005,
+            "max": 8.000000000000048
+          },
+          "cautious_command_speed_m_s": {
+            "n": 12982,
+            "mean": 4.434335703390249,
+            "p95": 4.500000116855639,
+            "max": 4.50000017745352
+          },
+          "cautious_command_abs_y_m_s": {
+            "n": 12982,
+            "mean": 1.0786393523576503,
+            "p95": 2.310724528133869,
+            "max": 3.3466401994228363
+          },
+          "cautious_post_speed_m_s": {
+            "n": 12982,
+            "mean": 3.7430523289746365,
+            "p95": 4.5,
+            "max": 4.500000000000001
+          },
+          "cautious_post_abs_vy_m_s": {
+            "n": 12982,
+            "mean": 0.8940082872789789,
+            "p95": 2.1141921385883715,
+            "max": 3.3466401994228363
+          },
+          "cautious_post_vx_m_s": {
+            "n": 12982,
+            "mean": -3.5850691948196487,
+            "p95": -0.7851815376004352,
+            "max": -0.32838757299572485
+          },
+          "cautious_path_length_per_episode_m": {
+            "n": 400,
+            "mean": 6.0428818300457445,
+            "p95": 8.91693308170814,
+            "max": 10.045894179524192
+          },
+          "cautious_requested_minus_outgoing_norm_m_s": {
+            "n": 12982,
+            "mean": 0.7340665112240453,
+            "p95": 3.7000000407397953,
+            "max": 4.100000138285838
+          },
+          "cautious_interior_full_accel_m_s2": {
+            "n": 12817,
+            "mean": 3.5982120992607762,
+            "p95": 8.000000000000005,
+            "max": 8.000000000000048
+          },
+          "paired_command_difference_m_s": {
+            "n": 12982,
+            "mean": 0.016187874785906768,
+            "p95": 0.0,
+            "max": 2.49066953297889
+          },
+          "paired_incoming_keeper_position_m": {
+            "n": 12982,
+            "mean": 6.054984623732589e-06,
+            "p95": 0.0,
+            "max": 0.018824378443680675
+          },
+          "paired_incoming_keeper_velocity_m_s": {
+            "n": 12982,
+            "mean": 8.659433382673578e-05,
+            "p95": 0.0,
+            "max": 0.1344842132324262
+          },
+          "paired_incoming_attacker_position_m": {
+            "n": 12982,
+            "mean": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "paired_full_post_velocity_difference_m_s": {
+            "n": 12817,
+            "mean": 0.00010080921807844598,
+            "p95": 0.0,
+            "max": 0.1489516174735274
+          },
+          "absolute_terminal_time_difference_s": {
+            "n": 400,
+            "mean": 3.1437576439163893e-06,
+            "p95": 1.042438433418446e-05,
+            "max": 0.0006617026274449156
+          }
+        }
+      },
+      "A4": {
+        "counters": {
+          "pairs": 400,
+          "rush_possession_steps": 13061,
+          "rush_total_possession_time_s": 649.3057244942789,
+          "rush_total_keeper_travel_m": 2438.8270514905976,
+          "rush_interior_accel_bound_steps": 4920,
+          "rush_interior_full_steps": 12892,
+          "cautious_possession_steps": 13062,
+          "cautious_total_possession_time_s": 649.3586152985339,
+          "cautious_total_keeper_travel_m": 2438.485950069522,
+          "cautious_interior_accel_bound_steps": 4920,
+          "cautious_interior_full_steps": 12894,
+          "radial_steps": 334,
+          "radial_episodes": 152,
+          "lateral_steps": 55,
+          "lateral_episodes": 10,
+          "paired_incoming_possession_frames": 13061,
+          "pairs_ever_different_keeper_position_m": 135,
+          "pairs_ever_different_keeper_velocity_m_s": 135,
+          "pairs_ever_different_attacker_position_m": 2,
+          "paired_full_post_frames": 12892,
+          "pairs_ever_different_command": 162,
+          "terminal_different": 0,
+          "goals_gained_by_cautious": 0,
+          "goals_avoided_by_cautious": 0,
+          "distinct_starts": 400
+        },
+        "terminal_Rush_to_cautious": {
+          "interception to interception": 125,
+          "goal to goal": 68,
+          "save to save": 207
+        },
+        "metrics": {
+          "rush_command_speed_m_s": {
+            "n": 13061,
+            "mean": 4.455842858038878,
+            "p95": 4.500000117024404,
+            "max": 4.50000017745352
+          },
+          "rush_command_abs_y_m_s": {
+            "n": 13061,
+            "mean": 1.2515841484818973,
+            "p95": 2.802941679954529,
+            "max": 3.5374681055545807
+          },
+          "rush_post_speed_m_s": {
+            "n": 13061,
+            "mean": 3.7520452172366303,
+            "p95": 4.5,
+            "max": 4.500000000000001
+          },
+          "rush_post_abs_vy_m_s": {
+            "n": 13061,
+            "mean": 1.0643386719550234,
+            "p95": 2.784444322423446,
+            "max": 3.5374681055545807
+          },
+          "rush_post_vx_m_s": {
+            "n": 13061,
+            "mean": -3.5220519284353804,
+            "p95": -0.7857668082301168,
+            "max": -0.32838757299572485
+          },
+          "rush_path_length_per_episode_m": {
+            "n": 400,
+            "mean": 6.09706762872649,
+            "p95": 9.00452014002899,
+            "max": 10.271465989193404
+          },
+          "rush_requested_minus_outgoing_norm_m_s": {
+            "n": 13061,
+            "mean": 0.7143074964173184,
+            "p95": 3.7000000375004047,
+            "max": 4.100000138285838
+          },
+          "rush_interior_full_accel_m_s2": {
+            "n": 12892,
+            "mean": 4.200778361243311,
+            "p95": 8.000000000000007,
+            "max": 8.000000000000048
+          },
+          "cautious_command_speed_m_s": {
+            "n": 13062,
+            "mean": 4.438489378197306,
+            "p95": 4.500000116931858,
+            "max": 4.50000017745352
+          },
+          "cautious_command_abs_y_m_s": {
+            "n": 13062,
+            "mean": 1.2494515788081129,
+            "p95": 2.808868677914142,
+            "max": 3.3466401994228363
+          },
+          "cautious_post_speed_m_s": {
+            "n": 13062,
+            "mean": 3.751177661839911,
+            "p95": 4.5,
+            "max": 4.500000000000001
+          },
+          "cautious_post_abs_vy_m_s": {
+            "n": 13062,
+            "mean": 1.0653822938065856,
+            "p95": 2.797009800784105,
+            "max": 3.3466401994228363
+          },
+          "cautious_post_vx_m_s": {
+            "n": 13062,
+            "mean": -3.5197201670343223,
+            "p95": -0.7857724700849424,
+            "max": -0.32838757299572485
+          },
+          "cautious_path_length_per_episode_m": {
+            "n": 400,
+            "mean": 6.096214875173805,
+            "p95": 9.004481825035732,
+            "max": 10.271455239309956
+          },
+          "cautious_requested_minus_outgoing_norm_m_s": {
+            "n": 13062,
+            "mean": 0.7306416617391975,
+            "p95": 3.7000000374871047,
+            "max": 4.100000138285838
+          },
+          "cautious_interior_full_accel_m_s2": {
+            "n": 12894,
+            "mean": 4.195065108835618,
+            "p95": 8.000000000000007,
+            "max": 8.000000000000046
+          },
+          "paired_command_difference_m_s": {
+            "n": 13061,
+            "mean": 0.019464454452737937,
+            "p95": 0.0,
+            "max": 2.5155882787209696
+          },
+          "paired_incoming_keeper_position_m": {
+            "n": 13061,
+            "mean": 0.0005981482299659729,
+            "p95": 0.0,
+            "max": 1.0832017899946769
+          },
+          "paired_incoming_keeper_velocity_m_s": {
+            "n": 13061,
+            "mean": 0.002714067673225027,
+            "p95": 0.0,
+            "max": 2.5155882787209696
+          },
+          "paired_incoming_attacker_position_m": {
+            "n": 13061,
+            "mean": 0.0012915264199099866,
+            "p95": 0.0,
+            "max": 1.902125189288987
+          },
+          "paired_full_post_velocity_difference_m_s": {
+            "n": 12892,
+            "mean": 0.0029595497754685758,
+            "p95": 0.0,
+            "max": 2.5155882787209696
+          },
+          "absolute_terminal_time_difference_s": {
+            "n": 400,
+            "mean": 0.00035871152883447334,
+            "p95": 6.480978447116478e-05,
+            "max": 0.07263557127026488
+          }
+        }
+      }
+    }
+  },
+  "r1b": {
+    "direct": {
+      "assigned": 32,
+      "status": {
+        "impossible": 21,
+        "feasible": 11
+      },
+      "interception_joint": {
+        "rush=True,sac-s1=True": 10,
+        "rush=False,sac-s1=False": 1
+      },
+      "feasible_IDs": [
+        950042002,
+        950042014,
+        950042024,
+        950042030,
+        950042032,
+        950042042,
+        950042050,
+        950042054,
+        950042056,
+        950042058,
+        950042062
+      ],
+      "rush_only": []
+    },
+    "dribbling": {
+      "assigned": 32,
+      "status": {
+        "impossible": 23,
+        "feasible": 9
+      },
+      "interception_joint": {
+        "rush=True,sac-s1=True": 5,
+        "rush=True,sac-s1=False": 4
+      },
+      "feasible_IDs": [
+        950042003,
+        950042005,
+        950042009,
+        950042015,
+        950042021,
+        950042027,
+        950042037,
+        950042057,
+        950042063
+      ],
+      "rush_only": [
+        950042005,
+        950042009,
+        950042015,
+        950042063
+      ]
+    }
+  }
+}

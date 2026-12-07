@@ -1,0 +1,42 @@
+{
+  "job": "r4-cross",
+  "source": "7a10757f97eea0ad47b2dde93466cae9414f1723",
+  "reservation_sha256": "a6477ddb177a8d266b928213994017bbb54fa2e49c7e5dd59d0a69422b1fbf20",
+  "elapsed_s": 28.25377729200045,
+  "panels": {
+    "cross": {
+      "completed": 1216,
+      "steps": 47627,
+      "prefix_comparisons": 768,
+      "distinct_starts": 64,
+      "prevention_interaction": {
+        "ppo": {
+          "seed_interaction_pp": [
+            -7.8125,
+            -12.5,
+            -20.3125
+          ],
+          "sd_pp": 6.314768569261532
+        },
+        "sac": {
+          "seed_interaction_pp": [
+            -9.375,
+            3.125,
+            -1.5625
+          ],
+          "sd_pp": 6.314768569261532
+        }
+      }
+    },
+    "information": {
+      "completed": 384,
+      "steps": 13799,
+      "prefix_comparisons": 0,
+      "distinct_starts": 128,
+      "prevention_interaction": {}
+    }
+  },
+  "updates": 0,
+  "endpoints": 6,
+  "native_receipt_sha256": "d41724cd4bdaa4b1954ef8034c57e922e3db35e292b618db0e903c5fb3d6fbc0"
+}

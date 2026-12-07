@@ -1,0 +1,112 @@
+{
+  "input_sha256": {
+    "r1b/evidence/landmarks.json": "b8193ea82fd05811b216797c2ef2c8c959323c8c9d1c5e5a37a5249f61bc9965",
+    "oracle/flight_certificates.json": "71118ccc99e2d0cd6bc4973138e9e86b4124f1c9a4b84e6b78b4c0148beb8147"
+  },
+  "new_certificates": [
+    {
+      "sid": 950042011,
+      "keeper": "ppo-s1",
+      "previous_lower_m": 0.6617665548860542,
+      "previous_upper_m": 0.894610884574811,
+      "lower_m": 0.8937328359917553,
+      "upper_m": 0.893777510101188,
+      "directional_lower_m": 0.8932657478299548,
+      "radial_lower_m": 0.8937328359917553,
+      "time_to_goal_s": 0.5822383243636013,
+      "status": "impossible",
+      "witness": null
+    },
+    {
+      "sid": 950042017,
+      "keeper": "ppo-s1",
+      "previous_lower_m": 0.5850069277064486,
+      "previous_upper_m": 0.7437731607662402,
+      "lower_m": 0.7435477655238075,
+      "upper_m": 0.7435836773377543,
+      "directional_lower_m": 0.7430574744382303,
+      "radial_lower_m": 0.7435477655238075,
+      "time_to_goal_s": 0.5624779621210735,
+      "status": "impossible",
+      "witness": null
+    },
+    {
+      "sid": 950042031,
+      "keeper": "sac-s0",
+      "previous_lower_m": 0.5869095618228137,
+      "previous_upper_m": 0.8324783038065792,
+      "lower_m": 0.8287105082202907,
+      "upper_m": 0.8287545342652277,
+      "directional_lower_m": 0.8280290892891777,
+      "radial_lower_m": 0.8287105082202907,
+      "time_to_goal_s": 0.4793882063389626,
+      "status": "impossible",
+      "witness": null
+    },
+    {
+      "sid": 950042031,
+      "keeper": "sac-s2",
+      "previous_lower_m": 0.6416136274654884,
+      "previous_upper_m": 0.8374366658374017,
+      "lower_m": 0.83733156084476,
+      "upper_m": 0.8373721861132282,
+      "directional_lower_m": 0.836650199970066,
+      "radial_lower_m": 0.83733156084476,
+      "time_to_goal_s": 0.4793882063389626,
+      "status": "impossible",
+      "witness": null
+    },
+    {
+      "sid": 950042035,
+      "keeper": "sac-s2",
+      "previous_lower_m": 0.5218030007394474,
+      "previous_upper_m": 0.7803481789235273,
+      "lower_m": 0.7787116216295328,
+      "upper_m": 0.7787651068804513,
+      "directional_lower_m": 0.7779135150382599,
+      "radial_lower_m": 0.7787116216295328,
+      "time_to_goal_s": 0.506925043749163,
+      "status": "impossible",
+      "witness": null
+    },
+    {
+      "sid": 950042037,
+      "keeper": "ppo-s1",
+      "previous_lower_m": 0.6956478943686664,
+      "previous_upper_m": 0.7043890734605267,
+      "lower_m": 0.703719389977647,
+      "upper_m": 0.7037566102938351,
+      "directional_lower_m": 0.7031863501082904,
+      "radial_lower_m": 0.703719389977647,
+      "time_to_goal_s": 0.5576750629346602,
+      "status": "impossible",
+      "witness": null
+    },
+    {
+      "sid": 950042039,
+      "keeper": "sac-s2",
+      "previous_lower_m": 0.6599112923297007,
+      "previous_upper_m": 0.7753620514771863,
+      "lower_m": 0.7725523896496573,
+      "upper_m": 0.7725916248544462,
+      "directional_lower_m": 0.7718619456288589,
+      "radial_lower_m": 0.7725523896496573,
+      "time_to_goal_s": 0.41826733948289846,
+      "status": "impossible",
+      "witness": null
+    },
+    {
+      "sid": 950042044,
+      "keeper": "sac-s0",
+      "previous_lower_m": 0.5469591479657828,
+      "previous_upper_m": 0.8418406080978382,
+      "lower_m": 0.8417362761302721,
+      "upper_m": 0.8417802639965066,
+      "directional_lower_m": 0.8410182341070112,
+      "radial_lower_m": 0.8417362761302721,
+      "time_to_goal_s": 0.4937167233139612,
+      "status": "impossible",
+      "witness": null
+    }
+  ]
+}

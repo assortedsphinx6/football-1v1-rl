@@ -1,0 +1,37 @@
+{
+  "model_tensors": {
+    "ppo-s0": "5d78cfbd4a30f26beaff81fdba13cec40a3fd08530bcd880a40f508423684ec7",
+    "ppo-s1": "55711a20718926d6b4f56254282ac3e2009b3699f4da50684d5955375cfe2182",
+    "ppo-s2": "bfdf386b143c49fc65022dec5633ecd01736856db38309c0fb3ca14278585dd5",
+    "sac-s0": "3ac60c46b3cd3c853a5706c8fd4f71fd38dcd7adb1882f0f0500fb994bdb4151",
+    "sac-s1": "bf8a1c68a8a6d2061ab92df0f43107cdc33eb4bdc0a28be08427842af9e3b081",
+    "sac-s2": "9c5cb10ffa9f56760e02f50ff677eb6ac050cb83b695606e135b4a14875ae238"
+  },
+  "claim": "478cebb75285494b9435181802268f0a",
+  "seconds": 25.69173587500336,
+  "updates": 0,
+  "panels": {
+    "cross": {
+      "counters": [
+        1216,
+        47627,
+        1216
+      ],
+      "seconds": 12.19740366699989,
+      "traces_sha256": "cc78f4d127ae559b995b5a9f4f24860242e2fc05e8ff88159749e61f1d3d2a95",
+      "episodes_sha256": "081d9e1acc6d7036f21fa40dabe582ff258869ff87869c8b73d1fb547359d0e3",
+      "updates": 0
+    },
+    "information": {
+      "counters": [
+        384,
+        13799,
+        384
+      ],
+      "seconds": 3.358023958000558,
+      "traces_sha256": "f9085d367dc883242247819062e6763346fb9c965d17b9e3addb11b5ca468600",
+      "episodes_sha256": "0daf466720fd7fcfa5e099d2aa28c3c5d5c1502392ce1ac7c7c2b6927c2ba9b4",
+      "updates": 0
+    }
+  }
+}
