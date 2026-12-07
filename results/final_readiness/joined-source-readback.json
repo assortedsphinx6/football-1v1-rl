@@ -1,0 +1,119 @@
+{
+  "joined_commit": "f315a946a2c4420d545b60ec104a2b08eb092757",
+  "manufactured_descendant": {
+    "readback": {
+      "path": "artifacts/final-readiness/resources-0834be1f1701c4a5374786310042ea47183a5b45e25a9e755846ac94a168efee.json",
+      "sha256": "0834be1f1701c4a5374786310042ea47183a5b45e25a9e755846ac94a168efee"
+    },
+    "result": {
+      "allocation_issued": false,
+      "host_id": "A",
+      "inventory": {
+        "assessment_encounters": 89088,
+        "assessment_steps_max": 14254080,
+        "combined_steps_max": 18202880,
+        "demo_episodes": 4200,
+        "demo_steps_max": 672000,
+        "diagnostic_encounters": 10240,
+        "endpoint_encounters": 74752,
+        "fresh_actors": 56,
+        "heuristics": 5,
+        "historical_actors": 12,
+        "hybrid_encounters": 4096,
+        "offline_fits": 24,
+        "offline_row_draws": 15360000,
+        "online_fits": 32,
+        "online_steps": 3276800,
+        "supervised_row_draws": 4096000
+      },
+      "join_blockers": [
+        "Historical hardware snapshot only; fresh enrolled host review required",
+        "Compact pilot-specific native doses, supervisor and input custody require integration",
+        "Host B inventory, parity, throughput and consent outstanding",
+        "R7 pilot issue and direct owner decision absent"
+      ],
+      "plan": {
+        "path": "artifacts/final-readiness/joined-static-plan-ffeb1dcae5f44d0be41cdcb6a186f13773d24a918fc5a5b7d0bbb0baf776b912.json",
+        "sha256": "ffeb1dcae5f44d0be41cdcb6a186f13773d24a918fc5a5b7d0bbb0baf776b912"
+      },
+      "resource_blockers": [],
+      "reviewed_checkout_head": "0766f5ed7d5292cd4703450ef9b9d8f5bfe90021",
+      "runtime": {
+        "path": "results/final_readiness/host-a.json",
+        "sha256": "51c19e47b6588373b841a53965ed4dc299e559ede55ac5ac9fa9afc320612921"
+      },
+      "schema": "football-f1-resource-readback/v1",
+      "snapshot_pass": true,
+      "transfer_consent": false,
+      "worker_granted": false
+    }
+  },
+  "negative": [
+    [
+      "override",
+      "unreviewed contract override"
+    ],
+    [
+      "unknown-source",
+      "unreviewed joined source"
+    ],
+    [
+      "unlisted-change",
+      "incomplete joined code inventory"
+    ],
+    [
+      "untracked",
+      "joined scientific source has local changes"
+    ],
+    [
+      "committed",
+      "joined descendant changes reviewed source"
+    ]
+  ],
+  "readback": {
+    "path": "artifacts/final-readiness/resources-207f1279fe1e82ca6123bc8d76aa5f91d5bec7af4d254db255a138d0f28bb906.json",
+    "sha256": "207f1279fe1e82ca6123bc8d76aa5f91d5bec7af4d254db255a138d0f28bb906"
+  },
+  "result": {
+    "allocation_issued": false,
+    "host_id": "A",
+    "inventory": {
+      "assessment_encounters": 89088,
+      "assessment_steps_max": 14254080,
+      "combined_steps_max": 18202880,
+      "demo_episodes": 4200,
+      "demo_steps_max": 672000,
+      "diagnostic_encounters": 10240,
+      "endpoint_encounters": 74752,
+      "fresh_actors": 56,
+      "heuristics": 5,
+      "historical_actors": 12,
+      "hybrid_encounters": 4096,
+      "offline_fits": 24,
+      "offline_row_draws": 15360000,
+      "online_fits": 32,
+      "online_steps": 3276800,
+      "supervised_row_draws": 4096000
+    },
+    "join_blockers": [
+      "Historical hardware snapshot only; fresh enrolled host review required",
+      "Compact pilot-specific native doses, supervisor and input custody require integration",
+      "Host B inventory, parity, throughput and consent outstanding",
+      "R7 pilot issue and direct owner decision absent"
+    ],
+    "plan": {
+      "path": "artifacts/final-readiness/joined-static-plan-ffeb1dcae5f44d0be41cdcb6a186f13773d24a918fc5a5b7d0bbb0baf776b912.json",
+      "sha256": "ffeb1dcae5f44d0be41cdcb6a186f13773d24a918fc5a5b7d0bbb0baf776b912"
+    },
+    "resource_blockers": [],
+    "reviewed_checkout_head": "f315a946a2c4420d545b60ec104a2b08eb092757",
+    "runtime": {
+      "path": "results/final_readiness/host-a.json",
+      "sha256": "51c19e47b6588373b841a53965ed4dc299e559ede55ac5ac9fa9afc320612921"
+    },
+    "schema": "football-f1-resource-readback/v1",
+    "snapshot_pass": true,
+    "transfer_consent": false,
+    "worker_granted": false
+  }
+}

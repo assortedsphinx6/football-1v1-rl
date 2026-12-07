@@ -1,0 +1,280 @@
+{
+  "bc.0.A": {
+    "counts": {
+      "actor_updates": 2,
+      "assessment_steps": 0,
+      "attempted_resets": 0,
+      "branch_restores": 0,
+      "collection_steps": 0,
+      "completed_episodes": 0,
+      "diagnostic_steps": 0,
+      "joint_critic_updates": 0,
+      "offline_rows": 256,
+      "open_training_episodes": 0,
+      "ppo_joint_updates": 0,
+      "replay_rows": 0,
+      "supervised_rows": 0,
+      "supervised_updates": 0,
+      "temperature_updates": 0,
+      "train_steps": 0,
+      "value_updates": 0
+    },
+    "external_wall_seconds": null,
+    "failure": null,
+    "overruns": [],
+    "pending_native_debit": null,
+    "qa_sha256": "7594a77088a18083e171183c7b2404531ba07a417e98bc8b54767362e6f6d314",
+    "resources": {
+      "cpu_seconds": 1.6898430000000015,
+      "output_bytes": 31537,
+      "peak_rss_bytes": 286064640,
+      "wall_seconds": 2.2974746670006425
+    },
+    "status": "completed"
+  },
+  "demo-v1": {
+    "counts": {
+      "actor_updates": 0,
+      "assessment_steps": 0,
+      "attempted_resets": 2100,
+      "branch_restores": 0,
+      "collection_steps": 4900,
+      "completed_episodes": 2100,
+      "diagnostic_steps": 0,
+      "joint_critic_updates": 0,
+      "offline_rows": 0,
+      "open_training_episodes": 0,
+      "ppo_joint_updates": 0,
+      "replay_rows": 0,
+      "supervised_rows": 0,
+      "supervised_updates": 0,
+      "temperature_updates": 0,
+      "train_steps": 0,
+      "value_updates": 0
+    },
+    "external_wall_seconds": null,
+    "failure": null,
+    "overruns": [],
+    "pending_native_debit": null,
+    "qa_sha256": "c2f08954b91003955af0e5aae527cd036820778494169f0e2507167e036e4e79",
+    "resources": {
+      "cpu_seconds": 3.0793549999999996,
+      "output_bytes": 4054313,
+      "peak_rss_bytes": 216285184,
+      "wall_seconds": 4.832491624998511
+    },
+    "status": "completed"
+  },
+  "demo-v2": {
+    "counts": {
+      "actor_updates": 0,
+      "assessment_steps": 0,
+      "attempted_resets": 2100,
+      "branch_restores": 0,
+      "collection_steps": 4900,
+      "completed_episodes": 2100,
+      "diagnostic_steps": 0,
+      "joint_critic_updates": 0,
+      "offline_rows": 0,
+      "open_training_episodes": 0,
+      "ppo_joint_updates": 0,
+      "replay_rows": 0,
+      "supervised_rows": 0,
+      "supervised_updates": 0,
+      "temperature_updates": 0,
+      "train_steps": 0,
+      "value_updates": 0
+    },
+    "external_wall_seconds": null,
+    "failure": null,
+    "overruns": [],
+    "pending_native_debit": null,
+    "qa_sha256": "da279f5eaac5188668bd69cab0c6f021476d4ba48ee6ebad5d9b528269dcc89b",
+    "resources": {
+      "cpu_seconds": 3.2757120000000004,
+      "output_bytes": 4067037,
+      "peak_rss_bytes": 222838784,
+      "wall_seconds": 4.585636374999012
+    },
+    "status": "completed"
+  },
+  "iql.0.D": {
+    "counts": {
+      "actor_updates": 2,
+      "assessment_steps": 0,
+      "attempted_resets": 0,
+      "branch_restores": 0,
+      "collection_steps": 0,
+      "completed_episodes": 0,
+      "diagnostic_steps": 0,
+      "joint_critic_updates": 2,
+      "offline_rows": 256,
+      "open_training_episodes": 0,
+      "ppo_joint_updates": 0,
+      "replay_rows": 0,
+      "supervised_rows": 0,
+      "supervised_updates": 0,
+      "temperature_updates": 0,
+      "train_steps": 0,
+      "value_updates": 2
+    },
+    "external_wall_seconds": null,
+    "failure": null,
+    "overruns": [],
+    "pending_native_debit": null,
+    "qa_sha256": "27af12babf15b5a4dd07a28a5395aeabb36e85760e6bc4f24f33206c9451bae5",
+    "resources": {
+      "cpu_seconds": 0.942717,
+      "output_bytes": 289078,
+      "peak_rss_bytes": 299565056,
+      "wall_seconds": 0.9631151659996249
+    },
+    "status": "completed"
+  },
+  "test_failed_automatic_reset_is0": {
+    "counts": {
+      "actor_updates": 0,
+      "assessment_steps": 0,
+      "attempted_resets": 2,
+      "branch_restores": 0,
+      "collection_steps": 0,
+      "completed_episodes": 1,
+      "diagnostic_steps": 0,
+      "joint_critic_updates": 0,
+      "offline_rows": 0,
+      "open_training_episodes": 0,
+      "ppo_joint_updates": 0,
+      "replay_rows": 0,
+      "supervised_rows": 0,
+      "supervised_updates": 0,
+      "temperature_updates": 0,
+      "train_steps": 9,
+      "value_updates": 0
+    },
+    "external_wall_seconds": null,
+    "failure": {
+      "error": "RuntimeError: manufactured interrupted reset",
+      "last_confirmed_event": "checkpoint-0",
+      "stage": "native-learning"
+    },
+    "overruns": [],
+    "pending_native_debit": {
+      "cell": "sac.0.A",
+      "counts": {
+        "attempted_resets": 1
+      },
+      "event": "begin"
+    },
+    "qa_sha256": "423a1a9d85df7bbc50bfdf95934687a1a093dd566e13ec7aa595df7989240e1f",
+    "resources": {
+      "cpu_seconds": 0.05135800000000046,
+      "output_bytes": 168282,
+      "peak_rss_bytes": 449167360,
+      "wall_seconds": 0.06920245800574776
+    },
+    "status": "failed"
+  },
+  "test_failures_preserve_partial0": {
+    "counts": {
+      "actor_updates": 0,
+      "assessment_steps": 0,
+      "attempted_resets": 2,
+      "branch_restores": 0,
+      "collection_steps": 0,
+      "completed_episodes": 1,
+      "diagnostic_steps": 0,
+      "joint_critic_updates": 0,
+      "offline_rows": 0,
+      "open_training_episodes": 1,
+      "ppo_joint_updates": 0,
+      "replay_rows": 0,
+      "supervised_rows": 0,
+      "supervised_updates": 0,
+      "temperature_updates": 0,
+      "train_steps": 11,
+      "value_updates": 0
+    },
+    "external_wall_seconds": null,
+    "failure": {
+      "error": "ValueError: Invalid or exhausted budget: train_steps",
+      "last_confirmed_event": "checkpoint-0",
+      "stage": "native-learning"
+    },
+    "overruns": [],
+    "pending_native_debit": null,
+    "qa_sha256": "ab0cd366963a108c4cc9a0ef144fae2b73bc1aabadd52f770f89da435f5ce4fe",
+    "resources": {
+      "cpu_seconds": 0.06472700000000131,
+      "output_bytes": 169968,
+      "peak_rss_bytes": 449167360,
+      "wall_seconds": 0.08160387500538491
+    },
+    "status": "failed"
+  },
+  "test_public_fit_loader_and_che0": {
+    "counts": {
+      "actor_updates": 4,
+      "assessment_steps": 0,
+      "attempted_resets": 58,
+      "branch_restores": 0,
+      "collection_steps": 0,
+      "completed_episodes": 57,
+      "diagnostic_steps": 0,
+      "joint_critic_updates": 4,
+      "offline_rows": 0,
+      "open_training_episodes": 1,
+      "ppo_joint_updates": 0,
+      "replay_rows": 256,
+      "supervised_rows": 256000,
+      "supervised_updates": 2000,
+      "temperature_updates": 4,
+      "train_steps": 516,
+      "value_updates": 0
+    },
+    "external_wall_seconds": null,
+    "failure": null,
+    "overruns": [],
+    "pending_native_debit": null,
+    "qa_sha256": "c5ef88bfab026dc1d1dab4aab4ba3121092f0901e2c5d29433538b811cbde833",
+    "resources": {
+      "cpu_seconds": 3.2824279999999995,
+      "output_bytes": 1327461,
+      "peak_rss_bytes": 411189248,
+      "wall_seconds": 4.419935542005987
+    },
+    "status": "completed"
+  },
+  "test_public_fit_loader_and_che1": {
+    "counts": {
+      "actor_updates": 0,
+      "assessment_steps": 0,
+      "attempted_resets": 228,
+      "branch_restores": 0,
+      "collection_steps": 0,
+      "completed_episodes": 227,
+      "diagnostic_steps": 0,
+      "joint_critic_updates": 0,
+      "offline_rows": 0,
+      "open_training_episodes": 1,
+      "ppo_joint_updates": 80,
+      "replay_rows": 0,
+      "supervised_rows": 0,
+      "supervised_updates": 0,
+      "temperature_updates": 0,
+      "train_steps": 2048,
+      "value_updates": 0
+    },
+    "external_wall_seconds": null,
+    "failure": null,
+    "overruns": [],
+    "pending_native_debit": null,
+    "qa_sha256": "43cf28299618738fb6186f73cb0cc9acb7adc87df1a283cdeeb357e589360692",
+    "resources": {
+      "cpu_seconds": 1.750558999999999,
+      "output_bytes": 1689765,
+      "peak_rss_bytes": 449167360,
+      "wall_seconds": 2.3058528330002446
+    },
+    "status": "completed"
+  }
+}

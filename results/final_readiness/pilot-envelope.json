@@ -1,0 +1,78 @@
+{
+  "adapter_inputs": {
+    "path": "results/final_readiness/adapter-pins.json",
+    "sha256": "daf9d9236f806f58599acfbeeae289c309ed28da2715f814fe4e19148964d5b8"
+  },
+  "combined": {
+    "assessment_encounters": 192,
+    "assessment_steps": 30720,
+    "simulator_steps": 47104,
+    "train_reset_attempts": 16392,
+    "train_steps": 16384
+  },
+  "confirmed_cutoff": null,
+  "exclusions": {
+    "path": "results/final_readiness/exclusions.json",
+    "sha256": "441a69aa80db1dc344a7f686c067b87f9205b39e9f73eae21d835ea62f39d654"
+  },
+  "host_placements_frozen": false,
+  "issued_registration": null,
+  "measurement": [
+    "record monotonic external entry through worker exit including failures",
+    "separate model construction, prefit optimizer, online rollout/update, save and reload clocks",
+    "report CPU, peak RSS, output file lengths and hashes, and host-wide bytes written",
+    "separate all six assessment opponent/version cells and actual steps/encounter",
+    "time BC and IQL 8-batch slices and count native optimizer roles separately",
+    "record consented transfer bytes and elapsed time, verify independently after transfer",
+    "retain incomplete work, open episodes and uncompleted debits; close only on supervisor process exit evidence"
+  ],
+  "namespace_authority": "R7",
+  "numerical_backend": "single-thread CPU; other backends require a separate matched review",
+  "owner_release": null,
+  "per_host": {
+    "artifact_bytes_max": 1073741824,
+    "assessment_resets_max": 96,
+    "assessment_steps_max": 15360,
+    "hosts_max": 2,
+    "min_available_ram_bytes": 3221225472,
+    "min_free_disk_bytes": 8589934592,
+    "numerical_threads": 1,
+    "offline_updates_max": 32,
+    "retries": 0,
+    "supervised_updates_max": 32,
+    "train_resets_max": 8196,
+    "train_steps_max": 8192,
+    "worker_seconds": 900,
+    "workers": 1
+  },
+  "projection_sha256": {
+    "A": "3e56edd0d04b5d5abab20df39ca9354749029db034be70993b6477fc388a7155",
+    "B": "95ed323040a5ea9b966b99190e79fefbe06693e07831e606c4d5828f60390138"
+  },
+  "proposal": {
+    "path": "results/final_readiness/pilot-proposal.json",
+    "sha256": "e39c1c2e4108dc16d62dd094186d014d1ef9d49b741984814cb6c241638bef3a"
+  },
+  "proposal_cutoff": "2026-12-07T10:00:00-06:00",
+  "prospective_release": {
+    "allocation": null,
+    "attempts": 1,
+    "end_unix": null,
+    "host_binding_sha256": null,
+    "host_id": null,
+    "host_root": null,
+    "owner_reference": null,
+    "plan_sha256": null,
+    "registration_sha256": null,
+    "registry_id": null,
+    "resource_review_sha256": null,
+    "runtime_sha256": null,
+    "schema": "football-f1-owner-release/v1",
+    "start_unix": null,
+    "worker_seconds": 900
+  },
+  "runnable": false,
+  "scheduler": "single R6 local SQLite authority, physical host enrollment, per-host atomic directory",
+  "schema": "football-f1-prospective-pilot-envelope/v1",
+  "status": "preparation-only"
+}

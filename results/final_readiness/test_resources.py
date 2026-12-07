@@ -614,3 +614,25 @@ def test_external_usage_bytes_checked_independently(tmp_path, monkeypatch):
     doc["native_files"].clear()
     with pytest.raises(ValueError, match="output inventory"):
         readback(tmp_path, monkeypatch, receipt, reg, put(tmp_path, "wrong.json", doc))
+
+
+def test_whole_host_overruns_include_failed_attempts():
+    from .pilot import host_overruns
+
+    limits = D["readiness_proposal_per_host"]
+    sample = dict(
+        train_steps=8192,
+        train_reset_attempts=8196,
+        supervised_batches=32,
+        offline_batches=32,
+        assessment_attempts=96,
+        assessment_steps=15360,
+        new_bytes=2**30,
+        external_wall_seconds=900.0,
+    )
+    assert host_overruns(sample, limits) == []
+    sample.update(external_wall_seconds=901.0, train_reset_attempts=8197)
+    assert host_overruns(sample, limits) == [
+        "external_wall_seconds",
+        "train_reset_attempts",
+    ]

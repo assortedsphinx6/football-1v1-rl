@@ -34,6 +34,7 @@ from football_rl.research.reservations import PROTECTED, RESERVED_SEEDS
 from .claims import checked_spans, require
 
 BASE = "869b892b5d899cfd1c017a08e38fdb2bc75be09c"
+REVIEWED_JOIN = "f315a946a2c4420d545b60ec104a2b08eb092757"
 DESIGN = "configs/final_integration_v1.json"
 LATENTS = (
     "start_x",
@@ -91,6 +92,82 @@ def checked_source(root, commit, files):
         require(
             file_digest(local) == digest(raw), "source differs from pinned Git blob"
         )
+
+
+def checked_contract(root, spec):
+    """Keep the original F1A snapshot verifiable; an override needs this exact reviewed join."""
+    base_files = spec["contract_files"]
+    join = spec.get("joined_source")
+    if join is None:
+        checked_source(root, BASE, base_files)
+        return
+    require(join["commit"] == REVIEWED_JOIN, "unreviewed joined source")
+
+    def git(*args):
+        return subprocess.check_output(["git", "-C", root, *args])
+
+    head = git("rev-parse", "HEAD").decode().strip()
+    require(
+        git("merge-base", REVIEWED_JOIN, head).decode().strip() == REVIEWED_JOIN,
+        "joined checkout ancestry",
+    )
+    guarded = sorted(set(base_files) | {"src", "configs", "pyproject.toml"})
+    require(
+        not git("diff", "--name-only", REVIEWED_JOIN, head, "--", *guarded),
+        "joined descendant changes reviewed source",
+    )
+    actual_changes = {}
+    for path, h in base_files.items():
+        require(
+            digest(git("show", BASE + ":" + path)) == h, "original contract Git blob"
+        )
+        live = digest(git("show", REVIEWED_JOIN + ":" + path))
+        if live != h:
+            actual_changes[path] = live
+    require(
+        set(actual_changes)
+        == {
+            "docs/research/final_integration_contract.md",
+            "src/football_rl/research/final_assessment.py",
+            "src/football_rl/research/lifecycle.py",
+        }
+        and actual_changes == join["overrides"],
+        "unreviewed contract override",
+    )
+    changed = (
+        git(
+            "diff",
+            "--name-only",
+            BASE,
+            REVIEWED_JOIN,
+            "--",
+            "src",
+            "configs",
+            "pyproject.toml",
+        )
+        .decode()
+        .splitlines()
+    )
+    require(
+        set(changed) == set(join["scientific_changes"]),
+        "incomplete joined code inventory",
+    )
+    checked_source(
+        root,
+        REVIEWED_JOIN,
+        {**base_files, **actual_changes, **join["scientific_changes"]},
+    )
+    require(
+        not git(
+            "status",
+            "--porcelain",
+            "--untracked-files=all",
+            "--",
+            *guarded,
+        ),
+        "joined scientific source has local changes",
+    )
+    return head
 
 
 def verify_proposal(proposal, design, exclusions):
@@ -169,7 +246,7 @@ def verify_resources(plan: Artifact, runtime: Artifact, *, checkout: str) -> Art
         and host["schema"] == "football-f1-host/v1",
         "resource binding",
     )
-    checked_source(root, BASE, spec["contract_files"])
+    checked_head = checked_contract(root, spec)
     require(
         {
             DESIGN,
@@ -214,6 +291,8 @@ def verify_resources(plan: Artifact, runtime: Artifact, *, checkout: str) -> Art
         reasons.append("AC unconfirmed")
     if host["other_python"] or host["imports"].get("psutil"):
         reasons.append("worker inventory needs review")
+    if host["os"].startswith("macOS") and host["historical_services"] is None:
+        reasons.append("launch services inventory unavailable")
     if any(v != "-" for v in (host["historical_services"] or {}).values()):
         reasons.append("historical process active")
     if (
@@ -221,6 +300,25 @@ def verify_resources(plan: Artifact, runtime: Artifact, *, checkout: str) -> Art
         or host["backend"].get("interop_threads") != 1
     ):
         reasons.append("numerical threads")
+    enrollment = {}
+    if spec.get("enrollment") is not None:
+        from .claims import machine_binding
+
+        enrollment = read(Artifact(**spec["enrollment"]), root)
+        require(
+            sha(enrollment["registry_id"])
+            and enrollment["host_id"] == host["host_id"]
+            and machine_binding(enrollment["registry_id"])
+            == enrollment["host_binding_sha256"],
+            "local custody host identity",
+        )
+        location = Path(enrollment["host_root"]).resolve(strict=True)
+        require(
+            str(location) == enrollment["host_root"]
+            and location.is_dir()
+            and not (location / "worker.lock").exists(),
+            "unavailable enrolled root",
+        )
     return publish(
         root,
         "resources",
@@ -233,6 +331,12 @@ def verify_resources(plan: Artifact, runtime: Artifact, *, checkout: str) -> Art
             resource_blockers=reasons,
             join_blockers=spec["join_blockers"],
             transfer_consent=host["private_transfer_consent"],
+            **{
+                k: enrollment[k]
+                for k in ("host_root", "host_binding_sha256")
+                if k in enrollment
+            },
+            **({"reviewed_checkout_head": checked_head} if checked_head else {}),
             allocation_issued=False,
             worker_granted=False,
             inventory=design["inventory"],
